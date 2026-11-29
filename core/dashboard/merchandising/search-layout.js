@@ -27,7 +27,7 @@ export async function readSearchLayout(store,query,liveProducts){
  const seen=new Set(),products=[];for(const live of liveProducts){const row=resolve(live);if(row){if(!seen.has(String(row._id))){seen.add(String(row._id));products.push(publicProduct(row));}}else products.push({...live,_id:null,name:live.name||live.title||'מוצר ללא שם',image:imageOf(live),editable:false});}
  return {query:query.trim(),products,pins:rule?.status==='active'?pins.map(String):[],excludedProductIds:rule?.status==='active'?excluded.map(String):[],excludedProducts:rule?.status==='active'?excluded.map(id=>byId.get(String(id))).filter(Boolean).map(publicProduct):[],revision:rule?.updatedAt?.toISOString?.()||null};
 }
-export async function saveSearchLayout(store,body){
+export async function saveSearchLayout(store,body,{request=fetch}={}){
  const layout=checkedLayout(body),db=await controlDb(),col=db.collection('rules'),identity={dbName:store.dbName,merchantQuery:layout.query};
  await col.createIndex({dbName:1,merchantQuery:1},{unique:true,partialFilterExpression:{merchantQuery:{$type:'string'}}});
  let updatedAt,patch,active;const session=(await getMongo()).startSession();
@@ -45,8 +45,13 @@ export async function saveSearchLayout(store,body){
  else{try{await col.insertOne({...next,createdAt:updatedAt},{session});}catch(e){if(e.code===11000)throw fail('נשמר סידור במקביל. יש להריץ חיפוש מחדש.',409);throw e;}}
  await db.collection('catalog_change_audits').insertOne({dbName:store.dbName,kind:'querySearchLayout',appliedBy:body.by,appliedAt:updatedAt,query:layout.query,before:previous?.patch||{},after:patch},{session});
  });}finally{await session.endSession();}
- let published=false;try{await publishActiveRules(store.apiKey);const redis=await getRedis();if(redis){const wire=JSON.parse(await redis.get(ACTIVE_RULES_KEY(store.apiKey))||'[]');published=active?wire.some(r=>r.condition?.patterns?.[0]===layout.query&&JSON.stringify(r.patch)===JSON.stringify(patch)):!wire.some(r=>r.condition?.patterns?.[0]===layout.query);}}catch{}
- if(published&&layout.excludedProductIds.length){try{const response=await fetch(new URL('/health',process.env.SEARCH_SERVICE_URL||'https://api.semantix-ai.com'),{signal:AbortSignal.timeout(3000)});const health=await response.json();published=health.features?.querySearchLayouts===true;}catch{published=false;}}
+ // Updated engines consume this committed Mongo record themselves. A dashboard
+ // save never exports engine code or starts a deployment.
+ let automatic=false,health=null;
+ try{const response=await request(new URL('/health',process.env.SEARCH_SERVICE_URL||'https://api.semantix-ai.com'),{signal:AbortSignal.timeout(3000),redirect:'error',cache:'no-store'});if(response.ok){health=await response.json();automatic=Array.isArray(health.features?.queryLayoutDatabases)&&health.features.queryLayoutDatabases.includes(store.dbName);}}catch{}
+ let published=automatic;
+ if(!automatic){try{await publishActiveRules(store.apiKey);const redis=await getRedis();if(redis){const wire=JSON.parse(await redis.get(ACTIVE_RULES_KEY(store.apiKey))||'[]');published=active?wire.some(r=>r.condition?.patterns?.[0]===layout.query&&JSON.stringify(r.patch)===JSON.stringify(patch)):!wire.some(r=>r.condition?.patterns?.[0]===layout.query);}}catch{}}
+ if(published&&!automatic&&layout.excludedProductIds.length)published=health?.features?.querySearchLayouts===true;
  await clearSearchCache(store.dbName).catch(()=>{});
- return {saved:true,published,revision:updatedAt.toISOString()};
+ return {saved:true,published,revision:updatedAt.toISOString(),...(automatic?{activation:'automatic',maxDelaySeconds:15,message:'הסידור נשמר וייכנס לתוקף אוטומטית בחיפושים חדשים בתוך עד 15 שניות.'}:{})};
 }

@@ -16,11 +16,32 @@ function fixture(){
  return {client,rules,rows,audits,failAudit(){failAudit=true;}};
 }
 test('save scopes products to store, rejects stale edits and atomically records query-only removals',async()=>{
- const f=fixture();configureDashboardStorage({mongo:f.client,redis:null});try{
+ const f=fixture(),originalFetch=globalThis.fetch;globalThis.fetch=async()=>Response.json({features:{}});configureDashboardStorage({mongo:f.client,redis:null});try{
   const first=await saveSearchLayout({dbName:'own',apiKey:'fixture'},body());assert.equal(first.saved,true);assert.equal(first.published,false);assert.deepEqual(f.rules[0].patch.excludedProductIds,[id(2)]);assert.equal(f.rules[0].condition.matchType,'exact');assert.equal(f.audits.length,1);
   await assert.rejects(()=>saveSearchLayout({dbName:'own',apiKey:'fixture'},body()),{status:409});
   await assert.rejects(()=>saveSearchLayout({dbName:'own',apiKey:'fixture'},{...body(),revision:first.revision,productIds:[id(999)]}),/אינו שייך/);
   const snapshot=await readSearchLayout({dbName:'own'},'סרום לפנים',[{id:'tenant:1'},{id:3}]);assert.deepEqual(snapshot.products.map(p=>p._id),[id(1),id(3)]);assert.equal(snapshot.excludedProducts[0]._id,id(2));
   f.failAudit();await assert.rejects(()=>saveSearchLayout({dbName:'own',apiKey:'fixture'},{...body(),revision:first.revision,productIds:[],excludedProductIds:[]}),/Audit down/);assert.equal(f.rules[0].status,'active');
+ }finally{configureDashboardStorage(null);globalThis.fetch=originalFetch;}
+});
+
+test('dashboard-only saves, edits and reset activate through durable rules without Redis or deployment',async()=>{
+ const f=fixture();configureDashboardStorage({mongo:f.client,redis:null});const seen=[];
+ const options={request:async(url,init)=>{seen.push({url,init});return Response.json({features:{queryLayoutDatabases:['own']}});}};
+ try{
+  const store={dbName:'own',apiKey:'fixture'};
+  const first=await saveSearchLayout(store,body(),options);assert.equal(first.published,true);assert.equal(first.activation,'automatic');assert.equal(first.maxDelaySeconds,15);
+  const edited=await saveSearchLayout(store,{...body(),productIds:[id(3),id(1)],revision:first.revision},options);
+  assert.equal(edited.activation,'automatic');assert.deepEqual(f.rules[0].patch.pinnedResults[0].productIds,[id(3),id(1)]);
+  const reset=await saveSearchLayout(store,{...body(),productIds:[],excludedProductIds:[],revision:edited.revision},options);
+  assert.equal(reset.published,true);assert.equal(f.rules[0].status,'disabled');assert.equal(f.audits.length,3);
+  assert.equal(seen.length,3);assert.ok(seen.every(({url,init})=>url.pathname==='/health'&&init.redirect==='error'&&init.method===undefined));
+ }finally{configureDashboardStorage(null);}
+});
+
+test('an old engine or another database cannot acknowledge automatic layout activation',async()=>{
+ const f=fixture();configureDashboardStorage({mongo:f.client,redis:null});try{
+  const result=await saveSearchLayout({dbName:'own',apiKey:'fixture'},body(),{request:async()=>Response.json({features:{querySearchLayouts:true,queryLayoutDatabases:['another']}})});
+  assert.equal(result.saved,true);assert.equal(result.published,false);assert.equal(result.activation,undefined);
  }finally{configureDashboardStorage(null);}
 });

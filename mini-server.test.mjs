@@ -34,7 +34,7 @@ test('a tenant mini server plugs into a dashboard-server-shaped app behind its f
   // Live Mongo also carries the feed's label fields, and v2 was taken out of the catalog (visibility "hidden").
   const live=[...rows.map(r=>r.id==='s1'?{...r,price:9}:r.id==='v1'?{...r,stockStatus:'outofstock'}:r.id==='v2'?{...r,catalog_visibility:'hidden'}:r.id==='v3'?{...r,offerId:333,salePrice:6,specialLabel:{printed:{enabled:true,value:8},digital:{enabled:true,value:3}}}:r),{id:'n1',name:'עגבניה חדשה',categories:['ירקות'],stockStatus:'instock',price:7}];
   const {createSemantixTenants}=await import(pathToFileURL(join(dir,'tenants/semantix-registry.mjs')).href);
-  let userSwitch=null;const db=fakeDb(live),tenants=createSemantixTenants({getDb:async name=>(assert.equal(name,'carmella-db'),db)});
+  let userSwitch=null,merchandising=null;const db=fakeDb(live),tenants=createSemantixTenants({getDb:async name=>(assert.equal(name,'carmella-db'),db),merchandise:(req,matches)=>merchandising?merchandising(req,matches):matches});
   const app=express();app.use(express.json());app.use((req,_res,next)=>{req.store={dbName:req.get('X-Store'),semantix:userSwitch};next();});
   app.post('/search',tenants.search,(_req,res)=>res.json({legacy:true}));app.get('/search/load-more',tenants.loadMore,(_req,res)=>res.json({legacy:true}));
   app.get('/autocomplete',tenants.autocomplete,(_req,res)=>res.json([{legacy:true}]));
@@ -70,6 +70,12 @@ test('a tenant mini server plugs into a dashboard-server-shaped app behind its f
    const wide=await fetch(base+'/autocomplete?limit=24&query='+encodeURIComponent('עגבניות'),{headers:{'X-Store':'carmella-db'}}).then(r=>r.json());
    assert.equal(wide.at(-1).id.endsWith('s1'),true,'ranking rules order suggestions too: the sauce comes after fresh tomatoes');
    assert.deepEqual(await suggest('zzzqqq'),[{legacy:true}]);assert.deepEqual(await suggest('עגב','someone-else'),[{legacy:true}]);
+   let arranged,calls=0;merchandising=async(req,matches)=>{assert.equal(req.body.query,'עגבניות');calls++;arranged=[...matches].reverse().slice(1);return arranged;};
+   const edited=await post({query:'עגבניות',modern:true,limit:4});
+   assert.deepEqual(edited.products.map(p=>p.id),arranged.slice(0,4).map(p=>p.id));assert.equal(edited.total,arranged.length);
+   merchandising=()=>assert.fail('Existing cursors must keep their saved order');
+   const editedMore=await fetch(base+'/search/load-more?token='+encodeURIComponent(edited.pagination.nextToken)+'&limit=50',{headers:{'X-Store':'carmella-db'}}).then(r=>r.json());
+   assert.deepEqual([...edited.products,...editedMore.products].map(p=>p.id),arranged.map(p=>p.id));assert.equal(calls,1);
   }finally{server.close();}
  }finally{await rm(dir,{recursive:true,force:true});}
 });

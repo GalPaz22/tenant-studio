@@ -176,7 +176,7 @@ export function createTenantSearch({loadRows,checkMs=30000,liveRebuildMs=4320000
   if(request.cursor){if(request.query!==undefined)throw Error('Invalid request');if(!sessions)throw Error('Search expired; start a new search');return createSessions(sessions).read(request.cursor,limit);}
   const rt=await current(collection,moduleStore);let r=await rt.search({query:request.query,limit:50});const matches=[...r.matches];
   while(r.nextCursor&&matches.length<500){r=await rt.search({cursor:r.nextCursor,limit:50});matches.push(...r.matches);}
-  const attached=matches.map(rt.attach),result={...r,matches:attached,total:matches.length,nextCursor:null,metadata:{...r.metadata,searchEngine:'semantix-'+manifest.slug,revision:rt.revision}};
+  const attached=request.merchandise?await request.merchandise(matches.map(rt.attach)):matches.map(rt.attach),result={...r,matches:attached,total:attached.length,nextCursor:null,metadata:{...r.metadata,searchEngine:'semantix-'+manifest.slug,revision:rt.revision}};
   return sessions?createSessions(sessions).save(result,limit):{...result,matches:attached.slice(0,limit)};
  };
  // Suggestions while the shopper types: the same edition and live rows as search, answered from the index only.
@@ -219,13 +219,13 @@ export function storefrontResponse(result,modern=true){
  const token=result.nextCursor?manifest.tokenPrefix+result.nextCursor:null;
  return {...result,matches:products,products,metadata:{...result.metadata,searchEngine:'semantix-'+manifest.slug},pagination:{totalAvailable:result.total,returned:products.length,hasMore:!!token,nextToken:token,nextCursor:result.nextCursor,secondBatchToken:null,categoryFilterToken:null,hasCategoryFiltering:false}};
 }
-export function createTenantRoutes({getDb,search=createTenantSearch({loadRows:createRowLoader()}),enabled=req=>{const s=req.store?.semantix;return !!s&&s.module===manifest.slug&&s.enabled===true;},onError=null,onServed=()=>{}}={}){
+export function createTenantRoutes({getDb,merchandise=null,search=createTenantSearch({loadRows:createRowLoader()}),enabled=req=>{const s=req.store?.semantix;return !!s&&s.module===manifest.slug&&s.enabled===true;},onError=null,onServed=()=>{}}={}){
  const mine=req=>!!manifest.dbName&&req.store?.dbName===manifest.dbName;
  async function send(req,res,next,request,modern,fresh){
   const limit=request.limit===undefined||request.limit===null||request.limit===''?undefined:Number(request.limit);
   if(limit!==undefined&&(!Number.isInteger(limit)||limit<1||limit>50))return res.status(400).json({error:'Invalid limit'});
   if(request.cursor?typeof request.cursor!=='string'||!request.cursor:typeof request.query!=='string'||!request.query.trim()||request.query.length>300)return res.status(400).json({error:'Invalid request'});
-  try{const db=await getDb(manifest.dbName);const result=await search({collection:db.collection(req.store.products||manifest.collection||'products'),sessions:db.collection('semantix_'+manifest.slug.replace(/-/g,'_')+'_sessions'),moduleStore:db.collection('semantix_module'),request:{...request,limit}});
+  try{const db=await getDb(manifest.dbName);const result=await search({collection:db.collection(req.store.products||manifest.collection||'products'),sessions:db.collection('semantix_'+manifest.slug.replace(/-/g,'_')+'_sessions'),moduleStore:db.collection('semantix_module'),request:{...request,limit,...(merchandise&&fresh?{merchandise:matches=>merchandise(req,matches)}:{})}});
    res.setHeader('X-Semantix-Tenant',manifest.slug+'@'+(result.metadata?.revision??manifest.revision));if(result.nextCursor)res.setHeader('X-Next-Token',manifest.tokenPrefix+result.nextCursor);onServed();return res.json(storefrontResponse(result,modern));}
   catch(error){if(error.message==='Search expired; start a new search'||error.message==='Invalid cursor')return res.status(410).json({error:'Search expired; start a new search'});
    console.error('[SEMANTIX '+manifest.slug+']',error.message);
@@ -268,7 +268,7 @@ export const REGISTRY_VERSION=5;
 // existing pipeline, so shoppers get the old search rather than an error.
 export const userSwitch=store=>{const s=store?.semantix;if(!s||typeof s!=='object')return null;const percent=Number(s.percent);
  return {module:String(s.module||''),enabled:s.enabled===true,percent:Number.isFinite(percent)?Math.max(0,Math.min(100,percent)):100};};
-export function createSemantixTenants({getDb,dir=new URL('./',import.meta.url),now=Date.now,breaker={failures:5,windowMs:60000,coolMs:300000}}={}){
+export function createSemantixTenants({getDb,merchandise=null,dir=new URL('./',import.meta.url),now=Date.now,breaker={failures:5,windowMs:60000,coolMs:300000}}={}){
  let loading=null;const state=new Map();
  const tenant=slug=>{if(!state.has(slug))state.set(slug,{failures:[],openUntil:0,served:0,fellBack:0,lastError:null});return state.get(slug);};
  function decide(manifest,store){
@@ -295,7 +295,7 @@ export function createSemantixTenants({getDb,dir=new URL('./',import.meta.url),n
   for(const entry of await readdir(dir,{withFileTypes:true})){if(!entry.isDirectory())continue;const folder=new URL(entry.name+'/',dir);
    try{JSON.parse(await readFile(new URL('semantix.module.json',folder),'utf8'));}catch{continue;}
    try{const mod=await import(pathToFileURL(new URL('index.mjs',folder).pathname).href),manifest=mod.manifest;
-    routes.push(mod.createTenantRoutes({getDb,enabled:req=>allowed(manifest,req),onError:e=>failed(manifest.slug,e),onServed:()=>{tenant(manifest.slug).served++;}}));}
+    routes.push(mod.createTenantRoutes({getDb,merchandise,enabled:req=>allowed(manifest,req),onError:e=>failed(manifest.slug,e),onServed:()=>{tenant(manifest.slug).served++;}}));}
    catch(e){console.error('[SEMANTIX] failed to load tenant',entry.name,e.message);}}
   return routes;})();
  const chain=kind=>async(req,res,next)=>{let routes;try{routes=await load();}catch(e){console.error('[SEMANTIX]',e.message);return next();}
