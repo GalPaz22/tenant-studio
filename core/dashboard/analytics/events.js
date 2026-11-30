@@ -1,5 +1,7 @@
 import { ObjectId } from "mongodb";
 import { tenantDb } from "../core/db.js";
+import { LINKED_STORES, linkSessions } from "./identity.js";
+import { verifyPurchases } from "./orders.js";
 /**
  * One normalized view of what a store's shoppers did, read from the tenant
  * collections dashboard-server and the storefront plugins write:
@@ -90,6 +92,9 @@ export function toPurchaseEvent(r) {
 // Keep normalized events only, with a small Mongo batch. Raw event documents and
 // full search-result payloads must never accumulate beside Studio's model/runtime.
 const MAX_ROWS = 120_000;
+// A store with two trackers records every action twice; its month does not fit the default budget, and purchases,
+// which load last, would be the part left out.
+const LINKED_BUDGET = { events: 180_000, bytes: 36 * 1024 * 1024 };
 const PAD_MS = 2 * DAY_MS;
 export const queryProjection = {
     query: 1, zero_results: 1, native_result_count: 1, resultCount: 1, resultsCount: 1, totalResults: 1,
@@ -101,7 +106,8 @@ export const queryProjection = {
 };
 export async function loadStoreEvents(dbName, from, to, options = {}) {
     const db = options.db || await tenantDb(dbName), f = +from, t = +to;
-    const maxRows = options.maxRows ?? MAX_ROWS, maxEvents = options.maxEvents ?? 120_000, maxBytes = options.maxBytes ?? 24 * 1024 * 1024;
+    const budget = LINKED_STORES.has(dbName) ? LINKED_BUDGET : { events: 120_000, bytes: 24 * 1024 * 1024 };
+    const maxRows = options.maxRows ?? MAX_ROWS, maxEvents = options.maxEvents ?? budget.events, maxBytes = options.maxBytes ?? budget.bytes;
     let retained = 0, retainedBytes = 0;
     const result = { dbName, from: f, to: t, queries: [], clicks: [], carts: [], checkouts: [], purchases: [], sources: {} };
     const names = new Set((await db.listCollections({}, { nameOnly: true }).toArray()).map(row => row.name));
@@ -146,5 +152,5 @@ export async function loadStoreEvents(dbName, from, to, options = {}) {
             result.sources[name] = { status: 'unavailable', rows: 0, truncated: false };
         } finally { await cursor?.close().catch(() => {}); }
     }
-    return result;
+    return verifyPurchases(linkSessions(result), { read: options.readOrders });
 }

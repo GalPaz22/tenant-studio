@@ -67,6 +67,9 @@ export function trackingIssues(ev, f, activity, experiments = [], synthetic = []
         if (s.truncated)
             out.push({ code: `truncated_${name}`, severity: "warning", title: `המקור ${name} נחתך`,
                 detail: `נקראו ${s.rows} אירועים אחרונים בלבד; הטווח ארוך מדי למקור הזה.`, fix: "להריץ דוח על טווח קצר יותר." });
+    if (ev.unverifiedPurchases)
+        out.push({ code: "unverified_purchases", severity: "warning", title: "הרכישות לא אומתו מול מערכת ההזמנות",
+            detail: "לא ניתן היה לבדוק תשלומים, ולכן רכישות והכנסות מחיפוש עשויות לכלול הזמנות שנכשלו או בוטלו.", fix: "לרענן את הדוח מאוחר יותר, או לבדוק את החיבור לממשק ההזמנות של החנות." });
     const starved = experiments.filter(x => x.startedAt && c.queries >= 100 && x.exposures < Math.max(10, c.queries * 0.01));
     if (starved.length)
         out.push({ code: "experiment_starved", severity: "warning", title: starved.length === 1 ? `הניסוי "${starved[0].name}" כמעט לא נחשף` : `${starved.length} ניסויים רצים כמעט לא נחשפים`,
@@ -98,7 +101,7 @@ async function topZeroSearches(dbName, from) {
 }
 const slim = (r) => ({
     query: r.query, searches: r.searches, searchSessions: r.searchSessions, zeroRate: r.zeroRate, clickRate: r.clickRate, cartRate: r.cartRate, purchaseRate: r.purchaseRate,
-    clicks: r.clicks, carts: r.carts, purchases: r.purchases, attributedRevenue: r.attributedRevenue, leakStage: r.leakStage, sessionsBelowAverage: r.sessionsBelowAverage, delivered: r.delivered.slice(0, 4),
+    clicks: r.clicks, carts: r.carts, purchases: r.purchases, purchaseSessions: r.purchaseSessions, attributedRevenue: r.attributedRevenue, leakStage: r.leakStage, sessionsBelowAverage: r.sessionsBelowAverage, delivered: r.delivered.slice(0, 4),
 });
 /** Deterministic conversion report for one store: no model calls, read-only on the tenant database. */
 export async function buildConversionReport(tenant, { days = 30, persist = true, now = new Date() } = {}) {
@@ -129,6 +132,8 @@ async function buildReport(tenant, { days, persist, now }) {
             distinct: rows.length,
             top: rankQueries(rows, { sort: "searches", limit: 40 }).rows.map(slim),
             opportunity: rankQueries(rows, { sort: "opportunity", limit: 20 }).rows.filter(r => (r.sessionsBelowAverage ?? 0) > 0).map(slim),
+            // Searches whose shopper ordered within 24 hours, however rarely the query is searched.
+            purchasing: rows.filter(r => r.purchaseSessions > 0).sort((a, b) => b.purchaseSessions - a.purchaseSessions || b.searches - a.searches).slice(0, 100).map(slim),
             lowConversion: rankQueries(rows, { sort: "low_conversion", limit: 15, minSessions: 10 }).rows.map(slim),
             zeroResults: rows.filter(r => r.leakStage === "zero_results").sort((a, b) => b.searches - a.searches).slice(0, 20).map(slim),
         },
