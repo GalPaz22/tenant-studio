@@ -180,9 +180,13 @@ export function createTenantSearch({loadRows,checkMs=30000,liveRebuildMs=4320000
   return sessions?createSessions(sessions).save(result,limit):{...result,matches:attached.slice(0,limit)};
  };
  // Suggestions while the shopper types: the same edition and live rows as search, answered from the index only.
- search.suggest=async({collection,moduleStore,query,limit})=>{
+ search.suggest=async({collection,moduleStore,query,limit=8,merchandise})=>{
+  if(!Number.isInteger(limit)||limit<1||limit>50)throw Error('Invalid limit');
   const rt=await current(collection,moduleStore);if(typeof rt.suggest!=='function')throw Error('Engine has no suggestions; export the module again');
-  const r=await rt.suggest(query,{limit});return {...r,matches:r.matches.map(rt.attach),revision:rt.revision};
+  // Apply saved pins and exclusions before truncating, including catalog-only pins.
+  const r=await rt.suggest(query,{limit:merchandise?50:limit}),organic=r.matches.map(rt.attach);
+  const matches=merchandise?await merchandise(organic):organic;
+  return {...r,matches:matches.slice(0,limit),total:matches.length,merchandised:!!merchandise&&organic.length>0,revision:rt.revision};
  };
  return search;
 }
@@ -241,8 +245,8 @@ export function createTenantRoutes({getDb,merchandise=null,search=createTenantSe
   // A query the module has nothing for, or any failure, falls through to the existing autocomplete.
   async autocomplete(req,res,next){if(!mine(req)||!enabled(req)||typeof search.suggest!=='function')return next();
    const query=typeof req.query.query==='string'?req.query.query.trim():'';if(query.length<2||query.length>300)return next();
-   try{const db=await getDb(manifest.dbName),r=await search.suggest({collection:db.collection(req.store.products||manifest.collection||'products'),moduleStore:db.collection('semantix_module'),query,limit:Math.min(Math.max(parseInt(req.query.limit,10)||8,1),24)});
-    if(!r.matches.length)return next();
+   try{const db=await getDb(manifest.dbName),r=await search.suggest({collection:db.collection(req.store.products||manifest.collection||'products'),moduleStore:db.collection('semantix_module'),query,limit:Math.min(Math.max(parseInt(req.query.limit,10)||8,1),24),...(merchandise?{merchandise:matches=>merchandise(req,matches)}:{})});
+    if(!r.matches.length&&!r.merchandised)return next();
     res.setHeader('X-Semantix-Tenant',manifest.slug+'@'+(r.revision??manifest.revision));onServed();
     return res.json(r.matches.map(p=>{const {description,specifications,provenance,issues,badgeCandidates,...rest}=p,name=p.title??p.name;return {...rest,suggestion:name,name,source:'products',author:specifications?.author||rest.author||''};}));}
    catch(error){console.error('[SEMANTIX '+manifest.slug+'] autocomplete',error.message);if(onError)onError(error);return next();}

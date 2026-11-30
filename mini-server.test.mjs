@@ -76,6 +76,10 @@ test('a tenant mini server plugs into a dashboard-server-shaped app behind its f
    merchandising=()=>assert.fail('Existing cursors must keep their saved order');
    const editedMore=await fetch(base+'/search/load-more?token='+encodeURIComponent(edited.pagination.nextToken)+'&limit=50',{headers:{'X-Store':'carmella-db'}}).then(r=>r.json());
    assert.deepEqual([...edited.products,...editedMore.products].map(p=>p.id),arranged.map(p=>p.id));assert.equal(calls,1);
+   merchandising=async(req,matches)=>{assert.equal(req.method,'GET');assert.equal(req.query.query,'עגבניות');arranged=[...matches].reverse().slice(1);return arranged;};
+   const editedSuggestions=await suggest('עגבניות');assert.deepEqual(editedSuggestions.map(p=>p.id),arranged.slice(0,8).map(p=>p.id));
+   merchandising=async()=>[];assert.deepEqual(await suggest('עגבניות'),[],'an intentionally cleared autocomplete cannot fall through to legacy');
+   assert.deepEqual(await suggest('zzzqqq'),[{legacy:true}],'an unhandled empty query retains legacy fallback');
   }finally{server.close();}
  }finally{await rm(dir,{recursive:true,force:true});}
 });
