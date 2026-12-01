@@ -1,5 +1,6 @@
 import test from 'node:test';import assert from 'node:assert/strict';import {ObjectId} from 'mongodb';
 import {checkedLayout,saveSearchLayout,readSearchLayout} from './core/dashboard/merchandising/search-layout.js';import {configureDashboardStorage} from './core/dashboard/core/db.js';
+const matches=(row,q)=>Object.entries(q).every(([key,value])=>{if(key==='$or')return value.some(part=>matches(row,part));const actual=key.split('.').reduce((v,k)=>v?.[k],row);if(value?.$type)return typeof actual===value.$type;return Array.isArray(actual)?actual.includes(value):actual===value;});
 const id=n=>n.toString(16).padStart(24,'0'),body=()=>({query:'  סרום  לפנים ',productIds:[id(1)],excludedProductIds:[id(2)],revision:null,by:'owner'});
 test('query layout requires canonical identities, disjoint lists and explicit optimistic revision',()=>{
  assert.equal(checkedLayout(body()).query,'סרום לפנים');
@@ -10,7 +11,7 @@ function fixture(){
  const client={startSession:()=>({async withTransaction(fn){const before=rules.map(x=>({...x})),oldAudit=audits.length;try{await fn();}catch(e){rules.splice(0,rules.length,...before);audits.splice(oldAudit);throw e;}},async endSession(){}}),db(name){return {collection(collection){
   if(name==='own'&&collection==='products')return {find(q){const selected=q._id?.$in?rows.filter(p=>q._id.$in.some(x=>String(x)===String(p._id))):rows;return {async toArray(){return selected;}};}};
   if(collection==='catalog_change_audits')return {async insertOne(row){if(failAudit)throw Error('Audit down');audits.push(row);}};
-  if(collection==='rules')return {async createIndex(){},async findOne(q){return rules.find(x=>x.dbName===q.dbName&&x.merchantQuery===q.merchantQuery)||null;},async insertOne(row){rules.push({...row,_id:new ObjectId()});},async updateOne(q,update){const n=rules.findIndex(x=>String(x._id)===String(q._id)&&x.updatedAt===q.updatedAt);if(n<0)return {matchedCount:0};rules[n]={...rules[n],...update.$set};return {matchedCount:1};}};
+  if(collection==='rules')return {async createIndex(){},async findOne(q){return rules.find(x=>matches(x,q))||null;},async insertOne(row){rules.push({...row,_id:new ObjectId()});},async updateOne(q,update){const n=rules.findIndex(x=>String(x._id)===String(q._id)&&x.updatedAt===q.updatedAt);if(n<0)return {matchedCount:0};rules[n]={...rules[n],...update.$set};return {matchedCount:1};}};
   throw Error('Unexpected tenant/collection: '+name+'.'+collection);
  }};}};
  return {client,rules,rows,audits,failAudit(){failAudit=true;}};
@@ -43,5 +44,28 @@ test('an old engine or another database cannot acknowledge automatic layout acti
  const f=fixture();configureDashboardStorage({mongo:f.client,redis:null});try{
   const result=await saveSearchLayout({dbName:'own',apiKey:'fixture'},body(),{request:async()=>Response.json({features:{querySearchLayouts:true,queryLayoutDatabases:['another']}})});
   assert.equal(result.saved,true);assert.equal(result.published,false);assert.equal(result.activation,undefined);
+ }finally{configureDashboardStorage(null);}
+});
+
+
+test('search demo edits through any grouped phrase preserve the shared order, queries and exclusions',async()=>{
+ const f=fixture();configureDashboardStorage({mongo:f.client,redis:null});
+ const options={request:async()=>Response.json({features:{queryLayoutDatabases:['own']}})};
+ const store={dbName:'own',apiKey:'fixture'};
+ try{
+  const first=await saveSearchLayout(store,body(),options);
+  const queries=['סרום לפנים','סרום','face serum'];
+  f.rules[0].condition.patterns=queries;
+  f.rules[0].patch.pinnedResults=queries.map(query=>({...f.rules[0].patch.pinnedResults[0],query}));
+  const snapshot=await readSearchLayout(store,'face serum',[{id:1}]);
+  assert.equal(snapshot.revision,first.revision);assert.deepEqual(snapshot.pins,[id(1)]);assert.deepEqual(snapshot.excludedProductIds,[id(2)]);
+  const saved=await saveSearchLayout(store,{...body(),query:'face serum',productIds:[id(3),id(1)],revision:snapshot.revision},options);
+  assert.equal(f.rules.length,1);assert.equal(f.rules[0].merchantQuery,'סרום לפנים');
+  assert.deepEqual(f.rules[0].condition.patterns,queries);
+  assert.ok(f.rules[0].patch.pinnedResults.every(pin=>pin.matchType==='exact'&&JSON.stringify(pin.productIds)===JSON.stringify([id(3),id(1)])));
+  const primary=await readSearchLayout(store,'סרום לפנים',[]);
+  assert.equal(primary.revision,saved.revision);assert.deepEqual(primary.pins,[id(3),id(1)]);
+  await assert.rejects(()=>saveSearchLayout(store,{...body(),query:'סרום',revision:first.revision},options),{status:409});
+  assert.deepEqual(f.rules[0].patch.excludedProductIds,[id(2)]);
  }finally{configureDashboardStorage(null);}
 });
