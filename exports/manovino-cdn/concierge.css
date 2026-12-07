@@ -59,6 +59,13 @@
 .sx-mv-card-go{flex:none;display:grid;place-items:center;width:44px;color:var(--mv-ink);opacity:.35;transition:opacity .2s ease,transform .2s ease}
 .sx-mv-card:hover .sx-mv-card-go{opacity:1;transform:translateX(-3px)}
 .sx-mv-card-go svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+/* Add to cart: the store's bordeaux button, square corners, under the price */
+.sx-mv-panel .sx-mv-add{display:inline-flex!important;align-items:center;justify-content:center;gap:6px;align-self:flex-start;height:34px!important;min-width:112px!important;margin:4px 0 0!important;padding:3px 16px 0!important;border:1px solid var(--mv-wine)!important;border-radius:0!important;background:var(--mv-wine)!important;color:#fff!important;font-family:var(--mv-text)!important;font-size:15px!important;line-height:1!important;letter-spacing:normal!important;text-transform:none!important;box-shadow:none!important;cursor:pointer;transition:background-color .2s ease,border-color .2s ease,color .2s ease}
+.sx-mv-panel .sx-mv-add:hover,.sx-mv-panel .sx-mv-add:focus-visible{background:var(--mv-wine-dark)!important;border-color:var(--mv-wine-dark)!important}
+.sx-mv-panel .sx-mv-add.is-busy{background:#fff!important;color:var(--mv-wine)!important;cursor:progress}
+.sx-mv-panel .sx-mv-add.is-added{background:var(--mv-ink)!important;border-color:var(--mv-ink)!important}
+.sx-mv-panel .sx-mv-add.is-failed{background:#fff!important;color:var(--mv-wine)!important}
+.sx-mv-add svg{width:14px;height:14px;margin-top:-3px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
 /* Quick replies under the first answer, in the store's outlined button */
 .sx-mv-chips{display:flex;flex-wrap:wrap;gap:8px;animation:sx-mv-rise .4s ease both}

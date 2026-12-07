@@ -12,7 +12,7 @@ var INTRO={out_of_stock:'הבקבוק שחיפשת אזל כרגע. הנה מה 
 var CHIPS={consultative:['עד 100 ₪','רק כשר','משהו מפתיע'],idle:['עד 100 ₪','לארוחה','למתנה'],out_of_stock:['משהו זול יותר','מאותו אזור'],not_carried:['משהו זול יותר','מאותו סגנון'],no_results:['יין אדום','יין לבן','מתנה']};
 var LOGO='https://media.getmood.io/warehouse/dynamic/311683.svg';
 var st={anchor:null,panel:null,launcher:null,thread:null,form:null,input:null,conversation:null,busy:false,pending:null,query:'',reason:'',engaged:false,decided:false};
-function api(path,body,key){var h={'Content-Type':'application/json','X-API-Key':key||S.apiKey};return fetch(S.apiBase+path,{method:'POST',headers:h,body:JSON.stringify(body),keepalive:path==='/product-click'});}
+function api(path,body,key){var h={'Content-Type':'application/json','X-API-Key':key||S.apiKey};return fetch(S.apiBase+path,{method:'POST',headers:h,body:JSON.stringify(body),keepalive:path==='/product-click'||path==='/search-to-cart'});}
 function store(k,v){try{if(v===undefined)return sessionStorage.getItem(k);if(v===null)sessionStorage.removeItem(k);else sessionStorage.setItem(k,v);}catch(e){}return null;}
 // The visitor id the store's tracking script keeps (manovino_visitor_id, JSON); made here in its format when it isn't there yet.
 function visitor(){try{var q=(location.search.match(/[?&]semantix_vid=(vis_[\w-]{4,80})/)||[])[1];if(q){localStorage.setItem('manovino_visitor_id',JSON.stringify(q));return q;}var v=JSON.parse(localStorage.getItem('manovino_visitor_id')||'null');if(v)return v;v='vis_'+Date.now()+'_'+Math.random().toString(36).slice(2);localStorage.setItem('manovino_visitor_id',JSON.stringify(v));return v;}catch(e){return null;}}
@@ -83,6 +83,7 @@ st.form.addEventListener('submit',function(e){e.preventDefault();submitInput();}
 window.addEventListener('keydown',function(e){if(e.target!==st.input||e.key!=='Enter'||e.isComposing||e.shiftKey)return;e.preventDefault();e.stopImmediatePropagation();submitInput();},true);
  st.thread.addEventListener('click',function(e){
   var chip=e.target.closest&&e.target.closest('.sx-mv-chip');if(chip&&!st.busy){var box=chip.parentNode;box.parentNode.removeChild(box);send(chip.textContent,null);return;}
+  var add=e.target.closest&&e.target.closest('.sx-mv-add');if(add){e.preventDefault();e.stopPropagation();addCart(add);return;}
   var card=e.target.closest&&e.target.closest('.sx-mv-card');if(card)clicked(card.getAttribute('data-pid'),card.getAttribute('data-name'));
  });
 }
@@ -113,7 +114,7 @@ function cards(products){
  var seen={},list=(products||[]).filter(function(p){var id=p&&p.product_id;if(!id||seen[id]||p.in_stock===false)return false;return seen[id]=true;});
  if(!list.length)return null;
  var box=document.createElement('div');box.className='sx-mv-cards';
- box.innerHTML=list.map(function(p,i){return '<a class="sx-mv-card" style="--i:'+i+'" data-pid="'+esc(p.product_id)+'" data-name="'+esc(p.name)+'" href="'+esc(safeUrl(p.url))+'"><span class="sx-mv-card-media">'+(p.image?'<img src="'+esc(p.image)+'" alt="" loading="lazy">':'')+'</span><span class="sx-mv-card-body"><span class="sx-mv-card-name">'+esc(p.name)+'</span>'+(p.match_reason?'<span class="sx-mv-note">'+esc(p.match_reason)+'</span>':'')+(p.price!=null?'<span class="sx-mv-card-price">'+(p.regular_price?'<del>'+price(p.regular_price)+'</del>':'')+'<ins>'+price(p.price)+'</ins></span>':'')+'</span><span class="sx-mv-card-go" aria-hidden="true">'+SEND+'</span></a>';}).join('');
+ box.innerHTML=list.map(function(p,i){return '<a class="sx-mv-card" style="--i:'+i+'" data-pid="'+esc(p.product_id)+'" data-name="'+esc(p.name)+'" data-price="'+esc(p.price==null?'':p.price)+'" href="'+esc(safeUrl(p.url))+'"><span class="sx-mv-card-media">'+(p.image?'<img src="'+esc(p.image)+'" alt="" loading="lazy">':'')+'</span><span class="sx-mv-card-body"><span class="sx-mv-card-name">'+esc(p.name)+'</span>'+(p.match_reason?'<span class="sx-mv-note">'+esc(p.match_reason)+'</span>':'')+(p.price!=null?'<span class="sx-mv-card-price">'+(p.regular_price?'<del>'+price(p.regular_price)+'</del>':'')+'<ins>'+price(p.price)+'</ins></span>':'')+'<button type="button" class="sx-mv-add" aria-label="הוספה לסל: '+esc(p.name)+'">'+ADD_LABEL+'</button></span><span class="sx-mv-card-go" aria-hidden="true">'+SEND+'</span></a>';}).join('');
  return box;
 }
 function chips(){var list=CHIPS[st.reason];if(!list)return;var box=document.createElement('div');box.className='sx-mv-chips';box.innerHTML=list.map(function(c){return '<button type="button" class="sx-mv-chip">'+esc(c)+'</button>';}).join('');st.thread.appendChild(box);}
@@ -160,6 +161,53 @@ function send(message,trigger){
 function clicked(id,name){
  if(!id)return;st.engaged=true;
  try{api('/product-click',{product_id:String(id),product_name:name||'',search_query:st.query||'direct',search_source:'concierge',session_id:S.session,conversation_id:st.conversation},S.trackingKey).catch(function(){});}catch(e){}
+}
+
+// "הוספה לסל" on a card. The page's own addToCart when it has one (it fills the cart drawer, shows the site's
+// "added" alert and sends its pixels and Flashy); else the same POST /AddToCart it makes, and the cart's HTML in place.
+// The answer is a text: the cart's HTML on success, or one of the refusals below.
+var CATALOG='166',ADD_LABEL='הוספה לסל',CHECK='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>';
+function cartVerdict(t){t=String(t==null?'':t).trim();if(t==='reached item limit')return 'limit';
+ if(!t||/^(fail add item|need to reach minimum|wrong amount|ingredients selection invalid)$/i.test(t))return 'fail';
+ if(t.charAt(0)==='{'){try{var o=JSON.parse(t);if(o&&o.Message)return 'fail';}catch(e){}}return 'ok';}
+// The answer is read in a prefilter: its done() runs before the site's own success callback, which may throw.
+var cartWait=null,cartHooked=false;
+function hookCart($){if(cartHooked)return;cartHooked=true;
+ $.ajaxPrefilter(function(o,orig,xhr){if(!cartWait||!/(^|\/)AddToCart(\?|$)/i.test(o.url||''))return;var w=cartWait;cartWait=null;
+  xhr.done(function(t){w(cartVerdict(t));}).fail(function(){w('fail');});});}
+function siteAdd(id,name,pr,btn){return new Promise(function(resolve){
+ var $=window.jQuery,site=window.addToCart;if(typeof site!=='function'||!$||!$.ajaxPrefilter){resolve(null);return;}
+ hookCart($);
+ var timer=setTimeout(function(){cartWait=null;resolve('fail');},12000);
+ cartWait=function(v){clearTimeout(timer);resolve(v);};
+ try{site(id,CATALOG,name,String(pr||''),'',1,'',{preventDefault:function(){},stopPropagation:function(){},target:btn,currentTarget:btn},false);}catch(e){}
+ // The site asked nothing (its delivery picker, say): the plain POST instead.
+ if(cartWait){cartWait=null;clearTimeout(timer);resolve(null);}
+});}
+function postAdd(id){
+ var body=new URLSearchParams({CatalogItemID:id,CatalogID:CATALOG,Quantity:'1',Properties:'{}',Ingredients:'{}',VariationsQuantities:'',TempCart:'false'});
+ return fetch('/AddToCart',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/x-www-form-urlencoded; charset=UTF-8','X-Requested-With':'XMLHttpRequest'},body:body}).then(function(r){return r.ok?r.text():'';}).then(function(t){
+  var v=cartVerdict(t),$=window.jQuery;
+  if(v==='ok'&&$&&$('.cart').length){$('.cart').html(t);var n=parseInt($('.cart .cartItemsQ').html(),10);if(!isNaN(n)){$('.cartItemsCounter span').html(n);$('.cartItemsCounter').show();}}
+  return v;
+ }).catch(function(){return 'fail';});
+}
+function addCart(btn){
+ var card=btn.closest('.sx-mv-card');if(!card||btn.classList.contains('is-busy'))return;
+ var id=card.getAttribute('data-pid'),name=card.getAttribute('data-name')||'',pr=card.getAttribute('data-price')||'';
+ st.engaged=true;clearTimeout(btn._t);btn.classList.remove('is-added','is-failed');btn.classList.add('is-busy');btn.innerHTML='מוסיף…';
+ siteAdd(id,name,pr,btn).then(function(v){return v||postAdd(id);}).then(function(v){
+  btn.classList.remove('is-busy');
+  if(v==='ok'){btn.classList.add('is-added');btn.innerHTML=CHECK+'נוסף לסל';added(id,name);}
+  else{btn.classList.add('is-failed');btn.innerHTML=v==='limit'?'הגעתם לכמות המרבית':'לא נוסף, נסו שוב';}
+  btn._t=setTimeout(function(){btn.classList.remove('is-added','is-failed');btn.innerHTML=ADD_LABEL;},v==='ok'?2600:3200);
+ });
+}
+// An add from the panel: the event the store's tracker sends for its own button, marked as the concierge's, and the
+// tracker's cart credit (manovino_cart_attribution), so the order that follows is credited to this search.
+function added(id,name){
+ try{api('/search-to-cart',{document:{product_id:String(id),product_name:name||'',search_query:st.query||'direct',search_source:'concierge',session_id:S.session,conversation_id:st.conversation,event_type:'add_to_cart'}},S.trackingKey).catch(function(){});}catch(e){}
+ try{var k='manovino_cart_attribution',m=JSON.parse(localStorage.getItem(k)||'{}')||{};if(st.query){m[String(id)]={query:st.query,source:'concierge',ts:Date.now()};localStorage.setItem(k,JSON.stringify(m));}}catch(e){}
 }
 
 /* Start */
