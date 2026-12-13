@@ -1,0 +1,14 @@
+<!-- Semantix search for Carmella. Goes in <head> on every page (theme header or a tag manager).
+     SITE_KEY is the store's Semantix site key. -->
+<script>
+window.SemantixSettings = {
+  apiBase: "https://api.semantix-ai.com",
+  apiKey: "SITE_KEY",
+  engineSrc: "https://cdn.semantix-ai.com/semantix-engine.min.js",
+  endpoints: {
+    siteConfig: "/site-config", search: "/search", fastSearch: "/fast-search", autocomplete: "/autocomplete",
+    productClick: "/product-click", searchToCart: "/search-to-cart", zeroSearch: "/zero-search"
+  }
+};
+</script>
+<script async src="https://cdn.semantix-ai.com/semantix-loader.min.js"></script>

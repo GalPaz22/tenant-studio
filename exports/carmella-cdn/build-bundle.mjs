@@ -34,7 +34,9 @@ const swap=(text,from,to)=>{if(text.split(from).length!==2)throw Error('BOOT cha
 
 const config=JSON.parse(await readFile(new URL('siteConfig.json',HERE),'utf8'));
 // Production settings: shoppers in the Semantix group get Semantix (no shadow), no console logging, no consent bar.
-config.features={...config.features,shadowMode:false,disabled:false};
+// Every visitor starts as a silent observer (shadowMode): nothing on the page is hidden, dimmed or replaced until the
+// split puts the visitor in the Semantix group, whose variant turns shadowMode off (in the server's test too).
+config.features={...config.features,shadowMode:true,disabled:false};
 config.debug={enabled:false};
 config.behavior={...config.behavior,fallbackMs:0};
 config.consent={...config.consent,enabled:false};
@@ -43,7 +45,7 @@ config.orderTracking={...config.orderTracking,pages:['/order-received'],orderSel
 // Built-in split = what a visitor gets when the server's answer is late or missing: the store's own search (shadow),
 // with no pinned visitors: test browsers are pinned only in the server's answer, so a missing answer shows nobody
 // Semantix.
-config.abTests={...(config.abTests||{}),semantix_takeover:{enabled:true,sticky:false,fallback:true,updatedBy:'build-bundle',variants:[{id:'semantix',weight:0},{id:'native',weight:100,features:{shadowMode:true}}]}};
+config.abTests={...(config.abTests||{}),semantix_takeover:{enabled:true,sticky:false,fallback:true,updatedBy:'build-bundle',variants:[{id:'semantix',weight:0,features:{shadowMode:false}},{id:'native',weight:100,features:{shadowMode:true}}]}};
 // While Semantix answers a search the store's own results stay hidden, not dimmed: shoppers saw the old list (18
 // products for "מים") turn into ours (24) a second later. The engine marks that wait with #semantix-store-wait and the
 // first page load with #semantix-antiflicker (kept up to replace.revealTimeoutMs, since the shop's product objects are
@@ -59,7 +61,12 @@ const engine=await readFile(ENGINE,'utf8');
 const native=await readFile(new URL('native-suggest.js',HERE),'utf8');
 if(!engine.includes('window.SemantixSettings'))throw Error('engine file not found');
 if(!engine.includes('function storeScopeEnabled'))throw Error('engine has no store scope (replace.scope "store")');
-const version=createHash('sha256').update(inline(config)).update(engine).update(native).update(WAIT).update(SITE_KEY).digest('hex').slice(0,12);
+// The engine dims the store's grid when the app navigates to a new search (store scope) even for a visitor in the
+// store's own group, and the shadow run never undims it: the dim is for the Semantix group only.
+const DIM_FROM="try { const q = getQuery(); if (q && q !== LAST_Q && storeScopeEnabled()) storeDim(true); } catch {}";
+const DIM_TO="try { const q = getQuery(); if (q && q !== LAST_Q && storeScopeEnabled() && cfg.features?.shadowMode !== true && window.SemantixSettings?.siteConfig?.features?.shadowMode !== true) storeDim(true); } catch {}";
+const engineText=swap(engine,DIM_FROM,DIM_TO);
+const version=createHash('sha256').update(inline(config)).update(engineText).update(native).update(WAIT).update(SITE_KEY).digest('hex').slice(0,12);
 
 let boot=BOOT;
 boot=swap(boot,"var s=document.createElement('script');s.src=S.engineSrc;s.async=false;document.head.appendChild(s);","engine();");
@@ -77,7 +84,7 @@ window.__semantix_loader_ran=true;window.__semantix_engine_loaded=true;
 var S={apiBase:((me&&me.getAttribute('data-api'))||T.apiBase||'https://api.semantix-ai.com').replace(/\\/+$/,''),apiKey:key,version:${inline(version)},endpoints:${inline(ENDPOINTS)},siteConfig:${inline(config)}};
 try{Object.defineProperty(window,'SemantixSettings',{configurable:false,get:function(){return S;},set:function(){}});}catch(e){window.SemantixSettings=S;}
 function engine(){
-${engine}
+${engineText}
 }
 ${boot}
 ${WAIT}

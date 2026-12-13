@@ -1,0 +1,75 @@
+{
+  "platform": "custom",
+  "queryParams": [
+    "s"
+  ],
+  "selectors": {
+    "resultsGrid": [
+      ".has_results .products-row"
+    ],
+    "productCard": [
+      ".product_wrap"
+    ],
+    "noResults": [
+      "#Search .no_results"
+    ],
+    "searchInput": "#search"
+  },
+  "features": {
+    "fullReplace": true,
+    "autocomplete": false
+  },
+  "replace": {
+    "scope": "store",
+    "limit": 24,
+    "loadingText": "טוען תוצאות…",
+    "hide": [
+      "#Search .no_results"
+    ],
+    "store": {
+      "commit": "setSearchResultProducts",
+      "product": {
+        "url": "/ajax.php?getProductById=&id={id}",
+        "method": "POST"
+      },
+      "cartMutation": "updateCart",
+      "cartProduct": "product",
+      "idAttr": "data-product-id",
+      "stockKey": "instock",
+      "unavailable": {
+        "key": "visibility",
+        "value": "hidden"
+      },
+      "outOfStock": "hide"
+    },
+    "revealTimeoutMs": 8000
+  },
+  "autocomplete": {
+    "input": "#search",
+    "hide": [
+      ".vue-simple-suggest .suggestions"
+    ],
+    "display": "store",
+    "blockNative": false,
+    "gridLimit": 12,
+    "debounceMs": 250,
+    "resultsPath": "/",
+    "takeSubmit": true,
+    "submitButton": [
+      ".head_search_submit button"
+    ],
+    "minChars": 2
+  },
+  "cartInterceptor": {
+    "enabled": false
+  },
+  "consent": {
+    "enabled": false
+  },
+  "nativeSuggest": {
+    "enabled": true,
+    "input": "#search",
+    "limit": 16,
+    "waitMs": 3000
+  }
+}
