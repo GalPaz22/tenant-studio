@@ -1,0 +1,68 @@
+// Carmella revision 25 — the client's staging report (07.12.2026, carmella-semantix-issues.docx). General rules only, no ids:
+//  - the server's merchant boost (boost 3 on ~128 products) lifted text found only in descriptions above named products
+//    ("מים" → hydroponic herbs, corn): a query no rule recognises keeps only products named with its words (title or
+//    department), once there are at least three of them;
+//  - product types read past a slash ("תפוח אדמה/ ארטישוק" is a potato, not an apple), a fresh cultivar is not a drink
+//    and not a trailing flavour word ("מנטה תפוח"); wine is a type ("חומץ בן יין אדום" is vinegar);
+//  - a bare type word ("חלב") still shows other products named with it, but not another type carrying it as a flavour
+//    or coating ("שוקולד חלב", "מצופה בשוקולד חלב", "מחלב בקר");
+//  - features "ללא לקטוז"/"נטול לקטוז" and "ללא סוכר"/"ללא תוספת סוכר" are tags; feature and group words are searched by
+//    their tags (negation words no longer send the search to the model; "ללא סוכר" 10 → 50+);
+//  - defining groups: gift boxes ("מתנה"), snacks ("חטיפים"), white soft cheeses ("קוטג'", "גבינה לבנה"), kids ("לילדים");
+//  - English grocery words and misspellings ("milk", "שוקלד") and the store's own query spellings are read before rules.
+//   node scripts/carmella-client-report.mjs                 validate; --edition <dir> writes profile.json + snapshot.json
+//   node scripts/carmella-client-report.mjs --apply         save revision + publish to carmella.semantix_module (backup)
+import 'dotenv/config';
+import {readFile,writeFile,copyFile} from 'node:fs/promises';
+import {resolve} from 'node:path';
+import assert from 'node:assert/strict';
+import {MongoClient} from 'mongodb';
+import {createStore} from '../store.mjs';
+import {hash} from '../core/catalog.mjs';
+import {validateProfile} from '../model.mjs';
+import {validateHooks} from '../core/tenant-hooks.mjs';
+import {publishModule,readPublished,moduleEdition} from '../core/module-publish.mjs';
+import applyData from './carmella-r25/data.mjs';
+
+const root=resolve(new URL('../',import.meta.url).pathname),id='f9100ae3-1498-4d25-b3fe-68c6ea8a1767',file=resolve(root,'data',id+'.json');
+// Built on revision 24's profile (the report's starting point); rev 25 timed out the rerank on production (100 ms),
+// rev 26 reads word lists stored at build time instead.
+const source=await readFile(file,'utf8'),p=JSON.parse(source),base=p.revisions.find(r=>r.number===24),last=p.revisions.at(-1),profile=structuredClone(base.profile);
+// The profile is capped at 40,000 characters and each hook carries its own copy of the policy, so each copy keeps only
+// the parts its hook calls (top-level statements of carmellaPolicy, comments dropped).
+const policySource=await readFile(new URL('./carmella-r25/policy.js',import.meta.url),'utf8');
+export function policyFor(src,keep,api){
+ const lines=src.trim().split('\n'),blocks=[];
+ for(const line of lines.slice(1,-1)){if(/^\s*\/\//.test(line))continue;const m=line.match(/^ (?:function (\w+)|const (\w+)|return )/);
+  if(m)blocks.push({name:m[1]||m[2]||'return',lines:[line.trim()]});else blocks.at(-1).lines.push(line.trim());}
+ const names=blocks.map(b=>b.name);for(const k of keep)assert(names.includes(k),'policy has no '+k);
+ return [lines[0],...blocks.filter(b=>keep.includes(b.name)).map(b=>b.lines.join('\n')),'return {'+api+'};','}'].join('\n');
+}
+const core=['cfg','canonical','vocabulary','head','words','term'],parts={
+ transformProduct:policyFor(policySource,[...core,'derive','transform'],'transform'),
+ rewriteQuery:policyFor(policySource,[...core,'requestAliases','english','request','bare','forms','lemma','rewrite'],'rewrite'),
+ rerank:policyFor(policySource,[...core,'requestAliases','english','request','bare','forms','lemma','seen','names','attrs','accept','otherKind','rerank'],'rerank')};
+for(const k of Object.keys(parts)){const [,rest]=profile.hooks[k].code.split('\nconst policy=carmellaPolicy(ctx);');assert(rest,'hook layout changed: '+k);profile.hooks[k]={...profile.hooks[k],code:parts[k]+'\nconst policy=carmellaPolicy(ctx);'+rest};}
+applyData(profile);
+validateProfile(profile);validateHooks(profile.hooks,profile.hookData);
+console.log(JSON.stringify({base:base.number,size:JSON.stringify(profile).length,groups:profile.hookData.catalogGrowthRules.length,rankingRules:profile.rankingRules.length}));
+const arg=k=>{const i=process.argv.indexOf(k);return i>0?process.argv[i+1]:null;};
+const at=process.argv.indexOf('--edition');
+if(at>0){const dir=process.argv[at+1],e=moduleEdition({...p,revisions:[...p.revisions,{number:last.number+1,profile}]});
+ await writeFile(resolve(dir,'profile.json'),JSON.stringify(e.profile));await writeFile(resolve(dir,'snapshot.json'),JSON.stringify(e.snapshot));console.log(JSON.stringify({edition:dir,revision:e.revision}));}
+if(process.argv.includes('--apply')){
+ const c=new MongoClient(process.env.STUDIO_DASHBOARD_MONGODB_URI||process.env.MONGODB_URI);await c.connect();
+ try{
+  const live=await readPublished(p,'carmella',{client:c});assert.equal(live.revision,last.number,'live revision differs from local');
+  assert.equal(await readFile(file,'utf8'),source,'Project changed');
+  const backup=resolve(root,'data/backups',id+'.before-client-report-r'+last.number+'-'+Date.now()+'.json');await copyFile(file,backup);
+  const now=new Date().toISOString(),number=last.number+1;
+  Object.assign(p,{productCardsProfileHash:hash(profile),updatedAt:now});
+  p.revisions.push({number,profile,createdAt:now,note:arg('--note')||'דוח הלקוח 07.12: מילים בשם המוצר, סוגי מוצר, ללא לקטוז/סוכר, מתנות/חטיפים/גבינות לבנות, אנגלית ושגיאות כתיב',changes:['hooks','hookData','queryAliases','rankingRules']});
+  p.events??=[];p.events.push({at:now,text:(arg('--note')?'תיקוני חיפושים מהלייב':'תיקוני דוח הלקוח')+' (rev '+number+')'});
+  await createStore(resolve(root,'data')).save(p);
+  const pub=await publishModule(p,'carmella',{client:c});
+  console.log(JSON.stringify({saved:number,backup,published:{revision:pub.revision,digest:pub.digest,previous:pub.previous}}));
+ }finally{await c.close();}
+}
+process.exit(0);

@@ -1,0 +1,48 @@
+// Data changes of revision 25 (Carmella client report, 07.12.2026). General vocabulary only: no product ids.
+export const english={milk:'חלב',water:'מים',bread:'לחם',cheese:'גבינה',butter:'חמאה',egg:'ביצים',eggs:'ביצים',coffee:'קפה',tea:'תה',wine:'יין',
+ chocolate:'שוקולד',rice:'אורז',pasta:'פסטה',oil:'שמן',sugar:'סוכר',salt:'מלח',flour:'קמח',honey:'דבש',juice:'מיץ',yogurt:'יוגורט',yoghurt:'יוגורט',
+ cream:'שמנת',apple:'תפוחים',apples:'תפוחים',banana:'בננה',bananas:'בננה',tomato:'עגבניות',tomatoes:'עגבניות',potato:'תפוח אדמה',potatoes:'תפוח אדמה',
+ cucumber:'מלפפון',cucumbers:'מלפפון',onion:'בצל',onions:'בצל',garlic:'שום',lemon:'לימון',lemons:'לימון',orange:'תפוזים',oranges:'תפוזים',avocado:'אבוקדו',
+ tuna:'טונה',salmon:'סלמון',chicken:'עוף',beef:'בקר',fish:'דגים',cookies:'עוגיות',cookie:'עוגיות',cake:'עוגה',snacks:'חטיפים',snack:'חטיפים',nuts:'אגוזים',
+ almonds:'שקדים',tahini:'טחינה',hummus:'חומוס',olives:'זיתים',flowers:'פרחים',beer:'בירה',vinegar:'חומץ',jam:'ריבה',cereal:'דגני בוקר',
+ lettuce:'חסה',carrot:'גזר',carrots:'גזר',strawberries:'תותים',mushrooms:'פטריות',tofu:'טופו',gift:'מתנה',gifts:'מתנה',
+ 'שוקלד':'שוקולד','שוקלט':'שוקולד','שקולד':'שוקולד','שוקולאד':'שוקולד'};
+// Spellings shoppers typed live (13–15.12.2026) that found nothing of the product they meant.
+export const spellings={"סטרצ׳לה":"סטרצ'טלה","סטרצ'לה":"סטרצ'טלה",'סטרצלה':"סטרצ'טלה","סטרטצ׳לה":"סטרצ'טלה","סטרטצ'לה":"סטרצ'טלה",'סטרטצלה':"סטרצ'טלה",
+ 'זתר':'זעתר','מלפוף':'מלפפון','פומל':'פומלה','פרסימון':'אפרסמון','פרי שרון':'אפרסמון','קוםקום':'קומקום','נייר אלו':'רדיד אלומיניום','נייר אלומיניום':'רדיד אלומיניום','נייר כסף':'רדיד אלומיניום',
+ 'אודן':'אודון',nishiki:'נישיקי'};
+export default function(p){
+ const c=p.hookData.catalogSearchRules;
+ c.version=2;
+ c.kinds={...c.kinds,wine:['יין','יינות']};
+ // 15.12 live queries: "פטרית" (one yod) is a mushroom; peanut butter is its own type, so peanut-butter cookies and
+ // snacks no longer push the jars down ("חמאת בוטנים").
+ c.kinds.mushroom=[...new Set([...c.kinds.mushroom,'פטרית'])];c.kinds.peanutbutter=['חמאת בוטנים','חמאת בוטן','ממרח בוטנים'];
+ c.features={...c.features,
+  lactosefree:['ללא לקטוז','נטול לקטוז','נטולת לקטוז','נטולי לקטוז','נטולות לקטוז','lactose free'],
+  sugarfree:['ללא סוכר','ללא תוספת סוכר','נטול סוכר','ללא סוכר מוסף','sugar free']};
+ c.requestAliases={...Object.fromEntries(Object.entries(p.queryAliases).filter(([k,v])=>!v.startsWith(k+' '))),...english,...spellings};c.namedEnough=3;
+ // Seasonal, promotional and diet collections cut across departments: sharing one does not make a product the same type.
+ c.collections=['חדש ומבצעים','מבצעי החודש','חדש בכרמלה','חזרה לבית הספר','ראש השנה','סימנים לשנה טובה','המזווה של החג','לקפה של אחרי','מרימים לחיים','עורכים שולחן','האוכל של אמא','אורגני','ללא גלוטן','טבעוני','סוגי תזונה','קידס','לגן ולכיתה','ירקות ופירות לקופסת האוכל','פרחים ומתנות','מעדניית לוינסקי','בסטה עולמית'];
+ // Misspellings also corrected in product names (some titles carry "שוקלד").
+ p.queryAliases={...p.queryAliases,'שוקלד':'שוקולד','שוקלט':'שוקולד','שקולד':'שוקולד','שוקולאד':'שוקולד'};
+ c.queryAliases={...c.queryAliases,'שוקלד':'שוקולד','שוקלט':'שוקולד','שקולד':'שוקולד','שוקולאד':'שוקולד'};
+ const g=p.hookData.catalogGrowthRules;
+ g.push({tag:'קבוצת חיפוש: מארזי מתנה',exclusive:true,aliases:['מתנה','מתנות','מארז מתנה','מארזי מתנה','סל מתנה','סלסלת מתנה','סלסלות מתנה','שי','מארזי שי'],
+  definition:'מארזים וסלי מתנה מהמחלקות מארזים ומתנות / מארזים ודברים טובים; לא תרומות, גיפט קארד, כלים או משחקים.',
+  where:{all:[{any:[{field:'title',pattern:'^(מארז|סל|סלסלת|סלסלה|משלוח מנות|בונבוניירת)( .*)? מתנה( |$)'},{all:[{field:'categories',values:['מארזים ומתנות','מארזים ודברים טובים']},{field:'title',pattern:'^(מארז|סל|סלסלת|סלסלה|משלוח מנות|בונבוניירת)( |$)'}]}]},{not:{field:'title',pattern:'(תרומה|גיפט|הגדה|צלחת|משחק|צנצנת ההישגים|סכיני|מוצר מתנה|להכנה|להכנת|מסדרים לכם|בימים|נמכר)'}}]}});
+ g.push({tag:'קבוצת חיפוש: לילדים',aliases:['לילדים','ילדים','לילד','לגן','לתינוקות','לתינוק'],
+  definition:'מוצרים לילדים: מחלקות ילדים / חזרה לבית הספר, או ילדים ותינוקות בשם המוצר.',
+  where:{any:[{field:'categories',values:['ילדים','חזרה לבית הספר']},{field:'title',pattern:'(ילדים|לילדים|תינוקות|לתינוקות|kids|baby)'}]}});
+ g.push({tag:'קבוצת חיפוש: חטיפים',exclusive:true,aliases:['חטיפים','נשנושים','נשנוש'],
+  definition:'חטיפים לפי שם המוצר, או מוצרי מחלקות החטיפים; לא לחם, לחמניות, דגני בוקר, ממרחים או קמח.',
+  where:{all:[{any:[{field:'title',pattern:'^(חטיף|חטיפי|חטיפים|חטיפון|חטיפוני)( |$)'},{field:'categories',values:['חטיפים מלוחים','חטיפי בריאות וחלבון','חטיפי חלבון']},
+   {all:[{field:'categories',values:['חטיפים ומתוקים']},{field:'title',pattern:'(חטיף|פופקורן|צ.יפס|בייגלה|במבה|ביסלי|וופל|ופל|גומי|סוכריות|מקלות|כדורי|קרקר|פריכיות|רצועות|ליש|אצבעות|שוקולד)'}]}]},
+   {not:{field:'title',pattern:'(^| )(לחם|לחמניות|לחמניה|דגני בוקר|קורנפלקס|קורנפלס|ממרח|קמח|גרנולה)( |$)'}}]}});
+ g.push({tag:'קבוצת חיפוש: גבינות לבנות',exclusive:true,aliases:["קוטג'",'קוטג','קוטג׳','גבינה לבנה','גבינות לבנות','גבינה רכה','גבינות רכות'],
+  definition:'גבינות לבנות ורכות למריחה (שמנת, לאבנה, ריקוטה, קרם פרש) ומוצרים בסגנון קוטג\'; לא פטה, בולגרית, צפתית או רטבים.',
+  where:{any:[{field:'title',pattern:'קוטג'},{all:[{field:'categories',values:['גבינות רכות ומלוחות','חלב וביצים']},{field:'title',pattern:'^(גבינה|גבינת|קרם פרש|לאבנה|כדורי לאבנה|כדורי לבנה|ריקוטה)( |$)'},{field:'title',pattern:'(שמנת|לאבנה|לבנה|ריקוטה|קרם פרש|גבינת קדם|למריחה|ניו יורק)'},{not:{field:'title',pattern:'(רוטב|פטה|בולגרית|צפתית|עוגה|עוגת|שמנת לבישול|שמנת להקצפה|שמנת חמוצה|שמנת מתוקה)'}}]}]}});
+ p.rankingRules.push(
+  {id:'rank-rosh_hashana_gifts',name:'rosh_hashana_gifts',action:'boost',field:'categories',values:['ראש השנה'],terms:['ראש השנה','לראש השנה'],match:'any',weight:15},
+  {id:'rank-white_cheese_dairy_first',name:'white_cheese_dairy_first',action:'boost',field:'categories',values:['גבינות רכות ומלוחות'],terms:["קוטג'",'קוטג','גבינה לבנה','גבינות לבנות'],match:'any',weight:15});
+}
