@@ -1,0 +1,50 @@
+/* Mano Vino bottle scan: a camera icon beside the search icon, and a sheet with the answer (centred on a computer,
+   from the bottom on a phone). The store's look as in concierge.css: black ink, burgundy #910347, cream #f1e8d4,
+   square corners, Narkis Block. The theme styles buttons and links hard, so those rules carry !important. */
+.sx-scan-btn,.sx-scan{--mv-ink:#0e0f0f;--mv-wine:#910347;--mv-wine-dark:#6e0235;--mv-cream:#f1e8d4;--mv-cream-soft:#f8f3e8;--mv-line:#e4ddcd;--mv-grey:#6d6a64;--mv-bold:'NarkisBlock-Bold','narkisblock-regular_mfw',Arial,sans-serif;--mv-text:'narkisblock-regular_mfw',Arial,sans-serif}
+.sx-scan-btn{display:inline-flex!important;flex:none;align-items:center;justify-content:center;box-sizing:border-box;width:28px!important;height:28px!important;margin:0 8px!important;padding:0!important;border:0!important;border-radius:50%!important;background:#fff!important;color:var(--mv-ink)!important;cursor:pointer;vertical-align:middle;box-shadow:none!important}
+.sx-scan-btn svg{width:17px!important;height:17px!important;display:block!important}
+.sx-scan-btn svg path,.sx-scan-btn svg circle{fill:none!important;stroke:currentColor!important;stroke-width:1.7px!important}
+.sx-scan-btn:hover,.sx-scan-btn:focus-visible{color:var(--mv-wine)!important;outline:none}
+.sx-scan-btn:focus-visible{box-shadow:0 0 0 2px var(--mv-wine)!important}
+.sx-scan-float{position:fixed;left:18px;bottom:18px;z-index:2147483640;width:auto!important;height:46px!important;padding:0 16px!important;border-radius:0!important;gap:8px;background:var(--mv-wine)!important;color:#fff!important;font-family:var(--mv-bold)!important;font-size:16px!important}
+html.sx-scan-lock,html.sx-scan-lock body{overflow:hidden!important}
+.sx-scan{position:fixed;inset:0;z-index:2147483647;display:none;align-items:center;justify-content:center;font-family:var(--mv-text);color:var(--mv-ink);text-align:right;font-size:17px;line-height:1.5;letter-spacing:normal}
+.sx-scan.sx-open{display:flex}
+.sx-scan-backdrop{position:absolute;inset:0;background:rgba(14,15,15,.45);animation:sx-scan-fade .25s ease both}
+.sx-scan-box{position:relative;box-sizing:border-box;width:480px;max-width:calc(100vw - 32px);max-height:calc(100vh - 48px);overflow:auto;background:#fff;border:1px solid var(--mv-ink);padding:26px 26px 18px;box-shadow:0 24px 60px rgba(14,15,15,.25);animation:sx-scan-rise .4s cubic-bezier(.16,1,.3,1) both}
+.sx-scan-close{position:absolute;top:8px;left:10px;width:38px!important;height:38px!important;padding:0!important;border:0!important;background:transparent!important;color:var(--mv-ink)!important;font-size:30px!important;line-height:1!important;cursor:pointer}
+.sx-scan-head{display:flex;gap:16px;align-items:flex-start;padding-left:30px}
+.sx-scan-photo{flex:none;width:84px;height:112px;object-fit:cover;background:var(--mv-cream-soft);border:1px solid var(--mv-line)}
+.sx-scan-photo:not([src]){visibility:hidden}
+.sx-scan-kicker{display:block;color:var(--mv-wine);font-family:var(--mv-bold);font-size:14px;letter-spacing:.02em}
+.sx-scan-title{margin:2px 0 6px!important;font-family:var(--mv-bold)!important;font-size:24px!important;line-height:1.2!important;color:var(--mv-ink)!important;font-weight:normal!important}
+.sx-scan-status{margin:0!important;color:var(--mv-grey);font-size:16px}
+.sx-busy .sx-scan-status:after{content:'';display:inline-block;width:14px;height:14px;margin-right:8px;vertical-align:-2px;border:2px solid var(--mv-line);border-top-color:var(--mv-wine);border-radius:50%;animation:sx-scan-spin .8s linear infinite}
+.sx-busy .sx-scan-photo{animation:sx-scan-pulse 1.4s ease-in-out infinite}
+.sx-scan-body{margin-top:18px}
+.sx-scan-body:empty{margin-top:0}
+.sx-scan-card{display:flex!important;align-items:center;gap:14px;padding:10px 12px!important;margin:0 0 8px!important;border:1px solid var(--mv-line)!important;background:#fff!important;color:var(--mv-ink)!important;text-decoration:none!important;transition:border-color .15s,background .15s}
+.sx-scan-card:hover,.sx-scan-card:focus-visible{border-color:var(--mv-ink)!important;background:var(--mv-cream-soft)!important;outline:none}
+.sx-scan-card img{flex:none;width:56px;height:76px;object-fit:contain;background:#fff}
+.sx-scan-card-text{flex:1;min-width:0}
+.sx-scan-card b{display:block;font-family:var(--mv-bold);font-weight:normal;font-size:17px;line-height:1.3}
+.sx-scan-card small{display:block;color:var(--mv-grey);font-size:14px}
+.sx-scan-card strong{flex:none;font-family:var(--mv-bold);font-weight:normal;font-size:18px}
+.sx-scan-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.sx-scan-again,.sx-scan-search{display:inline-flex!important;align-items:center;justify-content:center;height:44px!important;padding:2px 20px 0!important;border:1px solid var(--mv-ink)!important;border-radius:0!important;font-family:var(--mv-bold)!important;font-size:16px!important;line-height:1!important;cursor:pointer;text-decoration:none!important}
+.sx-scan-again{background:var(--mv-wine)!important;border-color:var(--mv-wine)!important;color:#fff!important}
+.sx-scan-again:hover{background:var(--mv-wine-dark)!important}
+.sx-scan-search{background:#fff!important;color:var(--mv-ink)!important}
+.sx-scan-note{margin:16px 0 0!important;color:var(--mv-grey);font-size:13px}
+@keyframes sx-scan-fade{from{opacity:0}}
+@keyframes sx-scan-rise{from{opacity:0;transform:translateY(18px)}}
+@keyframes sx-scan-spin{to{transform:rotate(360deg)}}
+@keyframes sx-scan-pulse{50%{opacity:.55}}
+@media (max-width:767px){
+ .sx-scan{align-items:flex-end}
+ .sx-scan-box{width:100%;max-width:100%;max-height:88vh;border-width:1px 0 0;padding:22px 18px calc(16px + env(safe-area-inset-bottom))}
+ .sx-scan-title{font-size:21px!important}
+ .sx-scan-actions>*{flex:1}
+}
+@media (prefers-reduced-motion:reduce){.sx-scan *{animation-duration:.01ms!important;animation-iteration-count:1!important}}

@@ -49,3 +49,14 @@
    בלי המתג השרת עונה `open:false` ולא מופיע כלום.
 3. התגית, אחרי סקריפט המעקב:
    `<script async src="https://<cdn>/manovino/semantix.js"></script>`
+
+## צילום בקבוק (פיילוט)
+
+כפתור מצלמה ליד אייקון החיפוש בכותרת. הלקוח מצלם בקבוק (מצלמת הטלפון, או קובץ במחשב), והתמונה מוקטנת בדפדפן ונשלחת
+ל-`POST /manovino/bottle-scan` (`tenants/manovino/bottle-scan.mjs` ב-dashboard-server). כשיש התאמה אחת ברורה נפתח
+דף הבקבוק. כשיש ספק מוצגים עד שלושה בקבוקים לבחירה. כשאין התאמה מוצעים צילום נוסף וחיפוש לפי מה שכתוב על התווית.
+
+- מי רואה: רק דפדפן עם `?semantix_scan=1` (נשמר ב-localStorage, ‏`?semantix_scan=0` מבטל), או מזהה מבקר ב-`MANOVINO_SCAN_VISITORS` בבנייה.
+- `bottle-scan.js`, `bottle-scan.css` → `node build-scan.mjs` → `dist/semantix-manovino-scan.js`.
+- הדגמה מקומית: `node scan-harness.mjs` → http://localhost:4411/?semantix_scan=1 (האתר החי דרך פרוקסי, הנתיב האמיתי מול הקטלוג, הלוג נשאר בזיכרון: `/__scan/log`).
+- אינדקס התמונות: `node tenants/manovino/bottle-index.mjs` ב-dashboard-server (מוצרים במלאי, וקטור ועותק 768px ב-`manoVino.bottle_images`). מוצר חדש לא יזוהה עד ההרצה הבאה.
