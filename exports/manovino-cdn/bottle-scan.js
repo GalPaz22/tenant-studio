@@ -111,21 +111,22 @@ function run(file){
   actions(b,'');
  });
 }
+// The engine decides: the bottle itself is in the shop → its product page; otherwise "not exactly this, but these are
+// similar" with in-stock bottles like it (the ones it might be first, then wines like what the label says).
 function answer(d,ms){
  st.busy=false;st.sheet.classList.remove('sx-busy');st.scan=d.scan_id||null;
  if(d.status===429){actions(show('צילמתם הרבה בקבוקים ברצף','אפשר לנסות שוב בעוד כמה דקות, או לחפש בשם.'),'');return;}
  if(d.status!==200){actions(show('הזיהוי לא זמין כרגע','אפשר לנסות שוב בעוד רגע, או לחפש את הבקבוק בשם.'),'');return;}
- var m=d.matches||[];
- if(d.autoOpen&&m[0]&&m[0].url){
-  var b=show('מצאנו! '+m[0].name,'פותחים את דף הבקבוק…');b.appendChild(card(m[0]));
-  event('open',m[0].id);setTimeout(function(){location.href=m[0].url;},900);return;
- }
- if(m.length){
-  var c=show(m.length===1?'זה הבקבוק?':'איזה מהם צילמתם?',m.length===1?'נראה דומה מאוד. בדקו את התווית והשנתון.':'כמה בקבוקים אצלנו נראים כמעט אותו דבר.');
-  m.forEach(function(p){if(p.url)c.appendChild(card(p));});actions(c,'');return;
+ if(d.found&&d.found.url){
+  var b=show('מצאנו! '+d.found.name,'פותחים את דף הבקבוק…');b.appendChild(card(d.found));
+  event('open',d.found.id);setTimeout(function(){location.href=d.found.url;},600);return;
  }
  if(d.bottleVisible===false){actions(show('לא ראינו בקבוק בתמונה','צלמו בקבוק אחד, עם התווית הקדמית מקרוב ובלי השתקפות.'),'');return;}
- actions(show('הבקבוק הזה לא על המדף שלנו כרגע',d.label?'על התווית כתוב "'+d.label+'". אפשר לחפש דומים באתר.':'אולי הוא אזל, או שהתווית לא נראתה מספיק. אפשר לצלם שוב מקרוב.'),d.label||'');
+ var similar=(d.similar||[]).filter(function(p){return p&&p.url;});
+ var c=show('לא מצאנו בדיוק את זה',similar.length?'אבל אלה דומים:':'ולא מצאנו משהו דומה מספיק על המדף.');
+ if(d.identified){var seen=el('p','sx-scan-seen');seen.appendChild(el('span',null,'בתמונה: '));seen.appendChild(el('bdi',null,d.identified));c.appendChild(seen);}
+ similar.forEach(function(p){c.appendChild(card(p));});
+ actions(c,similar.length?'':(d.label||''));
 }
 
 if(!inPilot())return;

@@ -2,7 +2,7 @@
    from the bottom on a phone). The store's look as in concierge.css: black ink, burgundy #910347, cream #f1e8d4,
    square corners, Narkis Block. The theme styles buttons and links hard, so those rules carry !important. */
 .sx-scan-btn,.sx-scan{--mv-ink:#0e0f0f;--mv-wine:#910347;--mv-wine-dark:#6e0235;--mv-cream:#f1e8d4;--mv-cream-soft:#f8f3e8;--mv-line:#e4ddcd;--mv-grey:#6d6a64;--mv-bold:'NarkisBlock-Bold','narkisblock-regular_mfw',Arial,sans-serif;--mv-text:'narkisblock-regular_mfw',Arial,sans-serif}
-.sx-scan-btn{display:inline-flex!important;flex:none;align-items:center;justify-content:center;box-sizing:border-box;width:28px!important;height:28px!important;margin:0 8px!important;padding:0!important;border:0!important;border-radius:50%!important;background:#fff!important;color:var(--mv-ink)!important;cursor:pointer;vertical-align:middle;box-shadow:none!important}
+.sx-scan-btn{display:inline-flex!important;flex:none;align-items:center;justify-content:center;box-sizing:border-box;width:28px!important;height:28px!important;margin:0 16px 0 4px!important;padding:0!important;border:0!important;border-radius:50%!important;background:#fff!important;color:var(--mv-ink)!important;cursor:pointer;vertical-align:middle;box-shadow:none!important}
 .sx-scan-btn svg{width:17px!important;height:17px!important;display:block!important}
 .sx-scan-btn svg path,.sx-scan-btn svg circle{fill:none!important;stroke:currentColor!important;stroke-width:1.7px!important}
 .sx-scan-btn:hover,.sx-scan-btn:focus-visible{color:var(--mv-wine)!important;outline:none}
@@ -36,6 +36,8 @@ html.sx-scan-lock,html.sx-scan-lock body{overflow:hidden!important}
 .sx-scan-again{background:var(--mv-wine)!important;border-color:var(--mv-wine)!important;color:#fff!important}
 .sx-scan-again:hover{background:var(--mv-wine-dark)!important}
 .sx-scan-search{background:#fff!important;color:var(--mv-ink)!important}
+.sx-scan-seen{margin:0 0 12px!important;padding:8px 12px;background:var(--mv-cream-soft);color:var(--mv-ink);font-size:15px}
+.sx-scan-seen span{color:var(--mv-grey)}
 .sx-scan-note{margin:16px 0 0!important;color:var(--mv-grey);font-size:13px}
 @keyframes sx-scan-fade{from{opacity:0}}
 @keyframes sx-scan-rise{from{opacity:0;transform:translateY(18px)}}

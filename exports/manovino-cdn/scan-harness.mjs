@@ -3,6 +3,7 @@
 // SCAN_SERVER) against the store's catalog and bottle_images. Read-only: scan logs stay in this process (GET /__scan/log),
 // and the site's analytics and live Semantix tracker are taken out of its pages.
 //   node exports/manovino-cdn/build-scan.mjs && node exports/manovino-cdn/scan-harness.mjs → http://localhost:4411/?semantix_scan=1
+//   HOST=0.0.0.0 … to try it from a phone on the same Wi-Fi (http://<this Mac's IP>:4411/?semantix_scan=1).
 import {createServer} from 'node:http';
 import {readFile} from 'node:fs/promises';
 const HERE=new URL('./',import.meta.url),PORT=Number(process.env.PORT)||4411,SITE='https://www.manovino.co.il';
@@ -17,7 +18,11 @@ const mongo=await new MongoClient(process.env.MONGODB_URI,{serverSelectionTimeou
 const log=[];
 const scans={insertOne:async d=>{log.push(d);return {};},updateOne:async(q,u)=>{const d=log.find(x=>x.scan_id===q.scan_id);if(d)(d.events||(d.events=[])).push(...u.$push.events.$each);return {};}};
 const db=new Proxy(mongo.db('manoVino'),{get(d,m){if(m!=='collection')return Reflect.get(d,m);return c=>c==='bottle_scans'?scans:d.collection(c);}});
-const scanner=createBottleScan({getDb:async()=>db});
+const OpenAI=(await import(DEPS+'/node_modules/openai/index.mjs')).default;
+const openai=new OpenAI({apiKey:process.env.OPENAI_API_KEY});
+// The same embedding server.js uses for products.embedding (getQueryEmbedding).
+const embedText=async text=>{try{return (await openai.embeddings.create({model:'text-embedding-3-large',input:text})).data[0]?.embedding||null;}catch(e){console.error('embedding',e.message);return null;}};
+const scanner=createBottleScan({getDb:async()=>db,embedText});
 scanner.index().then(i=>console.log('index',i.entries.length,'of',i.inStock,'in stock'));
 const api=express();api.use(express.json({limit:'1mb'}));
 api.use((req,res,next)=>{req.store={dbName:'manoVino'};next();});
@@ -45,4 +50,4 @@ createServer(async(req,res)=>{
   const buf=Buffer.from(await r.arrayBuffer());
   res.writeHead(r.status,out);res.end(type.includes('text/html')?rewrite(buf.toString('utf8')):buf);
  }catch(e){console.error(req.url,e.message);res.writeHead(502).end('upstream: '+e.message);}
-}).listen(PORT,'127.0.0.1',()=>console.log('Mano Vino bottle scan demo on http://localhost:'+PORT+'/?semantix_scan=1'));
+}).listen(PORT,process.env.HOST||'127.0.0.1',()=>console.log('Mano Vino bottle scan demo on http://localhost:'+PORT+'/?semantix_scan=1'+(process.env.HOST?' (listening on '+process.env.HOST+')':'')));
