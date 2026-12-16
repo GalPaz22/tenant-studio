@@ -2,7 +2,8 @@
 // (phone camera, or a file on a computer); the photo is shrunk here, sent to POST /manovino/bottle-scan, and the
 // answer either opens the bottle's product page (one clear match) or offers up to three bottles to choose from.
 // Nothing is drawn unless the browser is in the pilot: ?semantix_scan=1 turns it on (kept in localStorage),
-// ?semantix_scan=0 turns it off, or the visitor id is in S.visitors. Built into dist/semantix-manovino-scan.js.
+// ?semantix_scan=0 turns it off, or the visitor id is in S.visitors. Phones only (a touch screen that is a phone, not a
+// computer or a large tablet). Built into dist/semantix-manovino-scan.js.
 function semantixManoVinoScan(S){
 var FLAG='semantix_scan',VID='manovino_visitor_id',MAX_SIDE=1280,MAX_BYTES=650*1024;
 var CAMERA='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 4.5h6l1.5 2.25H20a1.5 1.5 0 0 1 1.5 1.5v10.5a1.5 1.5 0 0 1-1.5 1.5H4a1.5 1.5 0 0 1-1.5-1.5V8.25A1.5 1.5 0 0 1 4 6.75h3.5L9 4.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.9" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
@@ -129,7 +130,12 @@ function answer(d,ms){
  actions(c,similar.length?'':(d.label||''));
 }
 
-if(!inPilot())return;
+// A phone: its browser says so, or a touch-only screen no wider than a small tablet.
+function phone(){
+ try{if(/iPhone|iPod|Android.+Mobile|Mobi/i.test(navigator.userAgent))return true;
+  return matchMedia('(hover: none) and (pointer: coarse)').matches&&Math.min(screen.width,screen.height)<=600;}catch(e){return false;}
+}
+if(!phone()||!inPilot())return;
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();
 // The theme draws the header again on some pages (and the mobile menu late): put the button back when it goes missing.
 var tries=0,again=setInterval(function(){mount();if(++tries>10)clearInterval(again);},1000);
