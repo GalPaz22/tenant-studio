@@ -50,3 +50,8 @@ html.sx-scan-lock,html.sx-scan-lock body{overflow:hidden!important}
  .sx-scan-actions>*{flex:1}
 }
 @media (prefers-reduced-motion:reduce){.sx-scan *{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+.sx-scan-cta{display:flex!important;align-items:center;justify-content:center;height:46px!important;margin:0 0 14px!important;background:var(--mv-wine)!important;color:#fff!important;font-family:var(--mv-bold)!important;font-size:16px!important;line-height:1!important;text-decoration:none!important;border-radius:0!important}
+.sx-scan-cta:hover{background:var(--mv-wine-dark)!important}
+.sx-scan-sub{margin:4px 0 8px!important;color:var(--mv-ink);font-family:var(--mv-bold);font-size:15px}
+.sx-scan-soldout img{opacity:.55}

@@ -114,20 +114,48 @@ function run(file){
 }
 // The engine decides: the bottle itself is in the shop → its product page; otherwise "not exactly this, but these are
 // similar" with in-stock bottles like it (the ones it might be first, then wines like what the label says).
+/* Three answers, as the merchant asked:
+   in stock     → "מעולה, יש לנו!" + its card and a button to its page, and one more wine like it;
+   sold out     → "כרגע לצערנו חסר" + "עדכנו אותי כשחוזר" (the site's own back-in-stock form on the product page)
+                  and in-stock wines like it from the menu;
+   not carried  → "לא מצאנו בדיוק את זה, אבל אלה דומים". */
+function heading(c,text){c.appendChild(el('p','sx-scan-sub',text));}
+function more(c,list){list.forEach(function(p){var k=card(p);k.addEventListener('click',function(){event('similar',p.id);});c.appendChild(k);});}
+function cta(c,text,href,onClick){var a=el('a','sx-scan-cta',text);a.href=href;a.addEventListener('click',onClick);c.appendChild(a);return a;}
 function answer(d,ms){
  st.busy=false;st.sheet.classList.remove('sx-busy');st.scan=d.scan_id||null;
  if(d.status===429){actions(show('צילמתם הרבה בקבוקים ברצף','אפשר לנסות שוב בעוד כמה דקות, או לחפש בשם.'),'');return;}
  if(d.status!==200){actions(show('הזיהוי לא זמין כרגע','אפשר לנסות שוב בעוד רגע, או לחפש את הבקבוק בשם.'),'');return;}
- if(d.found&&d.found.url){
-  var b=show('מצאנו! '+d.found.name,'פותחים את דף הבקבוק…');b.appendChild(card(d.found));
-  event('open',d.found.id);setTimeout(function(){location.href=d.found.url;},600);return;
- }
  if(d.bottleVisible===false){actions(show('לא ראינו בקבוק בתמונה','צלמו בקבוק אחד, עם התווית הקדמית מקרוב ובלי השתקפות.'),'');return;}
  var similar=(d.similar||[]).filter(function(p){return p&&p.url;});
+ var f=d.found&&d.found.url?d.found:null;
+ if(f&&f.inStock!==false){
+  var a=show('מעולה, יש לנו!',f.name);a.appendChild(card(f));
+  cta(a,'לדף היין',f.url,function(){event('open',f.id);});
+  if(similar.length){heading(a,'ועוד אחד שאולי תאהבו:');more(a,similar.slice(0,1));}
+  return;
+ }
+ if(f){
+  var b=show('כרגע לצערנו חסר',f.name);var k=card(f);k.classList.add('sx-scan-soldout');b.appendChild(k);
+  // The product page opens the site's own form (OpenInventoryUpdateForm), so the merchant's usual process sends the update.
+  cta(b,'עדכנו אותי כשחוזר',f.url.split('#')[0]+'#sx-notify',function(){event('notify',f.id);});
+  if(similar.length){heading(b,'בינתיים, אפשרויות דומות מהתפריט:');more(b,similar);}
+  actions(b,'');return;
+ }
  var c=show('לא מצאנו בדיוק את זה',similar.length?'אבל אלה דומים:':'ולא מצאנו משהו דומה מספיק על המדף.');
  if(d.identified){var seen=el('p','sx-scan-seen');seen.appendChild(el('span',null,'בתמונה: '));seen.appendChild(el('bdi',null,d.identified));c.appendChild(seen);}
- similar.forEach(function(p){c.appendChild(card(p));});
+ more(c,similar);
  actions(c,similar.length?'':(d.label||''));
+}
+
+/* Back from "עדכנו אותי כשחוזר": on the product page, open the site's back-in-stock form once it is ready. */
+function notifyOnPage(){
+ if(location.hash!=='#sx-notify')return;
+ try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}
+ var n=0,t=setInterval(function(){
+  if(typeof window.OpenInventoryUpdateForm==='function'&&window.jQuery&&document.readyState==='complete'){clearInterval(t);try{window.OpenInventoryUpdateForm();}catch(e){}}
+  else if(++n>40)clearInterval(t);
+ },250);
 }
 
 // A phone: its browser says so, or a touch-only screen no wider than a small tablet.
@@ -136,6 +164,7 @@ function phone(){
   return matchMedia('(hover: none) and (pointer: coarse)').matches&&Math.min(screen.width,screen.height)<=600;}catch(e){return false;}
 }
 if(!phone()||!inPilot())return;
+notifyOnPage();
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();
 // The theme draws the header again on some pages (and the mobile menu late): put the button back when it goes missing.
 var tries=0,again=setInterval(function(){mount();if(++tries>10)clearInterval(again);},1000);
