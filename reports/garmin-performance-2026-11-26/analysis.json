@@ -1,0 +1,2221 @@
+{
+  "snapshotAt": "2026-11-26T11:39:32.879Z",
+  "timezone": "Asia/Jerusalem",
+  "current": {
+    "window": {
+      "from": "2026-11-25T11:39:32.879Z",
+      "to": "2026-11-26T11:39:32.879Z"
+    },
+    "search": {
+      "rawRequests": 448,
+      "knownWelcomeRequests": 0,
+      "defaultSeedRequests": 96,
+      "seedSource": {
+        "missing": 96
+      },
+      "requestsExcludingWelcomeAndSeed": 352,
+      "browsers": 185,
+      "latencyMs": {
+        "n": 352,
+        "p50": 207,
+        "p90": 3406,
+        "p95": 5275,
+        "max": 10944
+      },
+      "allRequestLatencyMs": {
+        "n": 448,
+        "p50": 206,
+        "p90": 2900,
+        "p95": 4910,
+        "max": 10944
+      },
+      "over3s": 44,
+      "over5s": 23,
+      "emptyResults": 0,
+      "missingResultMeasure": 0,
+      "closestAlternatives": 33,
+      "status": {
+        "matched": 352
+      },
+      "revisions": {
+        "31": 352
+      },
+      "phases": [
+        {
+          "name": "lexical",
+          "n": 263,
+          "latencyMs": {
+            "n": 263,
+            "p50": 200,
+            "p90": 284,
+            "p95": 389,
+            "max": 2055
+          }
+        },
+        {
+          "name": "closest-alternatives",
+          "n": 33,
+          "latencyMs": {
+            "n": 33,
+            "p50": 4764,
+            "p90": 7196,
+            "p95": 7818,
+            "max": 10944
+          }
+        },
+        {
+          "name": "deep-llm",
+          "n": 26,
+          "latencyMs": {
+            "n": 26,
+            "p50": 3709,
+            "p90": 5402,
+            "p95": 5525,
+            "max": 6848
+          }
+        },
+        {
+          "name": "router-lexical",
+          "n": 24,
+          "latencyMs": {
+            "n": 24,
+            "p50": 881,
+            "p90": 1381,
+            "p95": 1762,
+            "max": 3331
+          }
+        },
+        {
+          "name": "title-match",
+          "n": 6,
+          "latencyMs": {
+            "n": 6,
+            "p50": 196,
+            "p90": 200,
+            "p95": 200,
+            "max": 1035
+          }
+        }
+      ],
+      "followup30m": {
+        "eligibleBrowsers": 177,
+        "clicked": 93,
+        "cartEvent": 7,
+        "purchased": 1
+      },
+      "topQueries": [
+        {
+          "query": "נשים",
+          "n": 12,
+          "browsers": 3,
+          "latencyMs": {
+            "n": 12,
+            "p50": 200,
+            "p90": 205,
+            "p95": 799,
+            "max": 1323
+          }
+        },
+        {
+          "query": "970",
+          "n": 11,
+          "browsers": 8,
+          "latencyMs": {
+            "n": 11,
+            "p50": 199,
+            "p90": 233,
+            "p95": 233,
+            "max": 271
+          }
+        },
+        {
+          "query": "רצועת דופק",
+          "n": 9,
+          "browsers": 5,
+          "latencyMs": {
+            "n": 9,
+            "p50": 194,
+            "p90": 200,
+            "p95": 200,
+            "max": 305
+          }
+        },
+        {
+          "query": "פניקס",
+          "n": 9,
+          "browsers": 3,
+          "latencyMs": {
+            "n": 9,
+            "p50": 979,
+            "p90": 1762,
+            "p95": 1762,
+            "max": 3331
+          }
+        },
+        {
+          "query": "265",
+          "n": 8,
+          "browsers": 8,
+          "latencyMs": {
+            "n": 8,
+            "p50": 195,
+            "p90": 199,
+            "p95": 199,
+            "max": 200
+          }
+        },
+        {
+          "query": "570",
+          "n": 8,
+          "browsers": 8,
+          "latencyMs": {
+            "n": 8,
+            "p50": 193,
+            "p90": 222,
+            "p95": 222,
+            "max": 249
+          }
+        },
+        {
+          "query": "vivoactive 6",
+          "n": 7,
+          "browsers": 3,
+          "latencyMs": {
+            "n": 7,
+            "p50": 7,
+            "p90": 196,
+            "p95": 196,
+            "max": 242
+          }
+        },
+        {
+          "query": "lily",
+          "n": 7,
+          "browsers": 4,
+          "latencyMs": {
+            "n": 7,
+            "p50": 194,
+            "p90": 194,
+            "p95": 194,
+            "max": 197
+          }
+        },
+        {
+          "query": "enduro",
+          "n": 7,
+          "browsers": 5,
+          "latencyMs": {
+            "n": 7,
+            "p50": 197,
+            "p90": 206,
+            "p95": 206,
+            "max": 296
+          }
+        },
+        {
+          "query": "165",
+          "n": 6,
+          "browsers": 4,
+          "latencyMs": {
+            "n": 6,
+            "p50": 196,
+            "p90": 207,
+            "p95": 207,
+            "max": 211
+          }
+        },
+        {
+          "query": "fenix 9",
+          "n": 6,
+          "browsers": 4,
+          "latencyMs": {
+            "n": 6,
+            "p50": 228,
+            "p90": 237,
+            "p95": 237,
+            "max": 237
+          }
+        },
+        {
+          "query": "hrm",
+          "n": 6,
+          "browsers": 3,
+          "latencyMs": {
+            "n": 6,
+            "p50": 193,
+            "p90": 205,
+            "p95": 205,
+            "max": 226
+          }
+        },
+        {
+          "query": "forerunner 570",
+          "n": 5,
+          "browsers": 2,
+          "latencyMs": {
+            "n": 5,
+            "p50": 196,
+            "p90": 197,
+            "p95": 197,
+            "max": 201
+          }
+        },
+        {
+          "query": "forerunner 970",
+          "n": 5,
+          "browsers": 4,
+          "latencyMs": {
+            "n": 5,
+            "p50": 189,
+            "p90": 191,
+            "p95": 191,
+            "max": 197
+          }
+        },
+        {
+          "query": "fenix 8",
+          "n": 5,
+          "browsers": 3,
+          "latencyMs": {
+            "n": 5,
+            "p50": 220,
+            "p90": 224,
+            "p95": 224,
+            "max": 229
+          }
+        }
+      ],
+      "alternatives": [
+        {
+          "query": "טרייד אין",
+          "n": 3,
+          "results": [
+            {
+              "id": "",
+              "name": "ציר גלגל אחורי לטריינר Tacx E-Thru 12mm"
+            }
+          ]
+        },
+        {
+          "query": "פניקס 2",
+          "n": 2,
+          "results": [
+            {
+              "id": "",
+              "name": "Forerunner® 265 | 46mm"
+            },
+            {
+              "id": "",
+              "name": "Lily 2 Active - צבע זהב שנהב"
+            },
+            {
+              "id": "",
+              "name": "Lily 2 Active - כסוף סגול"
+            },
+            {
+              "id": "",
+              "name": "שעון ספורט חכם ומחשב צלילה Descent G2 - Black"
+            }
+          ]
+        },
+        {
+          "query": "remix 8",
+          "n": 2,
+          "results": [
+            {
+              "id": "",
+              "name": "שעון ספורט tactix® 8 - AMOLED Edition | 51mm"
+            },
+            {
+              "id": "",
+              "name": "שעון ספורט - tactix® 8 AMOLED Edition | 47mm"
+            }
+          ]
+        },
+        {
+          "query": "125",
+          "n": 2,
+          "results": [
+            {
+              "id": "",
+              "name": "שעון ספורט  fēnix® 7X Pro – Sapphire Solar Edition | 51mm"
+            }
+          ]
+        },
+        {
+          "query": "coros",
+          "n": 2,
+          "results": [
+            {
+              "id": "",
+              "name": "Tacx Direct drive axle and adapters 142x12mm"
+            },
+            {
+              "id": "",
+              "name": "מגבת מנדפת זיעה Tacx Towel"
+            },
+            {
+              "id": "",
+              "name": "מעמד יעודי לגלגל הקדמי של TACX"
+            },
+            {
+              "id": "",
+              "name": "ציר גלגל אחורי לטריינר Tacx E-Thru 12mm"
+            }
+          ]
+        },
+        {
+          "query": "ז265",
+          "n": 2,
+          "results": [
+            {
+              "id": "",
+              "name": "QuickFit® 22 Watch Bands Cyan blue silicone"
+            }
+          ]
+        },
+        {
+          "query": "מגן מסך",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "מגן סיליקון למחשבון רכיבה Garmin Edge1040"
+            },
+            {
+              "id": "",
+              "name": "מגן סיליקון למחשבון רכיבה Garmin Edge540/840"
+            },
+            {
+              "id": "",
+              "name": "כיסוי למניעת נזילת זיעה על האופניים"
+            }
+          ]
+        },
+        {
+          "query": "nuvo",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "Tacx Direct drive axle and adapters 142x12mm"
+            },
+            {
+              "id": "",
+              "name": "מגבת מנדפת זיעה Tacx Towel"
+            },
+            {
+              "id": "",
+              "name": "מעמד יעודי לגלגל הקדמי של TACX"
+            },
+            {
+              "id": "",
+              "name": "ציר גלגל אחורי לטריינר Tacx E-Thru 12mm"
+            }
+          ]
+        },
+        {
+          "query": "010-12970",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "רצועה QuickFit® 22 Watch Bands"
+            }
+          ]
+        },
+        {
+          "query": "neuro brave",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "Lily 2 Active - צבע זהב שנהב"
+            }
+          ]
+        },
+        {
+          "query": "x3",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "Forerunner® 570 - Raspberry w/ Bone Mango Band| 42mm"
+            },
+            {
+              "id": "",
+              "name": "Forerunner® 570 Imperial Amp Yellow w/ Whitestone Turquoise Band| 47mm"
+            },
+            {
+              "id": "",
+              "name": "Venu®  X1 French Gray"
+            }
+          ]
+        },
+        {
+          "query": "intent 2",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "מנטר לחץ Descent™ T2 Transceiver"
+            },
+            {
+              "id": "",
+              "name": "Tacx Direct drive axle and adapters 142x12mm"
+            },
+            {
+              "id": "",
+              "name": "Tacx Assembly kit Flux S/2, type 2"
+            },
+            {
+              "id": "",
+              "name": "ציר גלגל אחורי לטריינר Tacx E-Thru 12mm"
+            }
+          ]
+        },
+        {
+          "query": "gopro",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "מנטר לחץ Descent™ T2 Transceiver"
+            }
+          ]
+        },
+        {
+          "query": "forerunner 965forerunner 265",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "Forerunner® 265 | 46mm"
+            },
+            {
+              "id": "",
+              "name": "Forerunner® 965 | 47mm"
+            }
+          ]
+        },
+        {
+          "query": "רצועה חלופית אינסטיקט 2",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "רצועה Quick Release Bands (20 mm)"
+            }
+          ]
+        },
+        {
+          "query": "\"quickfit 20\"",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "רצועה Quick Release Bands (20 mm)"
+            },
+            {
+              "id": "",
+              "name": "רצועה QuickFit® 22 Watch Bands"
+            },
+            {
+              "id": "",
+              "name": "QuickFit® 22 Watch Bands Jacquard-weave Nylon St"
+            },
+            {
+              "id": "",
+              "name": "רצועה Quick Release Bands (20 mm) - Black"
+            }
+          ]
+        },
+        {
+          "query": "אקטיב 5",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "Forerunner® 570 - Black| 42mm"
+            },
+            {
+              "id": "",
+              "name": "Forerunner® 570 - Raspberry w/ Bone Mango Band| 42mm"
+            },
+            {
+              "id": "",
+              "name": "Forerunner® 570 Imperial Amp Yellow w/ Whitestone Turquoise Band| 47mm"
+            }
+          ]
+        },
+        {
+          "query": "רצועות לשעון venus 4",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "Venu® 4 (45mm) - Slate + Black"
+            },
+            {
+              "id": "",
+              "name": "שעון ספורט חכם Venu® 4 (41mm) - Bone"
+            },
+            {
+              "id": "",
+              "name": "Venu® 4 (45mm) - Citron"
+            },
+            {
+              "id": "",
+              "name": "שעון ספורט חכם Venu® 4 (41mm) - Black"
+            }
+          ]
+        },
+        {
+          "query": "ultrafit 20",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "שעון ספורט Enduro™ 3"
+            },
+            {
+              "id": "",
+              "name": "רצועה Quick Release Bands (20 mm)"
+            },
+            {
+              "id": "",
+              "name": "Quick Release Bands (20 mm) Shadow Gray"
+            },
+            {
+              "id": "",
+              "name": "רצועה Quick Release Bands (20 mm) - Black"
+            }
+          ]
+        },
+        {
+          "query": "20mm mint",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "רצועה Quick Release Bands (20 mm)"
+            },
+            {
+              "id": "",
+              "name": "רצועה Quick Release Bands (20 mm) - Black"
+            },
+            {
+              "id": "",
+              "name": "Quick Release Bands (20 mm) Navy"
+            }
+          ]
+        }
+      ],
+      "slowest": [
+        {
+          "query": "Coros",
+          "ms": 10944,
+          "phase": "closest-alternatives",
+          "results": [
+            {
+              "id": "",
+              "name": "Tacx Direct drive axle and adapters 142x12mm"
+            },
+            {
+              "id": "",
+              "name": "מגבת מנדפת זיעה Tacx Towel"
+            }
+          ]
+        },
+        {
+          "query": "9600",
+          "ms": 7953,
+          "phase": "closest-alternatives",
+          "results": [
+            {
+              "id": "",
+              "name": "Lily 2 Active - צבע זהב שנהב"
+            }
+          ]
+        },
+        {
+          "query": "פניקס 2",
+          "ms": 7818,
+          "phase": "closest-alternatives",
+          "results": [
+            {
+              "id": "",
+              "name": "Lily 2 Active - צבע זהב שנהב"
+            },
+            {
+              "id": "",
+              "name": "Lily 2 Active - כסוף סגול"
+            }
+          ]
+        },
+        {
+          "query": "רצועות לשעון Venus 4",
+          "ms": 7752,
+          "phase": "closest-alternatives",
+          "results": [
+            {
+              "id": "",
+              "name": "Venu® 4 (45mm) - Slate + Black"
+            },
+            {
+              "id": "",
+              "name": "שעון ספורט חכם Venu® 4 (41mm) - Bone"
+            }
+          ]
+        },
+        {
+          "query": "Remix 8",
+          "ms": 7196,
+          "phase": "closest-alternatives",
+          "results": [
+            {
+              "id": "",
+              "name": "שעון ספורט tactix® 8 - AMOLED Edition | 51mm"
+            },
+            {
+              "id": "",
+              "name": "שעון ספורט - tactix® 8 AMOLED Edition | 47mm"
+            }
+          ]
+        },
+        {
+          "query": "20mm mint",
+          "ms": 7059,
+          "phase": "closest-alternatives",
+          "results": [
+            {
+              "id": "",
+              "name": "רצועה Quick Release Bands (20 mm)"
+            },
+            {
+              "id": "",
+              "name": "רצועה Quick Release Bands (20 mm) - Black"
+            }
+          ]
+        },
+        {
+          "query": "venu2",
+          "ms": 6848,
+          "phase": "deep-llm",
+          "results": [
+            {
+              "id": "",
+              "name": "Venu®  X1 Black"
+            },
+            {
+              "id": "",
+              "name": "שעון ספורט חכם - Venu® 3 | 45mm"
+            }
+          ]
+        },
+        {
+          "query": "פניקס 2",
+          "ms": 6704,
+          "phase": "closest-alternatives",
+          "results": [
+            {
+              "id": "",
+              "name": "Forerunner® 265 | 46mm"
+            },
+            {
+              "id": "",
+              "name": "Lily 2 Active - צבע זהב שנהב"
+            }
+          ]
+        }
+      ]
+    },
+    "concierge": {
+      "newConversations": 92,
+      "activeConversations": 92,
+      "browsers": 68,
+      "typedConversations": 15,
+      "typedBrowsers": 9,
+      "turns": 108,
+      "latencyMs": {
+        "n": 108,
+        "p50": 3336,
+        "p90": 6151,
+        "p95": 6671,
+        "max": 13182
+      },
+      "openingLatencyMs": {
+        "n": 83,
+        "p50": 3239,
+        "p90": 5357,
+        "p95": 6486,
+        "max": 13182
+      },
+      "shopperReplyLatencyMs": {
+        "n": 25,
+        "p50": 4579,
+        "p90": 6455,
+        "p95": 7076,
+        "max": 11497
+      },
+      "withProducts": 88,
+      "abortedTurns": 3,
+      "errorTurnsExcludingAborts": 0,
+      "errorTypes": {},
+      "stopReasons": {
+        "STOP": 105,
+        "aborted": 3
+      },
+      "reasons": {
+        "non_literal": 58,
+        "unspecified": 25,
+        "out_of_stock": 9
+      },
+      "followup30m": {
+        "browsers": 63,
+        "click": 34,
+        "cart": 2,
+        "purchase": 1,
+        "matchedClick": 19,
+        "matchedCart": 1,
+        "matchedPurchase": 0,
+        "cartBefore": 1
+      },
+      "typedFollowup30m": {
+        "browsers": 9,
+        "click": 6,
+        "cart": 1,
+        "purchase": 0,
+        "matchedClick": 6,
+        "matchedCart": 1,
+        "matchedPurchase": 0,
+        "cartBefore": 0
+      },
+      "pendingConversations": 5,
+      "recordedCostUSD": 1.09
+    },
+    "orders": {
+      "uniqueRecordedOrders": 76
+    }
+  },
+  "previous": {
+    "window": {
+      "from": "2026-11-24T11:39:32.879Z",
+      "to": "2026-11-25T11:39:32.879Z"
+    },
+    "search": {
+      "rawRequests": 429,
+      "knownWelcomeRequests": 0,
+      "defaultSeedRequests": 98,
+      "seedSource": {
+        "missing": 98
+      },
+      "requestsExcludingWelcomeAndSeed": 331,
+      "browsers": 228,
+      "latencyMs": {
+        "n": 331,
+        "p50": 208,
+        "p90": 3506,
+        "p95": 5365,
+        "max": 10785
+      },
+      "allRequestLatencyMs": {
+        "n": 429,
+        "p50": 210,
+        "p90": 3127,
+        "p95": 4593,
+        "max": 10785
+      },
+      "over3s": 44,
+      "over5s": 20,
+      "emptyResults": 0,
+      "missingResultMeasure": 0,
+      "closestAlternatives": 36,
+      "status": {
+        "matched": 331
+      },
+      "revisions": {
+        "30": 97,
+        "31": 234
+      },
+      "phases": [
+        {
+          "name": "lexical",
+          "n": 237,
+          "latencyMs": {
+            "n": 237,
+            "p50": 200,
+            "p90": 289,
+            "p95": 336,
+            "max": 3506
+          }
+        },
+        {
+          "name": "closest-alternatives",
+          "n": 36,
+          "latencyMs": {
+            "n": 36,
+            "p50": 3302,
+            "p90": 7986,
+            "p95": 8439,
+            "max": 10785
+          }
+        },
+        {
+          "name": "deep-llm",
+          "n": 32,
+          "latencyMs": {
+            "n": 32,
+            "p50": 3348,
+            "p90": 4593,
+            "p95": 5467,
+            "max": 8759
+          }
+        },
+        {
+          "name": "router-lexical",
+          "n": 18,
+          "latencyMs": {
+            "n": 18,
+            "p50": 858,
+            "p90": 2169,
+            "p95": 2367,
+            "max": 3247
+          }
+        },
+        {
+          "name": "title-match",
+          "n": 8,
+          "latencyMs": {
+            "n": 8,
+            "p50": 196,
+            "p90": 204,
+            "p95": 204,
+            "max": 210
+          }
+        }
+      ],
+      "followup30m": {
+        "eligibleBrowsers": 222,
+        "clicked": 114,
+        "cartEvent": 15,
+        "purchased": 3
+      },
+      "topQueries": [
+        {
+          "query": "venu 4",
+          "n": 20,
+          "browsers": 13,
+          "latencyMs": {
+            "n": 20,
+            "p50": 200,
+            "p90": 900,
+            "p95": 1067,
+            "max": 3506
+          }
+        },
+        {
+          "query": "venu",
+          "n": 9,
+          "browsers": 5,
+          "latencyMs": {
+            "n": 9,
+            "p50": 202,
+            "p90": 224,
+            "p95": 224,
+            "max": 568
+          }
+        },
+        {
+          "query": "רצועה",
+          "n": 8,
+          "browsers": 5,
+          "latencyMs": {
+            "n": 8,
+            "p50": 246,
+            "p90": 278,
+            "p95": 278,
+            "max": 310
+          }
+        },
+        {
+          "query": "fenix 8",
+          "n": 7,
+          "browsers": 6,
+          "latencyMs": {
+            "n": 7,
+            "p50": 231,
+            "p90": 306,
+            "p95": 306,
+            "max": 337
+          }
+        },
+        {
+          "query": "רצועת דופק",
+          "n": 7,
+          "browsers": 4,
+          "latencyMs": {
+            "n": 7,
+            "p50": 201,
+            "p90": 208,
+            "p95": 208,
+            "max": 790
+          }
+        },
+        {
+          "query": "vivoactive",
+          "n": 6,
+          "browsers": 3,
+          "latencyMs": {
+            "n": 6,
+            "p50": 194,
+            "p90": 210,
+            "p95": 210,
+            "max": 1122
+          }
+        },
+        {
+          "query": "fenix 9",
+          "n": 6,
+          "browsers": 3,
+          "latencyMs": {
+            "n": 6,
+            "p50": 234,
+            "p90": 277,
+            "p95": 277,
+            "max": 477
+          }
+        },
+        {
+          "query": "instinct",
+          "n": 6,
+          "browsers": 3,
+          "latencyMs": {
+            "n": 6,
+            "p50": 221,
+            "p90": 226,
+            "p95": 226,
+            "max": 231
+          }
+        },
+        {
+          "query": "enduro",
+          "n": 6,
+          "browsers": 5,
+          "latencyMs": {
+            "n": 6,
+            "p50": 192,
+            "p90": 193,
+            "p95": 193,
+            "max": 194
+          }
+        },
+        {
+          "query": "165",
+          "n": 5,
+          "browsers": 5,
+          "latencyMs": {
+            "n": 5,
+            "p50": 193,
+            "p90": 194,
+            "p95": 194,
+            "max": 198
+          }
+        },
+        {
+          "query": "fenix",
+          "n": 5,
+          "browsers": 5,
+          "latencyMs": {
+            "n": 5,
+            "p50": 263,
+            "p90": 306,
+            "p95": 306,
+            "max": 312
+          }
+        },
+        {
+          "query": "hrm",
+          "n": 5,
+          "browsers": 5,
+          "latencyMs": {
+            "n": 5,
+            "p50": 207,
+            "p90": 243,
+            "p95": 243,
+            "max": 292
+          }
+        },
+        {
+          "query": "265",
+          "n": 5,
+          "browsers": 5,
+          "latencyMs": {
+            "n": 5,
+            "p50": 197,
+            "p90": 198,
+            "p95": 198,
+            "max": 336
+          }
+        },
+        {
+          "query": "570",
+          "n": 5,
+          "browsers": 4,
+          "latencyMs": {
+            "n": 5,
+            "p50": 197,
+            "p90": 197,
+            "p95": 197,
+            "max": 198
+          }
+        },
+        {
+          "query": "marq",
+          "n": 4,
+          "browsers": 1,
+          "latencyMs": {
+            "n": 4,
+            "p50": 199,
+            "p90": 208,
+            "p95": 208,
+            "max": 433
+          }
+        }
+      ],
+      "alternatives": [
+        {
+          "query": "tanita body composition monitor rd-545 sv kg/lb/stlb(kg) hr",
+          "n": 4,
+          "results": [
+            {
+              "id": "",
+              "name": "INDEX™ S2, Black Scale"
+            }
+          ]
+        },
+        {
+          "query": "garmin fenix 8 - 51 mm amoled smartwatch edelstahl silikon, 26 mm, schwarz",
+          "n": 2,
+          "results": [
+            {
+              "id": "",
+              "name": "שעון ספורט fēnix® 8 – 51mm AMOLED Sapphire TITANIUM"
+            },
+            {
+              "id": "",
+              "name": "שעון ספורט fēnix® 8 – 51mm AMOLED Sapphire TITANIUM"
+            },
+            {
+              "id": "",
+              "name": "שעון ספורט fēnix® 8 – 51mm AMOLED"
+            }
+          ]
+        },
+        {
+          "query": "חזה",
+          "n": 2,
+          "results": [
+            {
+              "id": "",
+              "name": "כיסוי למניעת נזילת זיעה על האופניים"
+            },
+            {
+              "id": "",
+              "name": "מגבת מנדפת זיעה Tacx Towel"
+            }
+          ]
+        },
+        {
+          "query": "9060",
+          "n": 2,
+          "results": [
+            {
+              "id": "",
+              "name": "מעמד יעודי לגלגל הקדמי של TACX"
+            }
+          ]
+        },
+        {
+          "query": "he600",
+          "n": 2,
+          "results": [
+            {
+              "id": "",
+              "name": "שעון ספורט fēnix® E – 47mm AMOLED"
+            }
+          ]
+        },
+        {
+          "query": "שעון עם לחץ דם",
+          "n": 2,
+          "results": [
+            {
+              "id": "",
+              "name": "INDEX™ BPM מד לחץ דם חכם"
+            }
+          ]
+        },
+        {
+          "query": "2948143 garmin fenix 8 - 51 mm amoled smartwatch edelstahl silikon, 26 mm, schwarz",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "שעון ספורט fēnix® 8 – 51mm AMOLED Sapphire TITANIUM"
+            },
+            {
+              "id": "",
+              "name": "שעון ספורט fēnix® 8 – 51mm AMOLED Sapphire TITANIUM"
+            },
+            {
+              "id": "",
+              "name": "שעון ספורט fēnix® 8 – 51mm AMOLED"
+            }
+          ]
+        },
+        {
+          "query": "venu sq music edition",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "שעון ספורט חכם - Venu® 3 | 45mm"
+            },
+            {
+              "id": "",
+              "name": "Forerunner 165 Music | 43mm"
+            }
+          ]
+        },
+        {
+          "query": "טרייד אין",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "ציר גלגל אחורי לטריינר Tacx E-Thru 12mm"
+            }
+          ]
+        },
+        {
+          "query": "אוזניות גרמין",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "רצועה Quick Release Bands (20 mm)"
+            }
+          ]
+        },
+        {
+          "query": "קיאק",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "מעמד יעודי לגלגל הקדמי של TACX"
+            }
+          ]
+        },
+        {
+          "query": "שעון ריבועי",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "שעון ספורט חכם - Instinct® 3 Solar | 50mm Black Bezel with Charcoal Band"
+            },
+            {
+              "id": "",
+              "name": "שעון ספורט tactix® 8 - AMOLED Edition | 51mm"
+            },
+            {
+              "id": "",
+              "name": "שעון ספורט - vívoactive® 6 ירוק מטאלי"
+            },
+            {
+              "id": "",
+              "name": "שעון ספורט חכם ומחשבון צלילה Descent Mk3i  | 43mm"
+            }
+          ]
+        },
+        {
+          "query": "hr600",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "רצועה Quick Release Bands (20 mm) - Black"
+            }
+          ]
+        },
+        {
+          "query": "רצועות ל מרק",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Moss/Graphite"
+            }
+          ]
+        },
+        {
+          "query": "sweem",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "מגבת מנדפת זיעה Tacx Towel"
+            }
+          ]
+        },
+        {
+          "query": "735",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "שעון ספורט חכם Venu® 4 (41mm) - Black"
+            }
+          ]
+        },
+        {
+          "query": "695",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "קסטת הילוכים לאופניים Shimano (HG50) 9 Spd HG Road Cassette 12-25T"
+            }
+          ]
+        },
+        {
+          "query": "מגן מסך",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "מגן סיליקון למחשבון רכיבה Garmin Edge1040"
+            },
+            {
+              "id": "",
+              "name": "מגן סיליקון למחשבון רכיבה Garmin Edge540/840"
+            },
+            {
+              "id": "",
+              "name": "כיסוי למניעת נזילת זיעה על האופניים"
+            }
+          ]
+        },
+        {
+          "query": "\"quickfit 20\"",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "רצועה Quick Release Bands (20 mm)"
+            },
+            {
+              "id": "",
+              "name": "רצועה QuickFit® 22 Watch Bands"
+            },
+            {
+              "id": "",
+              "name": "רצועה Quick Release Bands (20 mm) - Black"
+            },
+            {
+              "id": "",
+              "name": "QuickFit® 22 Watch Bands Cyan blue silicone"
+            }
+          ]
+        },
+        {
+          "query": "xs‐f40cwb",
+          "n": 1,
+          "results": [
+            {
+              "id": "",
+              "name": "Edge® 130 Plus MTB Bundle"
+            }
+          ]
+        }
+      ],
+      "slowest": [
+        {
+          "query": "GARMIN fenix® 8 - 51 mm AMOLED Smartwatch Edelstahl Silikon, 26 mm, Schwarz",
+          "ms": 10785,
+          "phase": "closest-alternatives",
+          "results": [
+            {
+              "id": "",
+              "name": "שעון ספורט fēnix® 8 – 51mm AMOLED Sapphire TITANIUM"
+            },
+            {
+              "id": "",
+              "name": "שעון ספורט fēnix® 8 – 51mm AMOLED Sapphire TITANIUM"
+            }
+          ]
+        },
+        {
+          "query": "TANITA Body Composition Monitor RD-545 SV KG/LB/STLB(KG) HR",
+          "ms": 9644,
+          "phase": "closest-alternatives",
+          "results": [
+            {
+              "id": "",
+              "name": "INDEX™ S2, Black Scale"
+            }
+          ]
+        },
+        {
+          "query": "Carbon Grey DLC Titaniu",
+          "ms": 8759,
+          "phase": "deep-llm",
+          "results": [
+            {
+              "id": "",
+              "name": "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Carbon grey DLC titanium"
+            },
+            {
+              "id": "",
+              "name": "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Carbon grey DLC titanium"
+            }
+          ]
+        },
+        {
+          "query": "2948143 GARMIN fenix® 8 - 51 mm AMOLED Smartwatch Edelstahl Silikon, 26 mm, Schwarz",
+          "ms": 8439,
+          "phase": "closest-alternatives",
+          "results": [
+            {
+              "id": "",
+              "name": "שעון ספורט fēnix® 8 – 51mm AMOLED Sapphire TITANIUM"
+            },
+            {
+              "id": "",
+              "name": "שעון ספורט fēnix® 8 – 51mm AMOLED Sapphire TITANIUM"
+            }
+          ]
+        },
+        {
+          "query": "Venu Sq Music Edition",
+          "ms": 8168,
+          "phase": "closest-alternatives",
+          "results": [
+            {
+              "id": "",
+              "name": "שעון ספורט חכם - Venu® 3 | 45mm"
+            },
+            {
+              "id": "",
+              "name": "Forerunner 165 Music | 43mm"
+            }
+          ]
+        },
+        {
+          "query": "מגן מסך",
+          "ms": 7986,
+          "phase": "closest-alternatives",
+          "results": [
+            {
+              "id": "",
+              "name": "מגן סיליקון למחשבון רכיבה Garmin Edge1040"
+            },
+            {
+              "id": "",
+              "name": "מגן סיליקון למחשבון רכיבה Garmin Edge540/840"
+            }
+          ]
+        },
+        {
+          "query": "GARMIN fenix® 8 - 51 mm AMOLED Smartwatch Edelstahl Silikon, 26 mm, Schwarz",
+          "ms": 7343,
+          "phase": "closest-alternatives",
+          "results": [
+            {
+              "id": "",
+              "name": "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Titanium"
+            },
+            {
+              "id": "",
+              "name": "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Carbon grey DLC titanium"
+            }
+          ]
+        },
+        {
+          "query": "TANITA Body Composition Monitor RD-545 SV KG/LB/STLB(KG) HR",
+          "ms": 7122,
+          "phase": "closest-alternatives",
+          "results": [
+            {
+              "id": "",
+              "name": "INDEX™ S2, Black Scale"
+            }
+          ]
+        }
+      ]
+    },
+    "concierge": {
+      "newConversations": 93,
+      "activeConversations": 93,
+      "browsers": 80,
+      "typedConversations": 18,
+      "typedBrowsers": 15,
+      "turns": 101,
+      "latencyMs": {
+        "n": 101,
+        "p50": 3187,
+        "p90": 6048,
+        "p95": 9087,
+        "max": 18084
+      },
+      "openingLatencyMs": {
+        "n": 82,
+        "p50": 3121,
+        "p90": 5255,
+        "p95": 6044,
+        "max": 10961
+      },
+      "shopperReplyLatencyMs": {
+        "n": 19,
+        "p50": 4088,
+        "p90": 11136,
+        "p95": 12559,
+        "max": 18084
+      },
+      "withProducts": 90,
+      "abortedTurns": 3,
+      "errorTurnsExcludingAborts": 0,
+      "errorTypes": {},
+      "stopReasons": {
+        "STOP": 98,
+        "aborted": 3
+      },
+      "reasons": {
+        "non_literal": 61,
+        "out_of_stock": 16,
+        "unspecified": 16
+      },
+      "followup30m": {
+        "browsers": 78,
+        "click": 38,
+        "cart": 3,
+        "purchase": 0,
+        "matchedClick": 21,
+        "matchedCart": 2,
+        "matchedPurchase": 0,
+        "cartBefore": 1
+      },
+      "typedFollowup30m": {
+        "browsers": 15,
+        "click": 9,
+        "cart": 2,
+        "purchase": 0,
+        "matchedClick": 5,
+        "matchedCart": 2,
+        "matchedPurchase": 0,
+        "cartBefore": 1
+      },
+      "pendingConversations": 2,
+      "recordedCostUSD": 1.03
+    },
+    "orders": {
+      "uniqueRecordedOrders": 102
+    }
+  },
+  "excerpts": [
+    {
+      "label": "C007",
+      "at": "2026-11-26T10:34:21.976Z",
+      "query": "Lily2",
+      "typed": true,
+      "mature30m": true,
+      "outcomes30m": {
+        "click": true,
+        "cart": false,
+        "purchase": false,
+        "matchedClick": true,
+        "matchedCart": false,
+        "matchedPurchase": false,
+        "cartBefore": false,
+        "purchaseBefore": false
+      },
+      "turns": [
+        {
+          "opening": true,
+          "shopper": "",
+          "assistant": "הנה דגמי ה-Lily 2 Active המעוצבים לנשים שזמינים כרגע במלאי, במבצע מיוחד של ₪1,270 במקום ₪1,549:",
+          "products": [
+            "Lily 2 Active - כסוף סגול",
+            "Lily 2 Active - צבע זהב שנהב"
+          ],
+          "ms": 2971,
+          "error": null,
+          "stopped": "STOP"
+        },
+        {
+          "opening": false,
+          "shopper": "Vivoactive 6",
+          "assistant": "הנה דגמי ה-vívoactive® 6 במבצע נובמבר ב-₪1,140 בלבד במקום ₪1,399:",
+          "products": [
+            "שעון ספורט - vívoactive® 6 שחור",
+            "שעון ספורט - vívoactive® 6 ורוד",
+            "שעון ספורט - vívoactive® 6 זהב עם רצועת סיליקון שנהב",
+            "שעון ספורט - vívoactive® 6 ירוק מטאלי"
+          ],
+          "ms": 4663,
+          "error": null,
+          "stopped": "STOP"
+        },
+        {
+          "opening": false,
+          "shopper": "השווה: Lily 2 Active - צבע זהב שנהב מול Lily 2 Active - כסוף סגול",
+          "assistant": "שני הדגמים זהים לחלוטין בביצועים, בעמידות למים (5ATM), בחיי הסוללה (עד 9 ימים), וכוללים GPS מובנה, תמיכה ב-Garmin Pay וניטור בריאות מתקדם. ההבדל היחיד ביניהם הוא בעיצוב ובצבע: דגם זהב שנהב מציע מראה אלגנטי ועדין, לעומת הדגם הכסוף-סגול שמעניק מראה קליל וצבעוני יותר. הבחירה ביניהם תלויה לחלוטין בטעם האישי ובסגנון הלבוש המועדף עליך.",
+          "products": [],
+          "ms": 1855,
+          "error": null,
+          "stopped": "STOP"
+        },
+        {
+          "opening": false,
+          "shopper": "Vivoactive 6 ךןךט 2",
+          "assistant": "הנה דגמי ה-vívoactive® 6 במבצע ב-₪1,140 במקום ₪1,399:",
+          "products": [
+            "שעון ספורט - vívoactive® 6 שחור",
+            "שעון ספורט - vívoactive® 6 ורוד",
+            "שעון ספורט - vívoactive® 6 זהב עם רצועת סיליקון שנהב",
+            "שעון ספורט - vívoactive® 6 ירוק מטאלי"
+          ],
+          "ms": 3262,
+          "error": null,
+          "stopped": "STOP"
+        },
+        {
+          "opening": false,
+          "shopper": "Vivoactive 6  lily 2",
+          "assistant": "הנה הדגמים המובילים מסדרות Lily 2 Active ו-vívoactive 6 הזמינים כרגע במלאי במבצעי נובמבר:",
+          "products": [
+            "Lily 2 Active - צבע זהב שנהב",
+            "Lily 2 Active - כסוף סגול",
+            "שעון ספורט - vívoactive® 6 שחור",
+            "שעון ספורט - vívoactive® 6 ורוד"
+          ],
+          "ms": 5717,
+          "error": null,
+          "stopped": "STOP"
+        },
+        {
+          "opening": false,
+          "shopper": "השווה: Lily 2 Active - צבע זהב שנהב מול שעון ספורט - vívoactive® 6 ורוד",
+          "assistant": "ה-Lily 2 Active מתאים למי שמחפש שעון קטן ומעוצב במיוחד עם מראה תכשיטי יוקרתי, לעומת ה-vívoactive 6 המציע מסך AMOLED גדול ומפורט יותר (390x390 פיקסלים), מגוון רחב יותר של פרופילי ספורט מתקדמים כמו שחייה, רכיבה וענפי מחבט, וזיכרון פנימי מורחב למוזיקה ואפליקציות. שני הדגמים תומכים ב-Garmin Pay ועמידים במים עד 5ATM. הבחירה ביניהם תלויה בשאלה האם חשוב לך עיצוב קומפקטי ואופנתי במיוחד (Lily) או מסך גדול ויכולות ספורט וקישוריות מורחבות (vívoactive).",
+          "products": [],
+          "ms": 2480,
+          "error": null,
+          "stopped": "STOP"
+        }
+      ],
+      "ordersAfter": []
+    },
+    {
+      "label": "C048",
+      "at": "2026-11-25T20:03:06.791Z",
+      "query": "נשים",
+      "typed": true,
+      "mature30m": true,
+      "outcomes30m": {
+        "click": true,
+        "cart": true,
+        "purchase": false,
+        "matchedClick": true,
+        "matchedCart": true,
+        "matchedPurchase": false,
+        "cartBefore": false,
+        "purchaseBefore": false
+      },
+      "turns": [
+        {
+          "opening": true,
+          "shopper": "",
+          "assistant": "הנה מבחר שעוני גארמין המובילים המתאימים לנשים, הכוללים דגמים יומיומיים, שעוני ריצה וספורט מתקדמים במבצעי נובמבר:\n\n- **שעון ספורט - vívoactive® 6 שחור** ב-₪1,140 במקום ₪1,399 — שעון חכם צבעוני ליומיום ולכושר עם מסך AMOLED וסוללה עד 11 ימים.\n- **Lily 2 Active - צבע זהב שנהב** ב-₪1,270 במקום ₪1,549 — שעון קטן ומסוגנן עם GPS מובנה ועיצוב מתכתי עדין.\n- **Venu 4 (45mm), Black w/ Silver + Gray** ב-₪1,840 במקום ₪2,249 — שעון אופנתי מתקדם עם ניטור בריאות ושינה מלא.\n- **Forerunner® 570 - Whitestone/Cloud Blue | 42mm** ב-₪1,960 במקום ₪2,399 — שעון ריצה קל משקל בעיצוב דק המותאם ליד קטנה.\n- **Forerunner® 970 – Black/Amp Yellow | 47mm** ב-₪2,500 במקום ₪3,049 — שעון פרימיום לריצה וטריאתלון עם מסך AMOLED, מפות ופנס מובנה.\n- **שעון ספורט fēnix® 8 – 47mm AMOLED Sapphire TITANIUM** ב-₪3,190 במקום ₪3,899 — שעון מולטי-ספורט עמיד במיוחד עם זכוכית ספיר וטיטניום.\n\nאיזה סגנון או שימוש עיקרי מחפשים?",
+          "products": [
+            "שעון ספורט - vívoactive® 6 שחור",
+            "Lily 2 Active - צבע זהב שנהב",
+            "Venu 4 (45mm), Black w/ Silver + Gray",
+            "Forerunner® 570 - Whitestone/Cloud Blue| 42mm",
+            "Forerunner® 970 – Black/Amp Yellow| 47mm",
+            "שעון ספורט fēnix® 8 – 47mm AMOLED Sapphire TITANIUM"
+          ],
+          "ms": 6568,
+          "error": null,
+          "stopped": "STOP"
+        },
+        {
+          "opening": false,
+          "shopper": "נשים שחיה שינה",
+          "assistant": "לשעונים המיועדים לנשים הכוללים מעקב שינה מתקדם (כמו מאמן שינה, ניטור תנומה ודופק) ויכולות שחייה מלאות יש מבחר מעולה במבצעי נובמבר:\n\n- **שעון ספורט - vívoactive® 5** ב-₪900 במקום ₪1,099 — כולל מעקב שינה מפורט עם ציון שינה, זיהוי תנומות ופרופילי ספורט הכוללים שחייה.\n- **שעון ספורט - vívoactive® 6 שחור** ב-₪1,140 במקום ₪1,399 — הגרסה החדשה והמתקדמת עם מעקב בריאות מקיף ומסך AMOLED בהיר.\n- **Lily 2 Active - צבע זהב שנהב** ב-₪1,270 במקום ₪1,549 — שעון קטן ומסוגנן לנשים עם GPS מובנה ומעקב שינה וכושר.\n- **Forerunner® 570 - Whitestone/Cloud Blue | 42mm** ב-₪1,960 במקום ₪2,399 — שעון ריצה ושחייה קל משקל בעיצוב דק המותאם ליד קטנה.",
+          "products": [
+            "שעון ספורט - vívoactive® 6 שחור",
+            "שעון ספורט - vívoactive® 5",
+            "Lily 2 Active - צבע זהב שנהב",
+            "Forerunner® 570 - Whitestone/Cloud Blue| 42mm"
+          ],
+          "ms": 4970,
+          "error": null,
+          "stopped": "STOP"
+        },
+        {
+          "opening": false,
+          "shopper": "Venu4",
+          "assistant": "ה-**Venu 4 (45mm), Black w/ Silver + Gray** זמין במלאי במחיר מבצע של **₪1,840** (במקום ₪2,249).\n\nהשעון כולל מסך AMOLED מרהיב, תמיכה מלאה בשחייה (בריכה ומים פתוחים), מעקב שינה מתקדם עם ציון שינה, אפשרות לביצוע שיחות ישירות מהשעון, מוזיקה, Garmin Pay ומדדי בריאות וכושר מקיפים. \n\nתרצה שנמשיך להזמנה או יש לך שאלה נוספת על הדגם?",
+          "products": [
+            "Venu 4 (45mm), Black w/ Silver + Gray"
+          ],
+          "ms": 3012,
+          "error": null,
+          "stopped": "STOP"
+        }
+      ],
+      "ordersAfter": []
+    },
+    {
+      "label": "C018",
+      "at": "2026-11-26T08:45:29.207Z",
+      "query": "טרייד אין",
+      "typed": true,
+      "mature30m": true,
+      "outcomes30m": {
+        "click": true,
+        "cart": false,
+        "purchase": false,
+        "matchedClick": true,
+        "matchedCart": false,
+        "matchedPurchase": false,
+        "cartBefore": false,
+        "purchaseBefore": false
+      },
+      "turns": [
+        {
+          "opening": true,
+          "shopper": "",
+          "assistant": "אין לי את המידע על אפשרות לטרייד אין, ולכן כדאי לפנות בנושא ישירות לשירות הלקוחות של גארמין ישראל דרך האתר. אשמח לעזור לך במקום זאת בבחירת שעון או מוצר חדש מתוך הקטלוג שלנו.",
+          "products": [],
+          "ms": 1387,
+          "error": null,
+          "stopped": "STOP"
+        },
+        {
+          "opening": false,
+          "shopper": "שעון ריצה וצלילה",
+          "assistant": "לשילוב מושלם בין שעון ריצה מקצועי לבין מחשב צלילה מתקדם, כדאי להכיר את סדרת Descent או את דגמי ה-fēnix החדשים:\n\n* **שעון ספורט חכם ומחשב צלילה Descent G2 - Black** — מחיר: ₪2,370 במקום ₪2,899 (במבצע). שעון קשיח עם עדשת ספיר, מצבי צלילה מתקדמים (כולל Nitrox ו-Trimix) ויכולות מעקב ריצה וכושר מלאות.\n* **שעון ספורט fēnix® 8 – 43mm AMOLED Sapphire** — מחיר: ₪3,190 במקום ₪3,899 (במבצע). שעון מולטיספורט פרימיום לריצה הכולל לראשונה גם עמידות מלאה לצלילה ויכולות צלילה מתקדמות לצד מסך AMOLED בהיר.\n* **שעון ספורט חכם ומחשבון צלילה Descent Mk3i - רצועת טיטניום** — מחיר: ₪6,550 במקום ₪7,999 (במבצע). מחשב צלילה עילי בסגנון שעון עם מסך AMOLED ענק בגודל 1.4 אינץ', כפתורים אינדוקטיביים ומגוון רחב במיוחד של מדדי ריצה וספורט מתקדמים.",
+          "products": [
+            "שעון ספורט חכם ומחשב צלילה Descent G2 - Black",
+            "שעון ספורט fēnix® 8 – 43mm AMOLED Sapphire",
+            "שעון ספורט חכם ומחשבון צלילה Descent Mk3i - רצועת טיטניום"
+          ],
+          "ms": 4412,
+          "error": null,
+          "stopped": "STOP"
+        }
+      ],
+      "ordersAfter": []
+    },
+    {
+      "label": "C019",
+      "at": "2026-11-26T08:37:15.352Z",
+      "query": "טרייד אין",
+      "typed": true,
+      "mature30m": true,
+      "outcomes30m": {
+        "click": true,
+        "cart": false,
+        "purchase": false,
+        "matchedClick": true,
+        "matchedCart": false,
+        "matchedPurchase": false,
+        "cartBefore": false,
+        "purchaseBefore": false
+      },
+      "turns": [
+        {
+          "opening": true,
+          "shopper": "",
+          "assistant": "אין לי מידע על שירותי טרייד אין, ולכן כדאי לפנות ישירות לשירות הלקוחות של גארמין ישראל דרך האתר. אם תרצה, אשמח לעזור לך למצוא שעון חדש או אביזר שמתאים בדיוק בשבילך.",
+          "products": [],
+          "ms": 1217,
+          "error": null,
+          "stopped": "STOP"
+        },
+        {
+          "opening": false,
+          "shopper": "שעון ריצה וצלילה",
+          "assistant": "שעון ספורט חכם ומחשב צלילה Descent G2 - Black\n₪2,370 במקום ₪2,899\nשעון רב-תכליתי המשלב יכולות מעקב ריצה וכושר מתקדמות יחד עם מחשב צלילה מלא (כולל תמיכה בגז יחיד, Nitrox ו-Trimix) ועד 27 שעות במצב צלילה.\n\nשעון ספורט fēnix® 8 – 43mm AMOLED Sapphire\n₪3,190 במקום ₪3,899\nסדרת הפרמיום המובילה שמשלבת לראשונה תכונות צלילה מתקדמות יחד עם מעקב ריצה וספורט מקצועי, מסך AMOLED בהיר, פנס מובנה ורמקול לשיחות ופקודות קוליות.",
+          "products": [
+            "שעון ספורט חכם ומחשב צלילה Descent G2 - Black",
+            "שעון ספורט fēnix® 8 – 43mm AMOLED Sapphire"
+          ],
+          "ms": 3777,
+          "error": null,
+          "stopped": "STOP"
+        }
+      ],
+      "ordersAfter": []
+    },
+    {
+      "label": "C037",
+      "at": "2026-11-26T00:52:14.254Z",
+      "query": "",
+      "typed": true,
+      "mature30m": true,
+      "outcomes30m": {
+        "click": false,
+        "cart": false,
+        "purchase": false,
+        "matchedClick": false,
+        "matchedCart": false,
+        "matchedPurchase": false,
+        "cartBefore": false,
+        "purchaseBefore": false
+      },
+      "turns": [
+        {
+          "opening": false,
+          "shopper": "שעון לשחיה בבריכה",
+          "assistant": "לשחייה בבריכה יש לנו שעוני מולטי-ספורט מתקדמים הכוללים פרופיל ייעודי לשחיית בריכה (מדידת מרחק, בריכות, קצב, זיהוי סגנון ועוד):\n\n* **Forerunner 570 (42 מ\"מ)** — שעון קל משקל ונוח המצויד במסך AMOLED צבעוני ומציע מעקב שחייה מלא וכל מדדי האימון. במבצע: **₪1,960** במקום ₪2,399.\n* **Forerunner 970 (47 מ\"מ)** — שעון פרימיום מתקדם לריצה ושחייה עם מסך AMOLED, עדשת ספיר ומסגרת טיטניום. במבצע: **₪2,500** במקום ₪3,049.\n* **fēnix® E (47 מ\"מ)** — שעון מולטי-ספורט עמיד במיוחד עם מסך AMOLED בהיר ותמיכה מלאה באימוני שחייה ושטח. במבצע: **₪2,249** במקום ₪2,999.\n* **fēnix® 8 (47 מ\"מ Sapphire Solar)** — שעון הפרימיום האולטימטיבי עם זכוכית ספיר, גוף טיטניום ופנס מובנה. במבצע: **₪3,190** במקום ₪3,899.",
+          "products": [
+            "Forerunner® 570 - Whitestone/Cloud Blue| 42mm",
+            "Forerunner® 970 – Black/Amp Yellow| 47mm",
+            "שעון ספורט fēnix® E – 47mm AMOLED",
+            "שעון ספורט fēnix® 8 – 47mm Sapphire Solar TITANIUM"
+          ],
+          "ms": 6151,
+          "error": null,
+          "stopped": "STOP"
+        },
+        {
+          "opening": false,
+          "shopper": "כמה זמן יש אחריות לשעון",
+          "assistant": "אין לי את המידע על תקופת האחריות, וכדאי לפנות לשירות הלקוחות של גארמין ישראל דרך האתר כדי לקבל פרטים מדויקים.",
+          "products": [],
+          "ms": 2652,
+          "error": null,
+          "stopped": "STOP"
+        }
+      ],
+      "ordersAfter": []
+    },
+    {
+      "label": "C038",
+      "at": "2026-11-26T00:48:53.157Z",
+      "query": "שעון לבריכה",
+      "typed": true,
+      "mature30m": true,
+      "outcomes30m": {
+        "click": false,
+        "cart": false,
+        "purchase": false,
+        "matchedClick": false,
+        "matchedCart": false,
+        "matchedPurchase": false,
+        "cartBefore": false,
+        "purchaseBefore": false
+      },
+      "turns": [
+        {
+          "opening": false,
+          "shopper": "שעון לשחיה",
+          "assistant": "לשחייה ובדיקת ביצועים במים, הנה כמה דגמים מצוינים במבצע:\n\n* **שעון ספורט fēnix® E – 47mm AMOLED** — מחיר: ₪2,249 במקום ₪2,999 (במבצע). מולטי-ספורט מתקדם הכולל תמיכה מלאה בשחייה במים פתוחים ובבריכה.\n* **שעון ספורט fēnix® 8 – 43mm AMOLED Sapphire** — מחיר: ₪3,190 במקום ₪3,899 (במבצע). השעון האולטימטיבי הכולל עמידות מלאה לצלילה ושחייה עם מסך AMOLED בהיר.\n* **שעון ספורט - vívoactive® 6 ורוד** — מחיר: ₪1,140 במקום ₪1,399 (במבצע). שעון כושר חכם הכולל פרופילי ספורט נרחבים לשחייה בבריכה.\n* **שעון ספורט חכם ומחשב צלילה Descent G2 - Black** — מחיר: ₪2,370 במקום ₪2,899 (במבצע). מחשב צלילה ושעון מולטי-ספורט מתקדם לפעילויות מים עמוקות וצלילה.",
+          "products": [
+            "שעון ספורט fēnix® E – 47mm AMOLED",
+            "שעון ספורט fēnix® 8 – 43mm AMOLED Sapphire",
+            "שעון ספורט - vívoactive® 6 ורוד",
+            "שעון ספורט חכם ומחשב צלילה Descent G2 - Black"
+          ],
+          "ms": 5717,
+          "error": null,
+          "stopped": "STOP"
+        },
+        {
+          "opening": false,
+          "shopper": "שעון לשחיה בריכה",
+          "assistant": "לשחייה בבריכה יש לנו שעוני ספורט מעולים התומכים במעקב מדוייק אחרי בריכות, מרחקים, קצב וסגנונות שחייה:\n\n* **שעון ספורט - vívoactive® 6 שחור** במחיר ₪1,140 במקום ₪2,399 (במבצע) — שעון כושר חכם קליל ונוח הכולל מעקב שחייה מתקדם ומדדי בריאות.\n* **שעון ספורט fēnix® E – 47mm AMOLED** במחיר ₪2,249 במקום ₪2,999 (במבצע) — שעון מולטי-ספורט פרימיום עם מעקב שחייה מעולה לבריכה ולמים פתוחים.\n* **שעון ספורט fēnix® 8 – 43mm AMOLED Sapphire** במחיר ₪3,190 במקום ₪3,899 (במבצע) — השעון האולטימטיבי עם עמידות גבוהה למים ולצלילה.",
+          "products": [],
+          "ms": 2592,
+          "error": null,
+          "stopped": "STOP"
+        }
+      ],
+      "ordersAfter": []
+    },
+    {
+      "label": "C039",
+      "at": "2026-11-26T00:19:59.383Z",
+      "query": "מפות",
+      "typed": true,
+      "mature30m": true,
+      "outcomes30m": {
+        "click": false,
+        "cart": false,
+        "purchase": false,
+        "matchedClick": false,
+        "matchedCart": false,
+        "matchedPurchase": false,
+        "cartBefore": false,
+        "purchaseBefore": false
+      },
+      "turns": [
+        {
+          "opening": true,
+          "shopper": "",
+          "assistant": "אם אתם מחפשים מכשירים עם תמיכה בניווט ומפות טופוגרפיות, יש לנו במלאי את סדרת שעוני הפרימיום fēnix® 8 ואת ומחשבוני הרכיבה מתקדמים מבית Garmin שכוללים מפות מפורטות. \n\nהנה כמה מהדגמים הבולטים שנמצאים עכשיו במבצע:\n\n- **שעון ספורט fēnix® 8 – 47mm Sapphire Solar TITANIUM** – ב-₪3,190 בלבד במקום ₪3,899 (כולל טעינה סולארית ומפות טופוגרפיות).\n- **שעון ספורט fēnix® 8 – 47mm AMOLED Sapphire TITANIUM** – ב-₪3,680 במקום ₪4,499 (עם מסך AMOLED בהיר ומפות).\n- **מחשבון רכיבה Edge® 1050** – ב-₪2,500 במקום ₪3,049 (מושלם לרכיבה עם מסך מגע צבעוני ומפות).\n\nהאם אתם מחפשים שעון ספורט לניווט רגלי וריצה, או אולי מחשבון רכיבה לאופניים?",
+          "products": [
+            "שעון ספורט fēnix® 8 – 47mm Sapphire Solar TITANIUM",
+            "שעון ספורט fēnix® 8 – 51mm Sapphire Solar TITANIUM",
+            "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Titanium",
+            "שעון ספורט fēnix® 8 – 47mm AMOLED Sapphire TITANIUM"
+          ],
+          "ms": 2524,
+          "error": null,
+          "stopped": "STOP"
+        },
+        {
+          "opening": false,
+          "shopper": "הבנתי שיש דרך להגיע לסניף ושיתקינו לי מפות",
+          "assistant": "אין לי מידע על התקנת מפות בסניפים או על הגעה פיזית, וכדאי לפנות ישירות לשירות הלקוחות של גארמין ישראל דרך האתר כדי לבדוק את האפשרויות האלו. \n\nאם אתם מחפשים שעון או מחשבון רכיבה שמגיע מראש עם מפות טופוגרפיות מובנות שאפשר לסמוך עליהן בשטח, דגמי ה-fēnix® 8 ומחשבוני ה-Edge מציעים ניווט מלא ישירות מהמכשיר. האם תרצו שנציג דגם מסוים?",
+          "products": [],
+          "ms": 1541,
+          "error": null,
+          "stopped": "STOP"
+        }
+      ],
+      "ordersAfter": []
+    },
+    {
+      "label": "C047",
+      "at": "2026-11-25T20:07:16.802Z",
+      "query": "",
+      "typed": true,
+      "mature30m": true,
+      "outcomes30m": {
+        "click": true,
+        "cart": true,
+        "purchase": false,
+        "matchedClick": true,
+        "matchedCart": true,
+        "matchedPurchase": false,
+        "cartBefore": false,
+        "purchaseBefore": false
+      },
+      "turns": [
+        {
+          "opening": false,
+          "shopper": "נשים gps שחיה",
+          "assistant": "הנה שעוני GPS מעולים לנשים הכוללים מעקב שחייה ופעילויות ספורט:\n\n* **Forerunner® 570 (42mm)** – דק, קל משקל ומותאם במיוחד לנשים עם מעקב שחייה במים פתוחים ובבריכה, מוצע במבצע ב-₪1,960 במקום ₪2,399.\n* **Forerunner® 970 (47mm)** – שעון פרימיום מתקדם עם מסך AMOLED, זכוכית ספיר ותמיכה מלאה בשחייה, במבצע ב-₪2,500 במקום ₪3,049.\n* **Venu 4 (45mm)** – שעון חכם מעוצב ואידיאלי ליומיום ולכושר הכולל פרופילי שחייה, מוצע במבצע ב-₪1,840 במקום ₪2,249.",
+          "products": [
+            "Forerunner® 570 - Whitestone/Cloud Blue| 42mm",
+            "Forerunner® 970 – Black/Amp Yellow| 47mm",
+            "Venu 4 (45mm), Black w/ Silver + Gray"
+          ],
+          "ms": 9282,
+          "error": null,
+          "stopped": "STOP"
+        },
+        {
+          "opening": false,
+          "shopper": "Venu 4",
+          "assistant": "שעון ה-**Venu 4 (45mm)** הוא בחירה מצוינת המשלבת בין עיצוב יומיומי אלגנטי לבין תמיכה מלאה בפעילויות ספורט, כולל שחייה בבריכה ובמים פתוחים עם GPS מובנה. הוא כולל מסך AMOLED חד עם אפשרות Always-On, תמיכה בשיחות ישירות מהשעון, מוזיקה (Spotify), תשלומים ב-Garmin Pay ומדדי בריאות מתקדמים כמו מד דופק, SpO2 ו-Body Battery.\n\nהוא זמין כעת במבצע ב-**₪1,840** במקום ₪2,249.",
+          "products": [
+            "Venu 4 (45mm), Black w/ Silver + Gray"
+          ],
+          "ms": 3789,
+          "error": null,
+          "stopped": "STOP"
+        }
+      ],
+      "ordersAfter": []
+    },
+    {
+      "label": "C049",
+      "at": "2026-11-25T20:01:05.301Z",
+      "query": "",
+      "typed": true,
+      "mature30m": true,
+      "outcomes30m": {
+        "click": true,
+        "cart": true,
+        "purchase": false,
+        "matchedClick": true,
+        "matchedCart": false,
+        "matchedPurchase": false,
+        "cartBefore": false,
+        "purchaseBefore": false
+      },
+      "turns": [
+        {
+          "opening": false,
+          "shopper": "לנשים שינה שחיה gps שיחות מוזיקה",
+          "assistant": "סדרת Venu בקוטר 41 מ\"מ (כמו Venu 3S ו-Venu 4 החדש) מתאימה בדיוק למה שאת מחפשת: הם כוללים GPS מובנה, תמיכה בשחייה, ניטור שינה מתקדם עם דיווח בוקר, אחזור והשמעת מוזיקה (כולל Spotify), ורמקול ומיקרופון מובנים המאפשרים לבצע ולענות לשיחות ישירות מהשעון כשהוא מחובר לטלפון.\n\n* **Venu® 3S | 41mm (Silver / Sage Gray):** מחיר: ₪1,390 במקום ₪1,699.\n* **Venu® 4 | 41mm (Bone או Black):** מחיר: ₪1,840 במקום ₪2,249 (כולל גם אפליקציית אק\"ג - ECG ומסך מתקדם).",
+          "products": [
+            "Venu® 3S | 41mm - Silver with Sage Gray Case",
+            "Venu® 4 | 41mm - Bone",
+            "Venu® 4 | 41mm - Black"
+          ],
+          "ms": 5530,
+          "error": null,
+          "stopped": "STOP"
+        },
+        {
+          "opening": false,
+          "shopper": "השווה: Venu® 3S | 41mm - Silver with Sage Gray Case מול Venu® 4 | 41mm - Bone מול Venu® 4 | 41mm - Black",
+          "assistant": "ההבדל המרכזי בין הדגמים הוא בגודל המסך והגוף: ה-Venu 3S מגיע בגודל קומפקטי של 41 מ\"מ ומתאים ליד קטנה יותר (היקף 110-175 מ\"מ) במשקל קל של 40 גרם ובמחיר משתלם יותר של ₪1,390 במקום ₪1,699. לעומתו, דגמי ה-Venu 4 מגיעים בגודל 45 מ\"מ עם מסך גדול יותר (1.4 אינץ') וברזולוציה גבוהה יותר, אך מתאימים ליד גדולה יותר (היקף 135-200 מ\"מ) ומחירו עומד על ₪1,840 במקום ₪2,249. שני הדגמים תומכים באופן מלא בשיחות מהשעון, מוזיקה, שחייה, GPS וניטור שינה מתקדם.",
+          "products": [],
+          "ms": 1906,
+          "error": null,
+          "stopped": "STOP"
+        }
+      ],
+      "ordersAfter": []
+    },
+    {
+      "label": "C055",
+      "at": "2026-11-25T19:44:30.169Z",
+      "query": "",
+      "typed": true,
+      "mature30m": true,
+      "outcomes30m": {
+        "click": true,
+        "cart": false,
+        "purchase": false,
+        "matchedClick": true,
+        "matchedCart": false,
+        "matchedPurchase": false,
+        "cartBefore": false,
+        "purchaseBefore": false
+      },
+      "turns": [
+        {
+          "opening": false,
+          "shopper": "רצועה",
+          "assistant": "יש לנו מבחר רצועות החלפה מקוריות לשוני שעוני גארמין לפי רוחב וסדרה:\n\n* **רצועה Quick Release Bands (18 mm)** ב-₪149 — מתאימה לדגמים כמו Forerunner 255S/265S ו-Venu S.\n* **רצועה Quick Release Bands (20 mm)** ב-₪149 — מתאימה לדגמים כמו Forerunner 55, 165 ו-vívoactive.\n* **רצועה QuickFit® 22 Watch Bands** ב-₪199 — מתאימה לסדרות fēnix, Epix, Instinct ודגמים נוספים ברוחב 22 מ\"מ.\n* **רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series – Whitestone** ב-₪199.\n* **רצועה QuickFit® 26 Watch Bands (Lakeside Blue)** ב-₪199 — מתאימה לסדרות 5X/6X/7X ברוחב 26 מ\"מ.\n\nאיזה דגם שעון יש ברשותך? כך נוכל לוודא איזו רצועה מתאימת לו בדיוק.",
+          "products": [
+            "Instinct® 3 Tactical Edition Solar | 45mm Black",
+            "Quatix® 8 Pro – 47 mm, AMOLED",
+            "שעון ספורט fēnix® 7X Pro – Sapphire Solar Edition | 51mm",
+            "רצועה Quick Release Bands (20 mm)",
+            "רצועה Quick Release Bands (18 mm)",
+            "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Whitestone",
+            "רצועה QuickFit® 22 Watch Bands",
+            "QuickFit® 26 Watch Bands Lakeside Blue Silicone"
+          ],
+          "ms": 11497,
+          "error": null,
+          "stopped": "STOP"
+        },
+        {
+          "opening": false,
+          "shopper": "18",
+          "assistant": "לשעונים הדורשים רוחב 18 מ\"מ (כמו Forerunner 255S, 265S ודגמי Venu במידה S), יש לנו במלאי את רצועת ההחלפה המהירה:\n\n* **רצועה Quick Release Bands (18 mm)** ב-₪149.\n\nרצועה זו מתאימה להחלפה קלה ומהירה וזמינה לרכישה ישירות מכאן.",
+          "products": [
+            "רצועה Quick Release Bands (18 mm)"
+          ],
+          "ms": 3355,
+          "error": null,
+          "stopped": "STOP"
+        }
+      ],
+      "ordersAfter": []
+    },
+    {
+      "label": "C034",
+      "at": "2026-11-26T04:29:33.479Z",
+      "query": "רצועת דופק",
+      "typed": true,
+      "mature30m": true,
+      "outcomes30m": {
+        "click": false,
+        "cart": false,
+        "purchase": false,
+        "matchedClick": false,
+        "matchedCart": false,
+        "matchedPurchase": false,
+        "cartBefore": false,
+        "purchaseBefore": false
+      },
+      "turns": [
+        {
+          "opening": false,
+          "shopper": "רצועת דופק",
+          "assistant": "הנה רצועת הדופק המתקדמת ביותר שלנו במלאי:\n\nרצועת דופק HRM-600™ M-XL מוצעת עכשיו ב-₪530 במקום ₪649. היא מודדת דינמיקת ריצה מתקדמת, אובדן מהירות צעדים ונתוני קצב ומרחק לריצות פנים והליכון.",
+          "products": [
+            "רצועת דופק HRM-600™ M-XL"
+          ],
+          "ms": 5824,
+          "error": null,
+          "stopped": "STOP"
+        }
+      ],
+      "ordersAfter": []
+    },
+    {
+      "label": "C050",
+      "at": "2026-11-25T19:57:40.543Z",
+      "query": "נשים",
+      "typed": true,
+      "mature30m": true,
+      "outcomes30m": {
+        "click": true,
+        "cart": true,
+        "purchase": false,
+        "matchedClick": true,
+        "matchedCart": false,
+        "matchedPurchase": false,
+        "cartBefore": false,
+        "purchaseBefore": false
+      },
+      "turns": [
+        {
+          "opening": false,
+          "shopper": "שעון חכם לנשים עם GPS שיחות שחיה ושינה מוזיקה",
+          "assistant": "סדרת Venu בקוטר 41 מ\"מ (כמו Venu 4 ו-Venu 3S) מושלמת עבורך: הם כוללים GPS מובנה, רמקול ומיקרופון לביצוע וענה לשיחות מהשעון, פרופיל מובנה לשחייה, ניטור שינה מתקדם עם דיווח בוקר, ואפשרות לאחסון מוזיקה (כמו Spotify). \n\nהנה הדגמים הבולטים במבצע:\n\n- **Venu 4 (41mm) - Periwinkle** – מחיר: ₪1,840 במקום ₪2,249 (כולל אפליקציית אק\"ג חדשה).\n- **Venu 4 | 41mm - Bone** – מחיר: ₪1,840 במקום ₪2,249 (כולל אק\"ג ומעקב בריאות מתקדם).\n- **Venu 3S | 41mm - Silver with Sage Gray Case** – מחיר: ₪1,390 במקום ₪1,699.",
+          "products": [
+            "Venu® 4 (41mm) - Periwinkle",
+            "Venu® 3S | 41mm - Silver with Sage Gray Case",
+            "Venu® 4 | 41mm - Bone"
+          ],
+          "ms": 4926,
+          "error": null,
+          "stopped": "STOP"
+        }
+      ],
+      "ordersAfter": []
+    },
+    {
+      "label": "C052",
+      "at": "2026-11-25T19:55:31.916Z",
+      "query": "",
+      "typed": true,
+      "mature30m": true,
+      "outcomes30m": {
+        "click": true,
+        "cart": true,
+        "purchase": false,
+        "matchedClick": false,
+        "matchedCart": false,
+        "matchedPurchase": false,
+        "cartBefore": false,
+        "purchaseBefore": false
+      },
+      "turns": [
+        {
+          "opening": false,
+          "shopper": "נשים שינה שחיה",
+          "assistant": "סדרת vívoactive מתאימה במיוחד לנשים, כוללת מעקב שינה מתקדם (כולל ציון שינה, אימון שינה וזיהוי תנומות), ומציעה פרופילים מובנים לשחייה ולמעלה מ-80 פעילויות ספורט נוספות עם מסך AMOLED חד וסוללה חזקה:\n\n* **שעון ספורט vívoactive® 5** — ₪900 במקום ₪1,099.\n* **שעון ספורט vívoactive® 6 ורוד** — ₪1,140 במקום ₪1,399.\n* **שעון ספורט vívoactive® 6 שחור** — ₪1,140 במקום ₪1,399.",
+          "products": [
+            "שעון ספורט - vívoactive® 6 ורוד",
+            "שעון ספורט - vívoactive® 5",
+            "שעון ספורט - vívoactive® 6 שחור"
+          ],
+          "ms": 7076,
+          "error": null,
+          "stopped": "aborted"
+        }
+      ],
+      "ordersAfter": []
+    },
+    {
+      "label": "C068",
+      "at": "2026-11-25T16:47:27.950Z",
+      "query": "זהב",
+      "typed": true,
+      "mature30m": true,
+      "outcomes30m": {
+        "click": true,
+        "cart": false,
+        "purchase": false,
+        "matchedClick": true,
+        "matchedCart": false,
+        "matchedPurchase": false,
+        "cartBefore": false,
+        "purchaseBefore": false
+      },
+      "turns": [
+        {
+          "opening": false,
+          "shopper": "שעון אימון ויומיום עם זהב",
+          "assistant": "[תוכן אישי הושמט]",
+          "products": [
+            "Venu® 3S | 41mm Soft Gold and Ivory",
+            "Venu® 3S | 41mm Soft Gold and French Gray",
+            "Lily 2 Active - צבע זהב שנהב"
+          ],
+          "ms": 6455,
+          "error": null,
+          "stopped": "STOP"
+        }
+      ],
+      "ordersAfter": []
+    }
+  ],
+  "anomalies": [
+    {
+      "label": "C004",
+      "query": "mk",
+      "turns": [
+        {
+          "ms": 6671,
+          "error": null,
+          "stopped": "aborted"
+        }
+      ]
+    },
+    {
+      "label": "C052",
+      "query": "",
+      "turns": [
+        {
+          "ms": 7076,
+          "error": null,
+          "stopped": "aborted"
+        }
+      ]
+    },
+    {
+      "label": "C090",
+      "query": "Forerunner 570",
+      "turns": [
+        {
+          "ms": 182,
+          "error": "This operation was aborted",
+          "stopped": "aborted"
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "session_identities": 626,
+    "products": 1298,
+    "queries": 1304,
+    "concierge_conversations": 270,
+    "product_clicks": 8626,
+    "checkout_events": 7234,
+    "cart": 3208
+  },
+  "quality": {
+    "knownInternalBrowsers": 1,
+    "excludedSearchRows": 0,
+    "excludedConversations": 0,
+    "queryRowsDeduplicated": 0
+  },
+  "limitations": [
+    "Equal rolling 24-hour cohorts; current calendar day is partial.",
+    "Search timing is the recorded server elapsedMs, concierge timing is recorded turn ms, not end-to-end page loading or time to first token.",
+    "Exact default welcome seed is excluded as a sensitivity check: source is not consistently persisted, so this is not a definitive human-search count.",
+    "Only recorded requests and conversations are visible; absence of logged errors is not an availability guarantee.",
+    "Follow-up is limited to 30 minutes; cohorts exclude anchors with less than 30 minutes of observation at each cohort end.",
+    "Browser identifiers are not unique people. Multiple tracker formats are not merged except aliases observed on the same deduplicated order.",
+    "Cart events may include client-side click tracking, not confirmed successful basket changes.",
+    "Product matches and purchases after advice are associations, not causal lift. Completed checkout is not verified payment, fulfillment or refunds.",
+    "Known internal domain and explicitly named QA/test IDs excluded; unidentified internal traffic may remain.",
+    "Selected excerpts illustrate behavior and are not a random quality sample. No contacts, order IDs, or browser IDs exported."
+  ]
+}

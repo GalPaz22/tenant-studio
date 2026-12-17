@@ -1,0 +1,3999 @@
+{
+  "at": "2026-11-20T17:03:26.862Z",
+  "window": {
+    "from": "2026-11-13T16:58:34.301Z",
+    "to": "2026-11-20T16:58:34.301Z",
+    "days": 7
+  },
+  "outcomesObservedUntil": "2026-11-20T16:58:34.301Z",
+  "summary": {
+    "conversations": 43,
+    "uniqueBrowsers": 32,
+    "byReason": {
+      "non_literal": 29,
+      "no_results": 4,
+      "out_of_stock": 10
+    },
+    "shopperContinuation": 0,
+    "errors": [
+      {
+        "label": "C17",
+        "query": "ראש אגס כחול",
+        "errors": [
+          "This operation was aborted"
+        ]
+      },
+      {
+        "label": "C32",
+        "query": "לק גל ביסBuba",
+        "errors": [
+          "This operation was aborted"
+        ]
+      },
+      {
+        "label": "C36",
+        "query": "Bare My Soul OPI",
+        "errors": [
+          "This operation was aborted"
+        ]
+      },
+      {
+        "label": "C40",
+        "query": "Buba",
+        "errors": [
+          "This operation was aborted"
+        ]
+      },
+      {
+        "label": "C42",
+        "query": "חוט גבות",
+        "errors": [
+          "This operation was aborted"
+        ]
+      }
+    ],
+    "conversationsWithProducts": 39,
+    "totalCostUSD": 0.25249,
+    "matureBrowsers": 28,
+    "pendingBrowsers": 4,
+    "browserSameVisit": {
+      "click": 16,
+      "cart": 12,
+      "purchase": 5
+    },
+    "matureBrowserWithin24h": {
+      "click": 14,
+      "cart": 12,
+      "purchase": 5
+    },
+    "sameVisitPurchaseRate": 15.63,
+    "mature24hPurchaseRate": 17.86,
+    "browsersCartBefore": 16,
+    "conversationsWithRecommendedActions": {
+      "click": 10,
+      "cart": 3,
+      "purchase": 1
+    },
+    "aborted": 8,
+    "stopReasons": {
+      "STOP": 35,
+      "aborted": 8
+    }
+  },
+  "sources": {
+    "queries": {
+      "rows": 1253
+    },
+    "product_clicks": {
+      "rows": 680
+    },
+    "cart": {
+      "rows": 185
+    },
+    "checkout_events": {
+      "rows": 41
+    }
+  },
+  "conversations": [
+    {
+      "label": "C01",
+      "at": "2026-11-13T19:16:29.289Z",
+      "query": "כובע חד פעמינו",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.0048724,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 2503,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "יש לנו כובעים חד-פעמיים במלאי, כמו מארז כובעי ניילון לקוסמטיקאיות (100 יחידות ב-19 ₪) וכובעים נוספים. איזה סוג כובעים את מחפשת?",
+          "tools": [
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "199436",
+          "name": "כובעי ניילון לקוסמטיקאיות"
+        },
+        {
+          "id": "196699",
+          "name": "כובעים"
+        }
+      ],
+      "triggerSearch": null,
+      "sameVisit": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C02",
+      "at": "2026-11-13T22:57:26.515Z",
+      "query": "לא לבן",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.0052032,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 2213,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "חיפשת מוצרים לבנים או שקשורים לצבע לבן, ויש לנו במלאי מבחר פריטים כמו לק ג'ל, פדים וציוד נלווה. מה בדיוק מחפש?",
+          "tools": [
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "196522",
+          "name": "לק ג'ל 131 - tres jolie (צבע לבן)"
+        },
+        {
+          "id": "246460",
+          "name": "סאן 13x | לבן"
+        },
+        {
+          "id": "208418",
+          "name": "פדים ללא סיבים לבן (מארז 600 יח’)"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "deep-llm",
+        "products": [
+          "לק ג'ל 501– tres jolie",
+          "לק ג'ל 499– tres jolie",
+          "לק ג'ל 497– tres jolie",
+          "לק ג'ל 496– tres jolie",
+          "לק ג'ל 495– tres jolie",
+          "לק ג'ל 492– tres jolie",
+          "לק ג'ל 491– tres jolie(מנצנץ)",
+          "לק ג'ל 489– tres jolie",
+          "לק ג'ל 488– tres jolie",
+          "לק ג'ל 487– tres jolie",
+          "לק ג'ל 486– tres jolie",
+          "סאן 2 פרו - שחור"
+        ],
+        "ids": [
+          "woo_product_195587",
+          "woo_product_195589",
+          "woo_product_195591",
+          "woo_product_195592",
+          "woo_product_195593",
+          "woo_product_195596",
+          "woo_product_195597",
+          "woo_product_195599",
+          "woo_product_195600",
+          "woo_product_195601",
+          "woo_product_195602",
+          "woo_product_199129"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "within24h": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [
+        {
+          "kind": "click",
+          "afterMinutes": 0.11,
+          "product": "לק ג'ל 131 - tres jolie (צבע לבן)",
+          "source": "ai_search",
+          "sameVisit": true
+        },
+        {
+          "kind": "cart",
+          "afterMinutes": 0.39,
+          "product": "לק ג'ל 131 - tres jolie (צבע לבן)",
+          "source": "woocommerce_add_to_cart",
+          "sameVisit": true,
+          "alreadyCarted": false
+        }
+      ],
+      "purchases": []
+    },
+    {
+      "label": "C03",
+      "at": "2026-11-14T11:00:06.186Z",
+      "query": "רינג תאורה",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.0071493,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 3034,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "חיפשת רינג תאורה, ובקפדנות הקליניקה תוכלי למצוא אצלנו מנורות עבודה מתקדמות בצורת חצי ירח וירח מלא המעניקות תאורה אחידה ללא צל על שולחן העבודה, לצד אביזרי צילום מותאמים. \n\nאלו האפשרויות הבולטות במלאי:",
+          "tools": [
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "198733",
+          "name": "מנורת שולחן moonlight | חצי ירח"
+        },
+        {
+          "id": "211290",
+          "name": "מנורת עבודה שולחנית - ירח"
+        },
+        {
+          "id": "239579",
+          "name": "מנורת ירח שולחנית מתכווננת | שחור"
+        },
+        {
+          "id": "239578",
+          "name": "מנורת ירח שולחנית מתכווננת | לבן"
+        },
+        {
+          "id": "210285",
+          "name": "עדשת מאקרו (כולל רינג)"
+        },
+        {
+          "id": "226824",
+          "name": "שואב אבק SHEMAX | DUO PRO"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "מנורת שולחן עגולה - שחורה",
+          "מנורת שולחן עגולה - לבנה",
+          "מנורת ירח רצפתית מהודרת",
+          "מנורת ירח רצפתית | שחור",
+          "מנורת ירח רצפתית | לבן",
+          "מנורת לד שולחנית עם דימר דגם XO",
+          "מנורת שולחן LED חצי ירח – תאורה מקצועית למניקור",
+          "מנורת שולחן לד"
+        ],
+        "ids": [
+          "woo_product_217974",
+          "woo_product_223463",
+          "woo_product_199185",
+          "woo_product_235632",
+          "woo_product_235637",
+          "woo_product_197302",
+          "woo_product_219958",
+          "woo_product_195631"
+        ]
+      },
+      "sameVisit": {
+        "click": false,
+        "cart": true,
+        "purchase": true
+      },
+      "within24h": {
+        "click": false,
+        "cart": true,
+        "purchase": true
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": [
+        {
+          "afterMinutes": 20.11,
+          "sameVisit": true,
+          "gross": 434,
+          "currency": "ILS",
+          "source": "woocommerce_order_completed",
+          "items": [
+            {
+              "id": "196611",
+              "name": "צבע גבות Berrywell שחור",
+              "recommended": false
+            },
+            {
+              "id": "197726",
+              "name": "מספרי גבות Expert 90-2 סטאלקס",
+              "recommended": false
+            },
+            {
+              "id": "196610",
+              "name": "צבע גבות Berrywell חום כהה",
+              "recommended": false
+            },
+            {
+              "id": "198982",
+              "name": "סדין גומי למיטה - שחור עלמה",
+              "recommended": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "C04",
+      "at": "2026-11-14T11:03:25.071Z",
+      "query": "רינג תאורה",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.00321571,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 2840,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "חיפשת רינג תאורה, ובקטלוג שלנו יש מנורות עבודה מתקדמות בצורת חצי ירח שמעניקות תאורה היקפית חזקה ואחידה לשולחן העבודה ולצילומי עבודות, לצד פתרונות צילום ניידים:\n\n* **מנורת ירח שולחנית מתכווננת | לבן** (249 ₪) — 4000 לומן, עם מצבי אור חם, קר ומשולב המצוינים לצילום עבודות.\n* **מנורת עבודה שולחנית - ירח** (395 ₪) — עוצמה של 2500LM עם דימר מובנה לשליטה מלאה.\n* **מנורת שולחן moonlight | חצי ירח** (449 ₪) — דגם פרימיום רחב (80 ס\"מ) עם 585 נורות לד לפיזור אור ללא צל.\n* **עדשת מאקרו (כולל רינג)** (69 ₪) — פתרון קומפקטי לצילום תקריב עם רינג תאורה מובנה המיועד במיוחד לציפורניים.\n\nאיזה סגנון של תאורה או תקציב הכי מתאימים לעמדת העבודה שלך?",
+          "tools": [
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "198733",
+          "name": "מנורת שולחן moonlight | חצי ירח"
+        },
+        {
+          "id": "211290",
+          "name": "מנורת עבודה שולחנית - ירח"
+        },
+        {
+          "id": "239578",
+          "name": "מנורת ירח שולחנית מתכווננת | לבן"
+        },
+        {
+          "id": "210285",
+          "name": "עדשת מאקרו (כולל רינג)"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "מנורת שולחן עגולה - שחורה",
+          "מנורת שולחן עגולה - לבנה",
+          "מנורת ירח רצפתית מהודרת",
+          "מנורת ירח רצפתית | שחור",
+          "מנורת ירח רצפתית | לבן",
+          "מנורת לד שולחנית עם דימר דגם XO",
+          "מנורת שולחן LED חצי ירח – תאורה מקצועית למניקור",
+          "מנורת שולחן לד"
+        ],
+        "ids": [
+          "woo_product_217974",
+          "woo_product_223463",
+          "woo_product_199185",
+          "woo_product_235632",
+          "woo_product_235637",
+          "woo_product_197302",
+          "woo_product_219958",
+          "woo_product_195631"
+        ]
+      },
+      "sameVisit": {
+        "click": false,
+        "cart": true,
+        "purchase": true
+      },
+      "within24h": {
+        "click": false,
+        "cart": true,
+        "purchase": true
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": [
+        {
+          "afterMinutes": 16.8,
+          "sameVisit": true,
+          "gross": 434,
+          "currency": "ILS",
+          "source": "woocommerce_order_completed",
+          "items": [
+            {
+              "id": "196611",
+              "name": "צבע גבות Berrywell שחור",
+              "recommended": false
+            },
+            {
+              "id": "197726",
+              "name": "מספרי גבות Expert 90-2 סטאלקס",
+              "recommended": false
+            },
+            {
+              "id": "196610",
+              "name": "צבע גבות Berrywell חום כהה",
+              "recommended": false
+            },
+            {
+              "id": "198982",
+              "name": "סדין גומי למיטה - שחור עלמה",
+              "recommended": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "C05",
+      "at": "2026-11-14T18:21:24.135Z",
+      "query": "מכונת שיוף מקרון",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.0060469,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 4990,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "אין אצלנו מכונות שיוף של המותג מקרון, אבל יש מבחר רחב של מכונות שיוף מקצועיות לבניית ציפורניים, מניקור ופדיקור ממיטב המותגים המובילים בשוק. הנה כמה דגמים מומלצים שזמינים כרגע במלאי:",
+          "tools": [
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "199485",
+          "name": "מכונת שיוף | 3 MIGHTY | מרתון"
+        },
+        {
+          "id": "198681",
+          "name": "מכונת שיוף מרתון אסקורט x"
+        },
+        {
+          "id": "231746",
+          "name": "מכונת שיוף Brillian 210"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "deep-llm",
+        "products": [
+          "מכונת שיוף מרתון אסקורט x",
+          "מכונת שיוף strong 207b הדגם הישן (יבואן רשמי משלוח חינם)",
+          "מכונת שיוף מרתון דגם \"צ'מפיון\" 3 (לבן)",
+          "3 י\"ח מכונת שיוף מרתון אסקורט x",
+          "מכונת שיוף Strong 207b המקורית יבואן רשמי (משלוח חינם)",
+          "מכונת שיוף JD700",
+          "מכונת שיוף STRONG ONE 40K",
+          "מכונת שיוף מרתון - 3 MIGHTY",
+          "ONAIL מכונת שיוף AI – טכנולוגיית בינה מלאכותית לעיצוב הציפורן",
+          "מכונת שיוף מרתון אסקורט 2 פרו",
+          "מכונת שיוף מרתון דגם \"צ'מפיון\" 3 (ורוד)",
+          "מכונת שיוף Brillian בריליאן בעלת צג LCD (יבואן רשמי)"
+        ],
+        "ids": [
+          "woo_product_198681",
+          "woo_product_199475",
+          "woo_product_199483",
+          "woo_product_221357",
+          "woo_product_196125",
+          "woo_product_196570",
+          "woo_product_199393",
+          "woo_product_199485",
+          "woo_product_232770",
+          "woo_product_199484",
+          "woo_product_196628",
+          "woo_product_199307"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [
+        {
+          "kind": "click",
+          "afterMinutes": 13.67,
+          "product": "מכונת שיוף מרתון אסקורט x",
+          "source": "ai_search",
+          "sameVisit": true
+        }
+      ],
+      "purchases": []
+    },
+    {
+      "label": "C06",
+      "at": "2026-11-14T18:59:47.291Z",
+      "query": "Ai one nail",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.0058518,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 2800,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "מצאנו את סדרת המוצרים המתקדמת של ONAIL מבוססת הבינה המלאכותית, הכוללת בין היתר את מנורת הייבוש החכמה ואת מכונת השיוף המקצועית. האם את מחפשת מוצר חשמלי מסוים מתוך הסדרה הזו או ציוד נלווה?",
+          "tools": [
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "232776",
+          "name": "ONAIL מנורת ייבוש AI – המהפכה בעולם הציפורניים"
+        },
+        {
+          "id": "232770",
+          "name": "ONAIL מכונת שיוף AI | טכנולוגיית בינה מלאכותית לעיצוב הציפורן"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "deep-llm",
+        "products": [
+          "לק ג'ל 503– tres jolie",
+          "לק ג'ל 500– tres jolie",
+          "לק ג'ל 499– tres jolie",
+          "לק ג'ל 498– tres jolie",
+          "לק ג'ל 497– tres jolie",
+          "לק ג'ל 496– tres jolie",
+          "לק ג'ל 495– tres jolie",
+          "לק ג'ל 494– tres jolie",
+          "לק ג'ל 493– tres jolie",
+          "לק ג'ל 492– tres jolie",
+          "לק ג'ל 491– tres jolie(מנצנץ)",
+          "אבקת פנינה ורודה"
+        ],
+        "ids": [
+          "woo_product_195585",
+          "woo_product_195588",
+          "woo_product_195589",
+          "woo_product_195590",
+          "woo_product_195591",
+          "woo_product_195592",
+          "woo_product_195593",
+          "woo_product_195594",
+          "woo_product_195595",
+          "woo_product_195596",
+          "woo_product_195597",
+          "woo_product_196549"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [
+        {
+          "kind": "click",
+          "afterMinutes": 0.27,
+          "product": "ONAIL מכונת שיוף AI – טכנולוגיית בינה מלאכותית לעיצוב הציפורן",
+          "source": "ai_search",
+          "sameVisit": true
+        },
+        {
+          "kind": "click",
+          "afterMinutes": 25.89,
+          "product": "ONAIL מכונת שיוף AI – טכנולוגיית בינה מלאכותית לעיצוב הציפורן",
+          "source": "ai_search",
+          "sameVisit": true
+        }
+      ],
+      "purchases": []
+    },
+    {
+      "label": "C07",
+      "at": "2026-11-14T21:15:08.995Z",
+      "query": "פרו 32",
+      "reason": "no_results",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.0062906,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 2271,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "נראה שחיפשת את סדרת ג'לי הבנייה Build Up Pro. יש לנו מבחר רחב מתוכה במרקם נוח לעבודה, למבנה אנטומי ולחיזוק הציפורן. האם חיפשת מספר גוון ספציפי מתוך הסדרה?",
+          "tools": [
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "217755",
+          "name": "Build up pro ((בילד אפ פרו-שקוף)"
+        },
+        {
+          "id": "242090",
+          "name": "Build up pro 39 (בילד אפ פרו)"
+        },
+        {
+          "id": "242095",
+          "name": "Build up pro b2 (בילד אפ פרו)"
+        }
+      ],
+      "triggerSearch": {
+        "zero": true,
+        "phase": "lexical",
+        "fullMatch": true,
+        "products": []
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": true,
+        "cart": true,
+        "purchase": true
+      },
+      "recommendedWithin24h": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [
+        {
+          "kind": "click",
+          "afterMinutes": 0.12,
+          "product": "Build up pro 39 (בילד אפ פרו)",
+          "source": "ai_search",
+          "sameVisit": true
+        }
+      ],
+      "purchases": [
+        {
+          "afterMinutes": 1408.03,
+          "sameVisit": false,
+          "gross": 966,
+          "currency": "ILS",
+          "source": "woocommerce_order_completed",
+          "items": [
+            {
+              "id": "195769",
+              "name": "גליל פדיקור ביוטיקס",
+              "recommended": false
+            },
+            {
+              "id": "198328",
+              "name": "גליל מיטה לבן (עלמה)",
+              "recommended": false
+            },
+            {
+              "id": "219804",
+              "name": "4 חב׳ שקיות עיקור תוצרת רוסיה (קראפט)",
+              "recommended": false
+            },
+            {
+              "id": "199036",
+              "name": "אציטון - 1 ליטר",
+              "recommended": false
+            },
+            {
+              "id": "199035",
+              "name": "אלכוהול 96% - 1 ליטר",
+              "recommended": false
+            },
+            {
+              "id": "195705",
+              "name": "מסיכות פנים (50 יח' בחבילה)",
+              "recommended": false
+            },
+            {
+              "id": "214975",
+              "name": "קפולין לטמפונדה 4יח באריזה RUCK",
+              "recommended": false
+            },
+            {
+              "id": "198958",
+              "name": "קצף הפלא - magic foam",
+              "recommended": false
+            },
+            {
+              "id": "195909",
+              "name": "Magic spray by tres jolie - ספריי מג'יק",
+              "recommended": false
+            },
+            {
+              "id": "198895",
+              "name": "בלוק לבן (תוצרת סין)",
+              "recommended": false
+            },
+            {
+              "id": "196291",
+              "name": "ראש להסרת לק ג'ל (ירוק) | פרזה",
+              "recommended": false
+            },
+            {
+              "id": "198959",
+              "name": "ראש אגס מעוגל (אדום) 50 מ\"מ",
+              "recommended": false
+            },
+            {
+              "id": "195749",
+              "name": "ראש להב שמן (אדום) 50 מ\"מ",
+              "recommended": false
+            },
+            {
+              "id": "217767",
+              "name": "Build up pro 20(בילד אפ פרו)",
+              "recommended": false
+            },
+            {
+              "id": "217761",
+              "name": "Build up pro 4(בילד אפ פרו)",
+              "recommended": false
+            },
+            {
+              "id": "236410",
+              "name": "Build up pro 60 (בילד אפ פרו)",
+              "recommended": false
+            },
+            {
+              "id": "242091",
+              "name": "Build up pro 42 (בילד אפ פרו)",
+              "recommended": false
+            },
+            {
+              "id": "236413",
+              "name": "Build up pro 54 (בילד אפ פרו)",
+              "recommended": false
+            },
+            {
+              "id": "196338",
+              "name": "חומר חיטוי - ברבסייד 473 מ\"ל",
+              "recommended": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "C08",
+      "at": "2026-11-14T23:07:28.869Z",
+      "query": "חום בהיר לק גל",
+      "reason": "out_of_stock",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.0054598,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 2039,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "הגוון המדויק שחיפשת אזל כרגע מהמלאי, אבל יש לנו מבחר לקים של Trés Jolie במחיר 49 ₪. הנה אפשרות אחת זמינה:\n\nלק ג'ל 620– tres jolie ב-49 ₪. \n\nתרצה שנחפש גווני חום נוספים או שמעדיף לראות את כל צבעי הלק-גל הזמינים כרגע?",
+          "tools": [
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "197921",
+          "name": "לק ג'ל 620– tres jolie"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "deep-llm",
+        "products": [
+          "לק ג'ל חום שוקולד 285 - tres jolie",
+          "(rainbow collection) לק ג'ל 761- tres jolie"
+        ],
+        "ids": [
+          "woo_product_196409",
+          "woo_product_198660"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "within24h": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C09",
+      "at": "2026-11-15T11:22:41.225Z",
+      "query": "ראש טיל",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.00630091,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 3760,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "חיפשת ראשי שיוף בצורת טיל – בחנות שלנו תמצא ראשי להב חרוט (הדומה במבנהו לטיל) בדרגות גסות שונות לעבודה מדויקת:",
+          "tools": [
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "198559",
+          "name": "ראש להב חרוט (כחול) 25 מ\"מ"
+        },
+        {
+          "id": "198855",
+          "name": "ראש להב חרוט (אדום) 35 מ\"מ"
+        },
+        {
+          "id": "198468",
+          "name": "ראש להב חרוט (צהוב) 23 מ\"מ"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "ראש פיניש סיליקון #1",
+          "ראש  פיניש סיליקון #3",
+          "ראש להסרה לשמאליות- קרמי DL (גסות בינונית)",
+          "ראש להסרה לשמאליות- קרמי DL (גסות עדינה)",
+          "ראש להסרה לשמאליות- קרמי ספירלה (גס)",
+          "ראש אגס ירוק (ירוק)-50 מ\"מ",
+          "ראש  פיניש סיליקון #4",
+          "ראש לקקן דק (צהוב) 12 מ\"מ"
+        ],
+        "ids": [
+          "woo_product_197147",
+          "woo_product_197222",
+          "woo_product_198023",
+          "woo_product_198024",
+          "woo_product_198025",
+          "woo_product_195669",
+          "woo_product_197221",
+          "woo_product_195714"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "within24h": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C10",
+      "at": "2026-11-15T11:25:33.800Z",
+      "query": "ראש טיל",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.00640671,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 5878,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "חיפשת ראשי שיוף בצורת חרוט או להב (שלעיתים מכונים ראשי טיל). הנה מבחר ראשי שיוף בצורות חרוט ולהב בדרגות גסות שונות:",
+          "tools": [
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "198559",
+          "name": "ראש להב חרוט (כחול) 25 מ\"מ"
+        },
+        {
+          "id": "198855",
+          "name": "ראש להב חרוט (אדום) 35 מ\"מ"
+        },
+        {
+          "id": "197955",
+          "name": "ראש להב חרוט (כחול) 33 מ\"מ"
+        },
+        {
+          "id": "198468",
+          "name": "ראש להב חרוט (צהוב) 23 מ\"מ"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "ראש פיניש סיליקון #1",
+          "ראש  פיניש סיליקון #3",
+          "ראש להסרה לשמאליות- קרמי DL (גסות בינונית)",
+          "ראש להסרה לשמאליות- קרמי DL (גסות עדינה)",
+          "ראש להסרה לשמאליות- קרמי ספירלה (גס)",
+          "ראש אגס ירוק (ירוק)-50 מ\"מ",
+          "ראש  פיניש סיליקון #4",
+          "ראש לקקן דק (צהוב) 12 מ\"מ"
+        ],
+        "ids": [
+          "woo_product_197147",
+          "woo_product_197222",
+          "woo_product_198023",
+          "woo_product_198024",
+          "woo_product_198025",
+          "woo_product_195669",
+          "woo_product_197221",
+          "woo_product_195714"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "within24h": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C11",
+      "at": "2026-11-15T12:31:43.498Z",
+      "query": "דוחף עור 50/1",
+      "reason": "out_of_stock",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.00823992,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 6463,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "הדגם הספציפי שחיפשת אינו זמין כרגע במלאי, אך יש לנו דוחפי עור מקצועיים מעולים של Staleks מסדרת Smart ו-Expert שזמינים לרכישה מיידית:",
+          "tools": [
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "197839",
+          "name": "דוחף עור | דגם 50/2 | staleks pro SMART"
+        },
+        {
+          "id": "197293",
+          "name": "דוחף עור | דגם 50/6 | staleks pro SMART"
+        },
+        {
+          "id": "197295",
+          "name": "דוחף עור | דגם 30/1 | staleks pro EXPERT"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "deep-llm",
+        "products": [
+          "דוחף עור עץ 50 יח"
+        ],
+        "ids": [
+          "woo_product_195710"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": true,
+        "purchase": true
+      },
+      "within24h": {
+        "click": true,
+        "cart": true,
+        "purchase": true
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": [
+        {
+          "afterMinutes": 22.93,
+          "sameVisit": true,
+          "gross": 990,
+          "currency": "ILS",
+          "source": "woocommerce_order_completed",
+          "items": [
+            {
+              "id": "219689",
+              "name": "3 י\"ח - מספרי exclusive 23/1 (מספריים)",
+              "recommended": false
+            },
+            {
+              "id": "196465",
+              "name": "tres jolie - hard base (בייס גומי שקוף -בסיס גמיש)",
+              "recommended": false
+            },
+            {
+              "id": "197305",
+              "name": "build up 1 tres jolie(בילד אפ)",
+              "recommended": false
+            },
+            {
+              "id": "197127",
+              "name": "ראש להבה שמנה (כחול)-23 מ\"מ",
+              "recommended": false
+            },
+            {
+              "id": "199009",
+              "name": "Build up 4 (בילד אפ בצבעים)",
+              "recommended": false
+            },
+            {
+              "id": "199018",
+              "name": "Build up 6 (בילד אפ בצבעים)",
+              "recommended": false
+            },
+            {
+              "id": "199010",
+              "name": "Build up 2 (בילד אפ בצבעים)",
+              "recommended": false
+            },
+            {
+              "id": "199382",
+              "name": "Build up 23 (בילד אפ בצבעים)",
+              "recommended": false
+            },
+            {
+              "id": "199374",
+              "name": "Build up 20 (בילד אפ בצבעים)",
+              "recommended": false
+            },
+            {
+              "id": "221355",
+              "name": "3 י\"ח דוחף עור טבעת | דגם 51/1 | staleks",
+              "recommended": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "C12",
+      "at": "2026-11-15T12:32:42.183Z",
+      "query": "דוחף עור טבעת 50/1",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.00817667,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 4565,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "דגם מדויק 50/1 אינו זמין כרגע, אך יש לנו דוחפי עור טבעת ומבנה דמה של סטאלקס. הבולט ביותר הוא דוחף עור טבעת דגם 51/1 מבית Staleks Pro Expert ב-47 ₪, ודגם סדרת Smart 50/2 ב-49 ₪. \n\nהאם תרצי את דגם ה-51/1 עם הטבעת, או שתרצי לראות אפשרויות נוספות?",
+          "tools": [
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "198326",
+          "name": "דוחף עור טבעת | דגם 51/1 | staleks pro EXPERT"
+        },
+        {
+          "id": "197839",
+          "name": "דוחף עור | דגם 50/2 | staleks pro SMART"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "deep-llm",
+        "products": [
+          "דוחף עור טבעת | דגם 51/1 | staleks pro EXPERT",
+          "3 י\"ח דוחף עור טבעת | דגם 51/1 | staleks"
+        ],
+        "ids": [
+          "woo_product_198326",
+          "woo_product_221355"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": true,
+        "purchase": true
+      },
+      "within24h": {
+        "click": true,
+        "cart": true,
+        "purchase": true
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": [
+        {
+          "afterMinutes": 21.95,
+          "sameVisit": true,
+          "gross": 990,
+          "currency": "ILS",
+          "source": "woocommerce_order_completed",
+          "items": [
+            {
+              "id": "219689",
+              "name": "3 י\"ח - מספרי exclusive 23/1 (מספריים)",
+              "recommended": false
+            },
+            {
+              "id": "196465",
+              "name": "tres jolie - hard base (בייס גומי שקוף -בסיס גמיש)",
+              "recommended": false
+            },
+            {
+              "id": "197305",
+              "name": "build up 1 tres jolie(בילד אפ)",
+              "recommended": false
+            },
+            {
+              "id": "197127",
+              "name": "ראש להבה שמנה (כחול)-23 מ\"מ",
+              "recommended": false
+            },
+            {
+              "id": "199009",
+              "name": "Build up 4 (בילד אפ בצבעים)",
+              "recommended": false
+            },
+            {
+              "id": "199018",
+              "name": "Build up 6 (בילד אפ בצבעים)",
+              "recommended": false
+            },
+            {
+              "id": "199010",
+              "name": "Build up 2 (בילד אפ בצבעים)",
+              "recommended": false
+            },
+            {
+              "id": "199382",
+              "name": "Build up 23 (בילד אפ בצבעים)",
+              "recommended": false
+            },
+            {
+              "id": "199374",
+              "name": "Build up 20 (בילד אפ בצבעים)",
+              "recommended": false
+            },
+            {
+              "id": "221355",
+              "name": "3 י\"ח דוחף עור טבעת | דגם 51/1 | staleks",
+              "recommended": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "C13",
+      "at": "2026-11-15T13:33:08.633Z",
+      "query": "Buba",
+      "reason": "out_of_stock",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.00819969,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 14872,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "החיפוש המבוקש לא נמצא במלאי, אבל יש אצלנו מבחר רחב של מוצרי מניקור ופדיקור מקצועיים. מה בדיוק חיפשת למצוא?",
+          "tools": [
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "find_alternatives"
+            },
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "196555",
+          "name": "ערכת פדיקור מהודרת"
+        },
+        {
+          "id": "222432",
+          "name": "סכיני פדיקור ״פדי״ המקורי – (100 יח’)"
+        },
+        {
+          "id": "197659",
+          "name": "מדבקות לדיסקית פדיקור m גסות 100"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "כיסא איפור גבות גב מתכוונן | שחור",
+          "רגלית פדיקור | שחור",
+          "רגלית פדיקור | ורוד",
+          "מיטת טיפולים לקוסמטיקה | רגליים איכותיות (שחורה) | מתצוגה",
+          "מנורת פיירבול  - GELLO",
+          "קופסאת ציפורניים פרינסס - בלרינה (חלבי)",
+          "קופסת טיפסים ג'ל לבניית ציפורניים (שקד)"
+        ],
+        "ids": [
+          "woo_product_197753",
+          "woo_product_197754",
+          "woo_product_199032",
+          "woo_product_199059",
+          "woo_product_198590",
+          "woo_product_198067",
+          "woo_product_198540"
+        ]
+      },
+      "sameVisit": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C14",
+      "at": "2026-11-15T13:49:51.767Z",
+      "query": "לק רגיל ורוד חצי שקוף",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.00721676,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 4065,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "אין בחנות לק רגיל (המתייבש באוויר), אך יש לנו מבחר לקים ג'ל מקצועיים של Trés Jolie בגווני ורוד שדורשים ייבוש במנורת UV/LED. \n\nלק ג'ל 467– tres jolie – ב-49 ₪ (במקום 90 ₪) – גוון ורוד קלאסי עם פיגמנט עשיר וכיסוי אחיד.\nלק ג'ל 620– tres jolie – ב-49 ₪ (במקום 90 ₪) – אפשרות נוספת בקולקציית הצבעים שלנו.\n\nהאם את מחפשת מעבר ללק ג'ל או שאת עובדת עם מנורת ייבוש?",
+          "tools": [
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "197921",
+          "name": "לק ג'ל 620– tres jolie"
+        },
+        {
+          "id": "195858",
+          "name": "לק ג'ל 467– tres jolie"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "deep-llm",
+        "products": [
+          "לק ג'ל 408– tres jolie",
+          "לק ג'ל 347 - tres jolie (חלבי)",
+          "לק ג'ל 346 - tres jolie (חלבי)"
+        ],
+        "ids": [
+          "woo_product_196069",
+          "woo_product_196372",
+          "woo_product_196373"
+        ]
+      },
+      "sameVisit": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C15",
+      "at": "2026-11-15T14:36:16.748Z",
+      "query": "אולט",
+      "reason": "out_of_stock",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.00556,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 2208,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "חיפשת מוצרי ULTRA ולא מצאנו התאמה מדויקת במלאי, אבל יש לנו בחנות מוצרים מקצועיים מקבילים ופופולריים ששווה להכיר – כמו סדרת טיפס סנדוויץ' של ULTRA TIPS לבניית ציפורניים מדויקת, או טופים מובילים כמו Tres Jolie No Sticky Top. \n\nאיזה מוצר ספציפי מתוך סדרת אולטרה חיפשת?",
+          "tools": [
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "230618",
+          "name": "טיפס סנדויץ' | מספר 2 | שקד רוסי"
+        },
+        {
+          "id": "196460",
+          "name": "tres jolie- no sticky top (טופ ללא נטרול)"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "deep-llm",
+        "products": [
+          "מיקרומוטור וורטיקס 3 בעל שואב אבק מובנה עם אור לד Mariotti Vortix 3. Micromotor Vacuum Suction Brushless Handpiece"
+        ],
+        "ids": [
+          "woo_product_233860"
+        ]
+      },
+      "sameVisit": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C16",
+      "at": "2026-11-15T16:51:48.019Z",
+      "query": "Build up pro 13",
+      "reason": "out_of_stock",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.00968389,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 3755,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "המוצר Build up pro 13 אזל כרגע מהמלאי, אך סדרת ג'לי הבנייה Build up pro בבקבוקי 18 מ״ל זמינה במלאי בגוונים דומים ונוספים. תוכל לבחור בין גווני הסדרה הקרובים או בגרסת ה-b13 המקבילה:",
+          "tools": [
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "244753",
+          "name": "Build up pro 14 (בילד אפ פרו)"
+        },
+        {
+          "id": "242105",
+          "name": "Build up pro b13 (בילד אפ פרו)"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "deep-llm",
+        "products": [
+          "Build up pro 13 (בילד אפ פרו)"
+        ],
+        "ids": [
+          "woo_product_236418"
+        ]
+      },
+      "sameVisit": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C17",
+      "at": "2026-11-15T21:30:52.342Z",
+      "query": "ראש אגס כחול",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 2648,
+          "error": "This operation was aborted",
+          "stopped": "aborted",
+          "hasShopperMessage": false,
+          "reply": "",
+          "tools": [
+            {
+              "name": "search_catalog"
+            }
+          ]
+        }
+      ],
+      "products": [],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "ראש אגס ירוק (ירוק)-50 מ\"מ",
+          "ראש אגס מעוגל (אדום) 50 מ\"מ",
+          "ראש שפיץ כחול",
+          "ראש טיפה ( כחול) 23 מ\"מ",
+          "ראש בורג (כחול)-33 מ\"מ",
+          "ראש בורג (כחול)-50 מ\"מ",
+          "ראש טיפה ( כחול)-21 מ\"מ",
+          "ראש טיפה (כחול) 14 מ\"מ"
+        ],
+        "ids": [
+          "woo_product_195669",
+          "woo_product_198959",
+          "woo_product_195751",
+          "woo_product_197935",
+          "woo_product_195748",
+          "woo_product_197822",
+          "woo_product_195761",
+          "woo_product_197120"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C18",
+      "at": "2026-11-15T21:31:17.316Z",
+      "query": "ראש אגס כחול",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.00516744,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 2761,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "אין אצלנו ראש אגס בצבע כחול, אבל יש ראשי אגס בצבעים אדום וירוק, וכן ראשי שיוף שונים בצבע כחול כמו ראש להב חרוט. האם תרצה להתרשם מראשי האגס הקיימים או לחפש ראש שיוף כחול בסגנון אחר?",
+          "tools": [
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "195669",
+          "name": "ראש אגס ירוק (ירוק)-50 מ\"מ"
+        },
+        {
+          "id": "198959",
+          "name": "ראש אגס מעוגל (אדום) 50 מ\"מ"
+        },
+        {
+          "id": "198559",
+          "name": "ראש להב חרוט (כחול) 25 מ\"מ"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "ראש אגס ירוק (ירוק)-50 מ\"מ",
+          "ראש אגס מעוגל (אדום) 50 מ\"מ",
+          "ראש שפיץ כחול",
+          "ראש טיפה ( כחול) 23 מ\"מ",
+          "ראש בורג (כחול)-33 מ\"מ",
+          "ראש בורג (כחול)-50 מ\"מ",
+          "ראש טיפה ( כחול)-21 מ\"מ",
+          "ראש טיפה (כחול) 14 מ\"מ"
+        ],
+        "ids": [
+          "woo_product_195669",
+          "woo_product_198959",
+          "woo_product_195751",
+          "woo_product_197935",
+          "woo_product_195748",
+          "woo_product_197822",
+          "woo_product_195761",
+          "woo_product_197120"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C19",
+      "at": "2026-11-15T21:32:34.714Z",
+      "query": "מכחול דו צדדי",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.00646217,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 5187,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "מחפשת מכחול דו-צדדי? יש לנו במלאי את המכחול המקצועי לפוליג'ל של Tres Jolie (במחיר 65 ש\"ח), המשלב מצד אחד שפדולה להוצאת החומר ומצד שני מכחול סינתטי צפוף לעיצוב ופילוס. האם לכך התכוונת, או שאת מחפשת סוג אחר של מכחול?",
+          "tools": [
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "197745",
+          "name": "מכחול לפוליג'ל + שפדולה - tres jolie"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "מכחול דק 5 מ\"מ - tres jolie",
+          "מכחול דק 7 מ\"מ - tres jolie",
+          "מכחול דק 11 מ\"מ - tres jolie",
+          "מכחול דק 13 מ\"מ - tres jolie",
+          "מכחול 0 (s3 סינתטי) tres jolie",
+          "מכחול 00 (s2 סינתטי) tres jolie",
+          "מכחול 0 (s5 סינתטי) tres jolie",
+          "מכחול דק 9 מ\"מ - tres jolie"
+        ],
+        "ids": [
+          "woo_product_198876",
+          "woo_product_198877",
+          "woo_product_198878",
+          "woo_product_198879",
+          "woo_product_198926",
+          "woo_product_198927",
+          "woo_product_198930",
+          "woo_product_198875"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [
+        {
+          "kind": "click",
+          "afterMinutes": 0.04,
+          "product": "מכחול לפוליג'ל + שפדולה - tres jolie",
+          "source": "ai_search",
+          "sameVisit": true
+        },
+        {
+          "kind": "click",
+          "afterMinutes": 0.09,
+          "product": "מכחול לפוליג'ל + שפדולה - tres jolie",
+          "source": "ai_search",
+          "sameVisit": true
+        }
+      ],
+      "purchases": []
+    },
+    {
+      "label": "C20",
+      "at": "2026-11-16T07:55:38.928Z",
+      "query": "ורוד טיפקס",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.00842924,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 4841,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "ראינו חיפושים דומים שמכוונים למוצרי ורוד בציפורניים — כמו באפרים לעיבוד ומשטח או גווני לק ג'ל ורודים. הנה כמה אפשרויות פופולריות במלאי, הכוללות פצירות באפר ורודות וגווני לק ג'ל ורודים של Tres Jolie. אם חיפשת משהו ספציפי אחר, כמו ג'ל בנייה או ציוד נלווה, ספר/י לי ונקלוע בול.",
+          "tools": [
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "197657",
+          "name": "באפר ורוד 100\\180 - tres jolie"
+        },
+        {
+          "id": "199135",
+          "name": "באפר מעויין (ורוד)"
+        },
+        {
+          "id": "196536",
+          "name": "לק ג'ל 116 - tres jolie"
+        },
+        {
+          "id": "196428",
+          "name": "לק ג'ל 254 - Tres jolie"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "טיפסים הפוכים 00 TRES JOLIE (טיפסים סיליקון)",
+          "טיפסים הפוכים 09 TRES JOLIE (טיפסים סיליקון)",
+          "טיפסים הפוכים 10 TRES JOLIE (טיפסים סיליקון)",
+          "טיפסים הפוכים 11 TRES JOLIE (טיפסים סיליקון)",
+          "טיפסים הפוכים 02 TRES JOLIE (טיפסים סיליקון)",
+          "טיפסים הפוכים 04 TRES JOLIE (טיפסים סיליקון)",
+          "טיפסים הפוכים 01 TRES JOLIE (טיפסים סיליקון)",
+          "טיפסים הפוכים 07 TRES JOLIE (טיפסים סיליקון)"
+        ],
+        "ids": [
+          "woo_product_197741",
+          "woo_product_199021",
+          "woo_product_199022",
+          "woo_product_199023",
+          "woo_product_199024",
+          "woo_product_199025",
+          "woo_product_199026",
+          "woo_product_199027"
+        ]
+      },
+      "sameVisit": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C21",
+      "at": "2026-11-16T08:09:00.054Z",
+      "query": "מיטה היד",
+      "reason": "out_of_stock",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.005409,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 2058,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "יש לנו במלאי מיטת טיפולים הידראולית עם מנגנון הרמה והורדה ברגל, לצד גלילי מיטה וסדינים חד-פעמיים של עלמה במגוון צבעים. האם חיפשת את המיטה עצמה או ציוד נלווה כמו סדינים וגלילים?",
+          "tools": [
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "239670",
+          "name": "מיטה לטיפולי ריסים | לבן"
+        },
+        {
+          "id": "198328",
+          "name": "גליל מיטה לבן (עלמה)"
+        },
+        {
+          "id": "243792",
+          "name": "סדין מיטה לבן | 3 יח’ | עלמה"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "deep-llm",
+        "products": [
+          "מיטת טיפולים מתקפלת מקצועית | מיטת עיסוי ניידת מעץ"
+        ],
+        "ids": [
+          "woo_product_218216"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C22",
+      "at": "2026-11-16T08:15:33.973Z",
+      "query": "מיטת הידראולי",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.0061024,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 3003,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "יש לנו באתר מיטות וכסאות טיפולים עם מנגנון הידראולי לקליניקות ולמכונים. האם את מחפשת מיטה שטוחה לטיפולים או כיסא פדיקור/גבות מתכוונן?",
+          "tools": [
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "239670",
+          "name": "מיטה לטיפולי ריסים | לבן"
+        },
+        {
+          "id": "231520",
+          "name": "כיסא פדיקור וגבות מקצועי עם משענת גב ורגליים מתכווננות | לבן"
+        },
+        {
+          "id": "243263",
+          "name": "כיסא פדיקור הידראולי מקצועי עם רגליים נפרדות | לבן"
+        },
+        {
+          "id": "234667",
+          "name": "כיסא פדיקור/פודולוגיה הידראולית | לבן"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "deep-llm",
+        "products": [
+          "מיטה לטיפולי ריסים | לבן",
+          "כיסא פדיקור וגבות מקצועי עם משענת גב ורגליים מתכווננות | לבן"
+        ],
+        "ids": [
+          "woo_product_239670",
+          "woo_product_231520"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [
+        {
+          "kind": "click",
+          "afterMinutes": 0.08,
+          "product": "כיסא פדיקור וגבות מקצועי עם משענת גב ורגליים מתכווננות | לבן",
+          "source": "ai_search",
+          "sameVisit": true
+        }
+      ],
+      "purchases": []
+    },
+    {
+      "label": "C23",
+      "at": "2026-11-16T09:42:19.857Z",
+      "query": "מעמד למ",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.0048538,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 2171,
+          "error": null,
+          "stopped": "aborted",
+          "hasShopperMessage": false,
+          "reply": "יש בחנות מספר סוגי מעמדים, תלוי מה בדיוק חיפשת — למשל מעמד ידיים למניקור, מעמד לראשי שיוף או מעמד רצפתי למנורה. \n\nאיזה סוג של מעמד את מחפשת?",
+          "tools": [
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "237020",
+          "name": "מעמד רצפתי למנורה"
+        },
+        {
+          "id": "198664",
+          "name": "מעמד ידיים מהודר - לבן"
+        },
+        {
+          "id": "195879",
+          "name": "מעמד לראשים #05"
+        },
+        {
+          "id": "231814",
+          "name": "כרית משענת יד (כולל מעמד לנייד) | לבן"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "מעמד לראשים #05"
+        ],
+        "ids": [
+          "woo_product_195879"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [
+        {
+          "kind": "click",
+          "afterMinutes": 0.18,
+          "product": "מעמד רצפתי למנורה",
+          "source": "ai_search",
+          "sameVisit": true
+        }
+      ],
+      "purchases": []
+    },
+    {
+      "label": "C24",
+      "at": "2026-11-16T09:43:53.753Z",
+      "query": "פצירה דקה 180/100",
+      "reason": "out_of_stock",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.00764883,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 3988,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "ראיתי שחיפשת פצירה בגסות 180/100 – אמנם חלק מהדגמים הספציפיים שהתעניינת בהם אינם במלאי, אבל יש לנו מגוון רחב של פצירות 100/180 זמינות ומעולות לעבודה:\n\n- **פצירה ניתנת לחיטוי ישרה – 100/180 TRES JOLIE** (₪6): פצירה רב-פעמית איכותית ועמידה במים ובחומרי חיטוי, מעולה לעבודה מקצועית מדויקת.\n- **פצירה זברה ישרה | 100/180 | רייס** (₪3): פצירה קלאסית נוחה ויעילה לשימוש יומיומי.\n- **חב' פצירות לבנות 10 יח' (ישרות-פס כחול) גסות 180/100** (₪25): מארז משתלם המיועד במיוחד לציפורן טבעית.\n\nאיזה סגנון או צורה של פצירה את מעדיפה (ישרה, חצי ירח, או אולי מארז)?",
+          "tools": [
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "195981",
+          "name": "פצירה ניתנת לחיטוי ישרה- 100/180 TRES JOLIE"
+        },
+        {
+          "id": "231415",
+          "name": "פצירה זברה ישרה | 100/180 | רייס"
+        },
+        {
+          "id": "197597",
+          "name": "חב' פצירות לבנות 10 יח' (ישרות-פס כחול) גסות 180\\100"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "deep-llm",
+        "products": [
+          "פצירה פרפר 942Z חצי ירח  180/100 (אפורה)"
+        ],
+        "ids": [
+          "woo_product_199117"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": true,
+        "cart": true,
+        "purchase": true
+      },
+      "recommendedWithin24h": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [
+        {
+          "kind": "click",
+          "afterMinutes": 0.08,
+          "product": "פצירה זברה ישרה | 100/180 | רייס",
+          "source": "ai_search",
+          "sameVisit": true
+        }
+      ],
+      "purchases": [
+        {
+          "afterMinutes": 226.65,
+          "sameVisit": false,
+          "gross": 408,
+          "currency": "ILS",
+          "source": "woocommerce_order_completed",
+          "items": [
+            {
+              "id": "195909",
+              "name": "Magic spray by tres jolie - ספריי מג'יק",
+              "recommended": false
+            },
+            {
+              "id": "196356",
+              "name": "צבתית 7 מ\"מ | דגם NE-11-7 | סטאלקס סמארט STALEKS SMART",
+              "recommended": false
+            },
+            {
+              "id": "221355",
+              "name": "3 י\"ח דוחף עור טבעת | דגם 51/1 | staleks",
+              "recommended": false
+            },
+            {
+              "id": "197305",
+              "name": "build up 1 tres jolie(בילד אפ)",
+              "recommended": false
+            },
+            {
+              "id": "198419",
+              "name": "דוחף עור  PREMIUM CP-6",
+              "recommended": false
+            },
+            {
+              "id": "219222",
+              "name": "דוחף עור עץ 100 יח",
+              "recommended": false
+            },
+            {
+              "id": "225738",
+              "name": "מברשת אבק לאצבע (לבן)",
+              "recommended": false
+            },
+            {
+              "id": "208418",
+              "name": "פדים ללא סיבים לבן (מארז 600 יח’)",
+              "recommended": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "C25",
+      "at": "2026-11-16T13:35:33.052Z",
+      "query": "Build up pro 28",
+      "reason": "no_results",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.01007629,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 4635,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "הגוון הספציפי Build up pro 28 אינו קיים במלאי, אך סדרת ג'לי הבנייה בבקבוק של Build Up Pro מציעה גוונים נוספים במחיר 79 ₪ (במקום 129 ₪) לבקבוק מוגדל של 18 מ״ל. הנה כמה אפשרויות זמינות לבחירתך:",
+          "tools": [
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "242087",
+          "name": "Build up pro 25 (בילד אפ פרו)"
+        },
+        {
+          "id": "242099",
+          "name": "Build up pro b8 (בילד אפ פרו)"
+        },
+        {
+          "id": "236415",
+          "name": "Build up pro 59 (בילד אפ פרו)"
+        },
+        {
+          "id": "243603",
+          "name": "Build up pro b5 (בילד אפ פרו)"
+        }
+      ],
+      "triggerSearch": {
+        "zero": true,
+        "phase": "deep-llm",
+        "products": []
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "within24h": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C26",
+      "at": "2026-11-16T13:35:57.285Z",
+      "query": "Build up pro 14",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.00953749,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 2989,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "Build up pro 14 (בילד אפ פרו) זמין בחנות ב-79 ₪ במקום 129 ₪ (בקבוק מוגדל של 18 מ״ל), והוא מושלם ליצירת מבנה אנטומי ולחיזוק ציפורניים באורך בינוני. \n\nתרצה להוסיף אותו לסל או שאפשר לעזור לך במשהו נוסף?",
+          "tools": [
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "244753",
+          "name": "Build up pro 14 (בילד אפ פרו)"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "deep-llm",
+        "products": [
+          "Build up pro 12(בילד אפ פרו)"
+        ],
+        "ids": [
+          "woo_product_217764"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "within24h": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C27",
+      "at": "2026-11-16T13:56:50.960Z",
+      "query": "עכלה",
+      "reason": "out_of_stock",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.0059477,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 2948,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "נראה שהחיפוש המקורי לא החזיר תוצאות מדויקות, אבל יש אצלנו במלאי מגוון רחב של לקים ג'ל איכותיים מבית Trés Jolie, כולל סדרות צבעים רגילות וצבעים מותאמים לאלרגיות. \n\nהנה כמה אפשרויות פופולריות לבחירתך:",
+          "tools": [
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "199131",
+          "name": "לק ג’ל-tres jolie 656 (צבע לאלרגיות)"
+        },
+        {
+          "id": "226298",
+          "name": "לק ג'ל 866– tres jolie-Amélle Collection"
+        },
+        {
+          "id": "196399",
+          "name": "לק ג'ל 309 - tres jolie"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "deep-llm",
+        "products": [
+          "כיסא איפור גבות גב מתכוונן | שחור",
+          "מיקרומוטור עם שואב אבק למניקור ,פדיקור ומעבדות שיניים RUCK ECO"
+        ],
+        "ids": [
+          "woo_product_197753",
+          "woo_product_233889"
+        ]
+      },
+      "sameVisit": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C28",
+      "at": "2026-11-16T16:03:54.804Z",
+      "query": "מכחול למריחת גבות",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.00820092,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 6598,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "בחנות אין מכחולים ייעודיים למריחת צבע או איפור גבות, אך יש לנו מברשות ואביזרים מקצועיים לטיפוח ועיצוב גבות:\n\nמבחר מוצרים מובילים לעיצוב גבות:",
+          "tools": [
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "197185",
+          "name": "מברשת מסקרה לגבות"
+        },
+        {
+          "id": "197190",
+          "name": "ערכת גבות eyebrow kit"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "ערכת גבות eyebrow kit",
+          "צבע גבות Berrywell -קרם",
+          "מכחול בנייה 8 - tres jolie",
+          "פינצטה לגבות expert 11/4",
+          "מספרי גבות Expert 90-2 סטאלקס",
+          "מכחול בניה בג'ל 6 קטום - tres jolie",
+          "מכחול 1 tres jolie",
+          "מכחול אומברה 5 - רובלוף"
+        ],
+        "ids": [
+          "woo_product_197190",
+          "woo_product_196609",
+          "woo_product_195715",
+          "woo_product_197570",
+          "woo_product_197726",
+          "woo_product_195711",
+          "woo_product_195735",
+          "woo_product_197818"
+        ]
+      },
+      "sameVisit": {
+        "click": false,
+        "cart": false,
+        "purchase": true
+      },
+      "within24h": {
+        "click": false,
+        "cart": false,
+        "purchase": true
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": [
+        {
+          "afterMinutes": 3.42,
+          "sameVisit": true,
+          "gross": 343,
+          "currency": "ILS",
+          "source": "woocommerce_order_completed",
+          "items": [
+            {
+              "id": "196465",
+              "name": "tres jolie - hard base (בייס גומי שקוף -בסיס גמיש)",
+              "recommended": false
+            },
+            {
+              "id": "198470",
+              "name": "shiny top tres jolie | שייני טופ (טופ ללא נטרול)",
+              "recommended": false
+            },
+            {
+              "id": "195804",
+              "name": "OPI- BIG APPLE RED #N25",
+              "recommended": false
+            },
+            {
+              "id": "196683",
+              "name": "צבע גבות מספר 3 רפקטוסיל   – חום טבעי",
+              "recommended": false
+            },
+            {
+              "id": "198541",
+              "name": "קרם חמצן 3% - Schwartz",
+              "recommended": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "C29",
+      "at": "2026-11-16T16:03:59.039Z",
+      "query": "מכחול גבות",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.00692783,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 4034,
+          "error": null,
+          "stopped": "aborted",
+          "hasShopperMessage": false,
+          "reply": "החנות שלנו מתמחה במוצרי פדיקור, מניקור וטיפוח, ולכן אין לנו מכחולים ייעודיים לגבות – המכחולים בקטלוג שלנו מיועדים לבניית ציפורניים, פרנץ' וקישוטי ג'ל. לעומת זאת, כן תמצאי אצלנו ציוד מקצועי לעיצוב וטיפוח הגבות כמו ערכות עבודה ומספרי גבות מדויקות. \n\nהנה כמה כלים פופולריים לטיפוח הגבות:",
+          "tools": [
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "197190",
+          "name": "ערכת גבות eyebrow kit"
+        },
+        {
+          "id": "198785",
+          "name": "מספרי גבות ROYALTY 3 - טרה ג'ולי"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "מכחול בנייה 8 - tres jolie",
+          "מכחול 00 - tres jolie s4",
+          "מכחול בניה בג'ל 6 קטום - tres jolie",
+          "מכחול לבנייה בג'ל 4 - tres jolie",
+          "מכחול בנייה 7 - tres jolie",
+          "מכחול 1 tres jolie",
+          "מכחול 0 ארוך tres jolie",
+          "מכחול מס 1,5 - ju bilej"
+        ],
+        "ids": [
+          "woo_product_195715",
+          "woo_product_195736",
+          "woo_product_195711",
+          "woo_product_195712",
+          "woo_product_195716",
+          "woo_product_195735",
+          "woo_product_195737",
+          "woo_product_195910"
+        ]
+      },
+      "sameVisit": {
+        "click": false,
+        "cart": false,
+        "purchase": true
+      },
+      "within24h": {
+        "click": false,
+        "cart": false,
+        "purchase": true
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": [
+        {
+          "afterMinutes": 3.35,
+          "sameVisit": true,
+          "gross": 343,
+          "currency": "ILS",
+          "source": "woocommerce_order_completed",
+          "items": [
+            {
+              "id": "196465",
+              "name": "tres jolie - hard base (בייס גומי שקוף -בסיס גמיש)",
+              "recommended": false
+            },
+            {
+              "id": "198470",
+              "name": "shiny top tres jolie | שייני טופ (טופ ללא נטרול)",
+              "recommended": false
+            },
+            {
+              "id": "195804",
+              "name": "OPI- BIG APPLE RED #N25",
+              "recommended": false
+            },
+            {
+              "id": "196683",
+              "name": "צבע גבות מספר 3 רפקטוסיל   – חום טבעי",
+              "recommended": false
+            },
+            {
+              "id": "198541",
+              "name": "קרם חמצן 3% - Schwartz",
+              "recommended": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "C30",
+      "at": "2026-11-17T08:50:48.474Z",
+      "query": "V-i-p",
+      "reason": "no_results",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.0046425,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 2632,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "החיפוש שלך לא העלה תוצאה מדויקת, אבל ריכזנו עבורך מבחר פופולרי של מוצרי פדיקור וטיפוח מובילים בחנות. מחפשת ציוד חשמלי, חומרי בנייה לציפורניים או משהו ספציפי אחר?",
+          "tools": [
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "223693",
+          "name": "tres jolie - peach veil top (top-it collection)"
+        },
+        {
+          "id": "231746",
+          "name": "מכונת שיוף Brillian 210"
+        }
+      ],
+      "triggerSearch": {
+        "zero": true,
+        "phase": "router-lexical",
+        "fullMatch": true,
+        "products": []
+      },
+      "sameVisit": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C31",
+      "at": "2026-11-17T09:38:03.767Z",
+      "query": "מגבות פדיקור",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.005357,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 2316,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "במקום מגבות בד רב-פעמיות, יש אצלנו בקטלוג ניירות פדיקור חד-פעמיים מקצועיים לכיסוי ושמירה על היגיינה בקליניקה. הנה האפשרויות המרכזיות במלאי:",
+          "tools": [
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "198530",
+          "name": "נייר פדיקור 40*60 - עלמה"
+        },
+        {
+          "id": "231201",
+          "name": "נייר פדיקור 50*50 - ביוטיקס"
+        },
+        {
+          "id": "195769",
+          "name": "גליל פדיקור ביוטיקס"
+        },
+        {
+          "id": "221364",
+          "name": "3 י\"ח נייר פדיקור 40*60 - עלמה"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "נייר פדיקור 40*60 - עלמה",
+          "גליל ג'מבו 3 ק\"ג",
+          "מסיר קאלוס חשמלי",
+          "חמאת פילינג וג'ל מקציף 1.5 ק\"ג בניחוח אוקיינוס | שרונס",
+          "קרם פילינג טיפולי | קלירנס",
+          "ידית פדיקור אל חלד (מדבקות מתחלפות) מידה S",
+          "משייף גיטרה לפדיקור",
+          "מדבקות לפדיקור 50 יח' צהוב גסות 80"
+        ],
+        "ids": [
+          "woo_product_198530",
+          "woo_product_197105",
+          "woo_product_198499",
+          "woo_product_197809",
+          "woo_product_197829",
+          "woo_product_198426",
+          "woo_product_198147",
+          "woo_product_195623"
+        ]
+      },
+      "sameVisit": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [
+        {
+          "kind": "click",
+          "afterMinutes": 55.79,
+          "product": "3 י\"ח נייר פדיקור 40*60 - עלמה",
+          "source": "ai_search",
+          "sameVisit": false
+        },
+        {
+          "kind": "cart",
+          "afterMinutes": 55.9,
+          "product": "3 י\"ח נייר פדיקור 40*60 - עלמה",
+          "source": "woocommerce_add_to_cart",
+          "sameVisit": false,
+          "alreadyCarted": false
+        }
+      ],
+      "purchases": []
+    },
+    {
+      "label": "C32",
+      "at": "2026-11-18T14:19:48.509Z",
+      "query": "לק גל ביסBuba",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 4438,
+          "error": "This operation was aborted",
+          "stopped": "aborted",
+          "hasShopperMessage": false,
+          "reply": "",
+          "tools": [
+            {
+              "name": "search_catalog"
+            }
+          ]
+        }
+      ],
+      "products": [],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "tres jolie לק ג'ל-644 (provence collection)",
+          "tres jolie - hard base (בייס גומי שקוף -בסיס גמיש)",
+          "hard base 60 מ\"ל (בייס גומי-בסיס גמיש)",
+          "Premium Base (בייס אקסטרא סמיך)",
+          "לק ג'ל - tres jolie 549",
+          "לק ג'ל 566– tres jolie",
+          "tres jolie -לק ג'ל 606 (provence collection)",
+          "Premium Base (בייס אקסטרא סמיך בצנצנת) 15 מ\"ל"
+        ],
+        "ids": [
+          "woo_product_199163",
+          "woo_product_196465",
+          "woo_product_197759",
+          "woo_product_199055",
+          "woo_product_197915",
+          "woo_product_197916",
+          "woo_product_199162",
+          "woo_product_199454"
+        ]
+      },
+      "sameVisit": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C33",
+      "at": "2026-11-18T14:34:46.346Z",
+      "query": "בייס ורוד מנצנץ",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.0060118,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 3854,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "יש לנו בדיוק את סדרת הארד בייס בצבעים של Trés Jolie שמשלבת בסיס גומי חזק עם פיגמנט וחסוך לך שכבות צבע מיותרות. הנה כמה גוונים ורודים פופולריים שמתאימים בדיוק לעבודה מהירה ונוחה:",
+          "tools": [
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "198964",
+          "name": "Hard base 21 (בייס גומי בצבעים)"
+        },
+        {
+          "id": "211626",
+          "name": "Hard base 27 (בייס גומי בצבעים)"
+        },
+        {
+          "id": "198963",
+          "name": "Hard base 44 (בייס גומי בצבעים)"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "hard base 13 (בייס גומי בצבעים)",
+          "hard base 5 (בייס גומי בצבעים)",
+          "hard base 14 (בייס גומי בצבעים)",
+          "hard base 1 (בייס גומי בצבעים)",
+          "hard base 3 (בייס גומי בצבעים)",
+          "hard base 2 (בייס גומי בצבעים)",
+          "hard base 36 (בייס גומי בצבעים)",
+          "hard base 15 (בייס גומי בצבעים)"
+        ],
+        "ids": [
+          "woo_product_198592",
+          "woo_product_198593",
+          "woo_product_198597",
+          "woo_product_198599",
+          "woo_product_198600",
+          "woo_product_198601",
+          "woo_product_198604",
+          "woo_product_198598"
+        ]
+      },
+      "sameVisit": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C34",
+      "at": "2026-11-18T22:38:47.550Z",
+      "query": "Bolder up pro 28",
+      "reason": "no_results",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.01013359,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 3519,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "נראה שמספר 28 בסדרת Build Up Pro אינו קיים במלאי או אינו משווק, אך יש לנו מגוון רחב של גווני בילד אפ פרו בבקבוקי 18 מ״ל במחיר 79 ₪ (במקום 129 ₪) שמתאימים למבנה אנטומי ולחיזוק הציפורן. \n\nהאם תרצה שנבדוק גוון דמה או מספר אחר מסדרת ה-Build Up Pro?",
+          "tools": [
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "242099",
+          "name": "Build up pro b8 (בילד אפ פרו)"
+        },
+        {
+          "id": "242107",
+          "name": "Build up pro b15 (בילד אפ פרו)"
+        },
+        {
+          "id": "243546",
+          "name": "Build up pro b4 (בילד אפ פרו)"
+        },
+        {
+          "id": "242087",
+          "name": "Build up pro 25 (בילד אפ פרו)"
+        }
+      ],
+      "triggerSearch": {
+        "zero": true,
+        "phase": "deep-llm",
+        "products": []
+      },
+      "sameVisit": {
+        "click": false,
+        "cart": true,
+        "purchase": false
+      },
+      "within24h": {
+        "click": false,
+        "cart": true,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C35",
+      "at": "2026-11-19T12:30:10.625Z",
+      "query": "rta vxrv",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0.00811271,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 4346,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "נראה שהחיפוש הקודם לא מצא תוצאות מדויקות, אבל אם חיפשת מכונת שיוף — יש אצלנו מבחר מכונות מקצועיות למניקור ולבניית ציפורניים. הנה כמה דגמים בולטים:",
+          "tools": [
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "196570",
+          "name": "מכונת שיוף JD700"
+        },
+        {
+          "id": "246472",
+          "name": "מכונת שיוף ויוידריל | דגם 106"
+        },
+        {
+          "id": "231746",
+          "name": "מכונת שיוף Brillian 210"
+        },
+        {
+          "id": "199067",
+          "name": "מכונת שיוף STRONG 350B"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "צבתית 8 מ\"מ | דגם NE-10-8 | סטאלקס קלאסיק STALEKS CLASSIC"
+        ],
+        "ids": [
+          "woo_product_195579"
+        ]
+      },
+      "sameVisit": {
+        "click": false,
+        "cart": true,
+        "purchase": false
+      },
+      "within24h": {
+        "click": false,
+        "cart": true,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C36",
+      "at": "2026-11-19T16:57:07.780Z",
+      "query": "Bare My Soul OPI",
+      "reason": "out_of_stock",
+      "turns": 1,
+      "mature24h": true,
+      "followupHours": 24,
+      "cost": 0,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 510,
+          "error": "This operation was aborted",
+          "stopped": "aborted",
+          "hasShopperMessage": false,
+          "reply": "",
+          "tools": []
+        }
+      ],
+      "products": [],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "deep-llm",
+        "products": [
+          "OPI- BARE MY SOUL"
+        ],
+        "ids": [
+          "woo_product_197490"
+        ]
+      },
+      "sameVisit": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C37",
+      "at": "2026-11-19T21:22:52.662Z",
+      "query": "ראש טבעת",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": false,
+      "followupHours": 19.59,
+      "cost": 0,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 4813,
+          "error": null,
+          "stopped": "aborted",
+          "hasShopperMessage": false,
+          "reply": "",
+          "tools": [
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "search_catalog"
+            }
+          ]
+        }
+      ],
+      "products": [],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "ראש להחלקת הבייס (כחול) (31240) kristal",
+          "ראש להחלקת הבייס (לבן)",
+          "ראש פיניש סיליקון #1",
+          "ראש פיניש סיליקון #2",
+          "ראש  פיניש סיליקון #3",
+          "ראש להחלקת הבייס (אדום) 21240 | kristal",
+          "ראש  פיניש סיליקון #5",
+          "ראש  פיניש סיליקון #4"
+        ],
+        "ids": [
+          "woo_product_195742",
+          "woo_product_195743",
+          "woo_product_197147",
+          "woo_product_197219",
+          "woo_product_197222",
+          "woo_product_196972",
+          "woo_product_197220",
+          "woo_product_197221"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "within24h": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C38",
+      "at": "2026-11-19T21:23:05.239Z",
+      "query": "ראש טבעת",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": false,
+      "followupHours": 19.59,
+      "cost": 0.01240082,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 6641,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "חיפשת ״ראש טבעת״, וכנראה התכוונת לגלילי שיוף (סנדינג בנדס) בצורת טבעת שמתלבשים על מנדרל למכונת שיוף. הנה האפשרויות הזמינות אצלנו ברמות חספוס שונות:",
+          "tools": [
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "232565",
+          "name": "גלילי שיוף זברה - מדיום | tres jolie"
+        },
+        {
+          "id": "237578",
+          "name": "גלילי שיוף זברה - פיין | tres jolie"
+        },
+        {
+          "id": "236260",
+          "name": "גלילי שיוף זברה - קורס | tres jolie"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "ראש להחלקת הבייס (כחול) (31240) kristal",
+          "ראש להחלקת הבייס (לבן)",
+          "ראש פיניש סיליקון #1",
+          "ראש פיניש סיליקון #2",
+          "ראש  פיניש סיליקון #3",
+          "ראש להחלקת הבייס (אדום) 21240 | kristal",
+          "ראש  פיניש סיליקון #5",
+          "ראש  פיניש סיליקון #4"
+        ],
+        "ids": [
+          "woo_product_195742",
+          "woo_product_195743",
+          "woo_product_197147",
+          "woo_product_197219",
+          "woo_product_197222",
+          "woo_product_196972",
+          "woo_product_197220",
+          "woo_product_197221"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "within24h": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C39",
+      "at": "2026-11-19T21:45:53.696Z",
+      "query": "רכש תירס ירוק",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": false,
+      "followupHours": 19.21,
+      "cost": 0.0045822,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 1921,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "יש לנו ראשי שיוף קרמיים בצורת תירס בדרגת שחיקה ירוקה שמשמשים להורדת לק ג'ל. תוכל לבחור בין ראש קרמי - תירס ירוק ב-15 ש״ח לבין ראש קרמי תירס X - ירוק ב-49 ש״ח. איזו דרגת שחיקה או סוג מועדפים עליך?",
+          "tools": [
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "196075",
+          "name": "ראש קרמי -תירס ירוק"
+        },
+        {
+          "id": "197630",
+          "name": "ראש קרמי תירס x - ירוק"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "deep-llm",
+        "products": [
+          "לק ג'ל 620– tres jolie"
+        ],
+        "ids": [
+          "woo_product_197921"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C40",
+      "at": "2026-11-19T23:29:16.032Z",
+      "query": "Buba",
+      "reason": "out_of_stock",
+      "turns": 1,
+      "mature24h": false,
+      "followupHours": 17.49,
+      "cost": 0,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 3538,
+          "error": "This operation was aborted",
+          "stopped": "aborted",
+          "hasShopperMessage": false,
+          "reply": "החיפוש שלך אחר \"Buba\" לא העלה תוצאות מדויקות במלאי. האם חיפשת פדים קוסמטיים או ",
+          "tools": [
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "find_alternatives"
+            },
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "195793",
+          "name": "פד קוסמטי מקצועי עלמה(נובה)"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "כיסא איפור גבות גב מתכוונן | שחור",
+          "רגלית פדיקור | שחור",
+          "קופסאת ציפורניים פרינסס - בלרינה (חלבי)",
+          "סטנד שולחני ללקים 30 בקבוקים",
+          "קופסת טיפסים ג'ל לבניית ציפורניים (שקד)",
+          "מנורת פיירבול  - GELLO",
+          "רגלית פדיקור | ורוד"
+        ],
+        "ids": [
+          "woo_product_197753",
+          "woo_product_197754",
+          "woo_product_198067",
+          "woo_product_198119",
+          "woo_product_198540",
+          "woo_product_198590",
+          "woo_product_199032"
+        ]
+      },
+      "sameVisit": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "within24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": []
+    },
+    {
+      "label": "C41",
+      "at": "2026-11-20T09:57:35.362Z",
+      "query": "חוט גבות",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": false,
+      "followupHours": 7.02,
+      "cost": 0.00878294,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 4652,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "החנות אינה מוכרת חוטי שזירה או חוט גבות ליישור שעווה, אך יש לנו ציוד מקצועי מושלם לעיצוב גבות כמו פינצטות מדויקות של Staleks וערכות גבות מקצועיות.",
+          "tools": [
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "197190",
+          "name": "ערכת גבות eyebrow kit"
+        },
+        {
+          "id": "199322",
+          "name": "פינצטה לגבות 4/expert 64"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "ערכת גבות eyebrow kit",
+          "קרם חמצן 3% - Schwartz",
+          "צבע גבות Berrywell -קרם",
+          "פינצטה לגבות 5/expert 11",
+          "פינצטה לגבות expert 11/3",
+          "שפדל עץ רחב 100 יח",
+          "פינצטה לגבות expert 11/4",
+          "מספרי גבות Expert 90-2 סטאלקס"
+        ],
+        "ids": [
+          "woo_product_197190",
+          "woo_product_198541",
+          "woo_product_196609",
+          "woo_product_218876",
+          "woo_product_199321",
+          "woo_product_198111",
+          "woo_product_197570",
+          "woo_product_197726"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": true,
+        "purchase": true
+      },
+      "within24h": {
+        "click": true,
+        "cart": true,
+        "purchase": true
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": [
+        {
+          "afterMinutes": 14.66,
+          "sameVisit": true,
+          "gross": 234,
+          "currency": "ILS",
+          "source": "woocommerce_order_completed",
+          "items": [
+            {
+              "id": "198330",
+              "name": "גליל מיטה שחור (עלמה)",
+              "recommended": false
+            },
+            {
+              "id": "195698",
+              "name": "פינצטה לגבות beauty&amp;care 10/3",
+              "recommended": false
+            },
+            {
+              "id": "236808",
+              "name": "פינצטה לגבות 3/expert 10",
+              "recommended": false
+            },
+            {
+              "id": "199313",
+              "name": "פינצטה לגבות beauty&amp;care 11/3",
+              "recommended": false
+            },
+            {
+              "id": "198982",
+              "name": "סדין גומי למיטה - שחור עלמה",
+              "recommended": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "C42",
+      "at": "2026-11-20T09:57:51.074Z",
+      "query": "חוט גבות",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": false,
+      "followupHours": 7.01,
+      "cost": 0,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 2974,
+          "error": "This operation was aborted",
+          "stopped": "aborted",
+          "hasShopperMessage": false,
+          "reply": "",
+          "tools": [
+            {
+              "name": "search_catalog"
+            },
+            {
+              "name": "get_product"
+            },
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "197190",
+          "name": "ערכת גבות eyebrow kit"
+        },
+        {
+          "id": "198790",
+          "name": "מספרי גבות ROYALTY 8 - טרה ג'ולי"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "ערכת גבות eyebrow kit",
+          "קרם חמצן 3% - Schwartz",
+          "צבע גבות Berrywell -קרם",
+          "פינצטה לגבות 5/expert 11",
+          "פינצטה לגבות expert 11/3",
+          "שפדל עץ רחב 100 יח",
+          "פינצטה לגבות expert 11/4",
+          "מספרי גבות Expert 90-2 סטאלקס"
+        ],
+        "ids": [
+          "woo_product_197190",
+          "woo_product_198541",
+          "woo_product_196609",
+          "woo_product_218876",
+          "woo_product_199321",
+          "woo_product_198111",
+          "woo_product_197570",
+          "woo_product_197726"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": true,
+        "purchase": true
+      },
+      "within24h": {
+        "click": true,
+        "cart": true,
+        "purchase": true
+      },
+      "recommendedWithin24h": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "recommendedCartBefore": false,
+      "actions": [],
+      "purchases": [
+        {
+          "afterMinutes": 14.4,
+          "sameVisit": true,
+          "gross": 234,
+          "currency": "ILS",
+          "source": "woocommerce_order_completed",
+          "items": [
+            {
+              "id": "198330",
+              "name": "גליל מיטה שחור (עלמה)",
+              "recommended": false
+            },
+            {
+              "id": "195698",
+              "name": "פינצטה לגבות beauty&amp;care 10/3",
+              "recommended": false
+            },
+            {
+              "id": "236808",
+              "name": "פינצטה לגבות 3/expert 10",
+              "recommended": false
+            },
+            {
+              "id": "199313",
+              "name": "פינצטה לגבות beauty&amp;care 11/3",
+              "recommended": false
+            },
+            {
+              "id": "198982",
+              "name": "סדין גומי למיטה - שחור עלמה",
+              "recommended": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "C43",
+      "at": "2026-11-20T11:01:07.512Z",
+      "query": "מנורת ייבושמכשיק חיטוי",
+      "reason": "non_literal",
+      "turns": 1,
+      "mature24h": false,
+      "followupHours": 5.96,
+      "cost": 0.0038244,
+      "transcript": [
+        {
+          "opening": true,
+          "ms": 2526,
+          "error": null,
+          "stopped": "STOP",
+          "hasShopperMessage": false,
+          "reply": "יש לנו מגוון רחב של מנורות ייבוש מקצועיות לציפורניים, כולל דגמים עוצמתיים עם תחתית נשלפת לחיטוי ונוחות בפדיקור, כמו מנורת X8, לצד מנורות ניידות ונטענות. הנה כמה דגמים מובילים:\n\n- **מנורת ייבוש X8 - לבנה** (₪289) – מנורת UV LED 48W רחבה במיוחד עם תאורת אור אדום להגנת אנטי-אייג'ינג ותחתית נירוסטה נשלפת וקלה לחיטוי המתאימה גם לפדיקור.\n- **מנורת ייבוש | SHEMAX PRO** (₪1,099) – מנורת UV/LED נטענת מקצועית של 72W עם מערכת טעינה אלחוטית וטכנולוגיית לד קרה לעבודה נוחה וניידת.\n- **מנורת ייבוש sun 1 המקורית (ייבוא מקביל)** (₪99) – מנורת 48W אמינה ופופולרית עם מגש נשלף.\n\nהאם את מחפשת מנורה לעבודה ניידת, למכון, או דגם עם תכונות ספציפיות?\n\n",
+          "tools": [
+            {
+              "name": "present_products"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "198211",
+          "name": "מנורת ייבוש X8 - לבנה"
+        },
+        {
+          "id": "231635",
+          "name": "מנורת ייבוש | SHEMAX PRO"
+        },
+        {
+          "id": "196089",
+          "name": "מנורת ייבוש ג'ל sun 1 המקורית (ייבוא מקביל)"
+        }
+      ],
+      "triggerSearch": {
+        "zero": false,
+        "phase": "closest-alternatives",
+        "fullMatch": false,
+        "products": [
+          "תנור עיקור",
+          "אולטראסוניק ענק 2.5 ליטר",
+          "מנורת ייבוש ג'ל sun 1 המקורית (ייבוא מקביל)",
+          "מנורת ייבוש sun 2 המקורית",
+          "layla milano מנורת ייבוש (pink led)",
+          "סטריליזטור חשמלי+ אבני קוורץ",
+          "מנורת ייבוש sun 5 פלוס - המקורית",
+          "RAINBOW 4 מנורת ייבוש עם אופציה לרגל"
+        ],
+        "ids": [
+          "woo_product_197207",
+          "woo_product_199394",
+          "woo_product_196089",
+          "woo_product_196630",
+          "woo_product_195954",
+          "woo_product_196101",
+          "woo_product_197114",
+          "woo_product_198041"
+        ]
+      },
+      "sameVisit": {
+        "click": true,
+        "cart": true,
+        "purchase": true
+      },
+      "within24h": {
+        "click": true,
+        "cart": true,
+        "purchase": true
+      },
+      "recommendedWithin24h": {
+        "click": true,
+        "cart": true,
+        "purchase": true
+      },
+      "recommendedCartBefore": false,
+      "actions": [
+        {
+          "kind": "click",
+          "afterMinutes": 1.1,
+          "product": "מנורת ייבוש X8 - לבנה",
+          "source": "ai_search",
+          "sameVisit": true
+        },
+        {
+          "kind": "cart",
+          "afterMinutes": 1.19,
+          "product": "מנורת ייבוש X8 - לבנה",
+          "source": "woocommerce_add_to_cart",
+          "sameVisit": true,
+          "alreadyCarted": false
+        },
+        {
+          "kind": "purchase",
+          "afterMinutes": 19.42,
+          "product": null,
+          "source": "woocommerce_order_completed",
+          "sameVisit": true
+        }
+      ],
+      "purchases": [
+        {
+          "afterMinutes": 19.42,
+          "sameVisit": true,
+          "gross": 354,
+          "currency": "ILS",
+          "source": "woocommerce_order_completed",
+          "items": [
+            {
+              "id": "198211",
+              "name": "מנורת ייבוש X8 - לבנה",
+              "recommended": true
+            },
+            {
+              "id": "196463",
+              "name": "tres jolie - primer | פריימר לא חומצי",
+              "recommended": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Same exact weekly cohort as reach report; latest conversations have less than 24h followup.",
+    "Users are persistent browser IDs, visits approximate 30-minute inactivity groups from tracked events.",
+    "Post-concierge purchases and product matches are associations, not evidence of causal lift or card-origin attribution.",
+    "Cart attribution uses successful WooCommerce server hook only; orders deduplicated in memory.",
+    "No browser IDs, actual conversation IDs, order IDs, customer contact data or shopper messages exported. Assistant responses are bounded excerpts."
+  ],
+  "assessment": {
+    "judgment": "Mixed performance; broad automatic opening is not justified by this sample alone.",
+    "necessity": "29/43 triggers were non_literal product lookups rather than explicit requests for advice. This reason alone does not establish a need for dialogue.",
+    "positiveExamples": [
+      {
+        "label": "C19",
+        "finding": "Double-sided brush query led to the relevant polygel brush with spatula, absent from the recorded search grid; the recommended product was clicked."
+      },
+      {
+        "label": "C43",
+        "finding": "X8 lamp, absent from the recorded grid, was recommended, clicked, carted and purchased about 19 minutes after the recommendation. Association, not causal proof."
+      }
+    ],
+    "qualityProblems": [
+      {
+        "label": "C07",
+        "finding": "Asked whether the shopper wanted a specific shade after the query already specified 32."
+      },
+      {
+        "label": "C30",
+        "finding": "VIP query received unrelated top coat and drill recommendations."
+      },
+      {
+        "label": "C26",
+        "finding": "Exact model lookup recovered the requested model; improving deterministic search could remove the need for automatic chat."
+      },
+      {
+        "label": "C03",
+        "finding": "Lighting-ring request included a dust extractor among six cards."
+      }
+    ],
+    "technical": "8 aborted turns, including 5 with an explicit abort error. Aborts can be navigation/client cancellation; they are not all proven backend failures. STOP is normal completion, not interruption.",
+    "attribution": "No continuation messages; 5/32 browsers purchased after opening in the reconstructed same visit, but only one conversation had a later purchase containing a recommended product. General AI-search click source does not identify the originating card.",
+    "proposedAction": "Narrow automatic openings to genuine advice requests and meaningful missing-stock/no-match recovery; use explicit alternatives and optional assistance elsewhere. Test effects before claiming conversion lift."
+  }
+}

@@ -1,0 +1,21 @@
+import 'dotenv/config';import {readFile,copyFile} from 'node:fs/promises';import assert from 'node:assert/strict';import {MongoClient} from 'mongodb';
+import {publishModule,readPublished} from './core/module-publish.mjs';import {createStore} from './store.mjs';import {hash} from './core/hash.mjs';
+import {createHookRunner} from './core/tenant-hooks.mjs';import {patchRewrite} from './.tmp-bt-rb32.mjs';
+const id='b553bbf7-58f9-4412-b0d9-9a11fad0697b',file='data/'+id+'.json';
+const source=await readFile(file,'utf8'),p=JSON.parse(source),base=p.revisions.at(-1);assert.equal(base.number,31);
+const at0=new Date().toISOString(),profile=structuredClone(base.profile);
+profile.hooks.rewriteQuery={...profile.hooks.rewriteQuery,code:patchRewrite(profile.hooks.rewriteQuery.code),note:(profile.hooks.rewriteQuery.note||'')+'; ביקורת 12.12: ראבר בייס בצבע, מחליק בייס, צבט/צבתי, stalke, עין החתול, לק גל מספר, מקלדת אנגלית',updatedAt:at0};
+const h=createHookRunner(profile.hooks,profile.hookData,{tenant:id});
+assert.equal(await h.rewriteQuery('ראשן בייס'),'ראשיין בייס');assert.equal(await h.rewriteQuery('primer'),'פריימר');assert.equal(await h.rewriteQuery('שקד רוסי'),'שקד רוסי');assert.equal(await h.rewriteQuery('shemax'),'shemax shemax');assert.equal(await h.rewriteQuery('ראבר בייס בצבע'),'בייס גומי בצבעים');assert.equal(await h.rewriteQuery('צבע'),'צבע');assert.equal(await h.rewriteQuery('nxhr aguuv'),'מסיר שעווה');
+h.close?.();console.log('hook checks ok');
+const c=new MongoClient(process.env.STUDIO_DASHBOARD_MONGODB_URI||process.env.MONGODB_URI,{serverSelectionTimeoutMS:10000});
+try{await c.connect();const head=await readPublished(p,'tenant-b553bbf7',{client:c});console.log('head',head.revision,head.publishedAt);assert.equal(head.revision,31);
+ assert.equal(hash(await readFile(file,'utf8')),hash(source),'Project changed');
+ await copyFile(file,'data/backups/'+id+'.before-audit-r31-'+Date.now()+'.json');
+ const at=new Date().toISOString();
+ p.revisions.push({number:32,profile,createdAt:at,note:'ביקורת חיפושים 12.12: שבעה ניסוחים שקיבלו תוצאות סרק מנותבים לשם המוצר',changes:['hooks']});
+ p.productCardsProfileHash=hash(profile);p.mongoPolicyDirty=true;p.updatedAt=at;(p.events??=[]).push({at,text:'ביקורת חיפושים: ראבר בייס בצבע, מחליק בייס, צבט, Stalke, עין החתול, לק גל מספר 2, nxhr aguuv'});
+ await createStore('data').save(p);
+ await publishModule(p,'tenant-b553bbf7',{client:c});const after=await readPublished(p,'tenant-b553bbf7',{client:c});console.log('published',after.revision,after.digest,after.publishedAt);
+}finally{await c.close();}
+process.exit(0);

@@ -1,0 +1,187 @@
+{
+  "at": "2026-11-01T08:21:32.490Z",
+  "snapshot": 16906,
+  "rows": 9227,
+  "absent": 7794,
+  "absentStock": {
+    "outofstock": 7675,
+    "unknown": 1,
+    "instock": 118
+  },
+  "absentPhoneStock": {
+    "outofstock": 606,
+    "instock": 1
+  },
+  "snapshotPhoneStock": {
+    "instock": 80,
+    "outofstock": 608,
+    "onbackorder": 6
+  },
+  "snapshotXiaomiPhoneStock": {
+    "instock": 1,
+    "outofstock": 89
+  },
+  "missingSellableSample": [
+    {
+      "id": "crawl:%d7%a8%d7%99%d7%a0%d7%92-%d7%9c%d7%99%d7%99%d7%98-%d7%aa%d7%90%d7%95%d7%a8%d7%94-%d7%a2%d7%95%d7%a6%d7%9e%d7%aa%d7%99-29-%d7%a1%d7%9e",
+      "title": "רינג לייט תאורה עוצמתי 29 ס\"מ הנפתח עד גובה של 1.68 מטר | שיפי ישראל",
+      "stock": "instock",
+      "url": "https://shipi.co.il/product/%d7%a8%d7%99%d7%a0%d7%92-%d7%9c%d7%99%d7%99%d7%98-%d7%aa%d7%90%d7%95%d7%a8%d7%94-%d7%a2%d7%95%d7%a6%d7%9e%d7%aa%d7%99-29-%d7%a1%d7%9e"
+    },
+    {
+      "id": "crawl:%d7%9b%d7%99%d7%a1%d7%95%d7%99-symmetry-%d7%9c-google-pixel-9-pro-xl-%d7%a9%d7%97%d7%95%d7%a8",
+      "title": "כיסוי Symmetry ל-Google Pixel 9 Pro XL שחור להגנה מיטבית OtterBox",
+      "stock": "instock",
+      "url": "https://shipi.co.il/product/%d7%9b%d7%99%d7%a1%d7%95%d7%99-symmetry-%d7%9c-google-pixel-9-pro-xl-%d7%a9%d7%97%d7%95%d7%a8"
+    },
+    {
+      "id": "crawl:%d7%9e%d7%a2%d7%9e%d7%93-%d7%a8%d7%a6%d7%a4%d7%aa%d7%99-%d7%9c%d7%98%d7%90%d7%91%d7%9c%d7%98-%d7%90%d7%95-%d7%a1%d7%9e%d7%90%d7%a8%d7%98%d7%a4%d7%95%d7%9f",
+      "title": "מעמד רצפתי לטאבלט או סמארטפון עד גובה 1.5 מטר עם ראש מתכוונן 360° | Yesido C295",
+      "stock": "instock",
+      "url": "https://shipi.co.il/product/%d7%9e%d7%a2%d7%9e%d7%93-%d7%a8%d7%a6%d7%a4%d7%aa%d7%99-%d7%9c%d7%98%d7%90%d7%91%d7%9c%d7%98-%d7%90%d7%95-%d7%a1%d7%9e%d7%90%d7%a8%d7%98%d7%a4%d7%95%d7%9f"
+    },
+    {
+      "id": "crawl:%d7%9b%d7%99%d7%a1%d7%95%d7%99-%d7%9c%d7%92%d7%9c%d7%a7%d7%a1%d7%99-s22-%d7%a9%d7%97%d7%95%d7%a8",
+      "title": "כיסוי לגלקסי S22 שחור Otterbox Symmetry הכיסוי החזק בעולם",
+      "stock": "instock",
+      "url": "https://shipi.co.il/product/%d7%9b%d7%99%d7%a1%d7%95%d7%99-%d7%9c%d7%92%d7%9c%d7%a7%d7%a1%d7%99-s22-%d7%a9%d7%97%d7%95%d7%a8"
+    },
+    {
+      "id": "crawl:%d7%9e%d7%98%d7%a2%d7%9f-%d7%a8%d7%9b%d7%91-%d7%90%d7%9c%d7%97%d7%95%d7%98%d7%99-15w-%d7%a9%d7%97%d7%95%d7%a8",
+      "title": "מטען רכב אלחוטי 15W שחור עם טעינה מהירה, קליפס חכם ותפעול ביד אחת | Yesido C197",
+      "stock": "instock",
+      "url": "https://shipi.co.il/product/%d7%9e%d7%98%d7%a2%d7%9f-%d7%a8%d7%9b%d7%91-%d7%90%d7%9c%d7%97%d7%95%d7%98%d7%99-15w-%d7%a9%d7%97%d7%95%d7%a8"
+    },
+    {
+      "id": "crawl:%d7%9e%d7%97%d7%96%d7%99%d7%a7-%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a2%d7%9d-%d7%98%d7%a2%d7%99%d7%a0%d7%94-%d7%90%d7%9c%d7%97%d7%95%d7%98%d7%99%d7%aa",
+      "title": "מחזיק טלפון לרכב עם טעינה אלחוטית מהירה | Yesido C307",
+      "stock": "instock",
+      "url": "https://shipi.co.il/product/%d7%9e%d7%97%d7%96%d7%99%d7%a7-%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a2%d7%9d-%d7%98%d7%a2%d7%99%d7%a0%d7%94-%d7%90%d7%9c%d7%97%d7%95%d7%98%d7%99%d7%aa"
+    },
+    {
+      "id": "crawl:%d7%9e%d7%98%d7%a2%d7%9f-%d7%9e%d7%92%d7%a0%d7%98%d7%99-%d7%97%d7%9b%d7%9d-galaxy",
+      "title": "מטען מגנטי חכם לשעוני Galaxy באורך 1 מטר Yesido CA161",
+      "stock": "instock",
+      "url": "https://shipi.co.il/product/%d7%9e%d7%98%d7%a2%d7%9f-%d7%9e%d7%92%d7%a0%d7%98%d7%99-%d7%97%d7%9b%d7%9d-galaxy"
+    },
+    {
+      "id": "crawl:%d7%9e%d7%98%d7%a2%d7%9f-%d7%90%d7%9c%d7%97%d7%95%d7%98%d7%99-%d7%9c%d7%a8%d7%9b%d7%91-15w",
+      "title": "מטען אלחוטי לרכב 15W עם תאורת RGB, קירור מובנה וחיבור מגנטי | Yesido C315",
+      "stock": "instock",
+      "url": "https://shipi.co.il/product/%d7%9e%d7%98%d7%a2%d7%9f-%d7%90%d7%9c%d7%97%d7%95%d7%98%d7%99-%d7%9c%d7%a8%d7%9b%d7%91-15w"
+    },
+    {
+      "id": "crawl:%d7%9e%d7%aa%d7%90%d7%9d-%d7%90%d7%9c%d7%97%d7%95%d7%98%d7%99-%d7%9c%d7%a8%d7%9b%d7%91-%d7%99%d7%a1%d7%99%d7%93%d7%95",
+      "title": "מתאם אלחוטי לרכב ל-CarPlay עם חיבור Wi-Fi כפול 2.4G/5G וחיבור USB ומתאם USB-C כלול | Yesido KM29",
+      "stock": "instock",
+      "url": "https://shipi.co.il/product/%d7%9e%d7%aa%d7%90%d7%9d-%d7%90%d7%9c%d7%97%d7%95%d7%98%d7%99-%d7%9c%d7%a8%d7%9b%d7%91-%d7%99%d7%a1%d7%99%d7%93%d7%95"
+    },
+    {
+      "id": "crawl:%d7%9e%d7%98%d7%a2%d7%9f-%d7%9e%d7%92%d7%a0%d7%98%d7%99-%d7%90%d7%9c%d7%97%d7%95%d7%98%d7%99-%d7%a9%d7%a2%d7%95%d7%a0%d7%99-%d7%a1%d7%9e%d7%a1%d7%95%d7%a0%d7%92",
+      "title": "מטען מגנטי אלחוטי Type-C לשעוני סמסונג טעינה מהירה Yesido CA162",
+      "stock": "instock",
+      "url": "https://shipi.co.il/product/%d7%9e%d7%98%d7%a2%d7%9f-%d7%9e%d7%92%d7%a0%d7%98%d7%99-%d7%90%d7%9c%d7%97%d7%95%d7%98%d7%99-%d7%a9%d7%a2%d7%95%d7%a0%d7%99-%d7%a1%d7%9e%d7%a1%d7%95%d7%a0%d7%92"
+    },
+    {
+      "id": "crawl:%d7%9e%d7%a2%d7%9e%d7%93-%d7%9e%d7%92%d7%a0%d7%98%d7%99-%d7%9c%d7%a8%d7%9b%d7%91-yeisdo-c213",
+      "title": "מעמד מגנטי לרכב תומך MagSafe עם סיבוב 360° מותאם למסכים Yesido C213",
+      "stock": "instock",
+      "url": "https://shipi.co.il/product/%d7%9e%d7%a2%d7%9e%d7%93-%d7%9e%d7%92%d7%a0%d7%98%d7%99-%d7%9c%d7%a8%d7%9b%d7%91-yeisdo-c213"
+    },
+    {
+      "id": "crawl:%d7%90%d7%95%d7%96%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%95%d7%98-type-c",
+      "title": "אוזניות חוט Type-C עם שלט ומיקרופון מובנה | Yesido YH45",
+      "stock": "instock",
+      "url": "https://shipi.co.il/product/%d7%90%d7%95%d7%96%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%95%d7%98-type-c"
+    },
+    {
+      "id": "crawl:%d7%a8%d7%9e%d7%a7%d7%95%d7%9c-%d7%91%d7%9c%d7%95%d7%98%d7%95%d7%aa-%d7%a1%d7%90%d7%95%d7%a0%d7%93-%d7%a1%d7%98%d7%a8%d7%99%d7%90%d7%95",
+      "title": "רמקול בלוטות' עוצמתי עם סאונד סטריאו ותאורת RGB מרהיבה | Yesido YSW38",
+      "stock": "instock",
+      "url": "https://shipi.co.il/product/%d7%a8%d7%9e%d7%a7%d7%95%d7%9c-%d7%91%d7%9c%d7%95%d7%98%d7%95%d7%aa-%d7%a1%d7%90%d7%95%d7%a0%d7%93-%d7%a1%d7%98%d7%a8%d7%99%d7%90%d7%95"
+    },
+    {
+      "id": "crawl:%d7%9e%d7%99%d7%a7%d7%a8%d7%95%d7%a4%d7%95%d7%9f-%d7%9b%d7%a4%d7%95%d7%9c-%d7%90%d7%9c%d7%97%d7%95%d7%98%d7%99-type-c",
+      "title": "מיקרופון אלחוטי כפול Type-C שחור עם סינון רעשים | Yesido KR13",
+      "stock": "instock",
+      "url": "https://shipi.co.il/product/%d7%9e%d7%99%d7%a7%d7%a8%d7%95%d7%a4%d7%95%d7%9f-%d7%9b%d7%a4%d7%95%d7%9c-%d7%90%d7%9c%d7%97%d7%95%d7%98%d7%99-type-c"
+    },
+    {
+      "id": "crawl:%d7%9e%d7%93%d7%91%d7%a7%d7%94-%d7%9e%d7%92%d7%a0%d7%98%d7%99%d7%aa-yesido-c207",
+      "title": "מגנט לרכב לטלפון | 2 מדבקות מתכת לתושבת מגנטית לרכב | Yesido C207",
+      "stock": "instock",
+      "url": "https://shipi.co.il/product/%d7%9e%d7%93%d7%91%d7%a7%d7%94-%d7%9e%d7%92%d7%a0%d7%98%d7%99%d7%aa-yesido-c207"
+    }
+  ],
+  "absentClicked": [
+    {
+      "query": "רמקול jbl",
+      "id": "206848",
+      "title": "JBL Flip 6 רמקול אלחוטי לבן סאונד איכותי ועוצמתי במיוחד...",
+      "events": 1,
+      "rank": null,
+      "inCatalog": false,
+      "sellable": false
+    },
+    {
+      "query": "רמקול jbl",
+      "id": "188103",
+      "title": "רמקול מרשל Marshall Stockwell עם מבנה קומפקטי וסאונד עוצמתי עם...",
+      "events": 1,
+      "rank": null,
+      "inCatalog": false,
+      "sellable": false
+    },
+    {
+      "query": "כיסוי שקוף 13",
+      "id": "309107",
+      "title": "כיסוי שקוף Samsung Galaxy A35 מקורי מחומרים איכותיים להגנה מיטבית",
+      "events": 1,
+      "rank": null,
+      "inCatalog": false,
+      "sellable": false
+    },
+    {
+      "query": "כבלים",
+      "id": "285673",
+      "title": "סוללת גיבוי ניידת חזקה במיוחד 20000 mAh טעינה מהירה 22.5W...",
+      "events": 1,
+      "rank": null,
+      "inCatalog": false,
+      "sellable": false
+    },
+    {
+      "query": "אייפד",
+      "id": "apple-ipad-11-a16-128gb-wi-fi",
+      "title": "אייפד Apple iPad 11\" A16 128GB Wi-Fi כחול | יבואן רשמי | עיצוב דק במיוחד וחוויית שימוש פורצת דרך",
+      "events": 1,
+      "rank": null,
+      "inCatalog": false,
+      "sellable": false
+    }
+  ],
+  "missingSellableUrlReconciliation": {
+    "count": 118,
+    "matchedByUrl": 115,
+    "noUrlMatch": [
+      {
+        "id": "crawl:%d7%a8%d7%99%d7%a0%d7%92-%d7%9c%d7%99%d7%99%d7%98-%d7%aa%d7%90%d7%95%d7%a8%d7%94-%d7%a2%d7%95%d7%a6%d7%9e%d7%aa%d7%99-29-%d7%a1%d7%9e",
+        "title": "רינג לייט תאורה עוצמתי 29 ס\"מ הנפתח עד גובה של 1.68 מטר | שיפי ישראל",
+        "url": "https://shipi.co.il/product/%d7%a8%d7%99%d7%a0%d7%92-%d7%9c%d7%99%d7%99%d7%98-%d7%aa%d7%90%d7%95%d7%a8%d7%94-%d7%a2%d7%95%d7%a6%d7%9e%d7%aa%d7%99-29-%d7%a1%d7%9e",
+        "snapshotStock": "instock"
+      },
+      {
+        "id": "crawl:%d7%9b%d7%99%d7%a1%d7%95%d7%99-%d7%9c%d7%90%d7%99%d7%99%d7%a4%d7%95%d7%9f-14-%d7%9e%d7%a7%d7%95%d7%a8%d7%99-%d7%97%d7%95%d7%9d",
+        "title": "כיסוי לאייפון 14 מקורי חום אדמדם עור תומך MagSafe",
+        "url": "https://shipi.co.il/product/%d7%9b%d7%99%d7%a1%d7%95%d7%99-%d7%9c%d7%90%d7%99%d7%99%d7%a4%d7%95%d7%9f-14-%d7%9e%d7%a7%d7%95%d7%a8%d7%99-%d7%97%d7%95%d7%9d",
+        "snapshotStock": "instock"
+      },
+      {
+        "id": "crawl:%d7%9b%d7%99%d7%a1%d7%95%d7%99-%d7%9c%d7%90%d7%99%d7%99%d7%a4%d7%95%d7%9f-17-%d7%a4%d7%a8%d7%95-%d7%9e%d7%a7%d7%a1-%d7%90%d7%a4%d7%95%d7%a8",
+        "title": "כיסוי לאייפון 17 פרו מקס אפור תומך MagSafe לשימוש יומיומי | ZAGG Santa Cruz Snap",
+        "url": "https://shipi.co.il/product/%d7%9b%d7%99%d7%a1%d7%95%d7%99-%d7%9c%d7%90%d7%99%d7%99%d7%a4%d7%95%d7%9f-17-%d7%a4%d7%a8%d7%95-%d7%9e%d7%a7%d7%a1-%d7%90%d7%a4%d7%95%d7%a8",
+        "snapshotStock": "instock"
+      }
+    ]
+  }
+}

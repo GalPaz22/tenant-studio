@@ -1,0 +1,12 @@
+{
+  "pdfPages": 7,
+  "allPagesContainText": true,
+  "dailyCountsReconciled": true,
+  "phaseCountsReconciled": true,
+  "welcomeExclusionReconciled": true,
+  "modelGroupsReconciled": true,
+  "typedClickCohortReconciled": true,
+  "conversationCountsReconciled": true,
+  "turnCountsReconciled": true,
+  "layoutNoOverflow": true
+}

@@ -1,0 +1,18 @@
+{
+  "at": "2026-11-24T13:15:46.246Z",
+  "publication": {
+    "kind": "head",
+    "slug": "rikushet",
+    "revision": 14,
+    "digest": "e67aa4dfd699383bab0e6463",
+    "parts": 1,
+    "bytes": 289883,
+    "rawBytes": 4031296,
+    "products": 1438,
+    "previous": "733922336525d0387e7bf9f1",
+    "publishedAt": "2026-11-24T13:15:46.246Z",
+    "publishedBy": "tenant-studio"
+  },
+  "backup": "data/backups/5abfb35b-d727-4424-a8b1-ad3dc1940a59.before-rev14-1795526146247.json",
+  "splitUnchanged": true
+}

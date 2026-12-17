@@ -1,0 +1,345 @@
+{
+  "startedFromSnapshot": "2026-11-25T10:18:29.000Z",
+  "checkedTerms": 12,
+  "totalTerms": 12,
+  "complete": true,
+  "method": "Current native WordPress HTML search before JavaScript; not a historical snapshot or randomized counterfactual. Only explicit zero-product responses count.",
+  "results": [
+    {
+      "query": "אביב",
+      "checkedAt": "2026-11-25T10:22:51.489Z",
+      "url": "https://yashas-wood.co.il/?s=%D7%90%D7%91%D7%99%D7%91&post_type=product",
+      "status": 200,
+      "title": "חיפוש עבור אביב - העץ של יאשהכלי נגישותהגדל טקסטהקטן טקסטגווני אפורניגודיות גבוההניגודיות הפוכהרקע בהירהדגשת קישוריםפונט קריאאיפוס",
+      "nativeZero": false,
+      "firstPageProducts": [
+        "51768",
+        "44476",
+        "34041",
+        "25721",
+        "25118",
+        "14695",
+        "20576"
+      ],
+      "cardCount": 7,
+      "zeroMessage": null,
+      "pagination": "",
+      "valid": true,
+      "purchasedProductsOnFirstPage": [
+        "44476"
+      ]
+    },
+    {
+      "query": "מגדל למידה",
+      "checkedAt": "2026-11-25T10:22:51.600Z",
+      "url": "https://yashas-wood.co.il/?s=%D7%9E%D7%92%D7%93%D7%9C+%D7%9C%D7%9E%D7%99%D7%93%D7%94&post_type=product",
+      "status": 200,
+      "title": "חיפוש עבור מגדל למידה - העץ של יאשהכלי נגישותהגדל טקסטהקטן טקסטגווני אפורניגודיות גבוההניגודיות הפוכהרקע בהירהדגשת קישוריםפונט קריאאיפוס",
+      "nativeZero": false,
+      "firstPageProducts": [
+        "19089",
+        "11468",
+        "11234",
+        "8598",
+        "8084",
+        "7335",
+        "7305",
+        "7301",
+        "7304",
+        "7287",
+        "41406",
+        "8037",
+        "7332"
+      ],
+      "cardCount": 13,
+      "zeroMessage": null,
+      "pagination": "",
+      "valid": true,
+      "purchasedProductsOnFirstPage": [
+        "7301",
+        "11468"
+      ]
+    },
+    {
+      "query": "מון",
+      "checkedAt": "2026-11-25T10:22:52.847Z",
+      "url": "https://yashas-wood.co.il/?s=%D7%9E%D7%95%D7%9F&post_type=product",
+      "status": 200,
+      "title": "חיפוש עבור מון - העץ של יאשהכלי נגישותהגדל טקסטהקטן טקסטגווני אפורניגודיות גבוההניגודיות הפוכהרקע בהירהדגשת קישוריםפונט קריאאיפוס",
+      "nativeZero": false,
+      "firstPageProducts": [
+        "49561",
+        "49424",
+        "49421",
+        "46872",
+        "46733",
+        "45237",
+        "45071",
+        "44958",
+        "44954",
+        "44895",
+        "44478",
+        "43915",
+        "43907",
+        "43614",
+        "43610",
+        "43611",
+        "43612",
+        "43613",
+        "43606",
+        "43607",
+        "43608",
+        "43609",
+        "43605",
+        "43603"
+      ],
+      "cardCount": 24,
+      "zeroMessage": null,
+      "pagination": "1234…141516←",
+      "valid": true,
+      "purchasedProductsOnFirstPage": [
+        "46872"
+      ]
+    },
+    {
+      "query": "שירותים",
+      "checkedAt": "2026-11-25T10:22:53.132Z",
+      "url": "https://yashas-wood.co.il/?s=%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D&post_type=product",
+      "status": 200,
+      "title": "חיפוש עבור שירותים - העץ של יאשהכלי נגישותהגדל טקסטהקטן טקסטגווני אפורניגודיות גבוההניגודיות הפוכהרקע בהירהדגשת קישוריםפונט קריאאיפוס",
+      "nativeZero": false,
+      "firstPageProducts": [
+        "42877",
+        "42856",
+        "42542",
+        "8666",
+        "8099",
+        "8016",
+        "7291",
+        "45173",
+        "12378",
+        "12253",
+        "10176",
+        "9824",
+        "7315"
+      ],
+      "cardCount": 13,
+      "zeroMessage": null,
+      "pagination": "",
+      "valid": true,
+      "purchasedProductsOnFirstPage": [
+        "12378"
+      ]
+    },
+    {
+      "query": "מוט",
+      "checkedAt": "2026-11-25T10:22:53.661Z",
+      "url": "https://yashas-wood.co.il/?s=%D7%9E%D7%95%D7%98&post_type=product",
+      "status": 200,
+      "title": "חיפוש עבור מוט - העץ של יאשהכלי נגישותהגדל טקסטהקטן טקסטגווני אפורניגודיות גבוההניגודיות הפוכהרקע בהירהדגשת קישוריםפונט קריאאיפוס",
+      "nativeZero": false,
+      "firstPageProducts": [
+        "50841",
+        "37116",
+        "25667",
+        "25657",
+        "14081",
+        "8799",
+        "53537",
+        "53113",
+        "52597",
+        "52594",
+        "52206",
+        "52048",
+        "51942",
+        "51734",
+        "51496",
+        "51433",
+        "51402",
+        "51158",
+        "51149",
+        "51097",
+        "50225",
+        "49973",
+        "49939",
+        "49932"
+      ],
+      "cardCount": 24,
+      "zeroMessage": null,
+      "pagination": "1234…789←",
+      "valid": true,
+      "purchasedProductsOnFirstPage": []
+    },
+    {
+      "query": "הליכון",
+      "checkedAt": "2026-11-25T10:22:54.228Z",
+      "url": "https://yashas-wood.co.il/?s=%D7%94%D7%9C%D7%99%D7%9B%D7%95%D7%9F&post_type=product",
+      "status": 200,
+      "title": "חיפוש עבור הליכון - העץ של יאשהכלי נגישותהגדל טקסטהקטן טקסטגווני אפורניגודיות גבוההניגודיות הפוכהרקע בהירהדגשת קישוריםפונט קריאאיפוס",
+      "nativeZero": false,
+      "firstPageProducts": [
+        "37966",
+        "35499",
+        "20936",
+        "8172"
+      ],
+      "cardCount": 4,
+      "zeroMessage": null,
+      "pagination": "",
+      "valid": true,
+      "purchasedProductsOnFirstPage": [
+        "20936"
+      ]
+    },
+    {
+      "query": "פאזל צליל",
+      "checkedAt": "2026-11-25T10:22:54.505Z",
+      "url": "https://yashas-wood.co.il/?s=%D7%A4%D7%90%D7%96%D7%9C+%D7%A6%D7%9C%D7%99%D7%9C&post_type=product",
+      "status": 200,
+      "title": "חיפוש עבור פאזל צליל - העץ של יאשהכלי נגישותהגדל טקסטהקטן טקסטגווני אפורניגודיות גבוההניגודיות הפוכהרקע בהירהדגשת קישוריםפונט קריאאיפוס",
+      "nativeZero": false,
+      "firstPageProducts": [
+        "46485",
+        "39501",
+        "22018"
+      ],
+      "cardCount": 3,
+      "zeroMessage": null,
+      "pagination": "",
+      "valid": true,
+      "purchasedProductsOnFirstPage": [
+        "39501"
+      ]
+    },
+    {
+      "query": "מסלול מכוניות",
+      "checkedAt": "2026-11-25T10:22:55.068Z",
+      "url": "https://yashas-wood.co.il/?s=%D7%9E%D7%A1%D7%9C%D7%95%D7%9C+%D7%9E%D7%9B%D7%95%D7%A0%D7%99%D7%95%D7%AA&post_type=product",
+      "status": 200,
+      "title": "חיפוש עבור מסלול מכוניות - העץ של יאשהכלי נגישותהגדל טקסטהקטן טקסטגווני אפורניגודיות גבוההניגודיות הפוכהרקע בהירהדגשת קישוריםפונט קריאאיפוס",
+      "nativeZero": false,
+      "firstPageProducts": [
+        "38986",
+        "12095",
+        "47137",
+        "38991",
+        "19360",
+        "22012",
+        "36154"
+      ],
+      "cardCount": 7,
+      "zeroMessage": null,
+      "pagination": "",
+      "valid": true,
+      "purchasedProductsOnFirstPage": [
+        "12095"
+      ]
+    },
+    {
+      "query": "אוטו",
+      "checkedAt": "2026-11-25T10:22:55.810Z",
+      "url": "https://yashas-wood.co.il/?s=%D7%90%D7%95%D7%98%D7%95&post_type=product",
+      "status": 200,
+      "title": "חיפוש עבור אוטו - העץ של יאשהכלי נגישותהגדל טקסטהקטן טקסטגווני אפורניגודיות גבוההניגודיות הפוכהרקע בהירהדגשת קישוריםפונט קריאאיפוס",
+      "nativeZero": false,
+      "firstPageProducts": [
+        "48442",
+        "45946",
+        "44889",
+        "41571",
+        "40996",
+        "38986",
+        "37108",
+        "37111",
+        "37106",
+        "37103",
+        "37082",
+        "37071",
+        "37068",
+        "37069",
+        "37067",
+        "37061",
+        "37063",
+        "36374",
+        "36375",
+        "34565",
+        "26565",
+        "23651",
+        "21910",
+        "21098"
+      ],
+      "cardCount": 24,
+      "zeroMessage": null,
+      "pagination": "123←",
+      "valid": true,
+      "purchasedProductsOnFirstPage": []
+    },
+    {
+      "query": "ירקות",
+      "checkedAt": "2026-11-25T10:22:55.845Z",
+      "url": "https://yashas-wood.co.il/?s=%D7%99%D7%A8%D7%A7%D7%95%D7%AA&post_type=product",
+      "status": 200,
+      "title": "חיפוש עבור ירקות - העץ של יאשהכלי נגישותהגדל טקסטהקטן טקסטגווני אפורניגודיות גבוההניגודיות הפוכהרקע בהירהדגשת קישוריםפונט קריאאיפוס",
+      "nativeZero": false,
+      "firstPageProducts": [
+        "32492",
+        "20938",
+        "16153",
+        "13131",
+        "52649",
+        "51942",
+        "40769",
+        "34357",
+        "25390",
+        "19706"
+      ],
+      "cardCount": 10,
+      "zeroMessage": null,
+      "pagination": "",
+      "valid": true,
+      "purchasedProductsOnFirstPage": [
+        "13131"
+      ]
+    },
+    {
+      "query": "מונסטר",
+      "checkedAt": "2026-11-25T10:22:56.327Z",
+      "url": "https://yashas-wood.co.il/?s=%D7%9E%D7%95%D7%A0%D7%A1%D7%98%D7%A8&post_type=product",
+      "status": 200,
+      "title": "חיפוש עבור מונסטר - העץ של יאשהכלי נגישותהגדל טקסטהקטן טקסטגווני אפורניגודיות גבוההניגודיות הפוכהרקע בהירהדגשת קישוריםפונט קריאאיפוס",
+      "nativeZero": false,
+      "firstPageProducts": [
+        "43383",
+        "46717"
+      ],
+      "cardCount": 2,
+      "zeroMessage": null,
+      "pagination": "",
+      "valid": true,
+      "purchasedProductsOnFirstPage": []
+    },
+    {
+      "query": "דינוזאור",
+      "checkedAt": "2026-11-25T10:22:57.318Z",
+      "url": "https://yashas-wood.co.il/?s=%D7%93%D7%99%D7%A0%D7%95%D7%96%D7%90%D7%95%D7%A8&post_type=product",
+      "status": 200,
+      "title": "חיפוש עבור דינוזאור - העץ של יאשהכלי נגישותהגדל טקסטהקטן טקסטגווני אפורניגודיות גבוההניגודיות הפוכהרקע בהירהדגשת קישוריםפונט קריאאיפוס",
+      "nativeZero": false,
+      "firstPageProducts": [
+        "42355",
+        "38273",
+        "37077",
+        "37078",
+        "37076",
+        "14473"
+      ],
+      "cardCount": 6,
+      "zeroMessage": null,
+      "pagination": "",
+      "valid": true,
+      "purchasedProductsOnFirstPage": [
+        "37078"
+      ]
+    }
+  ]
+}

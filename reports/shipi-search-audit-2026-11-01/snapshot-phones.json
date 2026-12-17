@@ -1,0 +1,691 @@
+{
+  "cards": 16906,
+  "phones": 694,
+  "xiaomiPhones": [
+    {
+      "id": "466959",
+      "t": "טלפון סלולרי שיאומי POCO X8 Pro 12GB/512GB שחור עם סוללה עוצמתית וביצועים לגיימינג | Xiaomi Poco X8 Pro 5G",
+      "stock": "instock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-%d7%a9%d7%99%d7%90%d7%95%d7%9e%d7%99-poco-x8-pro"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-a1-plus-2-32gb",
+      "t": "טלפון סלולרי Xiaomi Redmi A1 Plus 2/32GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-a1-plus-2-32gb"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-a1-plus-2-32gb-green",
+      "t": "טלפון סלולרי Xiaomi Redmi A1 Plus 2/32GB ירוק יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-a1-plus-2-32gb-green"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-10a-3-64gb-silver",
+      "t": "טלפון סלולרי Xiaomi Redmi 10A 3/64GB כסוף יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-10a-3-64gb-silver"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-10a-3-64gb",
+      "t": "טלפון סלולרי Xiaomi Redmi 10A 3/64GB אפור יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-10a-3-64gb"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-10a-3-64gb-blue",
+      "t": "טלפון סלולרי Xiaomi Redmi 10A 3/64GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-10a-3-64gb-blue"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-10c-4-128gb-blue",
+      "t": "טלפון סלולרי Xiaomi Redmi 10C 4/128GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-10c-4-128gb-blue"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-10c-4-128gb",
+      "t": "טלפון סלולרי Xiaomi Redmi 10C 4/128GB אפור יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-10c-4-128gb"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-note-11s-8-128gb-black",
+      "t": "טלפון סלולרי Xiaomi Redmi Note 11S 8/128GB שחור יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-note-11s-8-128gb-black"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-note-11s-6-128gb-gray",
+      "t": "טלפון סלולרי Xiaomi Redmi Note 11S 6/128GB אפור יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-note-11s-6-128gb-gray"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-note-11s-8-128gb",
+      "t": "טלפון סלולרי Xiaomi Redmi Note 11S 8/128GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-note-11s-8-128gb"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-note-11s-6-128gb",
+      "t": "טלפון סלולרי Xiaomi Redmi Note 11S 6/128GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-note-11s-6-128gb"
+    },
+    {
+      "id": "crawl:%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-redmi-note-11-6-128gb-%d7%9b%d7%97%d7%95%d7%9c",
+      "t": "טלפון סלולרי Xiaomi Redmi Note 11 6/128GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-redmi-note-11-6-128gb-%d7%9b%d7%97%d7%95%d7%9c"
+    },
+    {
+      "id": "crawl:%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-redmi-note-11-4-128gb-%d7%9b%d7%97%d7%95%d7%9c",
+      "t": "טלפון סלולרי Xiaomi Redmi Note 11 4/128GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-redmi-note-11-4-128gb-%d7%9b%d7%97%d7%95%d7%9c"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-note-11-6-128-gb",
+      "t": "טלפון סלולרי Xiaomi Redmi Note 11 6/128GB אפור יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-note-11-6-128-gb"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-note-11-4-128gb",
+      "t": "טלפון סלולרי Xiaomi Redmi Note 11 4/128GB אפור יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-note-11-4-128gb"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-note-10s-8-128gb",
+      "t": "טלפון סלולרי Xiaomi Redmi Note 10S 8/128GB לבן יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-note-10s-8-128gb"
+    },
+    {
+      "id": "crawl:poco-m4-pro-5g-6-128gb",
+      "t": "טלפון סלולרי POCO M4 Pro 5G 6/128GB שחור יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/poco-m4-pro-5g-6-128gb"
+    },
+    {
+      "id": "crawl:poco-m4-pro-5g-6-128gb-yellow",
+      "t": "טלפון סלולרי POCO M4 Pro 5G 6/128GB צהוב יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/poco-m4-pro-5g-6-128gb-yellow"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-10-6-128gb-white",
+      "t": "טלפון סלולרי Xiaomi Redmi 10 6/128GB לבן יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-10-6-128gb-white"
+    },
+    {
+      "id": "crawl:poco-m4-pro-5g-6-128gb-blue",
+      "t": "טלפון סלולרי POCO M4 Pro 5G 6/128GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/poco-m4-pro-5g-6-128gb-blue"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-10-6-128gb-gray",
+      "t": "טלפון סלולרי Xiaomi Redmi 10 6/128GB אפור יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-10-6-128gb-gray"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-10-4-128gb",
+      "t": "טלפון סלולרי Xiaomi Redmi 10 4/128GB אפור יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-10-4-128gb"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-10-4-128gb-blue",
+      "t": "טלפון סלולרי Xiaomi Redmi 10 4/128GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-10-4-128gb-blue"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-10-4-128gb-white",
+      "t": "טלפון סלולרי Xiaomi Redmi 10 4/128GB לבן יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-10-4-128gb-white"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-10-6-128gb-blue",
+      "t": "טלפון סלולרי Xiaomi Redmi 10 6/128GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-10-6-128gb-blue"
+    },
+    {
+      "id": "crawl:xiaomi-11t-pro-5g-12-256gb",
+      "t": "טלפון סלולרי Xiaomi 11T Pro 5G 12/256GB לבן יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-11t-pro-5g-12-256gb"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-9a-2-32gb-blue",
+      "t": "טלפון סלולרי Xiaomi Redmi 9A 2/32GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-9a-2-32gb-blue"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-9a-2-32gb-green",
+      "t": "טלפון סלולרי Xiaomi Redmi 9A 2/32GB ירוק יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-9a-2-32gb-green"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-9c-3-64gb-orange",
+      "t": "טלפון סלולרי Xiaomi Redmi 9C 3/64GB כתום יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-9c-3-64gb-orange"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-9c-4-128gb",
+      "t": "טלפון סלולרי Xiaomi Redmi 9C 4/128GB אפור כהה יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-9c-4-128gb"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-9c-3-64gb",
+      "t": "טלפון סלולרי Xiaomi Redmi 9C 3/64GB אפור כהה יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-9c-3-64gb"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-9c-3-64gb-blue",
+      "t": "טלפון סלולרי Xiaomi Redmi 9C 3/64GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-9c-3-64gb-blue"
+    },
+    {
+      "id": "crawl:xiaomi-11t-pro-5g-8-256gb",
+      "t": "טלפון סלולרי Xiaomi 11T Pro 5G 8/256GB אפור יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-11t-pro-5g-8-256gb"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-9a-2-32gb",
+      "t": "טלפון סלולרי Xiaomi Redmi 9A 2/32GB אפור יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-9a-2-32gb"
+    },
+    {
+      "id": "crawl:xiaomi-11t-5g-8-128gb-gray",
+      "t": "טלפון סלולרי Xiaomi 11T 5G 8/128GB אפור יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-11t-5g-8-128gb-gray"
+    },
+    {
+      "id": "crawl:xiaomi-11t-5g-8-256gb",
+      "t": "טלפון סלולרי Xiaomi 11T 5G 8/256GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-11t-5g-8-256gb"
+    },
+    {
+      "id": "crawl:xiaomi-11t-5g-8-128gb",
+      "t": "טלפון סלולרי Xiaomi 11T 5G 8/128GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-11t-5g-8-128gb"
+    },
+    {
+      "id": "crawl:poco-x3-gt-8-256gb",
+      "t": "טלפון סלולרי POCO X3 GT 8/256GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/poco-x3-gt-8-256gb"
+    },
+    {
+      "id": "crawl:poco-x3-gt-8-128gb",
+      "t": "טלפון סלולרי POCO X3 GT 8/128GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/poco-x3-gt-8-128gb"
+    },
+    {
+      "id": "crawl:xiaomi-mi-11-lite-5g-ne-8-256gb",
+      "t": "טלפון סלולרי Xiaomi Mi 11 Lite 5G NE 8/256GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-mi-11-lite-5g-ne-8-256gb"
+    },
+    {
+      "id": "crawl:poco-x3-pro-8-256gb-gold",
+      "t": "טלפון סלולרי POCO X3 Pro 8/256GB זהב יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/poco-x3-pro-8-256gb-gold"
+    },
+    {
+      "id": "crawl:poco-x3-pro-8-256gb",
+      "t": "טלפון סלולרי POCO X3 Pro 8/256GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/poco-x3-pro-8-256gb"
+    },
+    {
+      "id": "crawl:xiaomi-mi-11-lite-5g-8-128gb",
+      "t": "טלפון סלולרי Xiaomi Mi 11 Lite 5G 8/128GB שחור יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-mi-11-lite-5g-8-128gb"
+    },
+    {
+      "id": "crawl:poco-x5-pro-5g-8-256gb-black",
+      "t": "טלפון סלולרי POCO X5 Pro 5G 8/256GB שחור יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/poco-x5-pro-5g-8-256gb-black"
+    },
+    {
+      "id": "crawl:poco-x5-pro-5g-8-256gb-blue",
+      "t": "טלפון סלולרי POCO X5 Pro 5G 8/256GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/poco-x5-pro-5g-8-256gb-blue"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-12c-6-128gb-green",
+      "t": "טלפון סלולרי Xiaomi Redmi 12C 6/128GB ירוק יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-12c-6-128gb-green"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-12c-6-128gb-purple",
+      "t": "טלפון סלולרי Xiaomi Redmi 12C 6/128GB סגול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-12c-6-128gb-purple"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-12c-6-128gb-blue",
+      "t": "טלפון סלולרי Xiaomi Redmi 12C 6/128GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-12c-6-128gb-blue"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-note-12-pro-5g-8-256gb-black",
+      "t": "טלפון סלולרי Xiaomi Redmi Note 12 Pro 5G 8/256GB שחור יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-note-12-pro-5g-8-256gb-black"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-note-12-pro-5g-8-256gb-white",
+      "t": "טלפון סלולרי Xiaomi Redmi Note 12 Pro 5G 8/256GB לבן יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-note-12-pro-5g-8-256gb-white"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-note-12-8-128gb-black",
+      "t": "טלפון סלולרי Xiaomi Redmi Note 12 8/128GB שחור יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-note-12-8-128gb-black"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-note-12-8-128gb-blue",
+      "t": "טלפון סלולרי Xiaomi Redmi Note 12 8/128GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-note-12-8-128gb-blue"
+    },
+    {
+      "id": "crawl:%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-redmi-a1-plus-%d7%a9%d7%97%d7%95%d7%a8",
+      "t": "טלפון סלולרי Xiaomi Redmi A1 Plus שחור 2/32GB  יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-redmi-a1-plus-%d7%a9%d7%97%d7%95%d7%a8"
+    },
+    {
+      "id": "crawl:%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-redmi-12c-4-128gb-%d7%9b%d7%97%d7%95%d7%9c-%d7%99%d7%91%d7%95%d7%90%d7%9f-%d7%a8%d7%a9%d7%9e%d7%99",
+      "t": "טלפון סלולרי Xiaomi Redmi 12C 4/128GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-redmi-12c-4-128gb-%d7%9b%d7%97%d7%95%d7%9c-%d7%99%d7%91%d7%95%d7%90%d7%9f-%d7%a8%d7%a9%d7%9e%d7%99"
+    },
+    {
+      "id": "crawl:%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-redmi-12c-4-128gb-%d7%90%d7%a4%d7%95%d7%a8-%d7%99%d7%91%d7%95%d7%90%d7%9f-%d7%a8%d7%a9%d7%9e%d7%99",
+      "t": "טלפון סלולרי Xiaomi Redmi 12C 4/128GB אפור יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-redmi-12c-4-128gb-%d7%90%d7%a4%d7%95%d7%a8-%d7%99%d7%91%d7%95%d7%90%d7%9f-%d7%a8%d7%a9%d7%9e%d7%99"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-12c-6-128gb-gray",
+      "t": "טלפון סלולרי Xiaomi Redmi 12C 6/128GB אפור יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-12c-6-128gb-gray"
+    },
+    {
+      "id": "crawl:%d7%a9%d7%99%d7%90%d7%95%d7%9e%d7%99-%d7%a8%d7%93%d7%9e%d7%99-12c-4gb-%d7%a1%d7%92%d7%95%d7%9c",
+      "t": "טלפון סלולרי Xiaomi Redmi 12C 4/128GB סגול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/%d7%a9%d7%99%d7%90%d7%95%d7%9e%d7%99-%d7%a8%d7%93%d7%9e%d7%99-12c-4gb-%d7%a1%d7%92%d7%95%d7%9c"
+    },
+    {
+      "id": "crawl:%d7%a9%d7%99%d7%90%d7%95%d7%9e%d7%99-%d7%a8%d7%93%d7%9e%d7%99-12c-4gb-%d7%99%d7%a8%d7%95%d7%a7",
+      "t": "טלפון סלולרי Xiaomi Redmi 12C 4/128GB ירוק יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/%d7%a9%d7%99%d7%90%d7%95%d7%9e%d7%99-%d7%a8%d7%93%d7%9e%d7%99-12c-4gb-%d7%99%d7%a8%d7%95%d7%a7"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-12-nfc-%d7%9b%d7%a1%d7%95%d7%a3",
+      "t": "סמארטפון Xiaomi Redmi 12 NFC 8/256GB כסוף יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-12-nfc-%d7%9b%d7%a1%d7%95%d7%a3"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-12-nfc-%d7%a9%d7%97%d7%95%d7%a8",
+      "t": "סמארטפון Xiaomi Redmi 12 NFC 8/256GB שחור יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-12-nfc-%d7%a9%d7%97%d7%95%d7%a8"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-12-nfc-%d7%9b%d7%97%d7%95%d7%9c",
+      "t": "סמארטפון Xiaomi Redmi 12 NFC 8/256GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-12-nfc-%d7%9b%d7%97%d7%95%d7%9c"
+    },
+    {
+      "id": "crawl:%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-redmi-a2-plus-%d7%a9%d7%97%d7%95%d7%a8",
+      "t": "טלפון סלולרי Xiaomi Redmi A2 Plus שחור 3/64GB יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-redmi-a2-plus-%d7%a9%d7%97%d7%95%d7%a8"
+    },
+    {
+      "id": "crawl:%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-redmi-a2-plus-%d7%9b%d7%97%d7%95%d7%9c-3-64gb-%d7%99%d7%91%d7%95%d7%90%d7%9f-%d7%a8%d7%a9%d7%9e%d7%99",
+      "t": "טלפון סלולרי Xiaomi Redmi A2 Plus כחול 3/64GB יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-redmi-a2-plus-%d7%9b%d7%97%d7%95%d7%9c-3-64gb-%d7%99%d7%91%d7%95%d7%90%d7%9f-%d7%a8%d7%a9%d7%9e%d7%99"
+    },
+    {
+      "id": "crawl:%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-redmi-a2-plus-%d7%99%d7%a8%d7%95%d7%a7-3-64gb-%d7%99%d7%91%d7%95%d7%90%d7%9f-%d7%a8%d7%a9%d7%9e%d7%99",
+      "t": "טלפון סלולרי Xiaomi Redmi A2 Plus ירוק 3/64GB יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-redmi-a2-plus-%d7%99%d7%a8%d7%95%d7%a7-3-64gb-%d7%99%d7%91%d7%95%d7%90%d7%9f-%d7%a8%d7%a9%d7%9e%d7%99"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-13c-3",
+      "t": "טלפון סלולרי Xiaomi Redmi 13C 8/256GB לבן יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-13c-3"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-13c-4",
+      "t": "טלפון סלולרי Xiaomi Redmi 13C 8/256GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-13c-4"
+    },
+    {
+      "id": "crawl:%d7%a9%d7%99%d7%90%d7%95%d7%9e%d7%99-%d7%a8%d7%93%d7%9e%d7%99-13c-4gb-2",
+      "t": "טלפון סלולרי Xiaomi Redmi 13C 4/128GB ירוק יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/%d7%a9%d7%99%d7%90%d7%95%d7%9e%d7%99-%d7%a8%d7%93%d7%9e%d7%99-13c-4gb-2"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-13c-2",
+      "t": "טלפון סלולרי Xiaomi Redmi 13C 4/128GB לבן יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-13c-2"
+    },
+    {
+      "id": "crawl:%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-redmi-13c-8-256gb-%d7%99%d7%a8%d7%95%d7%a7-%d7%99%d7%91%d7%95%d7%90%d7%9f-%d7%a8%d7%a9%d7%9e%d7%99",
+      "t": "טלפון סלולרי Xiaomi Redmi 13C 8/256GB ירוק יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-redmi-13c-8-256gb-%d7%99%d7%a8%d7%95%d7%a7-%d7%99%d7%91%d7%95%d7%90%d7%9f-%d7%a8%d7%a9%d7%9e%d7%99"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-13c",
+      "t": "טלפון סלולרי Xiaomi Redmi 13C 4/128GB כחול יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-13c"
+    },
+    {
+      "id": "crawl:%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-redmi-13c-8-256gb-%d7%a9%d7%97%d7%95%d7%a8",
+      "t": "טלפון סלולרי Xiaomi Redmi 13C 8/256GB שחור יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-redmi-13c-8-256gb-%d7%a9%d7%97%d7%95%d7%a8"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-note-13",
+      "t": "טלפון סלולרי Xiaomi Redmi Note 13 8/256GB ירוק",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-note-13"
+    },
+    {
+      "id": "crawl:xiaomi-poco-x6-pro-%d7%a6%d7%94%d7%95%d7%91",
+      "t": "טלפון סלולרי Xiaomi Poco X6 Pro 5G 12/256GB צהוב",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-poco-x6-pro-%d7%a6%d7%94%d7%95%d7%91"
+    },
+    {
+      "id": "crawl:xiaomi-poco-x6-pro",
+      "t": "טלפון סלולרי Xiaomi Poco X6 Pro 5G 12/256GB שחור",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-poco-x6-pro"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-note-13-%d7%a9%d7%97%d7%95%d7%a8",
+      "t": "טלפון סלולרי Xiaomi Redmi Note 13 8/256GB שחור",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-note-13-%d7%a9%d7%97%d7%95%d7%a8"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-note-13-%d7%9b%d7%97%d7%95%d7%9c",
+      "t": "טלפון סלולרי Xiaomi Redmi Note 13 8/256GB כחול",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-note-13-%d7%9b%d7%97%d7%95%d7%9c"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-a3-%d7%9b%d7%97%d7%95%d7%9c",
+      "t": "טלפון סלולרי Xiaomi Redmi A3 3/64GB כחול",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-a3-%d7%9b%d7%97%d7%95%d7%9c"
+    },
+    {
+      "id": "crawl:xiaomi-14t-pro-5g-12gb-512gb-%d7%90%d7%a4%d7%95%d7%a8",
+      "t": "טלפון סלולרי Xiaomi 14T Pro 5G 12GB/512GB אפור - יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-14t-pro-5g-12gb-512gb-%d7%90%d7%a4%d7%95%d7%a8"
+    },
+    {
+      "id": "crawl:xiaomi-14t-5g-12gb-512gb-%d7%90%d7%a4%d7%95%d7%a8",
+      "t": "טלפון סלולרי Xiaomi 14T 5G 12GB/512GB אפור - יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-14t-5g-12gb-512gb-%d7%90%d7%a4%d7%95%d7%a8"
+    },
+    {
+      "id": "crawl:xiaomi-14t-5g-12gb-512gb-%d7%99%d7%a8%d7%95%d7%a7",
+      "t": "טלפון סלולרי Xiaomi 14T 5G 12GB/512GB ירוק - יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-14t-5g-12gb-512gb-%d7%99%d7%a8%d7%95%d7%a7"
+    },
+    {
+      "id": "crawl:xiaomi-poco-m6-6gb-128gb-%d7%a9%d7%97%d7%95%d7%a8",
+      "t": "טלפון סלולרי Xiaomi Poco M6 6GB/128GB שחור - יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-poco-m6-6gb-128gb-%d7%a9%d7%97%d7%95%d7%a8"
+    },
+    {
+      "id": "crawl:%d7%98%d7%9c%d7%a4%d7%95%d7%9f-redmi-note-13-pro-5g-12-512gb-%d7%9b%d7%97%d7%95%d7%9c",
+      "t": "טלפון סלולרי Redmi note 13 Pro 5G 12/512GB כחול",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/%d7%98%d7%9c%d7%a4%d7%95%d7%9f-redmi-note-13-pro-5g-12-512gb-%d7%9b%d7%97%d7%95%d7%9c"
+    },
+    {
+      "id": "crawl:xiaomi-poco-x6-pro-5g-12-256gb-%d7%90%d7%a4%d7%95%d7%a8",
+      "t": "טלפון סלולרי Xiaomi Poco X6 Pro 5G 12/512GB אפור",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-poco-x6-pro-5g-12-256gb-%d7%90%d7%a4%d7%95%d7%a8"
+    },
+    {
+      "id": "crawl:%d7%98%d7%9c%d7%a4%d7%95%d7%9f-redmi-note-13-pro-12-512gb-%d7%a9%d7%97%d7%95%d7%a8",
+      "t": "טלפון סלולרי Redmi note 13 Pro 12/512GB שחור 4G",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/%d7%98%d7%9c%d7%a4%d7%95%d7%9f-redmi-note-13-pro-12-512gb-%d7%a9%d7%97%d7%95%d7%a8"
+    },
+    {
+      "id": "crawl:xiaomi-redmi-a3-%d7%a9%d7%97%d7%95%d7%a8",
+      "t": "טלפון סלולרי Xiaomi Redmi A3 3/64GB שחור",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-redmi-a3-%d7%a9%d7%97%d7%95%d7%a8"
+    },
+    {
+      "id": "crawl:redmi-note-14-%d7%a9%d7%97%d7%95%d7%a8",
+      "t": "טלפון סלולרי Redmi Note 14 NFC 8GB/256GB שחור",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/redmi-note-14-%d7%a9%d7%97%d7%95%d7%a8"
+    },
+    {
+      "id": "crawl:xiaomi-poco-x7-pro-%d7%a9%d7%97%d7%95%d7%a8",
+      "t": "טלפון סלולרי Xiaomi Poco X7 Pro 5G 8GB/256GB שחור | יבואן רשמי",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/xiaomi-poco-x7-pro-%d7%a9%d7%97%d7%95%d7%a8"
+    },
+    {
+      "id": "crawl:redmi-note-14-pro-%d7%a9%d7%97%d7%95%d7%a8",
+      "t": "טלפון סלולרי Redmi Note 14 Pro NFC 12GB/512GB שחור",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/redmi-note-14-pro-%d7%a9%d7%97%d7%95%d7%a8"
+    },
+    {
+      "id": "crawl:%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-poco-x7-pro-%d7%a9%d7%97%d7%95%d7%a8",
+      "t": "טלפון סלולרי שיאומי POCO X7 Pro 12GB/512GB שחור | Xiaomi Poco X7 Pro 5G",
+      "stock": "outofstock",
+      "hidden": false,
+      "url": "https://shipi.co.il/product/%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-xiaomi-poco-x7-pro-%d7%a9%d7%97%d7%95%d7%a8"
+    }
+  ],
+  "samplePhone": [
+    {
+      "id": "466959",
+      "keys": [
+        "id",
+        "name",
+        "url",
+        "sku",
+        "image",
+        "images",
+        "price",
+        "regularPrice",
+        "currency",
+        "stockStatus",
+        "categories",
+        "tags",
+        "description",
+        "sourceAttributes",
+        "variants",
+        "brand",
+        "specifications",
+        "model",
+        "mpn",
+        "gtin",
+        "status",
+        "fetchedAt",
+        "sourceUrl",
+        "contentHash",
+        "evidence",
+        "externalFacts",
+        "enrichmentStatus",
+        "popularity",
+        "hidden"
+      ]
+    },
+    {
+      "id": "crawl:xiaomi-redmi-a1-plus-2-32gb",
+      "source": "site-crawl",
+      "keys": [
+        "id",
+        "name",
+        "description",
+        "categories",
+        "tags",
+        "specifications",
+        "url",
+        "image",
+        "price",
+        "currency",
+        "stockStatus",
+        "status",
+        "source"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "verifiedAt": "2026-11-25T10:31:26.547Z",
+  "purchaseWindow": {
+    "from": "2026-11-18T10:18:29.000Z",
+    "matureSearchesUntil": "2026-11-24T10:18:29.000Z",
+    "observedUntil": "2026-11-25T10:18:29.000Z",
+    "followUpHours": 24
+  },
+  "checkedNativeAt": "2026-11-25T10:29:06.031Z",
+  "items": [
+    {
+      "query": "מוט",
+      "product": "מראת עמידה עגולה",
+      "amount": 512,
+      "currency": "ILS",
+      "recordedSemantixRank": 7,
+      "currentNativeRank": 60,
+      "currentNativePage": 3,
+      "pagesVerified": 9,
+      "inLiveCatalogAndStock": true
+    },
+    {
+      "query": "אוטו",
+      "product": "סט כלי רכב עירוניים - 9 יח' - POLAR B",
+      "amount": 92,
+      "currency": "ILS",
+      "recordedSemantixRank": 7,
+      "currentNativeRank": 38,
+      "currentNativePage": 2,
+      "pagesVerified": 3,
+      "inLiveCatalogAndStock": true
+    },
+    {
+      "query": "מונסטר",
+      "product": "מודל עץ מכאני - טנדר 4X4 \"מאנסטר טראק\"",
+      "amount": 38,
+      "currency": "ILS",
+      "recordedSemantixRank": 3,
+      "currentNativeRank": null,
+      "currentNativePage": null,
+      "pagesVerified": 1,
+      "inLiveCatalogAndStock": true
+    }
+  ],
+  "clearMissingProductValue": 38,
+  "buriedProductValue": 604,
+  "combinedValue": 642,
+  "orders": 3,
+  "interpretation": "Current native comparison against recorded Semantix purchases. The monster truck is absent while unrelated plant accessories are returned. Other cases are lower native rankings, not absence or proof of irrelevant results. No causal or incremental-revenue inference."
+}

@@ -1,0 +1,110 @@
+TAP version 13
+# Subtest: migrated tenant predicates include future products and reject related product kinds
+ok 1 - migrated tenant predicates include future products and reject related product kinds
+  ---
+  duration_ms: 44.668083
+  ...
+# Subtest: autocomplete prepares attribute tags for future products before the first search
+ok 2 - autocomplete prepares attribute tags for future products before the first search
+  ---
+  duration_ms: 13.847584
+  ...
+# Subtest: migration preserves the prior transform, source protections and unrelated hooks, and is idempotent
+ok 3 - migration preserves the prior transform, source protections and unrelated hooks, and is idempotent
+  ---
+  duration_ms: 12.97975
+  ...
+# Subtest: large enriched catalogs are transformed in bounded batches within the worker heap
+ok 4 - large enriched catalogs are transformed in bounded batches within the worker heap
+  ---
+  duration_ms: 117.712292
+  ...
+# Subtest: always-results survives an exact guard that rejects every candidate and marks alternatives truthfully
+ok 5 - always-results survives an exact guard that rejects every candidate and marks alternatives truthfully
+  ---
+  duration_ms: 5.63225
+  ...
+# Subtest: unknown queries and a failed model still return sellable results
+ok 6 - unknown queries and a failed model still return sellable results
+  ---
+  duration_ms: 7.938083
+  ...
+# Subtest: relaxed tenant matches are alternatives, matching family results remain direct, and pagination preserves the labels
+ok 7 - relaxed tenant matches are alternatives, matching family results remain direct, and pagination preserves the labels
+  ---
+  duration_ms: 0.655666
+  ...
+# Subtest: the fallback is opt-in and cannot invent results for an empty eligible catalog
+ok 8 - the fallback is opt-in and cannot invent results for an empty eligible catalog
+  ---
+  duration_ms: 0.564125
+  ...
+# Subtest: autocomplete returns source-backed alternatives without calling a model for an unknown query
+ok 9 - autocomplete returns source-backed alternatives without calling a model for an unknown query
+  ---
+  duration_ms: 60.788709
+  ...
+# Subtest: collection labels resolve merchant membership, plural/construct forms and future members without product ID lists
+ok 10 - collection labels resolve merchant membership, plural/construct forms and future members without product ID lists
+  ---
+  duration_ms: 55.39325
+  ...
+# Subtest: prepositions, singular/plural and transliteration keep karaoke microphone identity, excluding speakers and headsets
+ok 11 - prepositions, singular/plural and transliteration keep karaoke microphone identity, excluding speakers and headsets
+  ---
+  duration_ms: 40.010542
+  ...
+# Subtest: watch family aliases cover future generations and put devices before matching accessories
+ok 12 - watch family aliases cover future generations and put devices before matching accessories
+  ---
+  duration_ms: 32.010167
+  ...
+# Subtest: broad collections retain thousands of candidates within the hook execution limit
+ok 13 - broad collections retain thousands of candidates within the hook execution limit
+  ---
+  duration_ms: 53.436125
+  ...
+# Subtest: watch aliases preserve encoded guards and series numbers through rewrite and rerank
+ok 14 - watch aliases preserve encoded guards and series numbers through rewrite and rerank
+  ---
+  duration_ms: 29.954708
+  ...
+# Subtest: Shipi recurring guards cover future models, explicit multi-model compatibility, subtype, units, maker and color
+ok 15 - Shipi recurring guards cover future models, explicit multi-model compatibility, subtype, units, maker and color
+  ---
+  duration_ms: 88.119042
+  ...
+# Subtest: Shipi rules use structured source fields and remain idempotent without changing commercial fields
+ok 16 - Shipi rules use structured source fields and remain idempotent without changing commercial fields
+  ---
+  duration_ms: 27.941291
+  ...
+# Subtest: canonical vocabulary unifies spacing, transliteration and two-word color typos
+ok 17 - canonical vocabulary unifies spacing, transliteration and two-word color typos
+  ---
+  duration_ms: 30.114834
+  ...
+# Subtest: hard predicates preserve availability, budgets, structured unit fields and stable device-first ranking
+ok 18 - hard predicates preserve availability, budgets, structured unit fields and stable device-first ranking
+  ---
+  duration_ms: 39.418333
+  ...
+# Subtest: generation-only requests cover the series, regular leads, and unavailable exact requests keep closest candidates
+ok 19 - generation-only requests cover the series, regular leads, and unavailable exact requests keep closest candidates
+  ---
+  duration_ms: 37.323583
+  ...
+# Subtest: source title restores missing product types using tenant vocabulary, with specific phrases first
+ok 20 - source title restores missing product types using tenant vocabulary, with specific phrases first
+  ---
+  duration_ms: 25.027125
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 531.932833

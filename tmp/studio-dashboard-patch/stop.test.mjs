@@ -1,0 +1,1 @@
+/Users/galpaz/Desktop/tenant-studio/stop.test.mjs

@@ -1,0 +1,219 @@
+{
+  "checkedAt": "2026-11-30T10:41:43.920Z",
+  "revision": "d97628e7cb0826c3f121c279d88832b6367fac38",
+  "results": [
+    {
+      "query": "טופר",
+      "limit": 8,
+      "engine": "yashas-wood@11",
+      "products": 3,
+      "expectedPins": 6,
+      "orderMatches": false,
+      "excludedFound": [
+        "6ae6e7bbedde3b0bcae9b128",
+        "6ae6e7bcedde3b0bcae9bb34",
+        "6ae6e7bbedde3b0bcae9ad3e"
+      ],
+      "shape": true,
+      "first": [
+        "ספרייה נופר",
+        "חברים הכי טובים – ספר לילדי גן",
+        "מודל עץ מכאני – מיניאטורה אופנוע “צ’ופר”"
+      ],
+      "pass": false
+    },
+    {
+      "query": "טופר",
+      "limit": 24,
+      "engine": "yashas-wood@11",
+      "products": 3,
+      "expectedPins": 6,
+      "orderMatches": false,
+      "excludedFound": [
+        "6ae6e7bbedde3b0bcae9b128",
+        "6ae6e7bcedde3b0bcae9bb34",
+        "6ae6e7bbedde3b0bcae9ad3e"
+      ],
+      "shape": true,
+      "first": [
+        "ספרייה נופר",
+        "חברים הכי טובים – ספר לילדי גן",
+        "מודל עץ מכאני – מיניאטורה אופנוע “צ’ופר”"
+      ],
+      "pass": false
+    },
+    {
+      "query": "סולם",
+      "limit": 8,
+      "engine": "yashas-wood@11",
+      "products": 6,
+      "expectedPins": 8,
+      "orderMatches": false,
+      "excludedFound": [
+        "6ae6e7b9edde3b0bcae9a599",
+        "6ae6e7baedde3b0bcae9a7fb",
+        "6ae6e7bdedde3b0bcae9c5ec"
+      ],
+      "shape": true,
+      "first": [
+        "סולם שוודי מתכוונן נינג’ה",
+        "סולם שוודי משקופים",
+        "כיסא מתהפך לסולם"
+      ],
+      "pass": false
+    },
+    {
+      "query": "סולם",
+      "limit": 24,
+      "engine": "yashas-wood@11",
+      "products": 6,
+      "expectedPins": 13,
+      "orderMatches": false,
+      "excludedFound": [
+        "6ae6e7b9edde3b0bcae9a599",
+        "6ae6e7baedde3b0bcae9a7fb",
+        "6ae6e7bdedde3b0bcae9c5ec"
+      ],
+      "shape": true,
+      "first": [
+        "סולם שוודי מתכוונן נינג’ה",
+        "סולם שוודי משקופים",
+        "כיסא מתהפך לסולם"
+      ],
+      "pass": false
+    },
+    {
+      "query": "סטפלשטיין",
+      "limit": 8,
+      "engine": "yashas-wood@11",
+      "products": 4,
+      "expectedPins": 6,
+      "orderMatches": false,
+      "excludedFound": [],
+      "shape": true,
+      "first": [
+        "בימבה בסיס על גלגלים לסטפלשטיין",
+        "קורת איזון ייעודית לסטפלשטיין",
+        "סט לוחות משחק לסטפלשיין"
+      ],
+      "pass": false
+    },
+    {
+      "query": "סטפלשטיין",
+      "limit": 24,
+      "engine": "yashas-wood@11",
+      "products": 4,
+      "expectedPins": 6,
+      "orderMatches": false,
+      "excludedFound": [],
+      "shape": true,
+      "first": [
+        "בימבה בסיס על גלגלים לסטפלשטיין",
+        "קורת איזון ייעודית לסטפלשטיין",
+        "סט לוחות משחק לסטפלשיין"
+      ],
+      "pass": false
+    },
+    {
+      "query": "קיובי",
+      "limit": 8,
+      "engine": "yashas-wood@11",
+      "products": 1,
+      "expectedPins": 5,
+      "orderMatches": false,
+      "excludedFound": [],
+      "shape": true,
+      "first": [
+        "קיובי – סט בנייה מודולרי בעיצוב חכם"
+      ],
+      "pass": false
+    },
+    {
+      "query": "קיובי",
+      "limit": 24,
+      "engine": "yashas-wood@11",
+      "products": 1,
+      "expectedPins": 5,
+      "orderMatches": false,
+      "excludedFound": [],
+      "shape": true,
+      "first": [
+        "קיובי – סט בנייה מודולרי בעיצוב חכם"
+      ],
+      "pass": false
+    },
+    {
+      "query": "שוודי",
+      "limit": 8,
+      "engine": "yashas-wood@11",
+      "products": 4,
+      "expectedPins": 4,
+      "orderMatches": false,
+      "excludedFound": [
+        "6ae6e7baedde3b0bcae9a9d2"
+      ],
+      "shape": true,
+      "first": [
+        "סולם שוודי מתכוונן נינג’ה",
+        "סולם שוודי משקופים",
+        "מאחזי מאנקי בר שוודי"
+      ],
+      "pass": false
+    },
+    {
+      "query": "שוודי",
+      "limit": 24,
+      "engine": "yashas-wood@11",
+      "products": 4,
+      "expectedPins": 4,
+      "orderMatches": false,
+      "excludedFound": [
+        "6ae6e7baedde3b0bcae9a9d2"
+      ],
+      "shape": true,
+      "first": [
+        "סולם שוודי מתכוונן נינג’ה",
+        "סולם שוודי משקופים",
+        "מאחזי מאנקי בר שוודי"
+      ],
+      "pass": false
+    },
+    {
+      "query": "שרפרף",
+      "limit": 8,
+      "engine": "yashas-wood@11",
+      "products": 8,
+      "expectedPins": 8,
+      "orderMatches": false,
+      "excludedFound": [
+        "6ae6e7bdedde3b0bcae9c7ae"
+      ],
+      "shape": true,
+      "first": [
+        "מארז גמילה – שרפרף הגבהה ומושב אסלה משפחתי",
+        "שרפרף משתנה",
+        "שרפרף הגבהה לאסלה"
+      ],
+      "pass": false
+    },
+    {
+      "query": "שרפרף",
+      "limit": 24,
+      "engine": "yashas-wood@11",
+      "products": 11,
+      "expectedPins": 12,
+      "orderMatches": false,
+      "excludedFound": [
+        "6ae6e7bdedde3b0bcae9c7ae"
+      ],
+      "shape": true,
+      "first": [
+        "מארז גמילה – שרפרף הגבהה ומושב אסלה משפחתי",
+        "שרפרף משתנה",
+        "שרפרף הגבהה לאסלה"
+      ],
+      "pass": false
+    }
+  ],
+  "pass": false
+}

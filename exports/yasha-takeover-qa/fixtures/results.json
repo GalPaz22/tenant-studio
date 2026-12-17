@@ -1,0 +1,519 @@
+{
+ "מיטה": [
+  {
+   "id": "19753",
+   "name": "מיטה עם גידור נשלף דגם “רומי”",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%99%d7%98%d7%94-%d7%9e%d7%92%d7%95%d7%93%d7%a8%d7%aa-%d7%93%d7%92%d7%9d-%d7%a8%d7%95%d7%9e%d7%99",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2024/12/מיטת-מונטסורית-רומי.jpeg",
+   "price": 2584,
+   "regularPrice": 2584,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "7343",
+   "name": "מיטה “מגודרת” מונטסורית",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%99%d7%98%d7%94-%d7%9e%d7%92%d7%95%d7%93%d7%a8%d7%aa-%d7%9e%d7%95%d7%a0%d7%98%d7%a1%d7%95%d7%a8%d7%99%d7%aa",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2023/03/מגודרת.jpg",
+   "price": 1759,
+   "regularPrice": 1759,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "10170",
+   "name": "מיטה מגודרת נמוכה",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%99%d7%98%d7%94-%d7%9e%d7%92%d7%95%d7%93%d7%a8%d7%aa-%d7%a0%d7%9e%d7%95%d7%9b%d7%94",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2023/09/מגודרת-נמוכה.jpg",
+   "price": 1649,
+   "regularPrice": 1649,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "43907",
+   "name": "מיטה מונטסורית דגם “מאיה”",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%99%d7%98%d7%94-%d7%9e%d7%95%d7%a0%d7%98%d7%a1%d7%95%d7%a8%d7%99%d7%aa-%d7%93%d7%92%d7%9d-%d7%9e%d7%90%d7%99%d7%94",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2026/03/מיטת-מאיה.jpg",
+   "price": 1847,
+   "regularPrice": 1847,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "44478",
+   "name": "מיטה מונטסורית דגם “מוריה”",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%99%d7%98%d7%94-%d7%9e%d7%95%d7%a0%d7%98%d7%a1%d7%95%d7%a8%d7%99%d7%aa-%d7%93%d7%92%d7%9d-%d7%9e%d7%95%d7%a8%d7%99%d7%94",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2026/03/מיטת-דגם-מאיה.jpg",
+   "price": 1847,
+   "regularPrice": 1847,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "44958",
+   "name": "מיטה מונטסורית נמוכה דגם “נינה”",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%99%d7%98%d7%94-%d7%9e%d7%95%d7%a0%d7%98%d7%a1%d7%95%d7%a8%d7%99%d7%aa-%d7%a0%d7%9e%d7%95%d7%9b%d7%94-%d7%93%d7%92%d7%9d-%d7%a0%d7%99%d7%a0%d7%94",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2026/03/מיטת-מעבר-דגם-נינה.jpg",
+   "price": 1759,
+   "regularPrice": 1759,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "13528",
+   "name": "מיטה מונטסורית נמוכה דגם “אגם”",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%99%d7%98%d7%94-%d7%9e%d7%95%d7%a0%d7%98%d7%a1%d7%95%d7%a8%d7%99%d7%aa-%d7%a0%d7%9e%d7%95%d7%9b%d7%94-%d7%93%d7%92%d7%9d-%d7%90%d7%92%d7%9d",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2025/03/מיטת-אגם.jpg",
+   "price": 1760,
+   "regularPrice": 1760,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "14309",
+   "name": "מיטה מונטסורית דגם “סתיו”",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%99%d7%98%d7%94-%d7%9e%d7%95%d7%a0%d7%98%d7%a1%d7%95%d7%a8%d7%99%d7%aa-%d7%93%d7%92%d7%9d-%d7%a1%d7%aa%d7%99%d7%95",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2024/05/מיטת-סתיו-3.jpg",
+   "price": 1815,
+   "regularPrice": 1815,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "14917",
+   "name": "מיטה מונטיסורית נפתחת דגם “רוני”",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%99%d7%98%d7%94-%d7%9e%d7%95%d7%a0%d7%98%d7%99%d7%a1%d7%95%d7%a8%d7%99%d7%aa-%d7%a0%d7%a4%d7%aa%d7%97%d7%aa-%d7%93%d7%92%d7%9d-%d7%a8%d7%95%d7%a0%d7%99",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2024/06/מיטה-מונטיסורית-נפתחת-דגם.jpg",
+   "price": 3662,
+   "regularPrice": 3662,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "7843",
+   "name": "מיטה מונטסורית דגם “שני”",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%99%d7%98%d7%aa-%d7%9e%d7%95%d7%a0%d7%98%d7%99%d7%a1%d7%95%d7%a8%d7%99%d7%aa-%d7%93%d7%92%d7%9d-%d7%a9%d7%a0%d7%99",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2023/03/שני-מיטת-חבר-1.jpeg",
+   "price": 2089,
+   "regularPrice": 2089,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "7844",
+   "name": "מיטה מגודרת מוגבהת",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%99%d7%98%d7%94-%d7%9e%d7%92%d7%95%d7%93%d7%a8%d7%aa-%d7%9e%d7%95%d7%92%d7%91%d7%94%d7%aa",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2023/03/מיטה-מגודרת-מוגבהת.jpg",
+   "price": 2199,
+   "regularPrice": 2199,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "9053",
+   "name": "מיטה מונטסורית דגם “נועה”",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%99%d7%98%d7%94-%d7%9e%d7%95%d7%a0%d7%98%d7%a1%d7%95%d7%a8%d7%99%d7%aa-%d7%93%d7%92%d7%9d-%d7%a0%d7%95%d7%a2%d7%94",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2023/05/מיטת-נועה-1.jpg",
+   "price": 1704,
+   "regularPrice": 1704,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "10152",
+   "name": "מיטה מונטסורית גבוהה",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%99%d7%98%d7%94-%d7%9e%d7%95%d7%a0%d7%98%d7%a1%d7%95%d7%a8%d7%99%d7%aa-%d7%92%d7%91%d7%95%d7%94%d7%94",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2023/09/מיטה-מונטסורית-גבוהה.jpg",
+   "price": 1815,
+   "regularPrice": 1815,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "11623",
+   "name": "מיטה 190*90 – מתצוגה",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%99%d7%98%d7%94-%d7%93%d7%92%d7%9d-%d7%a9%d7%a0%d7%99-19090-%d7%9e%d7%aa%d7%a6%d7%95%d7%92%d7%94",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2024/01/מיטת-מציאון.jpg",
+   "price": 1599,
+   "regularPrice": 1599,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "13520",
+   "name": "מיטה מונטסורית דגם “גאיה”",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%99%d7%98%d7%aa-%d7%9e%d7%95%d7%a8%d7%9f",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2024/04/מיטת-גאיה.jpg",
+   "price": 1815,
+   "regularPrice": 1815,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "13524",
+   "name": "מיטה מונטיסורית נפתחת דגם “אמיליה”",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%99%d7%98%d7%94-%d7%9e%d7%95%d7%a0%d7%98%d7%99%d7%a1%d7%95%d7%a8%d7%99%d7%aa-%d7%a0%d7%a4%d7%aa%d7%97%d7%aa-%d7%93%d7%92%d7%9d-%d7%90%d7%9e%d7%99%d7%9c%d7%99%d7%94",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2024/04/מיטת-גאיה-נפתחת.jpg",
+   "price": 4146,
+   "regularPrice": 4146,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "13727",
+   "name": "מיטה מונטסורית דגם “ניקה”",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%99%d7%98%d7%94-%d7%9e%d7%95%d7%a0%d7%98%d7%a1%d7%95%d7%a8%d7%99%d7%aa-%d7%93%d7%92%d7%9d-%d7%a0%d7%99%d7%a7%d7%94",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2024/04/מיטת-ניקה1.jpg",
+   "price": 1704,
+   "regularPrice": 1704,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "14227",
+   "name": "מיטה מונטסורית דגם “פליפ”",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%99%d7%98%d7%94-%d7%9e%d7%95%d7%a0%d7%98%d7%a1%d7%95%d7%a8%d7%99%d7%aa-%d7%93%d7%92%d7%9d-%d7%a4%d7%9c%d7%99%d7%a4",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2024/05/מיטה-פליפ.jpg",
+   "price": 1836,
+   "regularPrice": 1836,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "14304",
+   "name": "מיטה מונטסורית דגם “גל”",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%99%d7%98%d7%94-%d7%9e%d7%95%d7%a0%d7%98%d7%a1%d7%95%d7%a8%d7%99%d7%aa-%d7%93%d7%92%d7%9d-%d7%92%d7%9c",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2024/05/מיטת-גל.jpg",
+   "price": 1815,
+   "regularPrice": 1815,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "14312",
+   "name": "מיטה מונטסורית דגם “עומר”",
+   "url": "https://yashas-wood.co.il/product/omer_bed",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2024/05/מיטת-עומר-2.jpg",
+   "price": 1815,
+   "regularPrice": 1815,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "22738",
+   "name": "מיטה מונטסורית נמוכה דגם “סאני”",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%99%d7%98%d7%94-%d7%9e%d7%95%d7%a0%d7%98%d7%a1%d7%95%d7%a8%d7%99%d7%aa-%d7%a0%d7%9e%d7%95%d7%9b%d7%94-%d7%93%d7%92%d7%9d-%d7%a1%d7%90%d7%a0%d7%99",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2025/03/מיטת-סאני-2.jpg",
+   "price": 1649,
+   "regularPrice": 1649,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "25772",
+   "name": "מדבקות קיר- קשת בוהו – גב מיטה- בקלות משדרגים את החדר!",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%93%d7%91%d7%a7%d7%95%d7%aa-%d7%a7%d7%99%d7%a8-%d7%a7%d7%a9%d7%aa-%d7%91%d7%95%d7%94%d7%95-%d7%92%d7%91-%d7%9e%d7%99%d7%98%d7%94-%d7%91%d7%a7%d7%9c%d7%95%d7%aa-%d7%9e%d7%a9%d7%93%d7%a8",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2025/05/מיטה-בוהו-שיק.jpg",
+   "price": 174,
+   "regularPrice": 174,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "26572",
+   "name": "בסיס מיטה זוגי עם מסגרת 180X200",
+   "url": "https://yashas-wood.co.il/product/%d7%91%d7%a1%d7%99%d7%a1-%d7%9e%d7%99%d7%98%d7%94-%d7%96%d7%95%d7%92%d7%99-%d7%a2%d7%9d-%d7%9e%d7%a1%d7%92%d7%a8%d7%aa-180x200",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2023/08/בסיס-מיטה-עם-מסגרת.jpg",
+   "price": 1121,
+   "regularPrice": 1121,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "41329",
+   "name": "מיטה מונטסורית רכה – צבע לבחירה",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%99%d7%98%d7%94-%d7%9e%d7%95%d7%a0%d7%98%d7%a1%d7%95%d7%a8%d7%99%d7%aa-%d7%a8%d7%9b%d7%94-%d7%a7%d7%a8%d7%9d",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2026/01/מיטה-רכה.jpg",
+   "price": 1749,
+   "regularPrice": 1749,
+   "stockStatus": "instock",
+   "badges": []
+  }
+ ],
+ "שרפרף": [
+  {
+   "id": "42856",
+   "name": "מארז גמילה – שרפרף הגבהה ומושב אסלה משפחתי",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%90%d7%a8%d7%96-%d7%92%d7%9e%d7%99%d7%9c%d7%94",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2026/02/מארז-גמילה.jpg",
+   "price": 279,
+   "regularPrice": 319,
+   "stockStatus": "instock",
+   "badges": [
+    {
+     "text": "מבצע!",
+     "kind": "sale",
+     "order": 10,
+     "selector": ".onsale.off-label",
+     "source": "site-scraper",
+     "sourceUrl": "https://yashas-wood.co.il/product/%d7%9e%d7%90%d7%a8%d7%96-%d7%92%d7%9e%d7%99%d7%9c%d7%94",
+     "observedAt": "2026-10-31T14:32:27.619Z"
+    },
+    {
+     "text": "18% הנחה",
+     "kind": "sale",
+     "order": 11,
+     "selector": ".matat_sale_badge",
+     "source": "site-scraper",
+     "sourceUrl": "https://yashas-wood.co.il/product/%d7%9e%d7%90%d7%a8%d7%96-%d7%92%d7%9e%d7%99%d7%9c%d7%94",
+     "observedAt": "2026-10-31T14:32:27.619Z"
+    },
+    {
+     "text": "6% הנחה",
+     "kind": "sale",
+     "order": 12,
+     "selector": ".matat_sale_badge",
+     "source": "site-scraper",
+     "sourceUrl": "https://yashas-wood.co.il/product/%d7%9e%d7%90%d7%a8%d7%96-%d7%92%d7%9e%d7%99%d7%9c%d7%94",
+     "observedAt": "2026-10-31T14:32:27.619Z"
+    },
+    {
+     "text": "25% הנחה",
+     "kind": "sale",
+     "order": 13,
+     "selector": ".matat_sale_badge",
+     "source": "site-scraper",
+     "sourceUrl": "https://yashas-wood.co.il/product/%d7%9e%d7%90%d7%a8%d7%96-%d7%92%d7%9e%d7%99%d7%9c%d7%94",
+     "observedAt": "2026-10-31T14:32:27.619Z"
+    },
+    {
+     "text": "7% הנחה",
+     "kind": "sale",
+     "order": 14,
+     "selector": ".matat_sale_badge",
+     "source": "site-scraper",
+     "sourceUrl": "https://yashas-wood.co.il/product/%d7%9e%d7%90%d7%a8%d7%96-%d7%92%d7%9e%d7%99%d7%9c%d7%94",
+     "observedAt": "2026-10-31T14:32:27.619Z"
+    }
+   ]
+  },
+  {
+   "id": "18951",
+   "name": "שרפרף משתנה",
+   "url": "https://yashas-wood.co.il/product/%d7%a9%d7%a8%d7%a4%d7%a8%d7%a3-%d7%9e%d7%a9%d7%aa%d7%a0%d7%94",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2024/11/שרפרף-משתנה-מציאון.jpg",
+   "price": 308,
+   "regularPrice": 308,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "7291",
+   "name": "שרפרף הגבהה לאסלה",
+   "url": "https://yashas-wood.co.il/product/%d7%a9%d7%a8%d7%a4%d7%a8%d7%a3-%d7%94%d7%92%d7%91%d7%94%d7%94-%d7%9c%d7%90%d7%a1%d7%9c%d7%94",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2023/03/מיוחד-לאסלה-1.jpeg",
+   "price": 209,
+   "regularPrice": 209,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "11312",
+   "name": "שרפרף עץ ופורמייקה – תצוגה",
+   "url": "https://yashas-wood.co.il/product/%d7%a1%d7%a4%d7%a1%d7%9c-%d7%a2%d7%a5-%d7%95%d7%a4%d7%95%d7%a8%d7%9e%d7%99%d7%99%d7%a7%d7%94-%d7%9c%d7%91%d7%a0%d7%94-%d7%9e%d7%aa%d7%a6%d7%95%d7%92%d7%94",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2024/01/עץ-ופורמייקה-מציאון.jpg",
+   "price": 139,
+   "regularPrice": 380,
+   "stockStatus": "instock",
+   "badges": [
+    {
+     "text": "מבצע!",
+     "kind": "sale",
+     "order": 10,
+     "selector": ".onsale.off-label",
+     "source": "site-scraper",
+     "sourceUrl": "https://yashas-wood.co.il/product/%d7%a1%d7%a4%d7%a1%d7%9c-%d7%a2%d7%a5-%d7%95%d7%a4%d7%95%d7%a8%d7%9e%d7%99%d7%99%d7%a7%d7%94-%d7%9c%d7%91%d7%a0%d7%94-%d7%9e%d7%aa%d7%a6%d7%95%d7%92%d7%94",
+     "observedAt": "2026-10-31T15:03:13.532Z"
+    },
+    {
+     "text": "35% הנחה",
+     "kind": "sale",
+     "order": 11,
+     "selector": ".matat_sale_badge",
+     "source": "site-scraper",
+     "sourceUrl": "https://yashas-wood.co.il/product/%d7%a1%d7%a4%d7%a1%d7%9c-%d7%a2%d7%a5-%d7%95%d7%a4%d7%95%d7%a8%d7%9e%d7%99%d7%99%d7%a7%d7%94-%d7%9c%d7%91%d7%a0%d7%94-%d7%9e%d7%aa%d7%a6%d7%95%d7%92%d7%94",
+     "observedAt": "2026-10-31T15:03:13.532Z"
+    },
+    {
+     "text": "41% הנחה",
+     "kind": "sale",
+     "order": 12,
+     "selector": ".matat_sale_badge",
+     "source": "site-scraper",
+     "sourceUrl": "https://yashas-wood.co.il/product/%d7%a1%d7%a4%d7%a1%d7%9c-%d7%a2%d7%a5-%d7%95%d7%a4%d7%95%d7%a8%d7%9e%d7%99%d7%99%d7%a7%d7%94-%d7%9c%d7%91%d7%a0%d7%94-%d7%9e%d7%aa%d7%a6%d7%95%d7%92%d7%94",
+     "observedAt": "2026-10-31T15:03:13.532Z"
+    },
+    {
+     "text": "11% הנחה",
+     "kind": "sale",
+     "order": 13,
+     "selector": ".matat_sale_badge",
+     "source": "site-scraper",
+     "sourceUrl": "https://yashas-wood.co.il/product/%d7%a1%d7%a4%d7%a1%d7%9c-%d7%a2%d7%a5-%d7%95%d7%a4%d7%95%d7%a8%d7%9e%d7%99%d7%99%d7%a7%d7%94-%d7%9c%d7%91%d7%a0%d7%94-%d7%9e%d7%aa%d7%a6%d7%95%d7%92%d7%94",
+     "observedAt": "2026-10-31T15:03:13.532Z"
+    }
+   ]
+  },
+  {
+   "id": "8149",
+   "name": "שרפרף אחסון",
+   "url": "https://yashas-wood.co.il/product/%d7%a9%d7%a8%d7%a4%d7%a8%d7%a3-%d7%90%d7%97%d7%a1%d7%95%d7%9f",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2023/03/אחסון-1.jpeg",
+   "price": 527,
+   "regularPrice": 527,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "9461",
+   "name": "שרפרף עץ ופורמייקה",
+   "url": "https://yashas-wood.co.il/product/%d7%a9%d7%a8%d7%a4%d7%a8%d7%a3-%d7%a2%d7%a5-%d7%95%d7%a4%d7%95%d7%a8%d7%9e%d7%99%d7%99%d7%a7%d7%94",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2023/07/שרפשרף.jpg",
+   "price": 263,
+   "regularPrice": 263,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "45173",
+   "name": "סט הגמילה המושלם של לריסה",
+   "url": "https://yashas-wood.co.il/product/%d7%a1%d7%98-%d7%94%d7%92%d7%9e%d7%99%d7%9c%d7%94-%d7%94%d7%9e%d7%95%d7%a9%d7%9c%d7%9d-%d7%a9%d7%9c-%d7%9c%d7%a8%d7%99%d7%a1%d7%94",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2026/04/סט-הגמילה-של-לריסה.jpg",
+   "price": 608,
+   "regularPrice": 666,
+   "stockStatus": "instock",
+   "badges": [
+    {
+     "text": "מבצע!",
+     "kind": "sale",
+     "order": 10,
+     "selector": ".onsale.off-label",
+     "source": "site-scraper",
+     "sourceUrl": "https://yashas-wood.co.il/product/%d7%a1%d7%98-%d7%94%d7%92%d7%9e%d7%99%d7%9c%d7%94-%d7%94%d7%9e%d7%95%d7%a9%d7%9c%d7%9d-%d7%a9%d7%9c-%d7%9c%d7%a8%d7%99%d7%a1%d7%94",
+     "observedAt": "2026-10-31T14:30:19.564Z"
+    },
+    {
+     "text": "12% הנחה",
+     "kind": "sale",
+     "order": 11,
+     "selector": ".matat_sale_badge",
+     "source": "site-scraper",
+     "sourceUrl": "https://yashas-wood.co.il/product/%d7%a1%d7%98-%d7%94%d7%92%d7%9e%d7%99%d7%9c%d7%94-%d7%94%d7%9e%d7%95%d7%a9%d7%9c%d7%9d-%d7%a9%d7%9c-%d7%9c%d7%a8%d7%99%d7%a1%d7%94",
+     "observedAt": "2026-10-31T14:30:19.564Z"
+    },
+    {
+     "text": "7% הנחה",
+     "kind": "sale",
+     "order": 12,
+     "selector": ".matat_sale_badge",
+     "source": "site-scraper",
+     "sourceUrl": "https://yashas-wood.co.il/product/%d7%a1%d7%98-%d7%94%d7%92%d7%9e%d7%99%d7%9c%d7%94-%d7%94%d7%9e%d7%95%d7%a9%d7%9c%d7%9d-%d7%a9%d7%9c-%d7%9c%d7%a8%d7%99%d7%a1%d7%94",
+     "observedAt": "2026-10-31T14:30:19.564Z"
+    }
+   ]
+  },
+  {
+   "id": "7312",
+   "name": "סט שולחנות משלימים ושישה שרפרפים",
+   "url": "https://yashas-wood.co.il/product/%d7%a1%d7%98-%d7%a9%d7%95%d7%9c%d7%97%d7%a0%d7%95%d7%aa-%d7%9e%d7%a9%d7%9c%d7%99%d7%9e%d7%99%d7%9d",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2023/03/117877737_297250584889728_1311097178214293060_n-e1597511351792-1.jpg",
+   "price": 1924,
+   "regularPrice": 1924,
+   "stockStatus": "instock",
+   "badges": []
+  }
+ ],
+ "מגדל למידה": [
+  {
+   "id": "11468",
+   "name": "מגדל למידה קומפקטי מתקפל",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%92%d7%93%d7%9c-%d7%9c%d7%9e%d7%99%d7%93%d7%94-%d7%a7%d7%95%d7%9e%d7%a4%d7%a7%d7%98%d7%99",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2024/01/מגדל-למידה-קומפקטי-3.jpg",
+   "price": 599,
+   "regularPrice": 599,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "7287",
+   "name": "מגדל למידה מתקפל לילדים ופעוטות דגם נורדי",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%92%d7%93%d7%9c-%d7%9c%d7%9e%d7%99%d7%93%d7%94-%d7%9e%d7%aa%d7%a7%d7%a4%d7%9c-%d7%9c%d7%99%d7%9c%d7%93%d7%99%d7%9d-%d7%95%d7%a4%d7%a2%d7%95%d7%98%d7%95%d7%aa-%d7%93%d7%92%d7%9d-%d7%a0%d7%95",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2023/03/75-1.jpg",
+   "price": 912,
+   "regularPrice": 912,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "7301",
+   "name": "מגדל למידה סו שף – מתכוונן",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%92%d7%93%d7%9c-%d7%9c%d7%9e%d7%99%d7%93%d7%94-%d7%a1%d7%95-%d7%a9%d7%a3",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2023/03/סו-שף-מתכוונן.jpg",
+   "price": 604,
+   "regularPrice": 604,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "7304",
+   "name": "מגדל למידה סו שף מתקפל לשולחן וכיסא",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%92%d7%93%d7%9c-%d7%9c%d7%9e%d7%99%d7%93%d7%94-%d7%a1%d7%95-%d7%a9%d7%a3-%d7%9e%d7%aa%d7%a7%d7%a4%d7%9c-%d7%9c%d7%a9%d7%95%d7%9c%d7%97%d7%9f-%d7%95%d7%9b%d7%99%d7%a1%d7%90",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2023/03/118810259_922800631574007_4593043786444586267_n-1-1.jpg",
+   "price": 802,
+   "regularPrice": 802,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "8598",
+   "name": "מגדל למידה מודולארי",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%92%d7%93%d7%9c-%d7%9c%d7%9e%d7%99%d7%93%d7%94-%d7%9e%d7%95%d7%93%d7%95%d7%9c%d7%90%d7%a8%d7%99",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2023/04/מגדל-למידה-מודולארי.jpeg",
+   "price": 1429,
+   "regularPrice": 1429,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "19089",
+   "name": "מגדל למידה קומפקטי מתקפל – תאומים",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%92%d7%93%d7%9c-%d7%9c%d7%9e%d7%99%d7%93%d7%94-%d7%a7%d7%95%d7%9e%d7%a4%d7%a7%d7%98%d7%99-%d7%9e%d7%aa%d7%a7%d7%a4%d7%9c-%d7%aa%d7%90%d7%95%d7%9e%d7%99%d7%9d",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2024/11/קומפקטי-תאומים-2.jpg",
+   "price": 934,
+   "regularPrice": 934,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "7305",
+   "name": "מגדל למידה סו שף לתאומים",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%92%d7%93%d7%9c-%d7%9c%d7%9e%d7%99%d7%93%d7%94-%d7%9c%d7%aa%d7%90%d7%95%d7%9e%d7%99%d7%9d",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2023/03/תאומים-מושלם-1.jpeg",
+   "price": 692,
+   "regularPrice": 692,
+   "stockStatus": "instock",
+   "badges": []
+  },
+  {
+   "id": "7335",
+   "name": "מגדל למידה מתקפל (זוגי) לתאומים “דאבל פליפ”",
+   "url": "https://yashas-wood.co.il/product/%d7%9e%d7%92%d7%93%d7%9c-%d7%9c%d7%9e%d7%99%d7%93%d7%94-%d7%9e%d7%aa%d7%a7%d7%a4%d7%9c-%d7%96%d7%95%d7%92%d7%99-%d7%9c%d7%aa%d7%90%d7%95%d7%9e%d7%99%d7%9d-%d7%93%d7%90%d7%91%d7%9c-%d7%a4%d7%9c",
+   "image": "https://yashas-wood.co.il/wp-content/uploads/2023/03/123135502_363181774762045_8203137994805579296_n-1.jpg",
+   "price": 989,
+   "regularPrice": 989,
+   "stockStatus": "instock",
+   "badges": []
+  }
+ ]
+}

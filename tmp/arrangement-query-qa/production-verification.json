@@ -1,0 +1,11 @@
+{
+  "dashboardURL": "https://www.semantix.co.il/dashboard/client?panel=results",
+  "newQueryInputInProductionBundle": true,
+  "studioHealth": {
+    "ok": true,
+    "service": "tenant-studio",
+    "revision": "32567e39e4a39ad585e15129aaee5b7d2f5a2bbf",
+    "customerProjectRecovery": true
+  },
+  "pass": true
+}

@@ -1,5 +1,5 @@
 import {test} from 'node:test';import assert from 'node:assert/strict';
-import {createSearchService} from './core/semantic.mjs';import {searchModel} from './core/gemini.mjs';import {chatModel,validateProfile} from './model.mjs';import {tools} from './core/studio-agent.mjs';
+import {createSearchService} from './core/semantic.mjs';import {generate,searchModel} from './core/gemini.mjs';import {chatModel,validateProfile} from './model.mjs';import {tools} from './core/studio-agent.mjs';
 const validProfile=()=>({name:'t',domain:'home',productTypes:{},colors:{},finishes:{},queryAliases:{},tagDefinitions:{},badgeCandidates:{},badgeRules:[]});
 const client={tenantId:'t',domain:'home',productTypes:{},colors:{},finishes:{},tagDefinitions:{},queryAliases:{},version:'1'};
 const products=[{id:'1',tenantId:'t',title:'צלחת עגולה מקרמיקה עם שוליים דקים',description:'',categories:['צלחות'],tags:[],colors:[],finishes:[],stockStatus:'instock',hidden:false,price:20,specifications:{חומר:'קרמיקה',צורה:'עגולה',שוליים:'דקים'}},{id:'2',tenantId:'t',title:'מגבת',categories:['מגבות'],tags:[],colors:[],finishes:[],stockStatus:'instock',hidden:false,price:10}];
@@ -24,14 +24,17 @@ test('a tenant deep model reaches both deep stages, and the agent can set and re
  assert.throws(()=>validateProfile({...validProfile(),pipeline:{maxCandidates:100,lightweightRouter:true,deepModel:'gpt-5'}}),/Invalid pipeline/);
  validateProfile({...validProfile(),pipeline:{maxCandidates:100,lightweightRouter:true,deepModel:'gemini-3.8-flash'}});
 });
-test('selectThinking applies to the selector only; deepThinking stays on interpretation',async()=>{
- const seen=[];const search=createSearchService(products,client,async({stage,thinking})=>{seen.push([stage,thinking]);return {data:stage==='interpret'?plan:{matches:[{id:'1',evidence:plan.requirements.map((_,requirement)=>({requirement,field:'title',quote:products[0].title}))}]}};},{deepThinking:'medium',selectThinking:'low'});
- await search({query:products[0].title});assert.deepEqual(seen,[['interpret','medium'],['select','low']]);
+test('deep search always asks the model for low thinking; env and tenant settings cannot change it',async()=>{
+ const saved={fetch:globalThis.fetch,key:process.env.GEMINI_API_KEY,thinking:process.env.STUDIO_SEARCH_THINKING},sent=[];
+ process.env.GEMINI_API_KEY='test';process.env.STUDIO_SEARCH_THINKING='high';
+ globalThis.fetch=async(url,options)=>{sent.push(JSON.parse(options.body).generationConfig?.thinkingConfig?.thinkingLevel?.toLowerCase());return new Response(JSON.stringify({candidates:[{content:{parts:[{text:'{}'}]},finishReason:'STOP'}]}),{status:200,headers:{'content-type':'application/json'}});};
+ try{for(const stage of ['interpret','select'])for(const model of [undefined,'gemini-3.8-flash'])await generate({stage,prompt:'x',schema:{type:'object'},model,thinking:'medium',deepThinking:'medium'});}
+ finally{globalThis.fetch=saved.fetch;for(const [k,v] of [['GEMINI_API_KEY',saved.key],['STUDIO_SEARCH_THINKING',saved.thinking]])if(v===undefined)delete process.env[k];else process.env[k]=v;}
+ assert.deepEqual(sent,['low','low','low','low']);
  const ctx={profile:{pipeline:{maxCandidates:100,lightweightRouter:true}}},tool=tools.configure_search;
- assert.equal(tool.run(ctx,{selectThinking:'low'}).selectThinking,'low');
- assert.throws(()=>tool.run(ctx,{selectThinking:'max'}),/selectThinking/);
- assert.throws(()=>validateProfile({...validProfile(),pipeline:{maxCandidates:100,lightweightRouter:true,selectThinking:'max'}}),/Invalid pipeline/);
- validateProfile({...validProfile(),pipeline:{maxCandidates:100,lightweightRouter:true,selectThinking:'low'}});
+ for(const args of [{deepThinking:'medium'},{selectThinking:'medium'},{deepThinking:'low'}])assert.throws(()=>tool.run(ctx,args),/thinking/);
+ assert.throws(()=>validateProfile({...validProfile(),pipeline:{maxCandidates:100,lightweightRouter:true,deepThinking:'medium'}}),/Invalid pipeline/);
+ validateProfile({...validProfile(),pipeline:{maxCandidates:100,lightweightRouter:true,deepThinking:'low',selectThinking:'low'}});
 });
 test('missing evidence and provider failures return explicitly unverified alternatives',async()=>{
  for(const fail of [false,true]){const search=createSearchService(products,client,async({stage})=>{if(fail)throw Error('provider failed');return {data:stage==='interpret'?plan:{matches:[]}}});const r=await search({query:'צלחת עגולה מקרימקה עם שוליים דקים'});assert.ok(r.matches.length>0);assert.ok(r.matches.every(p=>p.matchQuality==='alternative'));assert.equal(r.metadata.fullMatch,false);assert.equal(r.metadata.rankedByModel,false);}
@@ -125,10 +128,25 @@ test('nothing fits: the selector\'s own alternatives answer, with no second sele
  assert.equal(r.metadata.phase,'closest-alternatives');assert.equal(r.metadata.rankedByModel,true);
  assert.deepEqual(r.matches.map(p=>[p.id,p.matchQuality,p.alternativeReason]),[['1','alternative','קרוב בסוג המוצר']]);assert.equal(r.alternatives,undefined);
 });
-test('the selector gave no alternatives: the separate closest call still answers',async()=>{
- const stages=[];const search=createSearchService(products,client,async({stage})=>{stages.push(stage);return {data:stage==='interpret'?{...plan,requirements:['קומקום'],terms:['צלחת']}:stages.length===2?{matches:[],alternatives:[]}:{matches:[{id:'1',reason:'קרוב',missing:[]}]}};},{lightweightRouter:false});
+test('the selector found nothing related: no second selection call, and no unrelated products',async()=>{
+ const run=terms=>{const stages=[];const search=createSearchService(products,client,async({stage})=>{stages.push(stage);return {data:stage==='interpret'?{...plan,requirements:['קומקום'],terms}:{matches:[],alternatives:[]}};},{lightweightRouter:false});return search({query:'קומקום חשמלי נירוסטה גדול במיוחד'}).then(r=>({r,stages}));};
+ // Nothing carries the shopper's words or the interpretation's terms in its title: an honest empty answer, kept in the cache.
+ const none=await run(['קומקום']);
+ assert.deepEqual(none.stages,['interpret','select']);assert.equal(none.r.total,0);assert.equal(none.r.metadata.phase,'no-related-products');assert.equal(none.r.metadata.alternativesDeclined,true);
+ // A title that carries a term the interpretation named is still shown, labelled as an unverified alternative.
+ const titled=await run(['צלחת']);
+ assert.deepEqual(titled.stages,['interpret','select']);assert.ok(titled.r.total>0);assert.ok(titled.r.matches.every(p=>p.matchQuality==='alternative'&&/צלחת/.test(p.title)));
+ assert.equal(titled.r.metadata.phase,'closest-alternatives');assert.equal(titled.r.metadata.rankedByModel,false);
+});
+test('selected products that fail the evidence check are not a refusal: the separate closest call still answers',async()=>{
+ const stages=[];const search=createSearchService(products,client,async({stage})=>{stages.push(stage);return {data:stage==='interpret'?{...plan,requirements:['קומקום'],terms:['צלחת']}:stages.length===2?{matches:[{id:'1',evidence:[]}],alternatives:[]}:{matches:[{id:'1',reason:'קרוב',missing:[]}]}};},{lightweightRouter:false});
  const r=await search({query:'קומקום חשמלי נירוסטה גדול במיוחד'});
- assert.deepEqual(stages,['interpret','select','select']);assert.deepEqual(r.matches.map(p=>p.id),['1']);
+ assert.deepEqual(stages,['interpret','select','select']);assert.deepEqual(r.matches.map(p=>p.id),['1']);assert.equal(r.metadata.rankedByModel,true);
+});
+test('a store service question ("החזרות") gets no products, not closest alternatives',async()=>{
+ const stages=[];const search=createSearchService(products,client,async({stage})=>{stages.push(stage);return {data:stage==='interpret'?{...plan,categories:[],terms:[],requirements:[],intent:'שאלה לגבי מדיניות החזרות',clarification:'מחפשים מידע על החזרות?'}:{matches:[{id:'1',reason:'קרוב',missing:[]}]}};},{lightweightRouter:false});
+ const r=await search({query:'החזרות'});
+ assert.deepEqual(stages,['interpret']);assert.equal(r.status,'clarify');assert.deepEqual(r.matches,[]);assert.equal(r.metadata.notProduct,true);
 });
 test('the router runs beside the interpretation, and its answer cancels the deep stage',async()=>{
  const started=[];let releaseRouter,aborted=false;const gate=new Promise(r=>releaseRouter=r);
@@ -139,4 +157,16 @@ test('the router runs beside the interpretation, and its answer cancels the deep
  const pending=search({query:'מגבות'});await new Promise(r=>setTimeout(r,20));
  assert.deepEqual(started.sort(),['interpret','route']);releaseRouter();
  const r=await pending;assert.equal(r.metadata.phase,'router-lexical');assert.deepEqual(r.matches.map(p=>p.id),['2']);assert.equal(aborted,true);
+});
+test('the named author outranks a catalog-wide model term and a category hint in the candidates the selector reads',async()=>{
+ // 60 novels share the hinted category and the word "books"; the author's two books have the highest ids.
+ const shelf=Array.from({length:60},(_,i)=>({id:'a'+String(i).padStart(2,'0'),tenantId:'t',title:'רומן '+i,description:'one of the best books of the year',categories:['מתח'],tags:[],colors:[],finishes:[],stockStatus:'instock',hidden:false,price:50,specifications:{author:'סופר '+i}}));
+ const own=[{id:'z1',tenantId:'t',title:'עוזרת הבית',description:'',categories:['ספרים בעברית'],tags:[],colors:[],finishes:[],stockStatus:'instock',hidden:false,price:90,specifications:{author:'פרידה מקפדן'}},{id:'z2',tenantId:'t',title:'הקולגה',description:'',categories:['ספרים בעברית'],tags:[],colors:[],finishes:[],stockStatus:'instock',hidden:false,price:90,specifications:{author:'פרידה מקפדן'}}];
+ let read=[];const search=createSearchService([...shelf,...own],client,async({stage,prompt})=>{
+  if(stage==='interpret')return {data:{...plan,categories:['מתח'],terms:['Frieda McFadden','פרידה מקפדן','books'],requirements:['ספרים מאת פרידה מקפדן']}};
+  // The first selection reads the deep candidates; a later closest-alternatives call ranks on its own.
+  if(!read.length)read=JSON.parse(prompt.slice(prompt.lastIndexOf('DATA ')+5)).candidates.map(c=>c.id);return {data:{matches:[],alternatives:[]}};
+ },{selectCandidates:24,lightweightRouter:false});
+ await search({query:'Frieda McFadden'});
+ assert.deepEqual(read.slice(0,2),['z1','z2']);
 });

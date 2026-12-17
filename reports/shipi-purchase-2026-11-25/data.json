@@ -1,0 +1,4460 @@
+{
+  "version": "shipi-paid-order-product-evidence-v1",
+  "generatedAt": "2026-11-25T08:09:26.000Z",
+  "timezone": "Asia/Jerusalem",
+  "window": {
+    "from": "2026-11-16T06:31:31.000Z",
+    "matureSearchesUntil": "2026-11-24T08:09:26.000Z",
+    "observedUntil": "2026-11-25T08:09:26.000Z",
+    "followUpHours": 24
+  },
+  "rollout": {
+    "percent": null,
+    "consistent": true,
+    "updatedAt": null
+  },
+  "head": {
+    "revision": 31,
+    "digest": "f7bf0a55c65d248a6cd96082",
+    "publishedAt": "2026-11-24T13:07:10.723Z"
+  },
+  "sources": {
+    "queries": 7701,
+    "product_clicks": 8815,
+    "cart": 2983,
+    "checkout_events": 684,
+    "truncated": false
+  },
+  "quality": {
+    "noControlGroup": true,
+    "excludedBotOrTestBrowsers": 0,
+    "duplicateOrders": 0,
+    "conflictingOrders": 0,
+    "invalidMoneyOrders": 0,
+    "recordedOrderContext": 0.9912280701754386,
+    "queryIds": 0,
+    "visitIds": 0,
+    "searchRowsWithoutBrowser": 38,
+    "allCheckoutEvents": 684,
+    "paidUniqueOrders": 684,
+    "firstPaidOrderAt": "2026-11-16T06:31:31.000Z",
+    "latestPaidOrderAt": "2026-11-25T07:49:12.000Z",
+    "allRecordedPaidOrderTotals": {
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 159845.42
+        }
+      ],
+      "unknownOrders": 0
+    },
+    "checkoutRowsWithoutBrowser": 6
+  },
+  "funnel": {
+    "matureSearchBrowsers": 2424,
+    "pendingSearchBrowsers": 309,
+    "matureSearchEvents": 6064,
+    "recordedSearchBrowsers": 2733,
+    "searchBrowserBuyers": 175,
+    "searchBrowserOrders": 178,
+    "searchBrowserPurchaseRate": 0.0721947194719472,
+    "searchBrowserOrderTotals": {
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 51316.41
+        }
+      ],
+      "unknownOrders": 0
+    },
+    "clickedMatchingProduct": {
+      "orders": 114,
+      "buyers": 113,
+      "matchedLines": 147,
+      "quantity": 162,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 22276.39
+        }
+      ],
+      "unknownValueLines": 0
+    },
+    "clickedMatchingProductAndServerCart": {
+      "orders": 111,
+      "buyers": 110,
+      "matchedLines": 141,
+      "quantity": 156,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 21857.39
+        }
+      ],
+      "unknownValueLines": 0
+    },
+    "productPurchaseRate": 0.04661716171617162
+  },
+  "recovery": {
+    "previouslyZeroExactQuery": {
+      "orders": 0,
+      "buyers": 0,
+      "matchedLines": 0,
+      "quantity": 0,
+      "reportedItemValue": [],
+      "unknownValueLines": 0
+    },
+    "terms": [],
+    "incrementalRevenue": null,
+    "interpretation": "Historical exact-query zero results show past failures; they do not establish that these orders would not otherwise have occurred. Advanced-mode purchases are not equivalent to previously failed searches."
+  },
+  "nativeReplay": {
+    "complete": true,
+    "checkedTerms": 137,
+    "totalTerms": 137,
+    "validTerms": 137,
+    "zeroResultTerms": 35,
+    "purchasedValueOnNativeZeroQueries": {
+      "orders": 30,
+      "buyers": 30,
+      "matchedLines": 38,
+      "quantity": 46,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 4134
+        }
+      ],
+      "unknownValueLines": 0
+    },
+    "terms": [
+      {
+        "query": "רובוט מיקי",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 289
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "423358",
+            "name": "רובוט אינטראקטיבי חכם לילדים, צעצוע חינוכי עם תמיכה בעברית וחיבור ל-ChatGPT בצבע כחול | MAiKi"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "usb-c to magsafe 3",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 229
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "184781",
+            "name": "כבל USB-C ל-MagSafe 3 באורך 2 מטר למקבוק פרו | Apple"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "מגן אוטרבוקס לאייפון 17 פרו מקס",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 215
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "378452",
+            "name": "כיסוי קשיח לאייפון 17 פרו מקס שחור OtterBox Defender Pro | תומך MagSafe עם הגנה מקיפה כולל לשקע טעינה ולכפתורים"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "כבל סנכרון וטעינה c usb type סמסונג לבן",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 7,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 203
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "280405",
+            "name": "כבל סנכרון וטעינה Type-C ל-Type-C מקורי באורך 0.8 מטר Samsung לבן"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "google 10 pro",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 2,
+        "quantity": 2,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 198
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "375601",
+            "name": "כיסוי לגוגל פיקסל 10 פרו שקוף תומך Pixelsnap קשיח במיוחד | OtterBox Symmetry"
+          },
+          {
+            "id": "375730",
+            "name": "מגן מסך סיליקון לגוגל פיקסל 10 פרו חזק במיוחד | Miracase"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "otterbox s26 ultra",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 179
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "419983",
+            "name": "מגן קשיח לגלקסי S26 אולטרה שקוף/סגול OtterBox Defender Pro XT | תומך טעינה מגנטית עם עמידות צבאית"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "כפפות נגד מים ורוח לאופנוע",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 179
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "llm"
+        ],
+        "products": [
+          {
+            "id": "341079",
+            "name": "מעמד לאופנוע עם טעינה אלחוטית ומסך עמיד למים | Kewig M18L-A1"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "רצועות ומגן לשעון אפל ווטש 7 41 מ״מ",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 2,
+        "quantity": 2,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 158
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "llm"
+        ],
+        "products": [
+          {
+            "id": "209433",
+            "name": "רצועה לשעון אפל 41 מ\"מ סיליקון עם מגן מסך סדרה 7 צהוב Skech Strap"
+          },
+          {
+            "id": "209436",
+            "name": "רצועה שעון אפל 41 מ\"מ סיליקון עם מגן מסך סדרה 7 ורוד Skech Strap"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "otterbox symmetry iphone 16 pro",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 149
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "316380",
+            "name": "כיסוי Symmetry שחור לאייפון 16 פרו תומך MagSafe להגנה מיטבית OtterBox"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "כיסוי ל-samsung tab s10 fe plus",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 149
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "373944",
+            "name": "כיסוי ומגן מסך זכוכית לגלקסי טאב S10 FE פלוס שחור עם מקום לעט | PureGear"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "otterbox iphone 13 pro max",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 149
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "179690",
+            "name": "כיסוי שקוף לאייפון 13 פרו מקס Otterbox Symmetry תומך MagSafe עם אחריות לשנה"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "ולרי samsung galaxy a06 4gb + 128gb",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 2,
+        "quantity": 2,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 148
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "llm"
+        ],
+        "products": [
+          {
+            "id": "320462",
+            "name": "כיסוי שקוף Hard Shell לסמסונג גלקסי A06 קשיח עם במפרים בולמי זעזועים PureGear"
+          },
+          {
+            "id": "326444",
+            "name": "מגן מסך זכוכית לסמסונג גלקסי A06 איכותי PureGear Advanced 3D Glass"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "puregear iphone 13 pro",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 139
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "179992",
+            "name": "כיסוי לאייפון 13 פרו שחור חזק עם במפרים בולמי זעזועים PureGear DualTek"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "כיסוי לסמרטפון ס 24 סיליקון",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 2,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 138
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "llm"
+        ],
+        "products": [
+          {
+            "id": "281876",
+            "name": "כיסוי לגלקסי S24 שחור סיליקון Grip Case"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "מגן שעון אייפל 40",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 119
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "llm"
+        ],
+        "products": [
+          {
+            "id": "195739",
+            "name": "כיסוי ל-Apple Watch כסוף 40 מ\"מ Raptic Edge"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "s25 plus מגן מסך זכוכית",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 109
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "342096",
+            "name": "מגן מסך זכוכית OtterBox לגלקסי S25 פלוס עם ערכה להדבקה עצמית פשוטה"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "מגן מסך אייפד a16 11 אינ",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 99
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "llm"
+        ],
+        "products": [
+          {
+            "id": "281808",
+            "name": "מגן מסך סיליקון לאייפד 11 A16 ואייפד 10.9 PureGear"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "otterbox iphone13",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 98
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "236532",
+            "name": "כיסוי לאייפון 13 שקוף Otterbox React דק ועמיד במיוחד"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "jbl אוזניות type c נוחות לאוזןש",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 97
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "440777",
+            "name": "אוזניות ריצה חוטיות שחורות-אפורות בחיבור Type-C עם JBL Pure Bass, עמידות IP65 והתאמה מושלמת לאימונים | JBL Endurance Run 3 USB-C"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "מגן מסך s26 ultra",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 97
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "427165",
+            "name": "מגן מסך זכוכית לגלקסי S26 אולטרה להגנה על המסך | OtterBox"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "אוזניות לריצה",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 97
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "440777",
+            "name": "אוזניות ריצה חוטיות שחורות-אפורות בחיבור Type-C עם JBL Pure Bass, עמידות IP65 והתאמה מושלמת לאימונים | JBL Endurance Run 3 USB-C"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "איבוד",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 89
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "211024",
+            "name": "Galaxy SmartTag2 גלקסי טאג למציאת חפצים בקלות מקורי - יחידה אחת"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "כיסוי אייפון17 אייר",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 89
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "377414",
+            "name": "כיסוי מעמד לאייפון 17 אייר שקוף תומך MagSafe עם רגלית מובנית | Grip Case Matrix"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "galaxy tab s6 smp613 כיסוי סבובי",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 89
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "llm"
+        ],
+        "products": [
+          {
+            "id": "175804",
+            "name": "כיסוי לגלקסי טאב S6 לייט ספר דמוי עור שחור"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "מגן אייפד a2602",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 79
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "llm"
+        ],
+        "products": [
+          {
+            "id": "236366",
+            "name": "כיסוי ל iPad 10.2 2020 8th קשיח במיוחד Dulero שחור עם רצועה וסטנד לצפייה כיסוי חזק במיוחד עם הגנה משולשת"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "מגן מסך שומר פרטיות s22plus",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 79
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "347417",
+            "name": "מגן מסך זכוכית פרטיות דק ביותר לגלקסי S22 פלוס להגנה מירבית | 0.18MM Privacy"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "נרתיקים אטומים למים",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 2,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 78
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "468056",
+            "name": "נרתיק אטום למים שחור IPX8 עד 10 מטרים לסמארטפון וחפצים אישיים | Yesido WB66"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "כיסוי קשיח לסמסונג a72",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 69
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "169754",
+            "name": "כיסוי לגלקסי A72 שחור קשיח שתי שכבות Toiko X-Guard"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "galaxy s24 ultra מדבקה",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 69
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "347267",
+            "name": "מגן מסך זכוכית מחוסמת דק ביותר לגלקסי S24 אולטרה להגנה מירבית | 0.18MM"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "מגן מסך איפון 17 פרו מקס",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 59
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "376191",
+            "name": "מגן מסך פרטיות לאייפון 17 פרו מקס חזק במיוחד | Miracase"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "מדבקה לאייפד 13",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 49
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "llm"
+        ],
+        "products": [
+          {
+            "id": "377461",
+            "name": "מגן מסך זכוכית לאייפד אייר 13 M3 עמיד ואיכותי | הגנה מושלמת לכל נפילה ונגיעה"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "מגן זכוכית קדמי a2602",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 45
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "llm"
+        ],
+        "products": [
+          {
+            "id": "136011",
+            "name": "מגן מסך זכוכית איכותי לטאבלט אייפד 10.2 אינץ'"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "מגן מסך שומר פרטיות גלקסי s26 פלוס",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 44
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "text"
+        ],
+        "products": [
+          {
+            "id": "420955",
+            "name": "מגן פרטיות זכוכית לגלקסי S26 פלוס עם דבק מלא +PRO | להגנה מקסימלית וסינון צפייה מהצד"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "מגן מסך לשעון 40 אייפל",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 29
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "llm"
+        ],
+        "products": [
+          {
+            "id": "243824",
+            "name": "מגן מסך Apple Watch 40 mm  חזק במיוחד וקל להדבקה"
+          }
+        ],
+        "historicalZero": []
+      },
+      {
+        "query": "אוזניות חיבוק aux",
+        "orders": 1,
+        "buyers": 1,
+        "matchedLines": 1,
+        "quantity": 1,
+        "reportedItemValue": [
+          {
+            "currency": "ILS",
+            "amount": 29
+          }
+        ],
+        "unknownValueLines": 0,
+        "modes": [
+          "llm"
+        ],
+        "products": [
+          {
+            "id": "127978",
+            "name": "אוזניות ספורט מקוריות לבנות עם מיקרופון מובנה, איכות שמע גבוהה ותאימות לכל המכשירים | Samsung Earphones 3.5mm"
+          }
+        ],
+        "historicalZero": []
+      }
+    ],
+    "method": "Current WordPress HTML search before JavaScript injection; an original-search replay today, not a historical snapshot or randomized counterfactual. Only explicit zero-result pages qualify as native zero. Missing purchased products from the first page do not qualify as absent from all results.",
+    "interpretation": "Observed paid merchandise value linked to queries that return zero products in the current native HTML search. It is not proof of incremental revenue or how the search behaved on the purchase date."
+  },
+  "modes": [
+    {
+      "mode": "text",
+      "orders": 104,
+      "buyers": 103,
+      "matchedLines": 130,
+      "quantity": 144,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 20898.39
+        }
+      ],
+      "unknownValueLines": 0
+    },
+    {
+      "mode": "llm",
+      "orders": 12,
+      "buyers": 12,
+      "matchedLines": 17,
+      "quantity": 18,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 1378
+        }
+      ],
+      "unknownValueLines": 0
+    }
+  ],
+  "terms": [
+    {
+      "query": "a57 512",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 1819
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "458000",
+          "name": "טלפון סלולרי סמסונג גלקסי A57 אפור בנפח 12GB/512GB עם AI, מסך 6.7\", מצלמת 50MP וסוללה חזקה | ייבוא מקביל | Samsung Galaxy A57 5G"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "רמקול bluetooth אלחוטי נייד שחור עם עמידות ip54 וצליל 360° מרחבי | marshall kilburn iii",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 1289
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "456389",
+          "name": "רמקול Bluetooth אלחוטי נייד שחור עם עמידות IP54 וצליל 360° מרחבי | Marshall Kilburn III"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "willen",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 798
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "326465",
+          "name": "רמקול Bluetooth נייד קומפקטי Marshall Willen II שחור | עם סאונד עוצמתי, IP67 ומיקרופון מובנה"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מסך נייד 14\" fhd ללפטופ עם חיבורי usb-c ו-hdmi מתכוונן | s1 dual screen extender",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 777
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "359726",
+          "name": "מסך נייד 14\" FHD ללפטופ עם חיבורי USB-C ו-HDMI מתכוונן | S1 Dual Screen Extender"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "buds",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 579
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "429487",
+          "name": "אוזניות גלקסי באדס 4 פרו שחורות עם סינון רעשים אדפטיבי, סאונד Hi-Fi ‎24bit/96kHz וסוללה עוצמתית | יבואן רשמי | Samsung Galaxy Buds4 Pro"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "גימבל",
+      "orders": 2,
+      "buyers": 2,
+      "matchedLines": 2,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 538
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "367834",
+          "name": "גימבל לסמארטפון DJI Osmo Mobile 7P אפור | 3 צירים עם חצובה, מוט סלפי ומודול מובנה מתקדם"
+        },
+        {
+          "id": "298351",
+          "name": "גימבל חצובה ומוט סלפי עם תאורת LED מתכוונן 360° לצילום מושלם | Q09"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "skullcandy",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 385
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "343503",
+          "name": "אוזניות אלחוטיות שחורות Skullcandy Hesh Evo עם סאונד איכותי וסוללה עוצמתית"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "apple sleeve",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 370.44
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "308130",
+          "name": "תיק מעטפה למקבוק פרו 16 אינץ׳ כחול מידנייט עור מקורי Apple Leather Sleeve for MacBook"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "ipad 2025",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 319
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "222495",
+          "name": "כיסוי לאייפד דור 11 A16 ואייפד 10.9 דור 10 2022 הכיסוי החזק בעולם Otterbox Defender"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "jbl flip 7",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 315
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "359236",
+          "name": "רמקול אלחוטי JBL Flip 7 אדום | סאונד איכותי ועוצמתי במיוחד"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "jbl 7",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 315
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "358686",
+          "name": "רמקול אלחוטי JBL Flip 7 שחור | סאונד איכותי ועוצמתי במיוחד"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "airpods 3 pro",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 299
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "391316",
+          "name": "כיסוי טעינה לאיירפודס פרו 3 מקורי | Apple AirPods Pro 3 Case"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "carplay",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 298
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "467856",
+          "name": "מתאם אלחוטי לרכב CarPlay ו-Android Auto עם Wi-Fi תלת-תדרי | Yesido KM31"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "רובוט מיקי",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 289
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "423358",
+          "name": "רובוט אינטראקטיבי חכם לילדים, צעצוע חינוכי עם תמיכה בעברית וחיבור ל-ChatGPT בצבע כחול | MAiKi"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "אוזניות",
+      "orders": 2,
+      "buyers": 2,
+      "matchedLines": 2,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 278
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "328300",
+          "name": "אוזניות JBL Wave Beam שחורות עם סאונד עוצמתי | 12 חודשי אחריות"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "usb-c to magsafe 3",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 229
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "184781",
+          "name": "כבל USB-C ל-MagSafe 3 באורך 2 מטר למקבוק פרו | Apple"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כיסוי z 8",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 219
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "453789",
+          "name": "כיסוי קשיח שחור לגלקסי Z פולד 8 עם מגנטים מובנים וטעינה אלחוטית מהירה במיוחד | OtterBox Defender Series Pro XT"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "pixel pro 11 xl",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 219
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "456286",
+          "name": "כיסוי קשיח לגוגל פיקסל 11 פרו XL שחור תומך טעינה מגנטית עם הגנה מקיפה כולל לשקע טעינה ולכפתורים | OtterBox Defender Pro for Pixel 11 Pro XL"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "z fold 8 ultra",
+      "orders": 2,
+      "buyers": 2,
+      "matchedLines": 2,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 218
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "453930",
+          "name": "כיסוי גמיש שקוף לגלקסי Z פולד 8 אולטרה עם מגנטים מובנים, הגנה מלאה וטעינה מגנטית | PureGear Flex Shell Galaxy Z Fold 8 Ultra"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מקלדת ועכבר אלחוטיים",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 217
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "189652",
+          "name": "עכבר ומקלדת אלחוטיים דקים ואיכותיים למחשב Logitech MK470 שחור"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "אייפון 17 מגן עם מגנט",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 215
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "378432",
+          "name": "כיסוי קשיח לאייפון 17 כחול OtterBox Defender Pro | תומך MagSafe עם הגנה מקיפה כולל לשקע טעינה ולכפתורים"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מגן אוטרבוקס לאייפון 17 פרו מקס",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 215
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "378452",
+          "name": "כיסוי קשיח לאייפון 17 פרו מקס שחור OtterBox Defender Pro | תומך MagSafe עם הגנה מקיפה כולל לשקע טעינה ולכפתורים"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מגן לאייפון 17 pro",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 210.33
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "378440",
+          "name": "כיסוי קשיח לאייפון 17 פרו שחור OtterBox Defender Pro | תומך MagSafe עם הגנה מקיפה כולל לשקע טעינה ולכפתורים"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "אוזניות usb",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 2,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 208
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "127809",
+          "name": "אוזניות עם מיקרופון וווליום לשליטת העוצמה SILVER LINE HS010V USB"
+        },
+        {
+          "id": "315239",
+          "name": "אוזניות Logitech H390 שחורות עם מיקרופון וחיבור USB למחשב"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כבל סנכרון וטעינה c usb type סמסונג לבן",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 7,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 203
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "280405",
+          "name": "כבל סנכרון וטעינה Type-C ל-Type-C מקורי באורך 0.8 מטר Samsung לבן"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "חצובה למצלמה",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 199
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "278120",
+          "name": "חצובה מקצועית קלת משקל 2.05 מטר לסמארטפון או מצלמה | TRIPOD F-580ST"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "hoco y46",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 199
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "466785",
+          "name": "שעון חכם כסוף עם תמיכה ב-Apple Find My, שיחות Bluetooth 5.3 ומסך HD איכותי | HOCO Y46"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "google 10 pro",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 2,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 198
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "375601",
+          "name": "כיסוי לגוגל פיקסל 10 פרו שקוף תומך Pixelsnap קשיח במיוחד | OtterBox Symmetry"
+        },
+        {
+          "id": "375730",
+          "name": "מגן מסך סיליקון לגוגל פיקסל 10 פרו חזק במיוחד | Miracase"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כיסוי עור קקטוס",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 193
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "378587",
+          "name": "כיסוי עור קקטוס לאייפון 17 פרו כחול OtterBox Symmetry Cactus | תומך MagSafe למראה ותחושת פרימיום"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "l22",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 189
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "462605",
+          "name": "ערכת 2 מיקרופונים אלחוטיים שחורים עם ENC, נרתיק טעינה וחיבור USB-C + Lightning איכותי | HOCO L22"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כיסוי לאייפון 16 כחול otterbox",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 189
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "315838",
+          "name": "כיסוי לאייפון 16 כחול OtterBox Defender תומך MagSafe"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "בודד",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 179
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "334350",
+          "name": "אוזניית איירפודס 4 בודדת ימין מקורית Apple AirPods 4 Right Replacement"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "otterbox s26 ultra",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 179
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "419983",
+          "name": "מגן קשיח לגלקסי S26 אולטרה שקוף/סגול OtterBox Defender Pro XT | תומך טעינה מגנטית עם עמידות צבאית"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כפפות נגד מים ורוח לאופנוע",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 179
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "341079",
+          "name": "מעמד לאופנוע עם טעינה אלחוטית ומסך עמיד למים | Kewig M18L-A1"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מעמד טאבלט",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 179
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "300381",
+          "name": "סטנד רצפתי מתכתי מתכוונן לסמארטפונים וטאבלטים עד 12.9 אינץ' עם תושבת למגוון זווית צפייה | P86L"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "סוללת גיבוי מגנטית",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 169
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "457574",
+          "name": "סוללת גיבוי מגנטית מקורית סמסונג Qi2 ‏15W עם USB-C ‏25W ומעמד מתקפל | Samsung Magnet Wireless Battery Pack 5Ah"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "6942314414675",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 169
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "393550",
+          "name": "מפוח טורבו עוצמתי נייד עם 100 רמות מהירות, סוללת 4000mAh, נטען וקל משקל | Yesido YF19"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כיסוי אייפון 13 פרו",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 159
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "207829",
+          "name": "מגן אייפון 13 פרו שקוף תומך Mag-Safe חזק במיוחד Gear4 Crystal"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "רצועות ומגן לשעון אפל ווטש 7 41 מ״מ",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 2,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 158
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "209433",
+          "name": "רצועה לשעון אפל 41 מ\"מ סיליקון עם מגן מסך סדרה 7 צהוב Skech Strap"
+        },
+        {
+          "id": "209436",
+          "name": "רצועה שעון אפל 41 מ\"מ סיליקון עם מגן מסך סדרה 7 ורוד Skech Strap"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כיסוי קשיח לאייפון 18 פרו מקס",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 158
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "460718",
+          "name": "כיסוי שקוף קשיח לאייפון 18 פרו מקס תומך MagSafe עם שוליים מוגבהים | PureGear Hard Shell"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "גלקסי s23 סגול",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 149
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "229383",
+          "name": "כיסוי לגלקסי S23 סגול Otterbox Symmetry הכיסוי החזק בעולם"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "otterbox symmetry iphone 16 pro",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 149
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "316380",
+          "name": "כיסוי Symmetry שחור לאייפון 16 פרו תומך MagSafe להגנה מיטבית OtterBox"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מתאם אלחוטי",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 149
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "467856",
+          "name": "מתאם אלחוטי לרכב CarPlay ו-Android Auto עם Wi-Fi תלת-תדרי | Yesido KM31"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "דש אלחוטי type c",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 149
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "445707",
+          "name": "מיקרופון דש אלחוטי Type-C עם איכות שמע מקצועית וסינון רעשים | HOCO L27"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כיסוי ל-samsung tab s10 fe plus",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 149
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "373944",
+          "name": "כיסוי ומגן מסך זכוכית לגלקסי טאב S10 FE פלוס שחור עם מקום לעט | PureGear"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כיסוי שקוף גלקסי s25",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 149
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "341793",
+          "name": "כיסוי Symmetry שקוף לגלקסי S25 תומך Magnets להגנה מיטבית OtterBox"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "otterbox pixel 11",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 149
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "456140",
+          "name": "כיסוי לגוגל פיקסל 11 פרו שקוף דק עם מגנטים והגנה מושלמת למכשיר | OtterBox Lumen Magnets Case for Pixel 11 Pro"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "otterbox iphone 13 pro max",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 149
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "179690",
+          "name": "כיסוי שקוף לאייפון 13 פרו מקס Otterbox Symmetry תומך MagSafe עם אחריות לשנה"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "ולרי samsung galaxy a06 4gb + 128gb",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 2,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 148
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "320462",
+          "name": "כיסוי שקוף Hard Shell לסמסונג גלקסי A06 קשיח עם במפרים בולמי זעזועים PureGear"
+        },
+        {
+          "id": "326444",
+          "name": "מגן מסך זכוכית לסמסונג גלקסי A06 איכותי PureGear Advanced 3D Glass"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "samsung galaxy a07",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 2,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 148
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "381615",
+          "name": "כיסוי שקוף קשיח לגלקסי A07 תומך טעינה אלחוטית עם שוליים מוגבהים | PureGear Hard Shell"
+        },
+        {
+          "id": "376629",
+          "name": "מגן מסך זכוכית לגלקסי A07 להגנה מקצה לקצה | PureGear Advanced 3D Glass"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "puregear iphone 13 pro",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 139
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "179992",
+          "name": "כיסוי לאייפון 13 פרו שחור חזק עם במפרים בולמי זעזועים PureGear DualTek"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כיסוי לאייפון 11 פרו מקס",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 139
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "247538",
+          "name": "כיסוי לאייפון 11 פרו מקס שחור חזק עם במפרים בולמי זעזועים PureGear DualTek"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כיסוי לסמרטפון ס 24 סיליקון",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 138
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "281876",
+          "name": "כיסוי לגלקסי S24 שחור סיליקון Grip Case"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כיסוי שקוף אייפון 16 פרו מקס",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 135
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "316351",
+          "name": "כיסוי Symmetry שקוף לאייפון 16 פרו מקס להגנה מיטבית OtterBox"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "אייפון 15",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 134.1
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "260502",
+          "name": "כיסוי שחור לאייפון 15 Otterbox Symmetry תומך MagSafe חזק ועמיד"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "עיסוי",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 134.1
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "468002",
+          "name": "אקדח עיסוי מיני נייד עם 3 דרגות עוצמה, מנוע שקט ו־4 ראשי עיסוי | Yesido MG61"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "חצובה מתקפל",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 129
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "387459",
+          "name": "מוט סלפי חצובה מתקפל ונפתח עד 43 ס״מ עם שלט בלוטות', סיבוב 360°, קומפקטי במיוחד | Yesido SF29"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מגן מסך s23 פלוס",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 129
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "230903",
+          "name": "מגן מסך אוטרבוקס לגלקסי S23 פלוס דמוי זכוכית חזק Otterbox Alpha Flex"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כיסוי אייפון 16 פרו מקס",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 127.5
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "316353",
+          "name": "כיסוי Symmetry שקוף ורוד נצנצים לאייפון 16 פרו מקס להגנה מיטבית OtterBox"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מטען c למחשב",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 127
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "363682",
+          "name": "מטען אוניברסלי למחשב נייד עם חיבור Type-C בהספק 100W שחור | Protec DM513"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מגן שעון אייפל 40",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 119
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "195739",
+          "name": "כיסוי ל-Apple Watch כסוף 40 מ\"מ Raptic Edge"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "דואו",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 119
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "467795",
+          "name": "כיסוי שקוף לאייפון דואו iPhone Duo דק במיוחד עם תמיכה ב-MagSafe והגנה היקפית | PureGear Slim Shell MagSafe"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "התקן זיכרון",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 119
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "211320",
+          "name": "זיכרון נייד USB-C בנפח 128 גיגה לסמארטפון ולמחשב USB-C ל-USB"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "react 18",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 114.9
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "379553",
+          "name": "מגן שקוף לאייפון 17 פרו / אייפון 18 פרו OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "otterbox s26",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 114.9
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "434700",
+          "name": "מגן שקוף-שחור לגלקסי S26 איכותי OtterBox React | תומך בטעינה אלחוטית, להגנה חזקה בתקן צבאי"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כיסוי נצנצים אייפון 17 פרו מקס",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 114.9
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "379623",
+          "name": "מגן שקוף נצנצים לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "s25 plus מגן מסך זכוכית",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 109
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "342096",
+          "name": "מגן מסך זכוכית OtterBox לגלקסי S25 פלוס עם ערכה להדבקה עצמית פשוטה"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "otterbox s25",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 109
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "342089",
+          "name": "מגן מסך זכוכית OtterBox לגלקסי S25 עם ערכה להדבקה עצמית פשוטה"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "פולד 8",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 109
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "453935",
+          "name": "כיסוי גמיש שחור לגלקסי Z פולד 8 עם מגנטים מובנים, הגנה מלאה וטעינה מגנטית | PureGear Flex Shell Galaxy Z Fold 8 Wide"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כיסוי 17 פרו מקס",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 106
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "384086",
+          "name": "כיסוי לאייפון 17 פרו מקס שקוף תומך MagSafe להגנה מנפילות קשות במיוחד | ZAGG Crystal Palace Snap"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "גימבל מתקפל עם שלט, תאורת led וסיבוב 360° | l18s",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 99
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "351030",
+          "name": "גימבל מתקפל עם שלט, תאורת LED וסיבוב 360° | L18s"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מגן מסך אייפד a16 11 אינ",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 99
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "281808",
+          "name": "מגן מסך סיליקון לאייפד 11 A16 ואייפד 10.9 PureGear"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "עט לאייפד",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 99
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "208372",
+          "name": "עט טאץ׳ לאייפד שחור Note Pen Target איכותי ומדויק במיוחד מתאים גם לסמארטפון"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מגן מסך s26",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 99
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "452214",
+          "name": "מגן מסך זכוכית לגלקסי S26 להגנה על המסך | OtterBox"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כיסוי לגלקסי פולד 8 אולטרה",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 99
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "459597",
+          "name": "כיסוי מגן שקוף לגלקסי Z Fold8 אולטרה תומך טעינה מגנטית וקשיח במיוחד | Toiko Chiron"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "אייפון 13 פרו דיפנדר",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 99
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "278656",
+          "name": "מגן לאייפון 13 פרו חזק במיוחד דיפנדר הגנה בשלוש שכבות עמיד בפני נפילות קשות ומתקן לחגורה"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מגן לאייפון 13 פרו חזק במיוחד דיפנדר הגנה בשלוש שכבות עמיד בפני נפילות קשות ומתקן לחגורה",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 99
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "278656",
+          "name": "מגן לאייפון 13 פרו חזק במיוחד דיפנדר הגנה בשלוש שכבות עמיד בפני נפילות קשות ומתקן לחגורה"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "14.6 s9",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 99
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "288971",
+          "name": "כיסוי לגלקסי טאב Dulero Case 14.6\" S9 ultra שחור חזק במיוחד עמיד בפני נפילות קשות הגנה של 360"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "otterbox iphone13",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 98
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "236532",
+          "name": "כיסוי לאייפון 13 שקוף Otterbox React דק ועמיד במיוחד"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "pixel pro 9 xl",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 98
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "315208",
+          "name": "כיסוי React ל-Google Pixel 9 Pro XL שקוף להגנה מיטבית OtterBox"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "אייפון 15 פרו",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 98
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "258256",
+          "name": "מגן מסך לאייפון 15 פרו זכוכית מלאה איכותי עם עמידות גבוהה"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כיסוי a57",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 98
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "429773",
+          "name": "כיסוי לגלקסי A57 שחור דק ועמיד במיוחד | Otterbox React"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כרית",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 98
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "434172",
+          "name": "כרית צוואר ארגונומית לנוחות ותמיכה מושלמת בכל מקום | Yesido MG17"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "jbl אוזניות type c נוחות לאוזןש",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 97
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "440777",
+          "name": "אוזניות ריצה חוטיות שחורות-אפורות בחיבור Type-C עם JBL Pure Bass, עמידות IP65 והתאמה מושלמת לאימונים | JBL Endurance Run 3 USB-C"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מגן מסך s26 ultra",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 97
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "427165",
+          "name": "מגן מסך זכוכית לגלקסי S26 אולטרה להגנה על המסך | OtterBox"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "אוזניות לריצה",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 97
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "440777",
+          "name": "אוזניות ריצה חוטיות שחורות-אפורות בחיבור Type-C עם JBL Pure Bass, עמידות IP65 והתאמה מושלמת לאימונים | JBL Endurance Run 3 USB-C"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מגן זכוכית לאייפד a16",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 94
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "363729",
+          "name": "מדבקת מסך זכוכית לאייפד 11 A16 איכותית המגנה מפני שריטות ושברים Recover"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "אוזניות חוטיות אפל",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 89
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "264202",
+          "name": "אוזניות מקוריות עם חיבור Type-c לאייפון 15 ומעלה  | Apple EarPods | יבואן רשמי"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "איבוד",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 89
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "211024",
+          "name": "Galaxy SmartTag2 גלקסי טאג למציאת חפצים בקלות מקורי - יחידה אחת"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מעמד מגנטי חזק במיוחד לפתח המזגן לרכב",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 89
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "408086",
+          "name": "מעמד מגנטי חזק במיוחד לפתח המזגן לרכב | Mower Snap Pro"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "רצועה לאפל ווטש 41",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 89
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "209432",
+          "name": "רצועה לאפל ווטש 41 מ\"מ סיליקון עם מגן מסך סדרה 7 שחור Skech Strap"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כיסוי אייפון17 אייר",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 89
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "377414",
+          "name": "כיסוי מעמד לאייפון 17 אייר שקוף תומך MagSafe עם רגלית מובנית | Grip Case Matrix"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "galaxy tab s6 smp613 כיסוי סבובי",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 89
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "175804",
+          "name": "כיסוי לגלקסי טאב S6 לייט ספר דמוי עור שחור"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מעמד מגנטי מתקפל",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 89
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "432508",
+          "name": "מעמד מגנטי מתקפל לטלפון דק במיוחד עם ציר 3 שלבים ואחיזה חזקה | Yesido C301"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מטען סמסונג",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 89
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "126947",
+          "name": "מטען מקורי סמסונג 25W שחור מהיר במיוחד | Samsung 25W Super Charger"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "אוזניות מקוריות",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 89
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "391497",
+          "name": "אוזניות חוטיות מקוריות לאייפון 17 | Apple EarPods USB-C"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מיקרופון",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 84
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "198127",
+          "name": "מיקרופון דש אלחוטי לאייפון חיבור Lightning עם קליפס לחולצה | סאונד באיכות גבוהה להקלטת סרטונים"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "אייפון 18",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 83
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "458556",
+          "name": "מטען קיר 20W לסדרת אייפון 18 USB-C מקורי | Apple"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מטען type c",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 83
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "127579",
+          "name": "מטען מהיר מקורי לאייפון USB Type-C 20W Apple יבואן רשמי"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מגן אייפד a2602",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 79
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "236366",
+          "name": "כיסוי ל iPad 10.2 2020 8th קשיח במיוחד Dulero שחור עם רצועה וסטנד לצפייה כיסוי חזק במיוחד עם הגנה משולשת"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מגן מסך שומר פרטיות s22plus",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 79
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "347417",
+          "name": "מגן מסך זכוכית פרטיות דק ביותר לגלקסי S22 פלוס להגנה מירבית | 0.18MM Privacy"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "גלקסי 25 אדג",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 79
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "359680",
+          "name": "כיסוי שקוף לגלקסי S25 אדג' עם מגנטים ובמפרים בולמי זעזועים | PureGear Hard Shell with Magnets"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כבל טעינה light",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 79
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "288530",
+          "name": "כבל טעינה מהירה למכשירי אפל USB-C לLightning באורך 2 מטר Baseus braided 20W שחור"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "sandisk",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 79
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "245531",
+          "name": "כרטיס זיכרון 64 ג'יגה SanDisk Ultra SDXC UHS-I Class-10"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "נרתיקים אטומים למים",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 78
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "468056",
+          "name": "נרתיק אטום למים שחור IPX8 עד 10 מטרים לסמארטפון וחפצים אישיים | Yesido WB66"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כבל usb-a ל usb-c",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 2,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 74
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "320886",
+          "name": "כבל שזור USB-A ל-USB-C שחור באורך 1.2 מטר Miracase"
+        },
+        {
+          "id": "223355",
+          "name": "כבל טעינה מהיר USB-C ל-USB-A שזור ועמיד 2 מטר Miracase MDTC200"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "שחור נצנצים",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 69
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "232805",
+          "name": "מגן לגלקסי S23 שחור נצנצים חזק ודק במיוחד Grip Crystal"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כיסוי קשיח לסמסונג a72",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 69
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "169754",
+          "name": "כיסוי לגלקסי A72 שחור קשיח שתי שכבות Toiko X-Guard"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מגן מסך לאייפון 11",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 69
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "127096",
+          "name": "מגן מסך סיליקון לאייפון 11 פיורגיור Puregear המגן הטוב בעולם"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "galaxy s24 ultra מדבקה",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 69
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "347267",
+          "name": "מגן מסך זכוכית מחוסמת דק ביותר לגלקסי S24 אולטרה להגנה מירבית | 0.18MM"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כיסוי ספר לאייפון 17 פרו מקס",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 69
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "380960",
+          "name": "כיסוי ספר לאייפון 17 פרו מקס שחור עם מקום לכרטיסים | Pouchino TASCA"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "7290120607439",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 69
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "444448",
+          "name": "כיסוי קשיח שחור לגלקסי A57 דו־שכבתי עם מרקם מחוספס להגנה מוגברת | Grip Case Flex"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כבל type c",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 67
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "126395",
+          "name": "כבל USB-C מקורי אפל ל-USB C באורך 1 מטר | 12 חודשי אחריות"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "אוזניות חוטיות usb",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 65
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "462506",
+          "name": "אוזניות תוך-אוזן חוטיות בצבע כחול עם מיקרופון ושליטה בשיחות | Fresh ’n Rebel Flow 2 Tip USB-C"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "s23",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 59
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "230014",
+          "name": "כיסוי לגלקסי S23 ארנק ורוד עם מקום לכרטיסי אשראי Duo Premium"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מעמד מגנטי לרכב",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 59
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "344204",
+          "name": "מעמד מגנטי לרכב תומך MagSafe עם סיבוב 360° מותאם למסכים Yesido C213"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מגן מסך איפון 17 פרו מקס",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 59
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "376191",
+          "name": "מגן מסך פרטיות לאייפון 17 פרו מקס חזק במיוחד | Miracase"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "אוזניות חוטיות מקוריות סמסונג",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 58
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "445217",
+          "name": "אוזניות ספורט מקוריות שחורות עם מיקרופון מובנה, איכות שמע גבוהה ותאימות לכל המכשירים | Samsung Earphones 3.5mm"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מגן מסך אייפון 18 פרו",
+      "orders": 2,
+      "buyers": 2,
+      "matchedLines": 2,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 57.42
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "461101",
+          "name": "מדבקת מסך זכוכית לאייפון 18 פרו Essentials Full Cover Glass | קשיחה ומגנה מפני נפילות ושריטות"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כרטיס זיכרון",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 55
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "174344",
+          "name": "כרטיס זיכרון 32 גיגה SanDisk Ultra UHS-1 Micro SD"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מגן מסך a71",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 49.9
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "137992",
+          "name": "מגן מסך סיליקון לגלקסי A71 מבית Nordic"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מדבקה לאייפד 13",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 49
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "377461",
+          "name": "מגן מסך זכוכית לאייפד אייר 13 M3 עמיד ואיכותי | הגנה מושלמת לכל נפילה ונגיעה"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מפצל usb c",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 49
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "473770",
+          "name": "מפצל אודיו וטעינה USB-C כפול לטעינה מהירה בהספק 60W, עם שמע Hi-Fi איכותי וכבל ניילון קלוע | ACEFAST J14"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מגן מסך אייפון 14",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 49
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "216273",
+          "name": "מגן מסך לאייפון 14 זכוכית מלאה איכותי עם עמידות גבוהה"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מגן מסך לאייפד a16",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 47
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "363729",
+          "name": "מדבקת מסך זכוכית לאייפד 11 A16 איכותית המגנה מפני שריטות ושברים Recover"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מגן זכוכית קדמי a2602",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 45
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "136011",
+          "name": "מגן מסך זכוכית איכותי לטאבלט אייפד 10.2 אינץ'"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מגן מסך שומר פרטיות גלקסי s26 פלוס",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 44
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "420955",
+          "name": "מגן פרטיות זכוכית לגלקסי S26 פלוס עם דבק מלא +PRO | להגנה מקסימלית וסינון צפייה מהצד"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "רצועת נשיאה לאייפד",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 39
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "236905",
+          "name": "רצועה לכתף אוניברסלית לכיסוי לאייפד Dulero/ קשיח"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "ראש מטען",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 39
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "285268",
+          "name": "ראש מטען 20 וואט עם יציאת USB-C + USB-A טעינה מהירה Power Tech"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כיסוי גלקסי a36",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 39
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "334412",
+          "name": "כיסוי שקוף קשיח לסמסונג גלקסי A36 סיליקון להגנה מיטבית Baros"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "באדס",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 35
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "446498",
+          "name": "כיסוי סיליקון לגלקסי באדס 4/4 פרו שחור, נעים למגע ומגן על האוזניות | QuadElement"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מגן מסך לשעון 40 אייפל",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 29
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "243824",
+          "name": "מגן מסך Apple Watch 40 mm  חזק במיוחד וקל להדבקה"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "אוזניות חיבוק aux",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 29
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "127978",
+          "name": "אוזניות ספורט מקוריות לבנות עם מיקרופון מובנה, איכות שמע גבוהה ותאימות לכל המכשירים | Samsung Earphones 3.5mm"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מחזיק מפתחות",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 29
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "207583",
+          "name": "מגן ל-AirTag מחזיק מפתחות שחור Target דמוי עור"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כבל אודיו aux איכותי 1 מטר עמיד חיבור 3.5 מ\"מ yesido yau14",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 25
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "331437",
+          "name": "כבל אודיו AUX איכותי 1 מטר עמיד חיבור 3.5 מ\"מ Yesido YAU14"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "כבל סמסונג",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 25
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "169458",
+          "name": "כבל סמסונג USB-A ל-USB-C מקורי באורך 1 מטר לטעינה מהירה Samsung שחור"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "a57",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 23.9
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "text"
+      ],
+      "products": [
+        {
+          "id": "459510",
+          "name": "מדבקת מסך זכוכית לגלקסי A57 חזק ועמיד במיוחד | Recover"
+        }
+      ],
+      "historicalZero": []
+    }
+  ],
+  "dailyPaid": [
+    {
+      "day": "2026-11-16",
+      "orders": 68,
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 13757.02
+        }
+      ],
+      "unknownOrders": 0
+    },
+    {
+      "day": "2026-11-17",
+      "orders": 90,
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 23801.04
+        }
+      ],
+      "unknownOrders": 0
+    },
+    {
+      "day": "2026-11-18",
+      "orders": 79,
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 22080.02
+        }
+      ],
+      "unknownOrders": 0
+    },
+    {
+      "day": "2026-11-19",
+      "orders": 66,
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 18722.7
+        }
+      ],
+      "unknownOrders": 0
+    },
+    {
+      "day": "2026-11-20",
+      "orders": 49,
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 9911.9
+        }
+      ],
+      "unknownOrders": 0
+    },
+    {
+      "day": "2026-11-21",
+      "orders": 62,
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 11422.09
+        }
+      ],
+      "unknownOrders": 0
+    },
+    {
+      "day": "2026-11-22",
+      "orders": 90,
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 19512.34
+        }
+      ],
+      "unknownOrders": 0
+    },
+    {
+      "day": "2026-11-23",
+      "orders": 81,
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 17133.8
+        }
+      ],
+      "unknownOrders": 0
+    },
+    {
+      "day": "2026-11-24",
+      "orders": 80,
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 20144.01
+        }
+      ],
+      "unknownOrders": 0
+    },
+    {
+      "day": "2026-11-25",
+      "orders": 19,
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 3360.5
+        }
+      ],
+      "unknownOrders": 0
+    }
+  ],
+  "method": {
+    "attribution": "Same recorded browser session: real Shipi search -> same query click explicitly from injected Semantix results (source=inject) -> product ID present in recorded delivered results -> matching paid-order line within 24h of the first cohort search. Each order line credited once to last eligible click. Cohort first search has full 24h observation. Exact variant conflicts rejected when both sides specify variant.",
+    "strongerChain": "Subset additionally requires server WooCommerce successful add of the same product and credited query between click and order.",
+    "money": "Reported paid-order line price times quantity, capped proportionally to order total with cent conservation; unrelated basket items and shipping receive no search credit. Currency totals kept separate. Not reconciled against WooCommerce admin, refunds or payment gateway.",
+    "limitations": [
+      "No randomized native control or before/after comparable purchase baseline. Incremental revenue is not established.",
+      "No search_id or visit_id on current events; linkage uses query text, product IDs, browser session and chronological evidence.",
+      "Session identifiers are not people, and unknown bots/manual tests may remain. Same browser may return in another session.",
+      "Tracking only covers recorded events; missing or blocked events and later refunds are not observable.",
+      "Full 24h follow-up is imposed on browser cohorts. Sessions with a recent first search and non-matching product sales are not counted as proven search-item revenue.",
+      "Paid event source is woocommerce_paid_order; is_paid guard verified in local exported commerce.php, not independently re-audited on the live plugin."
+    ]
+  }
+}

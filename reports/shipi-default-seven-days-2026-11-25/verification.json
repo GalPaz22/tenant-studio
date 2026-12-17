@@ -1,0 +1,52 @@
+{
+  "verified": true,
+  "api": [
+    {
+      "suffix": "?store=manoVino",
+      "reportDays": 7,
+      "defaultDays": 7
+    },
+    {
+      "suffix": "?days=30",
+      "reportDays": 30,
+      "defaultDays": 7
+    }
+  ],
+  "firstRequestUsesServerDefault": true,
+  "shipiInitialDays": 7,
+  "manualThirtyDaysPreservedOnRefresh": true,
+  "reloadRestoresSevenDays": true,
+  "adminShipiDefaultSeven": true,
+  "adminReselectRestoresDefault": true,
+  "requestRanges": [
+    null,
+    "30",
+    "30",
+    null,
+    null,
+    "30",
+    null
+  ],
+  "pageErrors": [],
+  "transport": "Authenticated local Next server; local Studio transport uses previously read-only Mongo aggregates. No production authentication or writes.",
+  "unitTests": {
+    "passed": 168,
+    "failed": 0
+  },
+  "productionBuild": "passed",
+  "commit": "dbcfc7c52cad1c2b10904f6aa41da21171938905",
+  "pullRequest": "https://github.com/GalPaz22/semantix/pull/16",
+  "mergeCommit": "1b34e9214c8dcb806c58164d6f9733c31a52be93",
+  "previewDeployment": "success",
+  "productionDeployment": "success",
+  "production": {
+    "verifiedAt": "2026-11-25T09:12:45.279Z",
+    "url": "https://www.semantix.co.il/dashboard/client?store=shipi",
+    "status": 200,
+    "clientDefaultBundleVerified": true,
+    "unauthenticatedApiStatus": 401,
+    "mergeCommit": "1b34e9214c8dcb806c58164d6f9733c31a52be93",
+    "deploymentUrl": "https://vercel.com/galpaz22s-projects/semantix/B6fUCrprKUS7pWjE9he92hkk5M4Y",
+    "scope": "Production deployment and new public client bundle verified; authenticated default-range behavior verified locally without creating a production session."
+  }
+}

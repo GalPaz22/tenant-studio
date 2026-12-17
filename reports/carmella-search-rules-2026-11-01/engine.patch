@@ -1,0 +1,103 @@
+diff --git a/tenants/carmella/engine/core/ranking.mjs b/tenants/carmella/engine/core/ranking.mjs
+index a8d575e..c4ad499 100644
+--- a/tenants/carmella/engine/core/ranking.mjs
++++ b/tenants/carmella/engine/core/ranking.mjs
+@@ -13,7 +13,7 @@ export const RANK_FIELDS=/^(categories|tags|productType|title|brand|specificatio
+ 
+ // Light Hebrew morphology: עגבנייה/עגבניה/עגבניות/עגבניית and תפוח/תפוחים share a stem of length-2 (min 3).
+ const stem=w=>w.length<=3?w:w.slice(0,Math.max(3,w.length-2));
+-const words=s=>normalize(s).replace(/[^\p{L}\p{N}\s]/gu,' ').split(/\s+/).filter(Boolean);
++const words=s=>normalize(s).replace(/\bsx(?:guard|avoid)0[a-z0-9]+\b/g,' ').replace(/[^\p{L}\p{N}\s]/gu,' ').split(/\s+/).filter(Boolean);
+ export function wordMatches(word,list){const s=stem(word);return list.some(w=>w===word||w.length>=3&&(w.startsWith(s)||word.startsWith(stem(w))));}
+ const covers=(query,title)=>{const t=words(title);return query.length>0&&query.every(w=>wordMatches(w,t));};
+ 
+diff --git a/tenants/carmella/engine/core/semantic.mjs b/tenants/carmella/engine/core/semantic.mjs
+index 38a7b9d..0fe75c5 100644
+--- a/tenants/carmella/engine/core/semantic.mjs
++++ b/tenants/carmella/engine/core/semantic.mjs
+@@ -26,7 +26,7 @@ const plain=s=>s.replace(/[*_`#]+/g,'').replace(/\s+/g,' ').trim();
+ // product would otherwise fill the list), each with a bounded description.
+ const SELECT_DESCRIPTION=1200;
+ const distinctProducts=(list,limit)=>{const seen=new Set(),out=[];for(const x of list){const key=normalize(x.p.title)+'|'+x.p.price;if(seen.has(key))continue;seen.add(key);out.push(x);if(out.length>=limit)break;}return out;};
+-export function createSearchService(products, client, generate, {ttlMs=600000,maxEntries=100,maxCandidates=100,maxCandidatesVector=100,selectCandidates=40,timeoutMs=120000,now=Date.now,lightweightRouter=true,routerTimeoutMs=10000,retrieve,rankCandidates,expansion='always',expandBelow=8,deepModel=null,deepThinking=null,hooks=null}={}) {
++export function createSearchService(products, client, generate, {ttlMs=600000,maxEntries=100,maxCandidates=100,maxCandidatesVector=100,selectCandidates=40,timeoutMs=120000,now=Date.now,lightweightRouter=true,routerTimeoutMs=10000,retrieve,rankCandidates,expansion='always',expandBelow=8,deepModel=null,deepThinking=null,hooks=null,lexicalFirst=false}={}) {
+   const visible=products.filter(p=>p.tenantId===client.tenantId&&sellable(p,client));
+   const selectLimit=Math.min(maxCandidates,selectCandidates);
+   const categories=[...new Set(visible.flatMap(p=>p.categories))].sort();
+@@ -61,6 +61,23 @@ export function createSearchService(products, client, generate, {ttlMs=600000,ma
+     // "last": out-of-stock products follow every in-stock one, keeping the order inside each group.
+     if(stockPolicy(client)==='last'&&result.matches.some(p=>p.stockStatus!=='instock'))result={...result,matches:[...result.matches.filter(p=>p.stockStatus==='instock'),...result.matches.filter(p=>p.stockStatus!=='instock')]};
+     if(hooks?.has('rerank')&&result.matches.length){try{result={...result,matches:await hooks.rerank(result.matches,key),metadata:{...result.metadata,functions:[...(result.metadata?.functions||[]),'rerank']}};}catch(e){result={...result,metadata:{...result.metadata,functionErrors:[...(result.metadata?.functionErrors||[]),'rerank: '+e.message]}};}}
++    // A tenant can opt into always returning sellable alternatives, even after its exact-match guard.
++    if(client.hookData?.catalogSearchRules?.alwaysResults===true){
++      if(!result.matches.length&&visible.length){
++        result=await closest(key,result,false);
++        if(hooks?.has('rerank'))try{result={...result,matches:await hooks.rerank(result.matches,key)};}catch{}
++        if(!result.matches.length)result={...result,matches:visible.slice(0,12)};
++      }
++      const required=key.match(/\bsxguard0[a-z0-9]+\b/g)||[];
++      const forbidden=(key.match(/\bsxavoid0[a-z0-9]+\b/g)||[]).map(t=>t.replace(/^sxavoid0/,'sxguard0'));
++      const differs=p=>required.some(t=>!(p.tags||[]).includes(t))||forbidden.some(t=>(p.tags||[]).includes(t));
++      if(result.metadata?.closestFallback||result.matches.some(differs)){
++        result={...result,status:result.matches.length?'matched':result.status,
++          message:'לא נמצאה התאמה מלאה — אלה המוצרים הקרובים ביותר הזמינים בחנות.',
++          matches:result.matches.map(p=>({...p,matchQuality:'alternative',alternativeReason:p.alternativeReason||'חלופה מהקטלוג; יש לבדוק את הדגם והמאפיינים בכותרת המוצר.',missingRequirements:p.missingRequirements?.length?p.missingRequirements:['לא אומתה התאמה לכל פרטי הבקשה']})),
++          metadata:{...result.metadata,phase:'closest-alternatives',exactMatch:false,fullMatch:false,closestFallback:true,verifiedCount:0,filledCount:result.matches.length,alwaysResults:true}};
++      }
++    }
+     return save(key,result);
+   }
+   function save(key,result){
+@@ -166,7 +183,7 @@ DATA ${JSON.stringify({query,requirements:plan.requirements,intent:plan.intent,c
+   }
+   const run=async function(request={}){
+     if(!request||typeof request!=='object'||Array.isArray(request)||Object.keys(request).some(k=>!['query','cursor','limit'].includes(k)))throw Error('Invalid request');
+-    const {query,cursor,limit=12}=request;if(!Number.isInteger(limit)||limit<1||limit>50)throw Error('Invalid limit');sweep();
++    let {query,cursor,limit=12}=request;if(!Number.isInteger(limit)||limit<1||limit>50)throw Error('Invalid limit');sweep();
+     if(cursor){if(query!==undefined||typeof cursor!=='string'||!cursors.has(cursor))throw Error('Invalid cursor');const c=cursors.get(cursor);return page(c.id,c.offset,limit,true);}
+     if(typeof query!=='string'||query.length>300)throw Error('Invalid query');
+     const asked=query;let rewriteError=null;
+@@ -174,7 +191,8 @@ DATA ${JSON.stringify({query,requirements:plan.requirements,intent:plan.intent,c
+     const key=query.trim();if(cache.has(key))return page(cache.get(key),0,limit,true);
+     if(pending.has(key))return page(await pending.get(key),0,limit,true);
+     const literal=retrieve?await retrieve(query):search(products,client,{query,limit:50});
+-    const complex=normalize(query).split(/\s+/).length>=4||/(?:^|\s)(?:בלי|ללא|לא|שמתאים|שמתאימה)(?:\s|$)/u.test(normalize(query));
++    const negated=/(?:^|\s)(?:בלי|ללא|לא|שמתאים|שמתאימה)(?:\s|$)/u.test(normalize(query));
++    const complex=normalize(query).split(/\s+/).length>=4||negated;
+     const spelled=literal.plan?.spelling?.to||normalize(query);
+     const scopedWithConstraints=!!literal.plan?.scopedProductIds&&!literal.plan.scopedAliases?.some(r=>normalize(r.term)===spelled);
+     // Tenant policy for short queries that already have literal matches: "always" adds LLM expansion (slower, broader),
+@@ -186,6 +204,11 @@ DATA ${JSON.stringify({query,requirements:plan.requirements,intent:plan.intent,c
+       while(token){const next=search(products,client,{cursor:token,limit:50});all.push(...next.matches);token=next.nextCursor;}
+       return page(await store(key,{...literal,matches:all,metadata:{mode:'spelling',phase:'spelling',indexKind:literal.indexKind||(retrieve?'local-inverted':'local-scan'),fullMatch:true,correction:literal.plan.spelling||literal.plan.corrections,llmUsed:false,llmCalls:0}}),0,limit);
+     }
++    if(lexicalFirst&&literal.matches.length&&!negated&&literal.plan?.strategy!=='identifier'){
++      const all=[...literal.matches];let token=literal.nextCursor;
++      while(token){const next=search(products,client,{cursor:token,limit:50});all.push(...next.matches);token=next.nextCursor;}
++      return page(await store(key,{...literal,matches:all,metadata:{mode:'text',phase:'lexical-first',indexKind:literal.indexKind||(retrieve?'local-inverted':'local-scan'),fullMatch:!literal.plan?.corrections?.length,...((literal.plan?.spelling||literal.plan?.corrections)&&{correction:literal.plan.spelling||literal.plan.corrections}),llmUsed:false,llmCalls:0}}),0,limit);
++    }
+     if(!normalize(query)||literal.matches.length&&(literalOnly||!complex&&literal.plan?.scopedProductIds&&!scopedWithConstraints||literal.plan?.strategy==='identifier')){
+       const all=[...literal.matches];let token=literal.nextCursor;
+       while(token){const next=search(products,client,{cursor:token,limit:50});all.push(...next.matches);token=next.nextCursor;}
+diff --git a/tenants/carmella/engine/runtime.mjs b/tenants/carmella/engine/runtime.mjs
+index 253f433..30bba4e 100644
+--- a/tenants/carmella/engine/runtime.mjs
++++ b/tenants/carmella/engine/runtime.mjs
+@@ -66,6 +66,17 @@ export function createDraftRuntime(project,revision,{retrieve:overrideRetrieve,r
+   }
+   const typed=normalize(q).split(' ').filter(Boolean),inTitle=p=>{const title=normalize(p.title).split(' ');return typed.every(w=>title.some(t=>t.startsWith(w))||wordMatches(w,title))?1:0;};
+   let ranked=matches.map((p,i)=>({p,i,t:inTitle(p)})).sort((a,b)=>b.t-a.t||a.i-b.i).map(x=>x.p);
++  if(!ranked.length&&profile.hookData?.catalogSearchRules?.alwaysResults===true){
++   const candidates=(await suggestRetrieve('')).matches||[],terms=normalize(query).split(' ').filter(t=>t.length>1);
++   ranked=candidates.map((p,i)=>({p,i,s:terms.reduce((s,t)=>s+(normalize(p.title).includes(t)?1:0),0)})).sort((a,b)=>b.s-a.s||a.i-b.i).slice(0,Math.max(limit*3,60)).map(x=>x.p);
++   if(hooks?.has('rerank')&&ranked.length)try{ranked=await hooks.rerank(ranked,q);}catch{}
++   if(!ranked.length)ranked=candidates.slice(0,limit);
++   ranked=ranked.map(p=>({...p,matchQuality:'alternative',alternativeReason:'הצעה קרובה מהקטלוג; יש לבדוק את הדגם והמאפיינים בכותרת.'}));
++  }
++  if(profile.hookData?.catalogSearchRules?.alwaysResults===true){
++   const required=q.match(/\bsxguard0[a-z0-9]+\b/g)||[],forbidden=(q.match(/\bsxavoid0[a-z0-9]+\b/g)||[]).map(t=>t.replace(/^sxavoid0/,'sxguard0'));
++   ranked=ranked.map(p=>required.some(t=>!(p.tags||[]).includes(t))||forbidden.some(t=>(p.tags||[]).includes(t))?{...p,matchQuality:'alternative',alternativeReason:'הצעה קרובה מהקטלוג; יש לבדוק את הדגם והמאפיינים בכותרת.'}:p);
++  }
+   if(stockPolicy(profile)==='last')ranked=[...ranked.filter(p=>p.stockStatus==='instock'),...ranked.filter(p=>p.stockStatus!=='instock')];
+   const functions=[];if(hooks?.has('rerank')&&ranked.length)try{ranked=await hooks.rerank(ranked.slice(0,Math.max(limit*3,24)),q);functions.push('rerank');}catch{}
+   return {query:q,matches:ranked.slice(0,limit),total:ranked.length,plan:literal?.plan||null,completed,ranking:[...applied],functions};

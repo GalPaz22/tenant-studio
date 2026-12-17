@@ -1,0 +1,61 @@
+{
+  "checkedAt": "2026-11-25T10:28:56.789Z",
+  "localCards": [
+    {
+      "id": "43409",
+      "title": "סט כלי רכב עירוניים – 9 יח’ – POLAR B",
+      "url": "https://yashas-wood.co.il/product/44281",
+      "stockStatus": "instock",
+      "hidden": false
+    },
+    {
+      "id": "42863",
+      "title": "מראת עמידה עגולה",
+      "url": "https://yashas-wood.co.il/product/%d7%9e%d7%a8%d7%90%d7%aa-%d7%a2%d7%9e%d7%99%d7%93%d7%94-%d7%a2%d7%92%d7%95%d7%9c%d7%94",
+      "stockStatus": "instock",
+      "hidden": false
+    },
+    {
+      "id": "37074",
+      "title": "מודל עץ מכאני – טנדר 4X4 “מאנסטר טראק”",
+      "url": "https://yashas-wood.co.il/product/%d7%9e%d7%95%d7%93%d7%9c-%d7%a2%d7%a5-%d7%9e%d7%9b%d7%90%d7%a0%d7%99-%d7%98%d7%a0%d7%93%d7%a8-4x4-%d7%9e%d7%90%d7%a0%d7%a1%d7%98%d7%a8-%d7%98%d7%a8%d7%90%d7%a7",
+      "stockStatus": "instock",
+      "hidden": false
+    }
+  ],
+  "liveCatalog": [
+    {
+      "id": 37074,
+      "hidden": false,
+      "name": "מודל עץ מכאני – טנדר 4X4 “מאנסטר טראק”",
+      "status": "ACTIVE",
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://yashas-wood.co.il/product/%d7%9e%d7%95%d7%93%d7%9c-%d7%a2%d7%a5-%d7%9e%d7%9b%d7%90%d7%a0%d7%99-%d7%98%d7%a0%d7%93%d7%a8-4x4-%d7%9e%d7%90%d7%a0%d7%a1%d7%98%d7%a8-%d7%98%d7%a8%d7%90%d7%a7",
+      "notInStore": false,
+      "title": "מודל עץ מכאני – טנדר 4X4 “מאנסטר טראק”"
+    },
+    {
+      "id": 42863,
+      "hidden": false,
+      "name": "מראת עמידה עגולה",
+      "status": "ACTIVE",
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://yashas-wood.co.il/product/%d7%9e%d7%a8%d7%90%d7%aa-%d7%a2%d7%9e%d7%99%d7%93%d7%94-%d7%a2%d7%92%d7%95%d7%9c%d7%94",
+      "notInStore": false,
+      "title": "מראת עמידה עגולה"
+    },
+    {
+      "id": 43409,
+      "hidden": false,
+      "name": "סט כלי רכב עירוניים – 9 יח’ – POLAR B",
+      "status": "ACTIVE",
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://yashas-wood.co.il/product/44281",
+      "notInStore": false,
+      "title": "סט כלי רכב עירוניים – 9 יח’ – POLAR B"
+    }
+  ]
+}

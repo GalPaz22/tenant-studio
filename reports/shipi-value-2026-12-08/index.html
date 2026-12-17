@@ -1,0 +1,154 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+.sx{direction:rtl;font-family:var(--font-anthropic-sans);color:var(--color-fg);display:flex;flex-direction:column;gap:var(--cds-gap-xl);max-width:1100px}
+.sx h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.sx h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-sm)}
+.sx .lede{font-size:var(--cds-font-size-body);color:var(--color-fg);margin:var(--cds-gap-sm) 0 0;line-height:1.6}
+.sx .muted{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);line-height:1.5}
+.sx .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:var(--cds-gap-md)}
+.sx .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.sx .big{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;line-height:1.2;margin:var(--cds-gap-xs) 0}
+.sx .tile-label{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.sx .good{color:var(--color-ok)}
+.sx .chart{position:relative;min-height:240px}
+.sx .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:6px 10px;font-size:var(--cds-font-size-caption);white-space:nowrap;display:none}
+.sx table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size-body);font-variant-numeric:tabular-nums}
+.sx th,.sx td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.sx th{font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.sx .tw{overflow-x:auto}
+.sx .axis text{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption)}
+.sx .axis path,.sx .axis line{stroke:var(--cds-chart-axis)}
+.sx .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:var(--cds-gap-md)}
+.sx details summary{cursor:pointer;font-weight:var(--cds-font-weight-medium)}
+.sx details li{margin-bottom:6px;line-height:1.5}
+</style>
+<div class="sx" lang="he" data-read>
+<header id="top">
+<h1>שיפי: מה החיפוש של Semantix הוסיף לחנות</h1>
+<p class="lede">מאז ש-Semantix מחליף את החיפוש באתר (<b data-draw="from">—</b> עד <b data-draw="to">—</b>), לקוחות קנו <b data-draw="rescuedValue" data-source="summary" data-field="rescuedValue" data-row="0">—</b> במוצרים שמצאו רק בזכותו: על החיפושים שלהם האתר לבדו מחזיר ״לא נמצאו מוצרים״. על מדגם של חיפושי לקוחות מהתקופה, החיפוש של האתר לבדו לא מחזיר אף תוצאה ב-<b data-draw="zeroNative" data-source="summary" data-field="zeroNativeNow" data-row="0">—</b> מהמקרים, ו-Semantix רק ב-<b data-draw="zeroSx" data-source="summary" data-field="zeroSemantix" data-row="0">—</b>.</p>
+</header>
+
+<section id="money">
+<h2>הכסף</h2>
+<div class="tiles">
+ <div class="card" id="t-rescued"><div class="tile-label">רכישות שהחיפוש הקודם לא היה מביא</div><div class="big good" data-draw="t1" data-source="summary" data-field="rescuedValue" data-row="0">—</div><div class="muted">ערך המוצרים שנקנו ב-<span data-draw="t1b" data-source="summary" data-field="rescuedOrders" data-row="0">—</span> הזמנות, אחרי חיפוש שבאתר עצמו מחזיר ״לא נמצאו מוצרים״. הלקוח לחץ על המוצר בתוצאות שלנו וקנה אותו. סך ההזמנות המלאות אחרי חיפושים כאלה: <span data-draw="t1c" data-source="summary" data-field="rescuedValueAll" data-row="0">—</span>.</div></div>
+ <div class="card" id="t-strict"><div class="tile-label">נקנה ישירות מתוצאות Semantix</div><div class="big" data-draw="t2" data-source="summary" data-field="strictValue" data-row="0">—</div><div class="muted"><span data-draw="t2b" data-source="summary" data-field="strictOrders" data-row="0">—</span> הזמנות: הגולש חיפש, לחץ על מוצר בתוצאות שלנו וקנה בדיוק אותו</div></div>
+ <div class="card" id="t-search"><div class="tile-label">הזמנות של גולשים שחיפשו</div><div class="big" data-draw="t3" data-source="summary" data-field="searchRevenue" data-row="0">—</div><div class="muted"><span data-draw="t3b" data-source="summary" data-field="searchOrders" data-row="0">—</span> הזמנות, <span data-draw="t3c" data-source="summary" data-field="searchRevShare" data-row="0">—</span> מכל ההכנסות באתר בתקופה</div></div>
+ <div class="card" id="t-aov"><div class="tile-label">סל ממוצע בהזמנה אחרי חיפוש</div><div class="big" data-draw="t4" data-source="compare" data-field="semantix" data-where="key=aov">—</div><div class="muted">היה <span data-draw="t4b" data-source="compare" data-field="native" data-where="key=aov">—</span> עם החיפוש הקודם</div></div>
+</div>
+<p class="muted">שלוש הקופסאות הראשונות הן שכבות: כל אחת מוכלת בבאה אחריה. ״רכישות שהחיפוש הקודם לא היה מביא״ הוא הערך שהכי קשה להתווכח איתו: על החיפושים האלה האתר לבדו לא מציג אף מוצר.</p>
+</section>
+
+<section id="conversion">
+<h2>אחוזי המרה: החיפוש הקודם מול Semantix</h2>
+<p class="muted">החיפוש הקודם נמדד ב-21–22.10 (Semantix רץ אז ברקע בלבד, הגולשים ראו את החיפוש של האתר). Semantix נמדד מ-16.11. ״לחיפוש״ = חיפוש ייחודי של גולש; המרה נספרת אם אחריו, באותו ביקור ועד 24 שעות, הייתה לחיצה / הוספה לסל / הזמנה על אותו חיפוש.</p>
+<div class="card">
+<div class="tw"><table data-source="compare" data-row-key="key">
+<thead><tr><th>מדד</th><th data-field="native">חיפוש קודם</th><th data-field="semantix">Semantix</th><th>שינוי</th></tr></thead>
+<tbody data-draw="cmp"></tbody>
+</table></div>
+<p class="muted">החיפוש הקודם נמדד על יום אחד בלבד (322 חיפושים, 10 קונים), כי אז זה מה שהמערכת תיעדה. לכן העלייה באחוז הרכישה היא כיוון ברור אבל לא מובהקת סטטיסטית; הירידה בחיפושים בלי תוצאות היא כן חד־משמעית.</p>
+</div>
+</section>
+
+<section id="weekly">
+<h2>הכנסות מהזמנות אחרי חיפוש, לפי שבוע</h2>
+<div class="card"><div class="chart" data-draw="weeks" data-source="weekly"></div><p class="muted">השבוע האחרון חלקי (מתחיל 07.12, ונספרים רק חיפושים שעברו עליהם 24 שעות).</p></div>
+</section>
+
+<section id="rescued">
+<h2>חיפושים שהחיפוש הקודם לא מוצא, ונמכרו</h2>
+<p class="muted">כל שורה: חיפוש אמיתי של לקוח, שבחיפוש של האתר (בלי Semantix) מחזיר היום ״לא נמצאו מוצרים״, ואחריו הלקוח קנה את המוצר שלחץ עליו בתוצאות של Semantix.</p>
+<div class="card"><div class="tw"><table data-source="rescued" data-row-key="query">
+<thead><tr><th data-field="query">מה חיפשו</th><th data-field="product">מה קנו</th><th data-field="value">ערך המוצר שנקנה</th></tr></thead>
+<tbody data-draw="resc"></tbody>
+</table></div></div>
+</section>
+
+<section id="how">
+<h2>איך Semantix ענה</h2>
+<div class="two">
+ <div class="card"><div class="tile-label">זמן תגובה חציוני</div><div class="big" data-draw="p50" data-source="summary" data-field="p50ms" data-row="0">—</div><div class="muted">90% מהחיפושים עד <span data-draw="p90" data-source="summary" data-field="p90ms" data-row="0">—</span>. רוב החיפושים נענים מהתאמת טקסט מהירה, ורק החיפושים הקשים עוברים למודל.</div></div>
+ <div class="card"><div class="tile-label">ערך שנקנה ישירות, לפי סוג ההבנה</div><div class="chart" style="min-height:160px" data-draw="modes" data-source="bymode"></div></div>
+</div>
+</section>
+
+<details id="method">
+<summary>איך זה נמדד ומה המגבלות</summary>
+<ul class="muted">
+<li>המקור: אירועי האתר שנשמרים אצלנו (חיפושים, לחיצות, הוספות לסל, הזמנות ששולמו מ-WooCommerce), בלי בוטים ובלי גולשי בדיקה.</li>
+<li>״רכישות שהחיפוש הקודם לא היה מביא״: לקחנו כל חיפוש שאחריו הייתה הזמנה, והרצנו אותו היום על החיפוש של האתר עצמו בלי Semantix. נספרו רק חיפושים שבהם האתר מציג במפורש ״לא נמצאו מוצרים״, ורק ערך המוצר שהלקוח לחץ עליו בתוצאות שלנו וקנה. ייתכן שחלק מהלקוחות היו מנסחים אחרת ומוצאים; מצד שני חיפושים שהאתר מחזיר עליהם תוצאות לא רלוונטיות לא נספרו כלל.</li>
+<li>״נקנה ישירות״: הגולש לחץ בתוצאות Semantix על מוצר שהוצג לו, ואותו מוצר הופיע בהזמנה ששולמה. נספר רק ערך הפריטים האלה, לא שאר הסל ולא משלוח.</li>
+<li>״הזמנות של גולשים שחיפשו״: הזמנה ששויכה לחיפוש באותו ביקור, עד 24 שעות אחריו. זה לא אומר שכל ההזמנות האלה נגרמו מהחיפוש.</li>
+<li>אין כרגע קבוצת ביקורת שרואה את החיפוש הקודם במקביל, ולכן ההשוואה היא לפני ואחרי. שיעור החיפושים בלי תוצאות בחיפוש הקודם נבדק גם היום על 400 חיפושים אקראיים מהתקופה. עונה (בלאק פריידיי) ומבצעים משפיעים על שני הצדדים.</li>
+</ul>
+</details>
+</div>
+<script>
+(function(){
+const ILS=v=>'₪'+d3.format(',.0f')(v);
+const PCT=v=>d3.format('.1%')(v);
+const row=(id)=>{const d=dash.data(id);return d.status==='ok'&&d.data.length?d.data[0]:null;};
+const one=(name,id,field,fmt)=>dash.draw(name,el=>{const r=row(id);el.textContent=r&&r[field]!=null&&r[field]!==''?fmt(+r[field]):'—';el.classList.toggle('dash-skeleton',dash.data(id).status==='loading');});
+const D=s=>{const d=new Date(s);return d3.utcFormat('%d.%m.%Y')(d);};
+dash.draw('from',el=>{const r=row('summary');el.textContent=r?D(r.from):'—';});
+dash.draw('to',el=>{const r=row('summary');el.textContent=r?D(r.to):'—';});
+one('rescuedValue','summary','rescuedValue',ILS);
+one('zeroNative','summary','zeroNativeNow',PCT);
+one('zeroSx','summary','zeroSemantix',v=>d3.format('.1%')(v));
+one('t1','summary','rescuedValue',ILS);one('t1c','summary','rescuedValueAll',ILS);one('t1b','summary','rescuedOrders',d3.format(','));
+one('t2','summary','strictValue',ILS);one('t2b','summary','strictOrders',d3.format(','));
+one('t3','summary','searchRevenue',ILS);one('t3b','summary','searchOrders',d3.format(','));one('t3c','summary','searchRevShare',d3.format('.0%'));
+one('p50','summary','p50ms',v=>d3.format('.2f')(v/1000)+' ש׳');one('p90','summary','p90ms',v=>d3.format('.1f')(v/1000)+' ש׳');
+const cmpRow=key=>{const d=dash.data('compare');return d.status==='ok'?d.data.find(r=>r.key===key):null;};
+dash.draw('t4',el=>{const r=cmpRow('aov');el.textContent=r?ILS(+r.semantix):'—';});
+dash.draw('t4b',el=>{const r=cmpRow('aov');el.textContent=r?ILS(+r.native):'—';});
+dash.draw('cmp',tb=>{
+ const d=dash.data('compare');tb.replaceChildren();
+ if(d.status!=='ok'){const tr=tb.insertRow();const td=tr.insertCell();td.colSpan=4;td.textContent=d.status==='error'?'הנתונים לא נטענו':'—';return;}
+ for(const r of d.data){const tr=tb.insertRow();tr.dataset.key=r.key;
+  const f=r.format==='ils'?ILS:r.format==='pct2'?(v=>d3.format('.2%')(v)):PCT;
+  const n=+r.native,s=+r.semantix;
+  const c0=tr.insertCell();c0.textContent=r.label;
+  tr.insertCell().textContent=f(n);tr.insertCell().textContent=f(s);
+  const c=tr.insertCell();const better=r.lowerBetter==='true'?s<n:s>n;
+  const ch=r.lowerBetter==='true'?(n?(s-n)/n:0):(n?(s-n)/n:0);
+  c.textContent=(ch>0?'+':'')+d3.format('.0%')(ch);
+  c.style.color=Math.abs(ch)<0.03?'var(--color-fg-muted)':better?'var(--color-ok)':'var(--color-bad)';
+ }
+});
+dash.draw('resc',tb=>{
+ const d=dash.data('rescued');tb.replaceChildren();
+ if(d.status!=='ok'){const tr=tb.insertRow();const td=tr.insertCell();td.colSpan=3;td.textContent=d.status==='error'?'הנתונים לא נטענו':'—';return;}
+ for(const r of d.data){const tr=tb.insertRow();tr.dataset.key=r.query;tr.insertCell().textContent=r.query;tr.insertCell().textContent=r.product;tr.insertCell().textContent=ILS(+r.value);}
+});
+function bars(el,id,labelF,valF,fmt,horizontal){
+ const d=dash.data(id);el.replaceChildren();
+ if(d.status!=='ok'){el.textContent=d.status==='error'?'הנתונים לא נטענו':'—';return;}
+ const rows=d.data,W=el.clientWidth||600;
+ const tip=document.createElement('div');tip.className='tip';el.appendChild(tip);
+ if(horizontal){
+  const bh=28,H=rows.length*(bh+8)+10,lab=110,rt=70;
+  const x=d3.scaleLinear().domain([0,d3.max(rows,valF)]).range([0,Math.max(40,W-lab-rt)]);
+  const svg=d3.select(el).append('svg').attr('width',W).attr('height',H).attr('role','img').attr('aria-label','ערך שנקנה ישירות לפי סוג ההבנה');
+  rows.forEach((r,i)=>{const y=i*(bh+8)+4;
+   svg.append('text').attr('y',y+bh/2+4).style('font-size','var(--cds-font-size-caption)').style('fill','var(--color-fg)').text(labelF(r)).attr('x',W-2).attr('text-anchor','end');
+   svg.append('rect').attr('x',W-lab-x(valF(r))).attr('y',y).attr('width',x(valF(r))).attr('height',bh).attr('rx',3).style('fill',dash.colors[0]);
+   svg.append('text').attr('x',W-lab-x(valF(r))-6).attr('y',y+bh/2+4).attr('text-anchor','end').style('font-size','var(--cds-font-size-caption)').style('fill','var(--cds-text-secondary)').text(fmt(valF(r)));
+  });
+  return;
+ }
+ const H=240,m={t:24,r:10,b:28,l:10};
+ const x=d3.scaleBand().domain(rows.map(labelF)).range([W-m.r,m.l]).padding(.3);
+ const y=d3.scaleLinear().domain([0,d3.max(rows,valF)*1.15]).range([H-m.b,m.t]);
+ const svg=d3.select(el).append('svg').attr('width',W).attr('height',H).attr('role','img').attr('aria-label','הכנסות מהזמנות אחרי חיפוש לפי שבוע');
+ svg.append('g').attr('class','axis').attr('transform',`translate(0,${H-m.b})`).call(d3.axisBottom(x).tickSizeOuter(0));
+ svg.selectAll('rect.b').data(rows).join('rect').attr('class','b').attr('x',r=>x(labelF(r))).attr('width',x.bandwidth()).attr('y',r=>y(valF(r))).attr('height',r=>y(0)-y(valF(r))).attr('rx',3).style('fill',dash.colors[0])
+  .on('mousemove',(e,r)=>{tip.style.display='block';tip.textContent=`${labelF(r)}: ${fmt(valF(r))} · ${r.orders} הזמנות`;const b=el.getBoundingClientRect();tip.style.left=Math.min(e.clientX-b.left+10,W-160)+'px';tip.style.top=(e.clientY-b.top-30)+'px';}).on('mouseleave',()=>tip.style.display='none');
+ svg.selectAll('text.v').data(rows).join('text').attr('class','v').attr('x',r=>x(labelF(r))+x.bandwidth()/2).attr('y',r=>y(valF(r))-6).attr('text-anchor','middle').style('font-size','var(--cds-font-size-caption)').style('fill','var(--cds-text-secondary)').text(r=>fmt(valF(r)));
+}
+dash.draw('weeks',el=>bars(el,'weekly',r=>r.week,r=>+r.revenue,ILS,false));
+dash.draw('modes',el=>bars(el,'bymode',r=>r.method,r=>+r.value,ILS,true));
+})();
+</script>

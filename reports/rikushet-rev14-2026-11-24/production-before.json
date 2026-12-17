@@ -1,0 +1,50 @@
+{
+  "head": {
+    "_id": "rikushet:head",
+    "kind": "head",
+    "slug": "rikushet",
+    "revision": 13,
+    "digest": "733922336525d0387e7bf9f1",
+    "parts": 1,
+    "bytes": 289698,
+    "rawBytes": 4030731,
+    "products": 1438,
+    "previous": "ca94e249a4582b0ea75f2287",
+    "publishedAt": "2026-11-22T11:11:44.933Z",
+    "publishedBy": "tenant-studio"
+  },
+  "split": {
+    "credentials": {
+      "siteConfig": {
+        "abTests": {
+          "semantix_takeover": {
+            "enabled": true,
+            "sticky": false,
+            "updatedAt": "2026-11-16T10:33:29.831Z",
+            "updatedBy": "tenant-studio",
+            "variants": [
+              {
+                "id": "semantix",
+                "weight": 50
+              },
+              {
+                "id": "native",
+                "weight": 50,
+                "features": {
+                  "shadowMode": true
+                }
+              }
+            ],
+            "pins": {
+              "vis-test-rikushet": "semantix"
+            }
+          }
+        }
+      }
+    },
+    "semantix": {
+      "module": "rikushet",
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "head": {
+    "_id": "shipi:head",
+    "revision": 20,
+    "digest": "31e56bab77321f9b03f958ec"
+  },
+  "rows": [
+    {
+      "query": "מיקרופון קריוקי",
+      "status": 200,
+      "tenant": "shipi@20",
+      "ms": 300,
+      "total": 2,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 20
+      },
+      "top": [
+        {
+          "id": "415951",
+          "title": "מיקרופון קריוקי אלחוטי לבן עם רמקול מובנה, בלוטות’ 5.0 ואפקטים לשינוי קול | Hoco BK5 Cantando",
+          "type": "מיקרופונים"
+        },
+        {
+          "id": "447793",
+          "title": "מיקרופון אלחוטי נייד לקריוקי, הקלטות ופודקאסטים עם תכונות AI מתקדמות | JBL EasySing Mic Mini",
+          "type": "מיקרופונים"
+        }
+      ]
+    },
+    {
+      "query": "מסכי מחשב",
+      "status": 200,
+      "tenant": "shipi@20",
+      "ms": 289,
+      "total": 28,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 20
+      },
+      "top": [
+        {
+          "id": "129300",
+          "title": "ערכת ניקוי למסכי מחשב וסמארטפונים | Silver Line",
+          "type": null
+        },
+        {
+          "id": "413165",
+          "title": "מסך מחשב 24 אינץ’ Full HD IPS עם 120Hz, 1ms MPRT, רמקולים מובנים והגנת עיניים | Philips 24E1N1100A",
+          "type": "מחשבים ומסכים"
+        },
+        {
+          "id": "413202",
+          "title": "מסך מחשב 27 אינץ’ Full HD IPS עם 120Hz, 1ms MPRT, רמקולים מובנים והגנת עיניים | Philips 27E1N1100A",
+          "type": "מחשבים ומסכים"
+        },
+        {
+          "id": "364153",
+          "title": "מתאם 6 ב-1 תומך מסכי 4K להעברת נתונים וטעינה עוצמתית | Protec",
+          "type": "מתאמים ומפצלים"
+        },
+        {
+          "id": "363647",
+          "title": "סטנד מתקפל למסך מחשב עם תאורת RGB מרהיבה | Protec DM503",
+          "type": "מעמדים ותושבות"
+        },
+        {
+          "id": "364279",
+          "title": "תחנת עגינה למק ולווינדוס הכוללת הרחבה ל-2 מסכי HDMI ורשת קווית | Protec DM289",
+          "type": "מתאמים ומפצלים"
+        }
+      ]
+    },
+    {
+      "query": "גלאקסי ווטש",
+      "status": 200,
+      "tenant": "shipi@20",
+      "ms": 340,
+      "total": 4,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 20
+      },
+      "top": [
+        {
+          "id": "452367",
+          "title": "שעון חכם סמסונג גלקסי ווטש 9 40mm שחור עם AI לניהול בריאות ומסך AMOLED בהיר במיוחד | Samsung Galaxy Watch9",
+          "type": "שעונים חכמים"
+        },
+        {
+          "id": "452445",
+          "title": "שעון חכם סמסונג גלקסי ווטש 9 40mm לבן עם AI לניהול בריאות ומסך AMOLED בהיר במיוחד | Samsung Galaxy Watch9",
+          "type": "שעונים חכמים"
+        },
+        {
+          "id": "452876",
+          "title": "שעון חכם סמסונג גלקסי ווטש אולטרה 2 שחור עמיד במיוחד עם מסך בהיר וסוללה עוצמתית | Samsung Galaxy Watch Ultra 2 LTE L715",
+          "type": "שעונים חכמים"
+        },
+        {
+          "id": "377465",
+          "title": "מטען מגנטי לשעוני סמסונג גלקסי אקטיב איכותי | Nordic WC-42",
+          "type": "מטענים"
+        }
+      ]
+    }
+  ]
+}

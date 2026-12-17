@@ -1,0 +1,4080 @@
+{
+  "at": "2026-11-22T17:52:54.570Z",
+  "baseRevision": 41,
+  "profileHash": "f0e3efad9617004bdeed437456d3ca53a1b1df2893a8630256b1b09463a7c6b2",
+  "added": 187,
+  "skipped": [
+    "חדר בריחה (empty)",
+    "escape room (empty)",
+    "jojo's bizarre adventure",
+    "טד צ׳יאנג",
+    "הקומדיה האלוהית (empty)",
+    "divine comedy (empty)",
+    "tuesdays with morrie (empty)",
+    "thinking fast and slow (empty)",
+    "thinking, fast and slow (empty)"
+  ],
+  "checks": [
+    {
+      "term": "קלפים נגד האנושות",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 21,
+      "rewritten": "קלפים נגד האנושות",
+      "beforeTop": [],
+      "afterTop": [
+        "היטסטר HITSTER",
+        "חרטטוני",
+        "סליחה מה?!",
+        "היטסטר ישראלי HITSTER",
+        "היטסטר בינגו",
+        "משחק מילים מהיר -Tapple"
+      ]
+    },
+    {
+      "term": "cards against humanity",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 21,
+      "rewritten": "cards against humanity",
+      "beforeTop": [],
+      "afterTop": [
+        "היטסטר HITSTER",
+        "חרטטוני",
+        "סליחה מה?!",
+        "היטסטר ישראלי HITSTER",
+        "היטסטר בינגו",
+        "משחק מילים מהיר -Tapple"
+      ]
+    },
+    {
+      "term": "scrabble",
+      "mode": "only",
+      "mapped": true,
+      "before": 3,
+      "after": 21,
+      "rewritten": "scrabble",
+      "beforeTop": [
+        "DIARY OF A WIMPY KID 7 : THIRD WHEEL",
+        "HOME EDIT FOR TEENS",
+        "קשקוש שרבוט ציור"
+      ],
+      "afterTop": [
+        "היטסטר HITSTER",
+        "חרטטוני",
+        "סליחה מה?!",
+        "היטסטר ישראלי HITSTER",
+        "היטסטר בינגו",
+        "משחק מילים מהיר -Tapple"
+      ]
+    },
+    {
+      "term": "סקראבל",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 21,
+      "rewritten": "סקראבל",
+      "beforeTop": [],
+      "afterTop": [
+        "היטסטר HITSTER",
+        "חרטטוני",
+        "סליחה מה?!",
+        "היטסטר ישראלי HITSTER",
+        "היטסטר בינגו",
+        "משחק מילים מהיר -Tapple"
+      ]
+    },
+    {
+      "term": "תשבץ",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 21,
+      "rewritten": "תשבץ",
+      "beforeTop": [
+        "טריוויה לכל המשפחה"
+      ],
+      "afterTop": [
+        "היטסטר HITSTER",
+        "חרטטוני",
+        "סליחה מה?!",
+        "היטסטר ישראלי HITSTER",
+        "היטסטר בינגו",
+        "משחק מילים מהיר -Tapple"
+      ]
+    },
+    {
+      "term": "תפזורת",
+      "mode": "only",
+      "mapped": true,
+      "before": 2,
+      "after": 21,
+      "rewritten": "תפזורת",
+      "beforeTop": [
+        "מאחורי הפרגוד",
+        "תאומות זהות"
+      ],
+      "afterTop": [
+        "היטסטר HITSTER",
+        "חרטטוני",
+        "סליחה מה?!",
+        "היטסטר ישראלי HITSTER",
+        "היטסטר בינגו",
+        "משחק מילים מהיר -Tapple"
+      ]
+    },
+    {
+      "term": "פנטומימה",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 21,
+      "rewritten": "פנטומימה",
+      "beforeTop": [
+        "תגידו בלי להגיד"
+      ],
+      "afterTop": [
+        "היטסטר HITSTER",
+        "חרטטוני",
+        "סליחה מה?!",
+        "היטסטר ישראלי HITSTER",
+        "היטסטר בינגו",
+        "משחק מילים מהיר -Tapple"
+      ]
+    },
+    {
+      "term": "שעשועון מילים",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 21,
+      "rewritten": "שעשועון מילים",
+      "beforeTop": [],
+      "afterTop": [
+        "היטסטר HITSTER",
+        "חרטטוני",
+        "סליחה מה?!",
+        "היטסטר ישראלי HITSTER",
+        "היטסטר בינגו",
+        "משחק מילים מהיר -Tapple"
+      ]
+    },
+    {
+      "term": "רמיקוב",
+      "mode": "add",
+      "mapped": true,
+      "before": 2,
+      "after": 14,
+      "rewritten": "רמיקוב",
+      "beforeTop": [
+        "רמיקוב סלקט ONE",
+        "רמיקוב גליל אקספרס (12)"
+      ],
+      "afterTop": [
+        "רמיקוב סלקט ONE",
+        "רמיקוב גליל אקספרס (12)",
+        "טאקי בינלאומי משחק קלפים",
+        "מונופול קלאסי (לבן)",
+        "שחמט+דמקה+שש בש 3 ב 1",
+        "טאקי בקופסת פח - בינלאומי"
+      ]
+    },
+    {
+      "term": "rummikub",
+      "mode": "add",
+      "mapped": true,
+      "before": 0,
+      "after": 14,
+      "rewritten": "rummikub",
+      "beforeTop": [],
+      "afterTop": [
+        "טאקי בינלאומי משחק קלפים",
+        "מונופול קלאסי (לבן)",
+        "רמיקוב סלקט ONE",
+        "שחמט+דמקה+שש בש 3 ב 1",
+        "טאקי בקופסת פח - בינלאומי",
+        "שחמט ודמקה עם מגירות"
+      ]
+    },
+    {
+      "term": "rummy",
+      "mode": "add",
+      "mapped": true,
+      "before": 1,
+      "after": 15,
+      "rewritten": "rummy",
+      "beforeTop": [
+        "רמי פיצה"
+      ],
+      "afterTop": [
+        "טאקי בינלאומי משחק קלפים",
+        "מונופול קלאסי (לבן)",
+        "רמיקוב סלקט ONE",
+        "שחמט+דמקה+שש בש 3 ב 1",
+        "טאקי בקופסת פח - בינלאומי",
+        "שחמט ודמקה עם מגירות"
+      ]
+    },
+    {
+      "term": "רמי קוב",
+      "mode": "add",
+      "mapped": true,
+      "before": 0,
+      "after": 14,
+      "rewritten": "רמי קוב",
+      "beforeTop": [],
+      "afterTop": [
+        "טאקי בינלאומי משחק קלפים",
+        "מונופול קלאסי (לבן)",
+        "רמיקוב סלקט ONE",
+        "שחמט+דמקה+שש בש 3 ב 1",
+        "טאקי בקופסת פח - בינלאומי",
+        "שחמט ודמקה עם מגירות"
+      ]
+    },
+    {
+      "term": "קטאן",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 11,
+      "rewritten": "קטאן",
+      "beforeTop": [
+        "המתיישבים של קטאן תלת מימד 3D"
+      ],
+      "afterTop": [
+        "המתיישבים של קטאן תלת מימד 3D",
+        "חתחתול משחק קלפים",
+        "חלומות קלפים",
+        "קופה ראשית משחק קופסה",
+        "פיצה בעיר - עד הלקוח האחרון משחק",
+        "מלך הפלאפל קלפים"
+      ]
+    },
+    {
+      "term": "catan",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 11,
+      "rewritten": "catan",
+      "beforeTop": [
+        "המתיישבים של קטאן תלת מימד 3D"
+      ],
+      "afterTop": [
+        "המתיישבים של קטאן תלת מימד 3D",
+        "חתחתול משחק קלפים",
+        "חלומות קלפים",
+        "קופה ראשית משחק קופסה",
+        "פיצה בעיר - עד הלקוח האחרון משחק",
+        "מלך הפלאפל קלפים"
+      ]
+    },
+    {
+      "term": "קאטן",
+      "mode": "only",
+      "mapped": true,
+      "before": 364,
+      "after": 11,
+      "rewritten": "קאטן",
+      "beforeTop": [
+        "מירומי MIRUMI",
+        "התנגשות 1",
+        "חיים קטנים",
+        "המכתב האחרון"
+      ],
+      "afterTop": [
+        "המתיישבים של קטאן תלת מימד 3D",
+        "חתחתול משחק קלפים",
+        "חלומות קלפים",
+        "קופה ראשית משחק קופסה",
+        "פיצה בעיר - עד הלקוח האחרון משחק",
+        "מלך הפלאפל קלפים"
+      ]
+    },
+    {
+      "term": "settlers of catan",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 1,
+      "rewritten": "settlers of catan",
+      "beforeTop": [
+        "המתיישבים של קטאן תלת מימד 3D"
+      ],
+      "afterTop": [
+        "המתיישבים של קטאן תלת מימד 3D"
+      ]
+    },
+    {
+      "term": "קלפי כדורגל",
+      "mode": "add",
+      "mapped": true,
+      "before": 2,
+      "after": 14,
+      "rewritten": "קלפי כדורגל",
+      "beforeTop": [
+        "גול מאסטר",
+        "הילד מבלוק 66 שואה"
+      ],
+      "afterTop": [
+        "כוכבי הכדורגל 1 מסי שולט",
+        "כוכבי הכדורגל 11 גבורי המונדיאל שולטים",
+        "כוכבי הכדורגל 2 רונלדו שולט",
+        "כוכבי הכדורגל 6 נימאר שולט",
+        "כוכבי הכדורגל 4 האלנד שולט",
+        "כוכבי הכדורגל 10 יאמל שולט"
+      ]
+    },
+    {
+      "term": "קלפי אספנות",
+      "mode": "add",
+      "mapped": true,
+      "before": 1,
+      "after": 14,
+      "rewritten": "קלפי אספנות",
+      "beforeTop": [
+        "אמנות או למות"
+      ],
+      "afterTop": [
+        "כוכבי הכדורגל 1 מסי שולט",
+        "כוכבי הכדורגל 11 גבורי המונדיאל שולטים",
+        "כוכבי הכדורגל 2 רונלדו שולט",
+        "כוכבי הכדורגל 6 נימאר שולט",
+        "כוכבי הכדורגל 4 האלנד שולט",
+        "כוכבי הכדורגל 10 יאמל שולט"
+      ]
+    },
+    {
+      "term": "panini",
+      "mode": "add",
+      "mapped": true,
+      "before": 0,
+      "after": 14,
+      "rewritten": "panini",
+      "beforeTop": [],
+      "afterTop": [
+        "כוכבי הכדורגל 1 מסי שולט",
+        "כוכבי הכדורגל 11 גבורי המונדיאל שולטים",
+        "כוכבי הכדורגל 2 רונלדו שולט",
+        "כוכבי הכדורגל 6 נימאר שולט",
+        "כוכבי הכדורגל 4 האלנד שולט",
+        "כוכבי הכדורגל 10 יאמל שולט"
+      ]
+    },
+    {
+      "term": "פאניני",
+      "mode": "add",
+      "mapped": true,
+      "before": 14,
+      "after": 14,
+      "rewritten": "פאניני",
+      "beforeTop": [
+        "פניני חשיבה א",
+        "פניני חשיבה ב",
+        "חוזה פגניני",
+        "דואר ספרותי"
+      ],
+      "afterTop": [
+        "כוכבי הכדורגל 1 מסי שולט",
+        "כוכבי הכדורגל 11 גבורי המונדיאל שולטים",
+        "כוכבי הכדורגל 2 רונלדו שולט",
+        "כוכבי הכדורגל 6 נימאר שולט",
+        "כוכבי הכדורגל 4 האלנד שולט",
+        "כוכבי הכדורגל 10 יאמל שולט"
+      ]
+    },
+    {
+      "term": "קלפי פיפא",
+      "mode": "add",
+      "mapped": true,
+      "before": 0,
+      "after": 14,
+      "rewritten": "קלפי פיפא",
+      "beforeTop": [],
+      "afterTop": [
+        "כוכבי הכדורגל 1 מסי שולט",
+        "כוכבי הכדורגל 11 גבורי המונדיאל שולטים",
+        "כוכבי הכדורגל 2 רונלדו שולט",
+        "כוכבי הכדורגל 6 נימאר שולט",
+        "כוכבי הכדורגל 4 האלנד שולט",
+        "כוכבי הכדורגל 10 יאמל שולט"
+      ]
+    },
+    {
+      "term": "אלבום מדבקות כדורגל",
+      "mode": "add",
+      "mapped": true,
+      "before": 1,
+      "after": 14,
+      "rewritten": "אלבום מדבקות כדורגל",
+      "beforeTop": [
+        "סודות הכדורגל של נועם 4 אוניית האלופים"
+      ],
+      "afterTop": [
+        "כוכבי הכדורגל 1 מסי שולט",
+        "כוכבי הכדורגל 11 גבורי המונדיאל שולטים",
+        "כוכבי הכדורגל 2 רונלדו שולט",
+        "כוכבי הכדורגל 6 נימאר שולט",
+        "כוכבי הכדורגל 4 האלנד שולט",
+        "כוכבי הכדורגל 10 יאמל שולט"
+      ]
+    },
+    {
+      "term": "חדר בריחה",
+      "mode": "add",
+      "mapped": false,
+      "before": 3,
+      "after": 3,
+      "rewritten": "חדר בריחה",
+      "beforeTop": [
+        "שבורים מהפחד 1 שבורים 1",
+        "להעיר אריות",
+        "גן הוורדים"
+      ],
+      "afterTop": [
+        "שבורים מהפחד 1 שבורים 1",
+        "להעיר אריות",
+        "גן הוורדים"
+      ]
+    },
+    {
+      "term": "escape room",
+      "mode": "add",
+      "mapped": false,
+      "before": 3,
+      "after": 3,
+      "rewritten": "escape room",
+      "beforeTop": [
+        "EVENINGS AND WEEKENDS",
+        "ROCKSTAR DETECTIVES",
+        "ברידג 2 לתוך הלהבות"
+      ],
+      "afterTop": [
+        "EVENINGS AND WEEKENDS",
+        "ROCKSTAR DETECTIVES",
+        "ברידג 2 לתוך הלהבות"
+      ]
+    },
+    {
+      "term": "black clover",
+      "mode": "only",
+      "mapped": true,
+      "before": 9,
+      "after": 15,
+      "rewritten": "black clover",
+      "beforeTop": [
+        "WORLD OF BLACK FILM",
+        "RETURN OF THE KING V3",
+        "BENSON THE BEATLES",
+        "TOKYO REVENGERS (OMNIBUS) VOL. 17-18"
+      ],
+      "afterTop": [
+        "DRAGON BALL COLOR FREEZA 1  PA",
+        "ONE PIECE COLOR WALK 3",
+        "RECORD OF RAGNAROK  VOL. 2",
+        "MY HERO ACADEMIA  VOL. 03   PA",
+        "PERSONA 5  VOL. 9 PA",
+        "DRAGON QUEST  VOL. 02  PA"
+      ]
+    },
+    {
+      "term": "בלאק קלובר",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 15,
+      "rewritten": "בלאק קלובר",
+      "beforeTop": [
+        "פופ מארס בלאק קלובר אקסלוסיבי Funko POP"
+      ],
+      "afterTop": [
+        "DRAGON BALL COLOR FREEZA 1  PA",
+        "ONE PIECE COLOR WALK 3",
+        "RECORD OF RAGNAROK  VOL. 2",
+        "MY HERO ACADEMIA  VOL. 03   PA",
+        "PERSONA 5  VOL. 9 PA",
+        "DRAGON QUEST  VOL. 02  PA"
+      ]
+    },
+    {
+      "term": "gachiakuta",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 15,
+      "rewritten": "gachiakuta",
+      "beforeTop": [],
+      "afterTop": [
+        "DRAGON BALL COLOR FREEZA 1  PA",
+        "ONE PIECE COLOR WALK 3",
+        "RECORD OF RAGNAROK  VOL. 2",
+        "MY HERO ACADEMIA  VOL. 03   PA",
+        "PERSONA 5  VOL. 9 PA",
+        "DRAGON QUEST  VOL. 02  PA"
+      ]
+    },
+    {
+      "term": "גצ׳יאקוטה",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 15,
+      "rewritten": "גצ׳יאקוטה",
+      "beforeTop": [],
+      "afterTop": [
+        "DRAGON BALL COLOR FREEZA 1  PA",
+        "ONE PIECE COLOR WALK 3",
+        "RECORD OF RAGNAROK  VOL. 2",
+        "MY HERO ACADEMIA  VOL. 03   PA",
+        "PERSONA 5  VOL. 9 PA",
+        "DRAGON QUEST  VOL. 02  PA"
+      ]
+    },
+    {
+      "term": "jojo",
+      "mode": "only",
+      "mapped": true,
+      "before": 6,
+      "after": 15,
+      "rewritten": "jojo",
+      "beforeTop": [
+        "FANCY NANCY: JOJO AND DADDY BAKE A CAKE STARTER READERS",
+        "FANCY NANCY: JOJO AND THE BIG MESS STARTER READERS",
+        "FANCY NANCY: JOJO AND THE MAGIC TRICK STARTER READERS",
+        "WE ALL LIVE HERE"
+      ],
+      "afterTop": [
+        "DRAGON BALL COLOR FREEZA 1  PA",
+        "ONE PIECE COLOR WALK 3",
+        "RECORD OF RAGNAROK  VOL. 2",
+        "MY HERO ACADEMIA  VOL. 03   PA",
+        "PERSONA 5  VOL. 9 PA",
+        "DRAGON QUEST  VOL. 02  PA"
+      ]
+    },
+    {
+      "term": "jojos",
+      "mode": "only",
+      "mapped": true,
+      "before": 7,
+      "after": 15,
+      "rewritten": "jojos",
+      "beforeTop": [
+        "WE ALL LIVE HERE",
+        "WE ALL LIVE HERE",
+        "LAUNDRY SERVICE 2LP’S",
+        "SLOW BURN SUMMER"
+      ],
+      "afterTop": [
+        "DRAGON BALL COLOR FREEZA 1  PA",
+        "ONE PIECE COLOR WALK 3",
+        "RECORD OF RAGNAROK  VOL. 2",
+        "MY HERO ACADEMIA  VOL. 03   PA",
+        "PERSONA 5  VOL. 9 PA",
+        "DRAGON QUEST  VOL. 02  PA"
+      ]
+    },
+    {
+      "term": "jojos bizarre adventure",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 15,
+      "rewritten": "jojos bizarre adventure",
+      "beforeTop": [],
+      "afterTop": [
+        "DRAGON BALL COLOR FREEZA 1  PA",
+        "ONE PIECE COLOR WALK 3",
+        "RECORD OF RAGNAROK  VOL. 2",
+        "MY HERO ACADEMIA  VOL. 03   PA",
+        "PERSONA 5  VOL. 9 PA",
+        "DRAGON QUEST  VOL. 02  PA"
+      ]
+    },
+    {
+      "term": "jojo bizarre adventure",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 15,
+      "rewritten": "jojo bizarre adventure",
+      "beforeTop": [],
+      "afterTop": [
+        "DRAGON BALL COLOR FREEZA 1  PA",
+        "ONE PIECE COLOR WALK 3",
+        "RECORD OF RAGNAROK  VOL. 2",
+        "MY HERO ACADEMIA  VOL. 03   PA",
+        "PERSONA 5  VOL. 9 PA",
+        "DRAGON QUEST  VOL. 02  PA"
+      ]
+    },
+    {
+      "term": "jojo's bizarre adventure",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 15,
+      "rewritten": "jojo's bizarre adventure",
+      "beforeTop": [],
+      "afterTop": [
+        "DRAGON BALL COLOR FREEZA 1  PA",
+        "ONE PIECE COLOR WALK 3",
+        "RECORD OF RAGNAROK  VOL. 2",
+        "MY HERO ACADEMIA  VOL. 03   PA",
+        "PERSONA 5  VOL. 9 PA",
+        "DRAGON QUEST  VOL. 02  PA"
+      ]
+    },
+    {
+      "term": "steel ball run",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 15,
+      "rewritten": "steel ball run",
+      "beforeTop": [],
+      "afterTop": [
+        "DRAGON BALL COLOR FREEZA 1  PA",
+        "ONE PIECE COLOR WALK 3",
+        "RECORD OF RAGNAROK  VOL. 2",
+        "MY HERO ACADEMIA  VOL. 03   PA",
+        "PERSONA 5  VOL. 9 PA",
+        "DRAGON QUEST  VOL. 02  PA"
+      ]
+    },
+    {
+      "term": "witch hat atelier",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 15,
+      "rewritten": "witch hat atelier",
+      "beforeTop": [],
+      "afterTop": [
+        "DRAGON BALL COLOR FREEZA 1  PA",
+        "ONE PIECE COLOR WALK 3",
+        "RECORD OF RAGNAROK  VOL. 2",
+        "MY HERO ACADEMIA  VOL. 03   PA",
+        "PERSONA 5  VOL. 9 PA",
+        "DRAGON QUEST  VOL. 02  PA"
+      ]
+    },
+    {
+      "term": "my dress up darling",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 15,
+      "rewritten": "my dress up darling",
+      "beforeTop": [],
+      "afterTop": [
+        "DRAGON BALL COLOR FREEZA 1  PA",
+        "ONE PIECE COLOR WALK 3",
+        "RECORD OF RAGNAROK  VOL. 2",
+        "MY HERO ACADEMIA  VOL. 03   PA",
+        "PERSONA 5  VOL. 9 PA",
+        "DRAGON QUEST  VOL. 02  PA"
+      ]
+    },
+    {
+      "term": "אנימה",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 15,
+      "rewritten": "אנימה",
+      "beforeTop": [
+        "אבא ארך רגליים מהד’ חדשה"
+      ],
+      "afterTop": [
+        "DRAGON BALL COLOR FREEZA 1  PA",
+        "ONE PIECE COLOR WALK 3",
+        "RECORD OF RAGNAROK  VOL. 2",
+        "MY HERO ACADEMIA  VOL. 03   PA",
+        "PERSONA 5  VOL. 9 PA",
+        "DRAGON QUEST  VOL. 02  PA"
+      ]
+    },
+    {
+      "term": "anime",
+      "mode": "only",
+      "mapped": true,
+      "before": 22,
+      "after": 15,
+      "rewritten": "anime",
+      "beforeTop": [
+        "DESIGN YOUR OWN MANGA & ANIME CHARACTERS",
+        "RWBY MANGA ANTHOLOGY 02 PA",
+        "RWBY MANGA ANTHOLOGY 05 PA",
+        "VAMPIRE KNIGHT 02           PA"
+      ],
+      "afterTop": [
+        "DRAGON BALL COLOR FREEZA 1  PA",
+        "ONE PIECE COLOR WALK 3",
+        "RECORD OF RAGNAROK  VOL. 2",
+        "MY HERO ACADEMIA  VOL. 03   PA",
+        "PERSONA 5  VOL. 9 PA",
+        "DRAGON QUEST  VOL. 02  PA"
+      ]
+    },
+    {
+      "term": "מנגות",
+      "mode": "only",
+      "mapped": true,
+      "before": 14,
+      "after": 15,
+      "rewritten": "מנגות",
+      "beforeTop": [
+        "ארנה 5  מנגה",
+        "ארנה 1    מנגה",
+        "רדיאנט 1 מאנגה                         מנגה",
+        "בני הנפילים מאנגה 1                   מנגה"
+      ],
+      "afterTop": [
+        "DRAGON BALL COLOR FREEZA 1  PA",
+        "ONE PIECE COLOR WALK 3",
+        "RECORD OF RAGNAROK  VOL. 2",
+        "MY HERO ACADEMIA  VOL. 03   PA",
+        "PERSONA 5  VOL. 9 PA",
+        "DRAGON QUEST  VOL. 02  PA"
+      ]
+    },
+    {
+      "term": "מנגה אנימה",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 15,
+      "rewritten": "מנגה אנימה",
+      "beforeTop": [],
+      "afterTop": [
+        "DRAGON BALL COLOR FREEZA 1  PA",
+        "ONE PIECE COLOR WALK 3",
+        "RECORD OF RAGNAROK  VOL. 2",
+        "MY HERO ACADEMIA  VOL. 03   PA",
+        "PERSONA 5  VOL. 9 PA",
+        "DRAGON QUEST  VOL. 02  PA"
+      ]
+    },
+    {
+      "term": "tokyo ghoul",
+      "mode": "add",
+      "mapped": true,
+      "before": 2,
+      "after": 17,
+      "rewritten": "tokyo ghoul",
+      "beforeTop": [
+        "פופ נישיקי נישיו אקסלוסיבי - טוקיו גול Funko POP Tokyo Ghoul",
+        "פופ נימורה פורוטה - טוקיו גול Funko POP Tokyo Ghoul"
+      ],
+      "afterTop": [
+        "פופ נישיקי נישיו אקסלוסיבי - טוקיו גול Funko POP Tokyo Ghoul",
+        "פופ נימורה פורוטה - טוקיו גול Funko POP Tokyo Ghoul",
+        "DRAGON BALL COLOR FREEZA 1  PA",
+        "ONE PIECE COLOR WALK 3",
+        "RECORD OF RAGNAROK  VOL. 2",
+        "MY HERO ACADEMIA  VOL. 03   PA"
+      ]
+    },
+    {
+      "term": "טוקיו גול",
+      "mode": "add",
+      "mapped": true,
+      "before": 3,
+      "after": 18,
+      "rewritten": "טוקיו גול",
+      "beforeTop": [
+        "פופ נישיקי נישיו אקסלוסיבי - טוקיו גול Funko POP Tokyo Ghoul",
+        "פופ טורו מוטסוקי טוקיו גול Funko POP",
+        "פופ נימורה פורוטה - טוקיו גול Funko POP Tokyo Ghoul"
+      ],
+      "afterTop": [
+        "DRAGON BALL COLOR FREEZA 1  PA",
+        "ONE PIECE COLOR WALK 3",
+        "RECORD OF RAGNAROK  VOL. 2",
+        "MY HERO ACADEMIA  VOL. 03   PA",
+        "PERSONA 5  VOL. 9 PA",
+        "DRAGON QUEST  VOL. 02  PA"
+      ]
+    },
+    {
+      "term": "lenovo",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 5,
+      "rewritten": "lenovo",
+      "beforeTop": [],
+      "afterTop": [
+        "אוזניות בלוטוס D",
+        "אוזניות אלחוטיות",
+        "אוזניות ספורט מטאל Wireless",
+        "אוזניות באטמן בלוטוס",
+        "הארי פוטר אוזניות קשת אלחוטיות"
+      ]
+    },
+    {
+      "term": "אוזניות lenovo",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 5,
+      "rewritten": "אוזניות lenovo",
+      "beforeTop": [],
+      "afterTop": [
+        "אוזניות בלוטוס D",
+        "אוזניות אלחוטיות",
+        "אוזניות ספורט מטאל Wireless",
+        "אוזניות באטמן בלוטוס",
+        "הארי פוטר אוזניות קשת אלחוטיות"
+      ]
+    },
+    {
+      "term": "אוזניות לנובו",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 5,
+      "rewritten": "אוזניות לנובו",
+      "beforeTop": [],
+      "afterTop": [
+        "אוזניות בלוטוס D",
+        "אוזניות אלחוטיות",
+        "אוזניות ספורט מטאל Wireless",
+        "אוזניות באטמן בלוטוס",
+        "הארי פוטר אוזניות קשת אלחוטיות"
+      ]
+    },
+    {
+      "term": "לנובו",
+      "mode": "only",
+      "mapped": true,
+      "before": 5,
+      "after": 5,
+      "rewritten": "לנובו",
+      "beforeTop": [
+        "אלף נשיקות",
+        "בשורות טובות /שירז אפיק",
+        "המפלים",
+        "תקווה"
+      ],
+      "afterTop": [
+        "אוזניות בלוטוס D",
+        "אוזניות אלחוטיות",
+        "אוזניות ספורט מטאל Wireless",
+        "אוזניות באטמן בלוטוס",
+        "הארי פוטר אוזניות קשת אלחוטיות"
+      ]
+    },
+    {
+      "term": "boox",
+      "mode": "only",
+      "mapped": true,
+      "before": 9657,
+      "after": 5,
+      "rewritten": "boox",
+      "beforeTop": [
+        1984,
+        "HOSTAGE",
+        "REDEEMING 6 (BOYS OF TOMMEN BK3)",
+        "HARRY POTTER BOX SET BOOKS 1–7 (DELUXE EDITION)"
+      ],
+      "afterTop": [
+        "קינדל אמזון מסך ”6  דור 11  16 ג’יגה-ביט 2024-ללא פרסומות",
+        "קינדל צבעוני אמזון ”7 16 ג’יגה-ביט",
+        "קינדל אמזון סיגנצ’ר אדישן ”7 - 32 ג’יגה-ביט - ללא פרסומות",
+        "קינדל סקריב ”10.2 עם עט 64 ג’יגה-ביט 2024",
+        "קינדל צבעוני אמזון ”7 16 ג’יגה-ביט"
+      ]
+    },
+    {
+      "term": "בוקס קורא",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 5,
+      "rewritten": "בוקס קורא",
+      "beforeTop": [
+        "יומנה של גרושה"
+      ],
+      "afterTop": [
+        "קינדל אמזון מסך ”6  דור 11  16 ג’יגה-ביט 2024-ללא פרסומות",
+        "קינדל צבעוני אמזון ”7 16 ג’יגה-ביט",
+        "קינדל אמזון סיגנצ’ר אדישן ”7 - 32 ג’יגה-ביט - ללא פרסומות",
+        "קינדל סקריב ”10.2 עם עט 64 ג’יגה-ביט 2024",
+        "קינדל צבעוני אמזון ”7 16 ג’יגה-ביט"
+      ]
+    },
+    {
+      "term": "קורא ספרים אלקטרוני",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 5,
+      "rewritten": "קורא ספרים אלקטרוני",
+      "beforeTop": [
+        "קינדל אמזון מסך ”6  דור 11  16 ג’יגה-ביט 2024-ללא פרסומות"
+      ],
+      "afterTop": [
+        "קינדל אמזון מסך ”6  דור 11  16 ג’יגה-ביט 2024-ללא פרסומות",
+        "קינדל צבעוני אמזון ”7 16 ג’יגה-ביט",
+        "קינדל אמזון סיגנצ’ר אדישן ”7 - 32 ג’יגה-ביט - ללא פרסומות",
+        "קינדל סקריב ”10.2 עם עט 64 ג’יגה-ביט 2024",
+        "קינדל צבעוני אמזון ”7 16 ג’יגה-ביט"
+      ]
+    },
+    {
+      "term": "קורא אלקטרוני",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 5,
+      "rewritten": "קורא אלקטרוני",
+      "beforeTop": [
+        "קינדל אמזון מסך ”6  דור 11  16 ג’יגה-ביט 2024-ללא פרסומות"
+      ],
+      "afterTop": [
+        "קינדל אמזון מסך ”6  דור 11  16 ג’יגה-ביט 2024-ללא פרסומות",
+        "קינדל צבעוני אמזון ”7 16 ג’יגה-ביט",
+        "קינדל אמזון סיגנצ’ר אדישן ”7 - 32 ג’יגה-ביט - ללא פרסומות",
+        "קינדל סקריב ”10.2 עם עט 64 ג’יגה-ביט 2024",
+        "קינדל צבעוני אמזון ”7 16 ג’יגה-ביט"
+      ]
+    },
+    {
+      "term": "ereader",
+      "mode": "only",
+      "mapped": true,
+      "before": 4,
+      "after": 5,
+      "rewritten": "ereader",
+      "beforeTop": [
+        "ספר הים הגדול",
+        "מעבר לקבר 39 רמזים  4",
+        "מתחת לכיפה השקופה",
+        "ביום שאיבדתי אותה"
+      ],
+      "afterTop": [
+        "קינדל אמזון מסך ”6  דור 11  16 ג’יגה-ביט 2024-ללא פרסומות",
+        "קינדל צבעוני אמזון ”7 16 ג’יגה-ביט",
+        "קינדל אמזון סיגנצ’ר אדישן ”7 - 32 ג’יגה-ביט - ללא פרסומות",
+        "קינדל סקריב ”10.2 עם עט 64 ג’יגה-ביט 2024",
+        "קינדל צבעוני אמזון ”7 16 ג’יגה-ביט"
+      ]
+    },
+    {
+      "term": "e-reader",
+      "mode": "only",
+      "mapped": true,
+      "before": 349,
+      "after": 5,
+      "rewritten": "e-reader",
+      "beforeTop": [
+        "BigMe B6 E-Reader ”6 ביגמי בי6 צבעוני אנדרואיד-קורא ספרים דיגיטלי",
+        "7” BigMe B7 E-Reader-ביגמי בי7 צבעוני אנדרואיד+עט חכם+כיסוי מגנטי",
+        "קינדל אמזון מסך ”6  דור 11  16 ג’יגה-ביט 2024-ללא פרסומות",
+        "פו הדב"
+      ],
+      "afterTop": [
+        "קינדל אמזון מסך ”6  דור 11  16 ג’יגה-ביט 2024-ללא פרסומות",
+        "קינדל צבעוני אמזון ”7 16 ג’יגה-ביט",
+        "קינדל אמזון סיגנצ’ר אדישן ”7 - 32 ג’יגה-ביט - ללא פרסומות",
+        "קינדל סקריב ”10.2 עם עט 64 ג’יגה-ביט 2024",
+        "קינדל צבעוני אמזון ”7 16 ג’יגה-ביט"
+      ]
+    },
+    {
+      "term": "e reader",
+      "mode": "only",
+      "mapped": true,
+      "before": 349,
+      "after": 5,
+      "rewritten": "e reader",
+      "beforeTop": [
+        "BigMe B6 E-Reader ”6 ביגמי בי6 צבעוני אנדרואיד-קורא ספרים דיגיטלי",
+        "7” BigMe B7 E-Reader-ביגמי בי7 צבעוני אנדרואיד+עט חכם+כיסוי מגנטי",
+        "קינדל אמזון מסך ”6  דור 11  16 ג’יגה-ביט 2024-ללא פרסומות",
+        "פו הדב"
+      ],
+      "afterTop": [
+        "קינדל אמזון מסך ”6  דור 11  16 ג’יגה-ביט 2024-ללא פרסומות",
+        "קינדל צבעוני אמזון ”7 16 ג’יגה-ביט",
+        "קינדל אמזון סיגנצ’ר אדישן ”7 - 32 ג’יגה-ביט - ללא פרסומות",
+        "קינדל סקריב ”10.2 עם עט 64 ג’יגה-ביט 2024",
+        "קינדל צבעוני אמזון ”7 16 ג’יגה-ביט"
+      ]
+    },
+    {
+      "term": "michael jackson",
+      "mode": "only",
+      "mapped": true,
+      "before": 2,
+      "after": 14,
+      "rewritten": "michael jackson",
+      "beforeTop": [
+        "ART OF MODERN DESIGN",
+        "משחק החיים 2/דורון שפר"
+      ],
+      "afterTop": [
+        "THE BITTER TRUTH 2LP",
+        "ARE YOU EXPERIENCED 2LP’S",
+        "MADE IN THE A.M. 2LP",
+        "WALLS - LP",
+        "BEYONCE LEMONADE-2LP’S",
+        "THE FITH DIMENSION GREATEST HITS ON EARTH LP"
+      ]
+    },
+    {
+      "term": "מייקל ג׳קסון",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 14,
+      "rewritten": "מייקל ג׳קסון",
+      "beforeTop": [
+        "דד אנד"
+      ],
+      "afterTop": [
+        "THE BITTER TRUTH 2LP",
+        "ARE YOU EXPERIENCED 2LP’S",
+        "MADE IN THE A.M. 2LP",
+        "WALLS - LP",
+        "Harry’s House LP תקליט",
+        "BEYONCE LEMONADE-2LP’S"
+      ]
+    },
+    {
+      "term": "lana del rey",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 14,
+      "rewritten": "lana del rey",
+      "beforeTop": [],
+      "afterTop": [
+        "THE BITTER TRUTH 2LP",
+        "ARE YOU EXPERIENCED 2LP’S",
+        "MADE IN THE A.M. 2LP",
+        "WALLS - LP",
+        "BEYONCE LEMONADE-2LP’S",
+        "THE FITH DIMENSION GREATEST HITS ON EARTH LP"
+      ]
+    },
+    {
+      "term": "לנה דל ריי",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 14,
+      "rewritten": "לנה דל ריי",
+      "beforeTop": [],
+      "afterTop": [
+        "THE BITTER TRUTH 2LP",
+        "ARE YOU EXPERIENCED 2LP’S",
+        "MADE IN THE A.M. 2LP",
+        "WALLS - LP",
+        "Harry’s House LP תקליט",
+        "BEYONCE LEMONADE-2LP’S"
+      ]
+    },
+    {
+      "term": "billie eilish",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 14,
+      "rewritten": "billie eilish",
+      "beforeTop": [],
+      "afterTop": [
+        "THE BITTER TRUTH 2LP",
+        "ARE YOU EXPERIENCED 2LP’S",
+        "MADE IN THE A.M. 2LP",
+        "WALLS - LP",
+        "BEYONCE LEMONADE-2LP’S",
+        "THE FITH DIMENSION GREATEST HITS ON EARTH LP"
+      ]
+    },
+    {
+      "term": "בילי אייליש",
+      "mode": "only",
+      "mapped": true,
+      "before": 4,
+      "after": 14,
+      "rewritten": "בילי אייליש",
+      "beforeTop": [
+        "זיכרונותיו של חתול נודד",
+        "אבק כוכבים מהדורה חדשה",
+        "האיל הזה שיך לי",
+        "מסע מצמרר 8 סנדי קראש"
+      ],
+      "afterTop": [
+        "THE BITTER TRUTH 2LP",
+        "ARE YOU EXPERIENCED 2LP’S",
+        "MADE IN THE A.M. 2LP",
+        "WALLS - LP",
+        "Harry’s House LP תקליט",
+        "BEYONCE LEMONADE-2LP’S"
+      ]
+    },
+    {
+      "term": "sabrina carpenter",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 14,
+      "rewritten": "sabrina carpenter",
+      "beforeTop": [],
+      "afterTop": [
+        "THE BITTER TRUTH 2LP",
+        "ARE YOU EXPERIENCED 2LP’S",
+        "MADE IN THE A.M. 2LP",
+        "WALLS - LP",
+        "BEYONCE LEMONADE-2LP’S",
+        "THE FITH DIMENSION GREATEST HITS ON EARTH LP"
+      ]
+    },
+    {
+      "term": "סברינה קרפנטר",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 14,
+      "rewritten": "סברינה קרפנטר",
+      "beforeTop": [],
+      "afterTop": [
+        "THE BITTER TRUTH 2LP",
+        "ARE YOU EXPERIENCED 2LP’S",
+        "MADE IN THE A.M. 2LP",
+        "WALLS - LP",
+        "Harry’s House LP תקליט",
+        "BEYONCE LEMONADE-2LP’S"
+      ]
+    },
+    {
+      "term": "the weeknd",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 14,
+      "rewritten": "the weeknd",
+      "beforeTop": [
+        "UTOPIA LTD BLUE OPAQUE 2LP EDITION"
+      ],
+      "afterTop": [
+        "THE BITTER TRUTH 2LP",
+        "ARE YOU EXPERIENCED 2LP’S",
+        "MADE IN THE A.M. 2LP",
+        "WALLS - LP",
+        "BEYONCE LEMONADE-2LP’S",
+        "THE FITH DIMENSION GREATEST HITS ON EARTH LP"
+      ]
+    },
+    {
+      "term": "ד וויקנד",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 14,
+      "rewritten": "ד וויקנד",
+      "beforeTop": [],
+      "afterTop": [
+        "THE BITTER TRUTH 2LP",
+        "ARE YOU EXPERIENCED 2LP’S",
+        "MADE IN THE A.M. 2LP",
+        "WALLS - LP",
+        "Harry’s House LP תקליט",
+        "BEYONCE LEMONADE-2LP’S"
+      ]
+    },
+    {
+      "term": "olivia rodrigo",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 14,
+      "rewritten": "olivia rodrigo",
+      "beforeTop": [
+        "GUTS LIMITED LAVENDER EDITION LP"
+      ],
+      "afterTop": [
+        "THE BITTER TRUTH 2LP",
+        "ARE YOU EXPERIENCED 2LP’S",
+        "MADE IN THE A.M. 2LP",
+        "WALLS - LP",
+        "BEYONCE LEMONADE-2LP’S",
+        "THE FITH DIMENSION GREATEST HITS ON EARTH LP"
+      ]
+    },
+    {
+      "term": "אוליביה רודריגו",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 14,
+      "rewritten": "אוליביה רודריגו",
+      "beforeTop": [],
+      "afterTop": [
+        "THE BITTER TRUTH 2LP",
+        "ARE YOU EXPERIENCED 2LP’S",
+        "MADE IN THE A.M. 2LP",
+        "WALLS - LP",
+        "Harry’s House LP תקליט",
+        "BEYONCE LEMONADE-2LP’S"
+      ]
+    },
+    {
+      "term": "taylor swift",
+      "mode": "only",
+      "mapped": true,
+      "before": 7,
+      "after": 14,
+      "rewritten": "taylor swift",
+      "beforeTop": [
+        "THE LIFE OF A SHOWGIRL (SWEAT AND VANILLA PERFUME ORANGE EDITION) LP",
+        "TAYLOR SWIFT",
+        "TAYLOR SWIFT",
+        "TAYLOR SWIFT"
+      ],
+      "afterTop": [
+        "THE BITTER TRUTH 2LP",
+        "ARE YOU EXPERIENCED 2LP’S",
+        "MADE IN THE A.M. 2LP",
+        "WALLS - LP",
+        "BEYONCE LEMONADE-2LP’S",
+        "THE FITH DIMENSION GREATEST HITS ON EARTH LP"
+      ]
+    },
+    {
+      "term": "טיילור סוויפט",
+      "mode": "only",
+      "mapped": true,
+      "before": 2,
+      "after": 14,
+      "rewritten": "טיילור סוויפט",
+      "beforeTop": [
+        "טיילור סוויפט",
+        "THE LIFE OF A SHOWGIRL (SWEAT AND VANILLA PERFUME ORANGE EDITION) LP"
+      ],
+      "afterTop": [
+        "THE BITTER TRUTH 2LP",
+        "ARE YOU EXPERIENCED 2LP’S",
+        "MADE IN THE A.M. 2LP",
+        "WALLS - LP",
+        "Harry’s House LP תקליט",
+        "BEYONCE LEMONADE-2LP’S"
+      ]
+    },
+    {
+      "term": "אביתר בנאי",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 13,
+      "rewritten": "אביתר בנאי",
+      "beforeTop": [
+        "מחפשים בפיצה"
+      ],
+      "afterTop": [
+        "דני סנדרסון הטובים לטיס -תקליט כפול",
+        "אסף אמדורסקי-הרי את תקליט",
+        "היד החמה תקליט",
+        "שירים ליואל תקליט",
+        "וגלוי עיניים תקליט כפול צבעוני",
+        "אחינועם ניני -אפטראולוגי  AFTERALLOGY תקליט"
+      ]
+    },
+    {
+      "term": "עמיר בניון",
+      "mode": "only",
+      "mapped": true,
+      "before": 16,
+      "after": 13,
+      "rewritten": "עמיר בניון",
+      "beforeTop": [
+        "אף יהודי",
+        "מובי דיק",
+        "אמת או חובה 1",
+        "נשיקה צרפתית בניו יורק"
+      ],
+      "afterTop": [
+        "דני סנדרסון הטובים לטיס -תקליט כפול",
+        "אסף אמדורסקי-הרי את תקליט",
+        "היד החמה תקליט",
+        "שירים ליואל תקליט",
+        "וגלוי עיניים תקליט כפול צבעוני",
+        "אחינועם ניני -אפטראולוגי  AFTERALLOGY תקליט"
+      ]
+    },
+    {
+      "term": "שלמה ארצי",
+      "mode": "only",
+      "mapped": true,
+      "before": 5,
+      "after": 13,
+      "rewritten": "שלמה ארצי",
+      "beforeTop": [
+        "שלמה ארצי תווים +",
+        "שלמה ארצי שירים+",
+        "משלמה המלך עד שלמה ארצי מיונה הנביא",
+        "היטסטר ישראלי HITSTER"
+      ],
+      "afterTop": [
+        "דני סנדרסון הטובים לטיס -תקליט כפול",
+        "אסף אמדורסקי-הרי את תקליט",
+        "היד החמה תקליט",
+        "שירים ליואל תקליט",
+        "וגלוי עיניים תקליט כפול צבעוני",
+        "אחינועם ניני -אפטראולוגי  AFTERALLOGY תקליט"
+      ]
+    },
+    {
+      "term": "ישראל תקליטים",
+      "mode": "only",
+      "mapped": true,
+      "before": 2,
+      "after": 13,
+      "rewritten": "ישראל תקליטים",
+      "beforeTop": [
+        "סימני שיניים",
+        "אפר ואבק תקליט כפול"
+      ],
+      "afterTop": [
+        "דני סנדרסון הטובים לטיס -תקליט כפול",
+        "אסף אמדורסקי-הרי את תקליט",
+        "היד החמה תקליט",
+        "שירים ליואל תקליט",
+        "וגלוי עיניים תקליט כפול צבעוני",
+        "אחינועם ניני -אפטראולוגי  AFTERALLOGY תקליט"
+      ]
+    },
+    {
+      "term": "תקליטים ישראלים",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 13,
+      "rewritten": "תקליטים ישראלים",
+      "beforeTop": [
+        "מהפכה של שמחה"
+      ],
+      "afterTop": [
+        "דני סנדרסון הטובים לטיס -תקליט כפול",
+        "אסף אמדורסקי-הרי את תקליט",
+        "היד החמה תקליט",
+        "שירים ליואל תקליט",
+        "וגלוי עיניים תקליט כפול צבעוני",
+        "אחינועם ניני -אפטראולוגי  AFTERALLOGY תקליט"
+      ]
+    },
+    {
+      "term": "freida mcfadden",
+      "mode": "only",
+      "mapped": true,
+      "before": 8,
+      "after": 16,
+      "rewritten": "freida mcfadden",
+      "beforeTop": [
+        "HOUSEMAID #1",
+        "COWORKER",
+        "TEACHER",
+        "HOUSEMAID’S SECRET #2"
+      ],
+      "afterTop": [
+        "קרוב כל כך 1 הרשימה השחורה",
+        "ג’נטלמן חוטא",
+        "הסודות 1 הסודות שהולכים איתנו",
+        "רחוק מדי 2 הרשימה השחורה",
+        "כשהגלים מתחזקים",
+        "הצל שמלווה אותי"
+      ]
+    },
+    {
+      "term": "frida mcfadden",
+      "mode": "only",
+      "mapped": true,
+      "before": 8,
+      "after": 16,
+      "rewritten": "frida mcfadden",
+      "beforeTop": [
+        "HOUSEMAID #1",
+        "COWORKER",
+        "TEACHER",
+        "HOUSEMAID’S SECRET #2"
+      ],
+      "afterTop": [
+        "קרוב כל כך 1 הרשימה השחורה",
+        "ג’נטלמן חוטא",
+        "הסודות 1 הסודות שהולכים איתנו",
+        "רחוק מדי 2 הרשימה השחורה",
+        "כשהגלים מתחזקים",
+        "הצל שמלווה אותי"
+      ]
+    },
+    {
+      "term": "פרידה מקפאדן",
+      "mode": "only",
+      "mapped": true,
+      "before": 9,
+      "after": 16,
+      "rewritten": "פרידה מקפאדן",
+      "beforeTop": [
+        "עוזרת הבית 2 הסוד של עוזרת הבית",
+        "עוזרת הבית רואה הכול - עוזרת הבית 3",
+        "עוזרת הבית 1",
+        "הקולגה"
+      ],
+      "afterTop": [
+        "קרוב כל כך 1 הרשימה השחורה",
+        "ג’נטלמן חוטא",
+        "הסודות 1 הסודות שהולכים איתנו",
+        "רחוק מדי 2 הרשימה השחורה",
+        "כשהגלים מתחזקים",
+        "הצל שמלווה אותי"
+      ]
+    },
+    {
+      "term": "פריידה מקפאדן",
+      "mode": "only",
+      "mapped": true,
+      "before": 9,
+      "after": 16,
+      "rewritten": "פריידה מקפאדן",
+      "beforeTop": [
+        "עוזרת הבית 2 הסוד של עוזרת הבית",
+        "עוזרת הבית רואה הכול - עוזרת הבית 3",
+        "עוזרת הבית 1",
+        "הקולגה"
+      ],
+      "afterTop": [
+        "קרוב כל כך 1 הרשימה השחורה",
+        "ג’נטלמן חוטא",
+        "הסודות 1 הסודות שהולכים איתנו",
+        "רחוק מדי 2 הרשימה השחורה",
+        "כשהגלים מתחזקים",
+        "הצל שמלווה אותי"
+      ]
+    },
+    {
+      "term": "riley sager",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 16,
+      "rewritten": "riley sager",
+      "beforeTop": [
+        "היכון להמראה"
+      ],
+      "afterTop": [
+        "קרוב כל כך 1 הרשימה השחורה",
+        "ג’נטלמן חוטא",
+        "הסודות 1 הסודות שהולכים איתנו",
+        "רחוק מדי 2 הרשימה השחורה",
+        "כשהגלים מתחזקים",
+        "הצל שמלווה אותי"
+      ]
+    },
+    {
+      "term": "ריילי סייגר",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 16,
+      "rewritten": "ריילי סייגר",
+      "beforeTop": [],
+      "afterTop": [
+        "קרוב כל כך 1 הרשימה השחורה",
+        "ג’נטלמן חוטא",
+        "הסודות 1 הסודות שהולכים איתנו",
+        "רחוק מדי 2 הרשימה השחורה",
+        "כשהגלים מתחזקים",
+        "הצל שמלווה אותי"
+      ]
+    },
+    {
+      "term": "ted chiang",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 12,
+      "rewritten": "ted chiang",
+      "beforeTop": [],
+      "afterTop": [
+        "רקורסיה",
+        "לא ספר בישול",
+        "מצרפי המקרים",
+        "קיצור תולדות הזמן רכה",
+        "אנחנו האקלים",
+        "שלא לדבר על הכלב 2 נוסעי הזמן מאוקספורד 2"
+      ]
+    },
+    {
+      "term": "טד ציאנג",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 12,
+      "rewritten": "טד ציאנג",
+      "beforeTop": [],
+      "afterTop": [
+        "רקורסיה",
+        "לא ספר בישול",
+        "מצרפי המקרים",
+        "קיצור תולדות הזמן רכה",
+        "אנחנו האקלים",
+        "שלא לדבר על הכלב 2 נוסעי הזמן מאוקספורד 2"
+      ]
+    },
+    {
+      "term": "טד צ׳יאנג",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 12,
+      "rewritten": "טד צ׳יאנג",
+      "beforeTop": [],
+      "afterTop": [
+        "רקורסיה",
+        "לא ספר בישול",
+        "מצרפי המקרים",
+        "קיצור תולדות הזמן רכה",
+        "אנחנו האקלים",
+        "שלא לדבר על הכלב 2 נוסעי הזמן מאוקספורד 2"
+      ]
+    },
+    {
+      "term": "robin hobb",
+      "mode": "only",
+      "mapped": true,
+      "before": 2,
+      "after": 16,
+      "rewritten": "robin hobb",
+      "beforeTop": [
+        "האיש הזהוב 2 הליצן המוזהב",
+        "האיש הזהוב 3 גורלו של ליצן"
+      ],
+      "afterTop": [
+        "תעתוע מהדורת אספנים",
+        "תעתוע עטיפת הסרט",
+        "אהבה מכוערת",
+        "מאוחר מדי",
+        "איתנו זה נגמר כריכת הסרט",
+        "איתנו זה נגמר מהדורה חדשה"
+      ]
+    },
+    {
+      "term": "רובין הוב",
+      "mode": "only",
+      "mapped": true,
+      "before": 11,
+      "after": 16,
+      "rewritten": "רובין הוב",
+      "beforeTop": [
+        "הרואים למרחק 1 שוליית הרוצח",
+        "האיש הזהוב א שליחותו של ליצן",
+        "סוחרי הספינות החיות 1 ספינת קסם",
+        "האיש הזהוב 2 הליצן המוזהב"
+      ],
+      "afterTop": [
+        "הרואים למרחק 1 שוליית הרוצח",
+        "האיש הזהוב א שליחותו של ליצן",
+        "סוחרי הספינות החיות 1 ספינת קסם",
+        "תעתוע מהדורת אספנים",
+        "תעתוע עטיפת הסרט",
+        "אהבה מכוערת"
+      ]
+    },
+    {
+      "term": "david goggins",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 2,
+      "rewritten": "david goggins",
+      "beforeTop": [],
+      "afterTop": [
+        "מה שלא הורג",
+        "לא נגמר לעולם"
+      ]
+    },
+    {
+      "term": "דייוויד גוגינס",
+      "mode": "only",
+      "mapped": true,
+      "before": 2,
+      "after": 2,
+      "rewritten": "דייוויד גוגינס",
+      "beforeTop": [
+        "מה שלא הורג",
+        "לא נגמר לעולם"
+      ],
+      "afterTop": [
+        "מה שלא הורג",
+        "לא נגמר לעולם"
+      ]
+    },
+    {
+      "term": "דויד גוגינס",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 2,
+      "rewritten": "דויד גוגינס",
+      "beforeTop": [],
+      "afterTop": [
+        "מה שלא הורג",
+        "לא נגמר לעולם"
+      ]
+    },
+    {
+      "term": "carley fortune",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 8,
+      "rewritten": "carley fortune",
+      "beforeTop": [],
+      "afterTop": [
+        "כל קיץ שיבוא",
+        "תמונה אחת של קיץ",
+        "פגוש אותי באגם",
+        "הקיץ הזה יהיה שונה",
+        "כל קיץ שיבוא",
+        "פגוש אותי באגם"
+      ]
+    },
+    {
+      "term": "קרלי פורצן",
+      "mode": "only",
+      "mapped": true,
+      "before": 8,
+      "after": 8,
+      "rewritten": "קרלי פורצן",
+      "beforeTop": [
+        "כל קיץ שיבוא",
+        "תמונה אחת של קיץ",
+        "פגוש אותי באגם",
+        "הקיץ הזה יהיה שונה"
+      ],
+      "afterTop": [
+        "כל קיץ שיבוא",
+        "תמונה אחת של קיץ",
+        "פגוש אותי באגם",
+        "הקיץ הזה יהיה שונה",
+        "כל קיץ שיבוא",
+        "פגוש אותי באגם"
+      ]
+    },
+    {
+      "term": "קארלי פורצ׳ן",
+      "mode": "only",
+      "mapped": true,
+      "before": 8,
+      "after": 8,
+      "rewritten": "קארלי פורצ׳ן",
+      "beforeTop": [
+        "כל קיץ שיבוא",
+        "תמונה אחת של קיץ",
+        "פגוש אותי באגם",
+        "הקיץ הזה יהיה שונה"
+      ],
+      "afterTop": [
+        "כל קיץ שיבוא",
+        "תמונה אחת של קיץ",
+        "פגוש אותי באגם",
+        "הקיץ הזה יהיה שונה",
+        "כל קיץ שיבוא",
+        "פגוש אותי באגם"
+      ]
+    },
+    {
+      "term": "sunrise on the reaping",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 13,
+      "rewritten": "sunrise on the reaping",
+      "beforeTop": [
+        "מזריחה עד שקיעה 4X4 מסלולי ג’יפים"
+      ],
+      "afterTop": [
+        "HUNGER GAMES (DLX ED)",
+        "HUNGER GAMES",
+        "HUNGER GAMES 3 / MOCKINGJAY",
+        "HUNGER GAMES THE BALLAD OF SONGIRDS & SNAKES",
+        "משחקי הרעב 5 זריחה על האסיף",
+        "משחקי הרעב 5 זריחה על האסיף עטיפת הסרט"
+      ]
+    },
+    {
+      "term": "sunrise on reaping",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 13,
+      "rewritten": "sunrise on reaping",
+      "beforeTop": [
+        "מזריחה עד שקיעה 4X4 מסלולי ג’יפים"
+      ],
+      "afterTop": [
+        "HUNGER GAMES (DLX ED)",
+        "HUNGER GAMES",
+        "HUNGER GAMES 3 / MOCKINGJAY",
+        "HUNGER GAMES THE BALLAD OF SONGIRDS & SNAKES",
+        "משחקי הרעב 5 זריחה על האסיף",
+        "משחקי הרעב 5 זריחה על האסיף עטיפת הסרט"
+      ]
+    },
+    {
+      "term": "caraval",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 20,
+      "rewritten": "caraval",
+      "beforeTop": [
+        "SPECTACULAR"
+      ],
+      "afterTop": [
+        "FOURTH WING",
+        "IRON FLAME (FOURTH WING #2)",
+        "להבת הברזל-האגף הרביעי 2",
+        "האגף הרביעי",
+        "חצר של ורדים וקוצים 1",
+        "חצר של 5 להבות כסף"
+      ]
+    },
+    {
+      "term": "zodiac academy",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 20,
+      "rewritten": "zodiac academy",
+      "beforeTop": [],
+      "afterTop": [
+        "FOURTH WING",
+        "IRON FLAME (FOURTH WING #2)",
+        "להבת הברזל-האגף הרביעי 2",
+        "האגף הרביעי",
+        "חצר של ורדים וקוצים 1",
+        "חצר של 5 להבות כסף"
+      ]
+    },
+    {
+      "term": "the calamity club",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 20,
+      "rewritten": "the calamity club",
+      "beforeTop": [],
+      "afterTop": [
+        "FOURTH WING",
+        "IRON FLAME (FOURTH WING #2)",
+        "להבת הברזל-האגף הרביעי 2",
+        "האגף הרביעי",
+        "חצר של ורדים וקוצים 1",
+        "חצר של 5 להבות כסף"
+      ]
+    },
+    {
+      "term": "calamity club",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 20,
+      "rewritten": "calamity club",
+      "beforeTop": [],
+      "afterTop": [
+        "FOURTH WING",
+        "IRON FLAME (FOURTH WING #2)",
+        "להבת הברזל-האגף הרביעי 2",
+        "האגף הרביעי",
+        "חצר של ורדים וקוצים 1",
+        "חצר של 5 להבות כסף"
+      ]
+    },
+    {
+      "term": "the prison healer",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 20,
+      "rewritten": "the prison healer",
+      "beforeTop": [],
+      "afterTop": [
+        "FOURTH WING",
+        "IRON FLAME (FOURTH WING #2)",
+        "להבת הברזל-האגף הרביעי 2",
+        "האגף הרביעי",
+        "חצר של ורדים וקוצים 1",
+        "חצר של 5 להבות כסף"
+      ]
+    },
+    {
+      "term": "prison healer",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 20,
+      "rewritten": "prison healer",
+      "beforeTop": [],
+      "afterTop": [
+        "FOURTH WING",
+        "IRON FLAME (FOURTH WING #2)",
+        "להבת הברזל-האגף הרביעי 2",
+        "האגף הרביעי",
+        "חצר של ורדים וקוצים 1",
+        "חצר של 5 להבות כסף"
+      ]
+    },
+    {
+      "term": "dungeon crawler carl",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 20,
+      "rewritten": "dungeon crawler carl",
+      "beforeTop": [],
+      "afterTop": [
+        "FOURTH WING",
+        "IRON FLAME (FOURTH WING #2)",
+        "להבת הברזל-האגף הרביעי 2",
+        "האגף הרביעי",
+        "חצר של ורדים וקוצים 1",
+        "חצר של 5 להבות כסף"
+      ]
+    },
+    {
+      "term": "dungeon crawler",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 20,
+      "rewritten": "dungeon crawler",
+      "beforeTop": [],
+      "afterTop": [
+        "FOURTH WING",
+        "IRON FLAME (FOURTH WING #2)",
+        "להבת הברזל-האגף הרביעי 2",
+        "האגף הרביעי",
+        "חצר של ורדים וקוצים 1",
+        "חצר של 5 להבות כסף"
+      ]
+    },
+    {
+      "term": "romantasy",
+      "mode": "only",
+      "mapped": true,
+      "before": 8,
+      "after": 20,
+      "rewritten": "romantasy",
+      "beforeTop": [
+        "FEARLESS #3 (POWERLESS TRLGY)",
+        "#1 DARK LORDS GUIDE TO DATING",
+        "BOOK BOYFRIEND",
+        "KISS OF THE BASILISK"
+      ],
+      "afterTop": [
+        "FOURTH WING",
+        "IRON FLAME (FOURTH WING #2)",
+        "להבת הברזל-האגף הרביעי 2",
+        "האגף הרביעי",
+        "חצר של ורדים וקוצים 1",
+        "חצר של 5 להבות כסף"
+      ]
+    },
+    {
+      "term": "רומנטזי",
+      "mode": "only",
+      "mapped": true,
+      "before": 3,
+      "after": 20,
+      "rewritten": "רומנטזי",
+      "beforeTop": [
+        "צייד חסר לב עש הארגמן 1",
+        "הלילות 2 הלילה שייך לך",
+        "הלילות 2 הלילה בוער בך"
+      ],
+      "afterTop": [
+        "להבת הברזל-האגף הרביעי 2",
+        "האגף הרביעי",
+        "חצר של ורדים וקוצים 1",
+        "חצר של 5 להבות כסף",
+        "חצר של כנפיים וחורבן חצר של ורדים וקוצים 3",
+        "חצר של ערפל וזעם חצר של ורדים וקוצים 2"
+      ]
+    },
+    {
+      "term": "פנטזיה רומנטית",
+      "mode": "only",
+      "mapped": true,
+      "before": 92,
+      "after": 20,
+      "rewritten": "פנטזיה רומנטית",
+      "beforeTop": [
+        "האגף הרביעי",
+        "חצר של ורדים וקוצים 1",
+        "חצר של ערפל וזעם חצר של ורדים וקוצים 2",
+        "ראקלס נטולת מעצורים 2 פאוורלס 2"
+      ],
+      "afterTop": [
+        "להבת הברזל-האגף הרביעי 2",
+        "האגף הרביעי",
+        "חצר של ורדים וקוצים 1",
+        "חצר של 5 להבות כסף",
+        "חצר של כנפיים וחורבן חצר של ורדים וקוצים 3",
+        "חצר של ערפל וזעם חצר של ורדים וקוצים 2"
+      ]
+    },
+    {
+      "term": "dune messiah",
+      "mode": "only",
+      "mapped": true,
+      "before": 2,
+      "after": 14,
+      "rewritten": "dune messiah",
+      "beforeTop": [
+        "GREAT DUNE TRILOGY",
+        "משיח חולית"
+      ],
+      "afterTop": [
+        "GREAT DUNE TRILOGY",
+        "SECOND GREAT DUNE TRILOGY",
+        "CHILDREN OF DUNE",
+        "DUNE COLLECTOR’S EDITION",
+        "GOD EMPEROR OF DUNE",
+        "DUNE #1"
+      ]
+    },
+    {
+      "term": "הסילמריליון",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 8,
+      "rewritten": "הסילמריליון",
+      "beforeTop": [],
+      "afterTop": [
+        "שר הטבעות שלושת הספרים בכרך אחד",
+        "HOBBIT",
+        "RETURN OF THE KING V3",
+        "שר הטבעות: פינת הספרים של בלרוג לגו LEGO ICONS 10367",
+        "LETTERS OF J. R. R. TOLKIEN (REVISED AND EXPANDED EDITION)",
+        "DOOMED TO DIE AN A–Z OF DEATH IN TOLKIEN"
+      ]
+    },
+    {
+      "term": "silmarillion",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 8,
+      "rewritten": "silmarillion",
+      "beforeTop": [
+        "LETTERS OF J. R. R. TOLKIEN (REVISED AND EXPANDED EDITION)"
+      ],
+      "afterTop": [
+        "HOBBIT",
+        "RETURN OF THE KING V3",
+        "LETTERS OF J. R. R. TOLKIEN (REVISED AND EXPANDED EDITION)",
+        "DOOMED TO DIE AN A–Z OF DEATH IN TOLKIEN",
+        "TWO TOWERS - LORD OF RINGS V2",
+        "שר הטבעות שלושת הספרים בכרך אחד"
+      ]
+    },
+    {
+      "term": "the silmarillion",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 8,
+      "rewritten": "the silmarillion",
+      "beforeTop": [
+        "LETTERS OF J. R. R. TOLKIEN (REVISED AND EXPANDED EDITION)"
+      ],
+      "afterTop": [
+        "HOBBIT",
+        "RETURN OF THE KING V3",
+        "LETTERS OF J. R. R. TOLKIEN (REVISED AND EXPANDED EDITION)",
+        "DOOMED TO DIE AN A–Z OF DEATH IN TOLKIEN",
+        "TWO TOWERS - LORD OF RINGS V2",
+        "שר הטבעות שלושת הספרים בכרך אחד"
+      ]
+    },
+    {
+      "term": "tolkien",
+      "mode": "only",
+      "mapped": true,
+      "before": 10,
+      "after": 8,
+      "rewritten": "tolkien",
+      "beforeTop": [
+        "HOBBIT",
+        "STORY OF KULLERVO",
+        "TWO TOWERS - LORD OF RINGS V2",
+        "LETTERS OF J. R. R. TOLKIEN (REVISED AND EXPANDED EDITION)"
+      ],
+      "afterTop": [
+        "HOBBIT",
+        "TWO TOWERS - LORD OF RINGS V2",
+        "LETTERS OF J. R. R. TOLKIEN (REVISED AND EXPANDED EDITION)",
+        "DOOMED TO DIE AN A–Z OF DEATH IN TOLKIEN",
+        "RETURN OF THE KING V3",
+        "שר הטבעות שלושת הספרים בכרך אחד"
+      ]
+    },
+    {
+      "term": "טולקין",
+      "mode": "only",
+      "mapped": true,
+      "before": 6,
+      "after": 8,
+      "rewritten": "טולקין",
+      "beforeTop": [
+        "סיפור חייו של טולקין",
+        "שר הטבעות שלושת הספרים בכרך אחד",
+        "ברן ולותין",
+        "ילדי הורין"
+      ],
+      "afterTop": [
+        "סיפור חייו של טולקין",
+        "שר הטבעות שלושת הספרים בכרך אחד",
+        "HOBBIT",
+        "RETURN OF THE KING V3",
+        "שר הטבעות: פינת הספרים של בלרוג לגו LEGO ICONS 10367",
+        "LETTERS OF J. R. R. TOLKIEN (REVISED AND EXPANDED EDITION)"
+      ]
+    },
+    {
+      "term": "העכביש העסוק",
+      "mode": "add",
+      "mapped": true,
+      "before": 0,
+      "after": 6,
+      "rewritten": "העכביש העסוק",
+      "beforeTop": [],
+      "afterTop": [
+        "הזחל הרעב-דפים עבים",
+        "דוד והעכביש",
+        "הנערה ברשת העכביש מילניום 4",
+        "הנערה ברשת העכביש עטיפת הסרט",
+        "העכביש מרסל",
+        "מילניום 4 הנערה ברשת העכביש"
+      ]
+    },
+    {
+      "term": "the busy spider",
+      "mode": "add",
+      "mapped": true,
+      "before": 1,
+      "after": 6,
+      "rewritten": "the busy spider",
+      "beforeTop": [
+        "דוד והעכביש"
+      ],
+      "afterTop": [
+        "הזחל הרעב-דפים עבים",
+        "דוד והעכביש",
+        "הנערה ברשת העכביש מילניום 4",
+        "הנערה ברשת העכביש עטיפת הסרט",
+        "העכביש מרסל",
+        "מילניום 4 הנערה ברשת העכביש"
+      ]
+    },
+    {
+      "term": "אריק קארל",
+      "mode": "add",
+      "mapped": true,
+      "before": 6,
+      "after": 12,
+      "rewritten": "אריק קארל",
+      "beforeTop": [
+        "הספר הכי ראשון שלי מלים",
+        "החיפושית העצבנית -דפים עבים",
+        "שלום שועל אדום",
+        "הספר הכי ראשון שלי מספרים"
+      ],
+      "afterTop": [
+        "הספר הכי ראשון שלי מלים",
+        "החיפושית העצבנית -דפים עבים",
+        "שלום שועל אדום",
+        "הספר הכי ראשון שלי מספרים",
+        "הספר הכי ראשון שלי צורות",
+        "הספר הכי ראשון שלי צבעים"
+      ]
+    },
+    {
+      "term": "eric carle",
+      "mode": "add",
+      "mapped": true,
+      "before": 6,
+      "after": 10,
+      "rewritten": "eric carle",
+      "beforeTop": [
+        "VERY HUNGRY CATERPILLAR’S NATURE WALK",
+        "הזחל הרעב-דפים עבים",
+        "החיפושית העצבנית -דפים עבים",
+        "שלום שועל אדום"
+      ],
+      "afterTop": [
+        "הזחל הרעב-דפים עבים",
+        "החיפושית העצבנית -דפים עבים",
+        "שלום שועל אדום",
+        "דוד והעכביש",
+        "הספר הכי ראשון שלי מספרים",
+        "הספר הכי ראשון שלי צורות"
+      ]
+    },
+    {
+      "term": "הילד החפרפרת השועל והסוס",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 10,
+      "rewritten": "הילד החפרפרת השועל והסוס",
+      "beforeTop": [],
+      "afterTop": [
+        "חוכמת האדישות גישה בלתי צפויה להצלחה בחיים",
+        "ארבע ההסכמות",
+        "בתוך הלב שלי ספר עם רגשות",
+        "הארי פוטר 5 ומסדר עוף החול",
+        "אם יוצאים מגיעים למקומות נפלאים",
+        "הדרך הקלה להפסיק לעשן"
+      ]
+    },
+    {
+      "term": "הילד החפרפרת",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 10,
+      "rewritten": "הילד החפרפרת",
+      "beforeTop": [],
+      "afterTop": [
+        "חוכמת האדישות גישה בלתי צפויה להצלחה בחיים",
+        "ארבע ההסכמות",
+        "בתוך הלב שלי ספר עם רגשות",
+        "הארי פוטר 5 ומסדר עוף החול",
+        "אם יוצאים מגיעים למקומות נפלאים",
+        "הדרך הקלה להפסיק לעשן"
+      ]
+    },
+    {
+      "term": "the boy the mole the fox and the horse",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 10,
+      "rewritten": "the boy the mole the fox and the horse",
+      "beforeTop": [],
+      "afterTop": [
+        "חוכמת האדישות גישה בלתי צפויה להצלחה בחיים",
+        "ארבע ההסכמות",
+        "בתוך הלב שלי ספר עם רגשות",
+        "הארי פוטר 5 ומסדר עוף החול",
+        "אם יוצאים מגיעים למקומות נפלאים",
+        "הדרך הקלה להפסיק לעשן"
+      ]
+    },
+    {
+      "term": "charlie mackesy",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 10,
+      "rewritten": "charlie mackesy",
+      "beforeTop": [],
+      "afterTop": [
+        "חוכמת האדישות גישה בלתי צפויה להצלחה בחיים",
+        "ארבע ההסכמות",
+        "בתוך הלב שלי ספר עם רגשות",
+        "הארי פוטר 5 ומסדר עוף החול",
+        "אם יוצאים מגיעים למקומות נפלאים",
+        "הדרך הקלה להפסיק לעשן"
+      ]
+    },
+    {
+      "term": "צ׳רלי מקסי",
+      "mode": "only",
+      "mapped": true,
+      "before": 2,
+      "after": 10,
+      "rewritten": "צ׳רלי מקסי",
+      "beforeTop": [
+        "תקלת מלתחה",
+        "בני אנאנסי"
+      ],
+      "afterTop": [
+        "חוכמת האדישות גישה בלתי צפויה להצלחה בחיים",
+        "ארבע ההסכמות",
+        "בתוך הלב שלי ספר עם רגשות",
+        "הארי פוטר 5 ומסדר עוף החול",
+        "אם יוצאים מגיעים למקומות נפלאים",
+        "הדרך הקלה להפסיק לעשן"
+      ]
+    },
+    {
+      "term": "חלף עם הרוח",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 10,
+      "rewritten": "חלף עם הרוח",
+      "beforeTop": [
+        "האוצרות האבודים 8 חזיונות ומלכים"
+      ],
+      "afterTop": [
+        "כתוב בכוכבים",
+        "הזמיר",
+        "שבע האחיות 1 סיפורה של מאיה",
+        "הקיסר חלק א תהילה ודם 1",
+        "הקיסר חלק ב תהילה ודם 2",
+        "פרש הברונזה"
+      ]
+    },
+    {
+      "term": "gone with the wind",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 10,
+      "rewritten": "gone with the wind",
+      "beforeTop": [
+        "NORTH WIND"
+      ],
+      "afterTop": [
+        "כתוב בכוכבים",
+        "הזמיר",
+        "שבע האחיות 1 סיפורה של מאיה",
+        "הקיסר חלק א תהילה ודם 1",
+        "הקיסר חלק ב תהילה ודם 2",
+        "פרש הברונזה"
+      ]
+    },
+    {
+      "term": "הקומדיה האלוהית",
+      "mode": "only",
+      "mapped": false,
+      "before": 1,
+      "after": 1,
+      "rewritten": "הקומדיה האלוהית",
+      "beforeTop": [
+        "הנפילה"
+      ],
+      "afterTop": [
+        "הנפילה"
+      ]
+    },
+    {
+      "term": "divine comedy",
+      "mode": "only",
+      "mapped": false,
+      "before": 1,
+      "after": 1,
+      "rewritten": "divine comedy",
+      "beforeTop": [
+        "DIVINE COMEDY"
+      ],
+      "afterTop": [
+        "DIVINE COMEDY"
+      ]
+    },
+    {
+      "term": "gone girl",
+      "mode": "only",
+      "mapped": true,
+      "before": 7,
+      "after": 4,
+      "rewritten": "gone girl",
+      "beforeTop": [
+        "GOOD GIRL BAD BLOOD COLLECTOR’S EDITION (2)",
+        "TAYLOR SWIFT",
+        "HADES X PERSEPHONE 4 BK PK",
+        "LOVE PAMELA"
+      ],
+      "afterTop": [
+        "נעלמת",
+        "חפצים חדים מהד’ חדשה",
+        "מקומות אפלים מהד’ חדשה",
+        "נעלמת"
+      ]
+    },
+    {
+      "term": "gillian flynn",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 4,
+      "rewritten": "gillian flynn",
+      "beforeTop": [
+        "NORMAL RULES DON’T APPLY"
+      ],
+      "afterTop": [
+        "נעלמת",
+        "חפצים חדים מהד’ חדשה",
+        "מקומות אפלים מהד’ חדשה",
+        "נעלמת"
+      ]
+    },
+    {
+      "term": "גיליאן פלין",
+      "mode": "only",
+      "mapped": true,
+      "before": 5,
+      "after": 4,
+      "rewritten": "גיליאן פלין",
+      "beforeTop": [
+        "נעלמת",
+        "חפצים חדים מהד’ חדשה",
+        "מקומות אפלים מהד’ חדשה",
+        "נעלמת"
+      ],
+      "afterTop": [
+        "נעלמת",
+        "חפצים חדים מהד’ חדשה",
+        "מקומות אפלים מהד’ חדשה",
+        "נעלמת"
+      ]
+    },
+    {
+      "term": "sarah j mass",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 40,
+      "rewritten": "sarah mass",
+      "beforeTop": [
+        "ANISH KAPOOR"
+      ],
+      "afterTop": [
+        "COURT OF WINGS AND RUIN #3 (COURT OF THORNS AND ROSES)",
+        "COURT OF MIST AND FURY #2 (COURT OF THORNS AND ROSES)",
+        "COURT OF SILVER FLAMES #5  (COURT OF THORNS AND ROSES)",
+        "CROWN OF MIDNIGHT #2 (THRONE OF GLASS)",
+        "COURT OF FROST AND STARLIGHT #4 (COURT OF THORNS AND ROSES)",
+        "QUEEN OF SHADOWS #4 N/E (THRONE OF GLASS)"
+      ]
+    },
+    {
+      "term": "sarah mass",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 40,
+      "rewritten": "sarah mass",
+      "beforeTop": [
+        "ANISH KAPOOR"
+      ],
+      "afterTop": [
+        "COURT OF WINGS AND RUIN #3 (COURT OF THORNS AND ROSES)",
+        "COURT OF MIST AND FURY #2 (COURT OF THORNS AND ROSES)",
+        "COURT OF SILVER FLAMES #5  (COURT OF THORNS AND ROSES)",
+        "CROWN OF MIDNIGHT #2 (THRONE OF GLASS)",
+        "COURT OF FROST AND STARLIGHT #4 (COURT OF THORNS AND ROSES)",
+        "QUEEN OF SHADOWS #4 N/E (THRONE OF GLASS)"
+      ]
+    },
+    {
+      "term": "sarah j. mass",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 40,
+      "rewritten": "sarah mass",
+      "beforeTop": [
+        "ANISH KAPOOR"
+      ],
+      "afterTop": [
+        "COURT OF WINGS AND RUIN #3 (COURT OF THORNS AND ROSES)",
+        "COURT OF MIST AND FURY #2 (COURT OF THORNS AND ROSES)",
+        "COURT OF SILVER FLAMES #5  (COURT OF THORNS AND ROSES)",
+        "CROWN OF MIDNIGHT #2 (THRONE OF GLASS)",
+        "COURT OF FROST AND STARLIGHT #4 (COURT OF THORNS AND ROSES)",
+        "QUEEN OF SHADOWS #4 N/E (THRONE OF GLASS)"
+      ]
+    },
+    {
+      "term": "the love hypothesis",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 2,
+      "rewritten": "the love hypothesis",
+      "beforeTop": [],
+      "afterTop": [
+        "ההיפותזה של האהבה",
+        "ההיפותזה של האהבה"
+      ]
+    },
+    {
+      "term": "love hypothesis",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 2,
+      "rewritten": "love hypothesis",
+      "beforeTop": [],
+      "afterTop": [
+        "ההיפותזה של האהבה",
+        "ההיפותזה של האהבה"
+      ]
+    },
+    {
+      "term": "ההיפותזה של האהבה",
+      "mode": "only",
+      "mapped": true,
+      "before": 2,
+      "after": 2,
+      "rewritten": "ההיפותזה של האהבה",
+      "beforeTop": [
+        "ההיפותזה של האהבה",
+        "ההיפותזה של האהבה"
+      ],
+      "afterTop": [
+        "ההיפותזה של האהבה",
+        "ההיפותזה של האהבה"
+      ]
+    },
+    {
+      "term": "היפותזת האהבה",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 2,
+      "rewritten": "היפותזת האהבה",
+      "beforeTop": [],
+      "afterTop": [
+        "ההיפותזה של האהבה",
+        "ההיפותזה של האהבה"
+      ]
+    },
+    {
+      "term": "once upon a broken heart",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 4,
+      "rewritten": "once upon a broken heart",
+      "beforeTop": [],
+      "afterTop": [
+        "מעשה בלב שבור 1",
+        "מעשה בלב שבור 2 הבלדה על לעולם לא",
+        "מעשה בלב שבור 3 הקללה למען אהבת אמת",
+        "מעשה בלב שבור 1"
+      ]
+    },
+    {
+      "term": "once upon broken heart",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 4,
+      "rewritten": "once upon broken heart",
+      "beforeTop": [],
+      "afterTop": [
+        "מעשה בלב שבור 1",
+        "מעשה בלב שבור 2 הבלדה על לעולם לא",
+        "מעשה בלב שבור 3 הקללה למען אהבת אמת",
+        "מעשה בלב שבור 1"
+      ]
+    },
+    {
+      "term": "the midnight library",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 2,
+      "rewritten": "the midnight library",
+      "beforeTop": [],
+      "afterTop": [
+        "ספריית חצות",
+        "ספריית חצות"
+      ]
+    },
+    {
+      "term": "midnight library",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 2,
+      "rewritten": "midnight library",
+      "beforeTop": [],
+      "afterTop": [
+        "ספריית חצות",
+        "ספריית חצות"
+      ]
+    },
+    {
+      "term": "the song of achilles",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 2,
+      "rewritten": "the song of achilles",
+      "beforeTop": [],
+      "afterTop": [
+        "שירו של אכילס",
+        "שירו של אכילס"
+      ]
+    },
+    {
+      "term": "song of achilles",
+      "mode": "only",
+      "mapped": true,
+      "before": 0,
+      "after": 2,
+      "rewritten": "song of achilles",
+      "beforeTop": [],
+      "afterTop": [
+        "שירו של אכילס",
+        "שירו של אכילס"
+      ]
+    },
+    {
+      "term": "the bell jar",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 2,
+      "rewritten": "the bell jar",
+      "beforeTop": [
+        "HERC"
+      ],
+      "afterTop": [
+        "פעמון הזכוכית / סילביה פלאת",
+        "פעמון הזכוכית / סילביה פלאת"
+      ]
+    },
+    {
+      "term": "bell jar",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 2,
+      "rewritten": "bell jar",
+      "beforeTop": [
+        "HERC"
+      ],
+      "afterTop": [
+        "פעמון הזכוכית / סילביה פלאת",
+        "פעמון הזכוכית / סילביה פלאת"
+      ]
+    },
+    {
+      "term": "tuesdays with morrie",
+      "mode": "only",
+      "mapped": false,
+      "before": 0,
+      "after": 0,
+      "rewritten": "tuesdays with morrie",
+      "beforeTop": [],
+      "afterTop": []
+    },
+    {
+      "term": "the picture of dorian gray",
+      "mode": "only",
+      "mapped": true,
+      "before": 2,
+      "after": 2,
+      "rewritten": "the picture of dorian gray",
+      "beforeTop": [
+        "CHILTERN CLASSICS PICTURE OF DORIAN GRAY",
+        "תמונתו של דוריאן גריי"
+      ],
+      "afterTop": [
+        "CHILTERN CLASSICS PICTURE OF DORIAN GRAY",
+        "תמונתו של דוריאן גריי"
+      ]
+    },
+    {
+      "term": "dorian gray",
+      "mode": "only",
+      "mapped": true,
+      "before": 2,
+      "after": 2,
+      "rewritten": "dorian gray",
+      "beforeTop": [
+        "CHILTERN CLASSICS PICTURE OF DORIAN GRAY",
+        "תמונתו של דוריאן גריי"
+      ],
+      "afterTop": [
+        "CHILTERN CLASSICS PICTURE OF DORIAN GRAY",
+        "תמונתו של דוריאן גריי"
+      ]
+    },
+    {
+      "term": "picture of dorian gray",
+      "mode": "only",
+      "mapped": true,
+      "before": 2,
+      "after": 2,
+      "rewritten": "picture of dorian gray",
+      "beforeTop": [
+        "CHILTERN CLASSICS PICTURE OF DORIAN GRAY",
+        "תמונתו של דוריאן גריי"
+      ],
+      "afterTop": [
+        "CHILTERN CLASSICS PICTURE OF DORIAN GRAY",
+        "תמונתו של דוריאן גריי"
+      ]
+    },
+    {
+      "term": "the four agreements",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 6,
+      "rewritten": "the four agreements",
+      "beforeTop": [
+        "FOUR AGREEMENTS"
+      ],
+      "afterTop": [
+        "FOUR AGREEMENTS",
+        "ארבע ההסכמות",
+        "ארבע ההסכמות הספר המלווה",
+        "קלפי ארבע ההסכמות מחודש",
+        "ארבע ההסכמות",
+        "ארבע ההסכמות הספר המלווה"
+      ]
+    },
+    {
+      "term": "four agreements",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 6,
+      "rewritten": "four agreements",
+      "beforeTop": [
+        "FOUR AGREEMENTS"
+      ],
+      "afterTop": [
+        "FOUR AGREEMENTS",
+        "ארבע ההסכמות",
+        "ארבע ההסכמות הספר המלווה",
+        "קלפי ארבע ההסכמות מחודש",
+        "ארבע ההסכמות",
+        "ארבע ההסכמות הספר המלווה"
+      ]
+    },
+    {
+      "term": "lord of the rings",
+      "mode": "only",
+      "mapped": true,
+      "before": 6,
+      "after": 5,
+      "rewritten": "lord of the rings",
+      "beforeTop": [
+        "TWO TOWERS - LORD OF RINGS V2",
+        "RETURN OF THE KING V3",
+        "LETTERS OF J. R. R. TOLKIEN (REVISED AND EXPANDED EDITION)",
+        "DOOMED TO DIE AN A–Z OF DEATH IN TOLKIEN"
+      ],
+      "afterTop": [
+        "TWO TOWERS - LORD OF RINGS V2",
+        "שר הטבעות שלושת הספרים בכרך אחד",
+        "RETURN OF THE KING V3",
+        "שר הטבעות: פינת הספרים של בלרוג לגו LEGO ICONS 10367",
+        "FELLOWSHIP OF PUZZLEMAKERS"
+      ]
+    },
+    {
+      "term": "the lord of the rings",
+      "mode": "only",
+      "mapped": true,
+      "before": 6,
+      "after": 5,
+      "rewritten": "the lord of the rings",
+      "beforeTop": [
+        "TWO TOWERS - LORD OF RINGS V2",
+        "RETURN OF THE KING V3",
+        "LETTERS OF J. R. R. TOLKIEN (REVISED AND EXPANDED EDITION)",
+        "DOOMED TO DIE AN A–Z OF DEATH IN TOLKIEN"
+      ],
+      "afterTop": [
+        "TWO TOWERS - LORD OF RINGS V2",
+        "שר הטבעות שלושת הספרים בכרך אחד",
+        "RETURN OF THE KING V3",
+        "שר הטבעות: פינת הספרים של בלרוג לגו LEGO ICONS 10367",
+        "FELLOWSHIP OF PUZZLEMAKERS"
+      ]
+    },
+    {
+      "term": "lotr",
+      "mode": "only",
+      "mapped": true,
+      "before": 52,
+      "after": 5,
+      "rewritten": "lotr",
+      "beforeTop": [
+        "LEGACY (OFF CAMPUS 5 )",
+        "INTRUDER",
+        "PEPPA & FRIENDS PANDA TWINS",
+        "WE ALL LIVE HERE"
+      ],
+      "afterTop": [
+        "RETURN OF THE KING V3",
+        "TWO TOWERS - LORD OF RINGS V2",
+        "FELLOWSHIP OF PUZZLEMAKERS",
+        "שר הטבעות שלושת הספרים בכרך אחד",
+        "שר הטבעות: פינת הספרים של בלרוג לגו LEGO ICONS 10367"
+      ]
+    },
+    {
+      "term": "the perks of being a wallflower",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 1,
+      "rewritten": "the perks of being a wallflower",
+      "beforeTop": [
+        "כמה טוב להיות פרח קיר כר’ הסרט"
+      ],
+      "afterTop": [
+        "כמה טוב להיות פרח קיר כר’ הסרט"
+      ]
+    },
+    {
+      "term": "perks of being a wallflower",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 1,
+      "rewritten": "perks of being a wallflower",
+      "beforeTop": [
+        "כמה טוב להיות פרח קיר כר’ הסרט"
+      ],
+      "afterTop": [
+        "כמה טוב להיות פרח קיר כר’ הסרט"
+      ]
+    },
+    {
+      "term": "the inheritance games",
+      "mode": "only",
+      "mapped": true,
+      "before": 5,
+      "after": 8,
+      "rewritten": "the inheritance games",
+      "beforeTop": [
+        "BROTHERS HAWTHORNE (INHERITANCE GAMES #4)",
+        "GAMES UNTOLD  (INHERITANCE GAMES SERIES)",
+        "COTERIE OF LIARS",
+        "GRANDEST GAME (GRANDEST GAME #1)"
+      ],
+      "afterTop": [
+        "BROTHERS HAWTHORNE (INHERITANCE GAMES #4)",
+        "GAMES UNTOLD  (INHERITANCE GAMES SERIES)",
+        "מורשת הותורן 1 משחקי הירושה",
+        "שושלת הותורן 2 מורשת הותורן 2",
+        "הגמביט האחרון 3 מורשת הותורן 3",
+        "האחים הותורן 4 מורשת הותורן"
+      ]
+    },
+    {
+      "term": "inheritance games",
+      "mode": "only",
+      "mapped": true,
+      "before": 5,
+      "after": 8,
+      "rewritten": "inheritance games",
+      "beforeTop": [
+        "BROTHERS HAWTHORNE (INHERITANCE GAMES #4)",
+        "GAMES UNTOLD  (INHERITANCE GAMES SERIES)",
+        "COTERIE OF LIARS",
+        "GRANDEST GAME (GRANDEST GAME #1)"
+      ],
+      "afterTop": [
+        "BROTHERS HAWTHORNE (INHERITANCE GAMES #4)",
+        "GAMES UNTOLD  (INHERITANCE GAMES SERIES)",
+        "מורשת הותורן 1 משחקי הירושה",
+        "שושלת הותורן 2 מורשת הותורן 2",
+        "הגמביט האחרון 3 מורשת הותורן 3",
+        "האחים הותורן 4 מורשת הותורן"
+      ]
+    },
+    {
+      "term": "משחקי הירושה",
+      "mode": "only",
+      "mapped": true,
+      "before": 2,
+      "after": 8,
+      "rewritten": "משחקי הירושה",
+      "beforeTop": [
+        "מורשת הותורן 1 משחקי הירושה",
+        "מורשת הותורן 1 משחקי הירושה"
+      ],
+      "afterTop": [
+        "מורשת הותורן 1 משחקי הירושה",
+        "שושלת הותורן 2 מורשת הותורן 2",
+        "הגמביט האחרון 3 מורשת הותורן 3",
+        "האחים הותורן 4 מורשת הותורן",
+        "מורשת הותורן 5 המשחק הגדול מכולם",
+        "BROTHERS HAWTHORNE (INHERITANCE GAMES #4)"
+      ]
+    },
+    {
+      "term": "the fourth wing",
+      "mode": "only",
+      "mapped": true,
+      "before": 3,
+      "after": 9,
+      "rewritten": "the fourth wing",
+      "beforeTop": [
+        "FOURTH WING",
+        "IRON FLAME (FOURTH WING #2)",
+        "האגף הרביעי  1 מהדורה מהודרת"
+      ],
+      "afterTop": [
+        "FOURTH WING",
+        "IRON FLAME (FOURTH WING #2)",
+        "להבת הברזל-האגף הרביעי 2",
+        "האגף הרביעי",
+        "האגף הרביעי  1 מהדורה מהודרת",
+        "האגף הרביעי - חוברת הצביעה הרשמית"
+      ]
+    },
+    {
+      "term": "thinking fast and slow",
+      "mode": "only",
+      "mapped": false,
+      "before": 0,
+      "after": 0,
+      "rewritten": "thinking fast and slow",
+      "beforeTop": [],
+      "afterTop": []
+    },
+    {
+      "term": "thinking, fast and slow",
+      "mode": "only",
+      "mapped": false,
+      "before": 0,
+      "after": 0,
+      "rewritten": "thinking, fast and slow",
+      "beforeTop": [],
+      "afterTop": []
+    },
+    {
+      "term": "the psychology of money",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 2,
+      "rewritten": "the psychology of money",
+      "beforeTop": [
+        "הפסיכולוגיה של הכסף"
+      ],
+      "afterTop": [
+        "הפסיכולוגיה של הכסף",
+        "הפסיכולוגיה של הכסף"
+      ]
+    },
+    {
+      "term": "psychology of money",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 2,
+      "rewritten": "psychology of money",
+      "beforeTop": [
+        "הפסיכולוגיה של הכסף"
+      ],
+      "afterTop": [
+        "הפסיכולוגיה של הכסף",
+        "הפסיכולוגיה של הכסף"
+      ]
+    },
+    {
+      "term": "פסיכולוגיה של כסף",
+      "mode": "only",
+      "mapped": true,
+      "before": 2,
+      "after": 2,
+      "rewritten": "פסיכולוגיה של כסף",
+      "beforeTop": [
+        "איך הכסף עובד עלינו",
+        "הסכמים שבשתיקה"
+      ],
+      "afterTop": [
+        "הפסיכולוגיה של הכסף",
+        "הפסיכולוגיה של הכסף"
+      ]
+    },
+    {
+      "term": "הפסיכולוגיה של כסף",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 2,
+      "rewritten": "הפסיכולוגיה של כסף",
+      "beforeTop": [
+        "בית ספר לחיים איך להגשים את עצמך בעבודה"
+      ],
+      "afterTop": [
+        "הפסיכולוגיה של הכסף",
+        "הפסיכולוגיה של הכסף"
+      ]
+    },
+    {
+      "term": "call me by your name",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 2,
+      "rewritten": "call me by your name",
+      "beforeTop": [
+        "INTRODUCING THE HARDLINE ACCORDING TO TERENCE TRENT D’ARBY LP"
+      ],
+      "afterTop": [
+        "קרא לי בשמך",
+        "קרא לי בשמך"
+      ]
+    },
+    {
+      "term": "the giver",
+      "mode": "only",
+      "mapped": true,
+      "before": 5,
+      "after": 5,
+      "rewritten": "the giver",
+      "beforeTop": [
+        "GIVER",
+        "המעניק",
+        "המעניק 2 הכחול האבוד מהד’ חדשה",
+        "המעניק 4 בן"
+      ],
+      "afterTop": [
+        "GIVER",
+        "המעניק",
+        "המעניק 2 הכחול האבוד מהד’ חדשה",
+        "המעניק 4 בן",
+        "המעניק 3 שליח"
+      ]
+    },
+    {
+      "term": "giver",
+      "mode": "only",
+      "mapped": true,
+      "before": 5,
+      "after": 5,
+      "rewritten": "giver",
+      "beforeTop": [
+        "GIVER",
+        "המעניק",
+        "המעניק 2 הכחול האבוד מהד’ חדשה",
+        "המעניק 4 בן"
+      ],
+      "afterTop": [
+        "GIVER",
+        "המעניק",
+        "המעניק 2 הכחול האבוד מהד’ חדשה",
+        "המעניק 4 בן",
+        "המעניק 3 שליח"
+      ]
+    },
+    {
+      "term": "המעניק",
+      "mode": "only",
+      "mapped": true,
+      "before": 19,
+      "after": 5,
+      "rewritten": "המעניק",
+      "beforeTop": [
+        "המעניק",
+        "המעניק 2 הכחול האבוד מהד’ חדשה",
+        "המעניק 4 בן",
+        "המעניק 3 שליח"
+      ],
+      "afterTop": [
+        "המעניק",
+        "המעניק 2 הכחול האבוד מהד’ חדשה",
+        "המעניק 4 בן",
+        "המעניק 3 שליח",
+        "GIVER"
+      ]
+    },
+    {
+      "term": "the maze runner",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 6,
+      "rewritten": "the maze runner",
+      "beforeTop": [
+        "FEVER CODE / MAZE RUNNER BK5"
+      ],
+      "afterTop": [
+        "FEVER CODE / MAZE RUNNER BK5",
+        "הרץ במבוך כריכת הסרט",
+        "הרץ במבוך 2 מבחני הכווייה",
+        "הרץ במבוך 3 תרופת המוות",
+        "הרץ במבוך 2 מבחני הכווייה",
+        "הרץ במבוך 3 תרופת המוות"
+      ]
+    },
+    {
+      "term": "maze runner",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 6,
+      "rewritten": "maze runner",
+      "beforeTop": [
+        "FEVER CODE / MAZE RUNNER BK5"
+      ],
+      "afterTop": [
+        "FEVER CODE / MAZE RUNNER BK5",
+        "הרץ במבוך כריכת הסרט",
+        "הרץ במבוך 2 מבחני הכווייה",
+        "הרץ במבוך 3 תרופת המוות",
+        "הרץ במבוך 2 מבחני הכווייה",
+        "הרץ במבוך 3 תרופת המוות"
+      ]
+    },
+    {
+      "term": "the little prince",
+      "mode": "only",
+      "mapped": true,
+      "before": 8,
+      "after": 10,
+      "rewritten": "the little prince",
+      "beforeTop": [
+        "LITTLE PRINCE",
+        "LITTLE GUIDE TO PRINCE",
+        "הנסיך הקטן  - לבן",
+        "הנסיך הקטן מהדורה מיוחדת"
+      ],
+      "afterTop": [
+        "LITTLE PRINCE",
+        "הנסיך הקטן  - לבן",
+        "הנסיך הקטן מהדורה מיוחדת",
+        "הנסיך הקטן בתרגום תלמה אליגון רוז",
+        "הנסיך הקטן (צהוב)",
+        "הנסיך הקטן מהדורה מאוירת"
+      ]
+    },
+    {
+      "term": "little prince",
+      "mode": "only",
+      "mapped": true,
+      "before": 8,
+      "after": 10,
+      "rewritten": "little prince",
+      "beforeTop": [
+        "LITTLE PRINCE",
+        "LITTLE GUIDE TO PRINCE",
+        "הנסיך הקטן  - לבן",
+        "הנסיך הקטן מהדורה מיוחדת"
+      ],
+      "afterTop": [
+        "LITTLE PRINCE",
+        "הנסיך הקטן  - לבן",
+        "הנסיך הקטן מהדורה מיוחדת",
+        "הנסיך הקטן בתרגום תלמה אליגון רוז",
+        "הנסיך הקטן (צהוב)",
+        "הנסיך הקטן מהדורה מאוירת"
+      ]
+    },
+    {
+      "term": "white nights",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 5,
+      "rewritten": "white nights",
+      "beforeTop": [
+        "NIELSEN 1001 NIGHTS"
+      ],
+      "afterTop": [
+        "שבעה לילות לבנים",
+        "לילות לבנים",
+        "לילות לבנים ציידת הלילה 2",
+        "קאת’רין קרופילד ציידת 2 לילות לבנים",
+        "ציידת הלילה 2 לילות לבנים 2"
+      ]
+    },
+    {
+      "term": "the witcher",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 4,
+      "rewritten": "the witcher",
+      "beforeTop": [
+        "WARRIORS OF GOD #2"
+      ],
+      "afterTop": [
+        "WARRIORS OF GOD #2",
+        "LIGHT PERPETUAL #3",
+        "המכשף 1 המשאלה האחרונה",
+        "המכשף 1 המשאלה האחרונה"
+      ]
+    },
+    {
+      "term": "witcher",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 4,
+      "rewritten": "witcher",
+      "beforeTop": [
+        "WARRIORS OF GOD #2"
+      ],
+      "afterTop": [
+        "WARRIORS OF GOD #2",
+        "LIGHT PERPETUAL #3",
+        "המכשף 1 המשאלה האחרונה",
+        "המכשף 1 המשאלה האחרונה"
+      ]
+    },
+    {
+      "term": "lolita",
+      "mode": "only",
+      "mapped": true,
+      "before": 1,
+      "after": 3,
+      "rewritten": "lolita",
+      "beforeTop": [
+        "לוליטה-רכה"
+      ],
+      "afterTop": [
+        "לוליטה-רכה",
+        "לקרוא את לוליטה בטהרן",
+        "לקרוא את לוליטה בטהרן"
+      ]
+    },
+    {
+      "term": "לוליטה",
+      "mode": "only",
+      "mapped": true,
+      "before": 6,
+      "after": 3,
+      "rewritten": "לוליטה",
+      "beforeTop": [
+        "לוליטה-רכה",
+        "לקרוא את לוליטה בטהרן",
+        "לקרוא את לוליטה בטהרן",
+        "קליע של קרח 1 דואט"
+      ],
+      "afterTop": [
+        "לוליטה-רכה",
+        "לקרוא את לוליטה בטהרן",
+        "לקרוא את לוליטה בטהרן"
+      ]
+    },
+    {
+      "term": "the naturals",
+      "mode": "only",
+      "mapped": true,
+      "before": 2,
+      "after": 4,
+      "rewritten": "the naturals",
+      "beforeTop": [
+        "BAD BLOOD NATURALS #4",
+        "ALL IN NATURALS #3"
+      ],
+      "afterTop": [
+        "BAD BLOOD NATURALS #4",
+        "ALL IN NATURALS #3",
+        "ילדה טובה דם רע",
+        "ילדה טובה דם רע"
+      ]
+    },
+    {
+      "term": "naturals",
+      "mode": "only",
+      "mapped": true,
+      "before": 2,
+      "after": 4,
+      "rewritten": "naturals",
+      "beforeTop": [
+        "BAD BLOOD NATURALS #4",
+        "ALL IN NATURALS #3"
+      ],
+      "afterTop": [
+        "BAD BLOOD NATURALS #4",
+        "ALL IN NATURALS #3",
+        "ילדה טובה דם רע",
+        "ילדה טובה דם רע"
+      ]
+    },
+    {
+      "term": "bad blood",
+      "mode": "only",
+      "mapped": true,
+      "before": 6,
+      "after": 4,
+      "rewritten": "bad blood",
+      "beforeTop": [
+        "BAD BLOOD NATURALS #4",
+        "GOOD GIRL BAD BLOOD #2",
+        "GOOD GIRL BAD BLOOD COLLECTOR’S EDITION (2)",
+        "VENDETTA (BLOOD FOR BLOOD #1)"
+      ],
+      "afterTop": [
+        "BAD BLOOD NATURALS #4",
+        "ילדה טובה דם רע",
+        "ALL IN NATURALS #3",
+        "ילדה טובה דם רע"
+      ]
+    },
+    {
+      "term": "the way of kings",
+      "mode": "only",
+      "mapped": true,
+      "before": 6,
+      "after": 2,
+      "rewritten": "the way of kings",
+      "beforeTop": [
+        "WHO WAS THE PROPHET ELISHA?",
+        "CRANE AMONG WOLVES",
+        "STARS ARE DYING",
+        "HOW TO BE"
+      ],
+      "afterTop": [
+        "דרך המלכים א סדרת גנזך אורות הסער 1",
+        "דרך המלכים ב סדרת גנזך אורות הסער 1"
+      ]
+    },
+    {
+      "term": "way of kings",
+      "mode": "only",
+      "mapped": true,
+      "before": 6,
+      "after": 2,
+      "rewritten": "way of kings",
+      "beforeTop": [
+        "CRANE AMONG WOLVES",
+        "STARS ARE DYING",
+        "HOW TO BE",
+        "WHO WAS THE PROPHET ELISHA?"
+      ],
+      "afterTop": [
+        "דרך המלכים א סדרת גנזך אורות הסער 1",
+        "דרך המלכים ב סדרת גנזך אורות הסער 1"
+      ]
+    },
+    {
+      "term": "רוחניות",
+      "mode": "only",
+      "mapped": true,
+      "before": 105,
+      "after": 26,
+      "rewritten": "רוחניות",
+      "beforeTop": [
+        "ארבע ההסכמות",
+        "עד שליבך יתנגן לימוד ימימה",
+        "סוד האושר הפנימי",
+        "ריפוי צ’אקרות"
+      ],
+      "afterTop": [
+        "עד שליבך יתנגן לימוד ימימה",
+        "ריפוי צ’אקרות",
+        "ארבע ההסכמות הספר המלווה",
+        "הנזיר שמכר את הפרארי שלו",
+        "שלוש מאות שישים ושש דלתות ללב",
+        "קוקורו"
+      ]
+    },
+    {
+      "term": "ספרי רוחניות",
+      "mode": "only",
+      "mapped": true,
+      "before": 8,
+      "after": 26,
+      "rewritten": "ספרי רוחניות",
+      "beforeTop": [
+        "היום אתם יצאים",
+        "האמת / נועם ויסמן",
+        "נהיה טובים",
+        "בחזרה לתמימות"
+      ],
+      "afterTop": [
+        "עד שליבך יתנגן לימוד ימימה",
+        "ריפוי צ’אקרות",
+        "ארבע ההסכמות הספר המלווה",
+        "הנזיר שמכר את הפרארי שלו",
+        "שלוש מאות שישים ושש דלתות ללב",
+        "קוקורו"
+      ]
+    },
+    {
+      "term": "התפתחות רוחנית",
+      "mode": "only",
+      "mapped": true,
+      "before": 5,
+      "after": 26,
+      "rewritten": "התפתחות רוחנית",
+      "beforeTop": [
+        "בראשית מדריך להתפתחות רוחנית בשיטת H.T.T",
+        "עד שליבך יתנגן לימוד ימימה",
+        "להבין מדיטציה",
+        "אורות וסודות ב”שיר השירים”"
+      ],
+      "afterTop": [
+        "עד שליבך יתנגן לימוד ימימה",
+        "ריפוי צ’אקרות",
+        "ארבע ההסכמות הספר המלווה",
+        "הנזיר שמכר את הפרארי שלו",
+        "שלוש מאות שישים ושש דלתות ללב",
+        "קוקורו"
+      ]
+    },
+    {
+      "term": "קלאסיקות",
+      "mode": "only",
+      "mapped": true,
+      "before": 134,
+      "after": 40,
+      "rewritten": "קלאסיקות",
+      "beforeTop": [
+        "ריקוד של לבנים",
+        "מנרגה",
+        "הארי פוטר 4 וגביע האש",
+        "אם יש גן עדן"
+      ],
+      "afterTop": [
+        "אם יש גן עדן",
+        "כמעיין המתגבר",
+        "שלוש קומות",
+        "סיר הסירים ילדה -דפים עבים",
+        "סטונר",
+        "אם יוצאים מגיעים למקומות נפלאים"
+      ]
+    },
+    {
+      "term": "ספרי קלאסיקה",
+      "mode": "only",
+      "mapped": true,
+      "before": 17,
+      "after": 40,
+      "rewritten": "ספרי קלאסיקה",
+      "beforeTop": [
+        "עמי ותמי פופ אפ",
+        "לא רוצה חיתול דפים עבים",
+        "אורה הכפולה",
+        "פיטר פן פופ אפ"
+      ],
+      "afterTop": [
+        "אם יש גן עדן",
+        "כמעיין המתגבר",
+        "שלוש קומות",
+        "סיר הסירים ילדה -דפים עבים",
+        "סטונר",
+        "אם יוצאים מגיעים למקומות נפלאים"
+      ]
+    },
+    {
+      "term": "קלאסיקה",
+      "mode": "only",
+      "mapped": true,
+      "before": 128,
+      "after": 40,
+      "rewritten": "קלאסיקה",
+      "beforeTop": [
+        "מ108 שירים מן הקלאסיקה הסינית",
+        "משוד העיקר זה הקלאסיקה",
+        "הארי פוטר 4 וגביע האש",
+        "אם יש גן עדן"
+      ],
+      "afterTop": [
+        "אם יש גן עדן",
+        "כמעיין המתגבר",
+        "שלוש קומות",
+        "סיר הסירים ילדה -דפים עבים",
+        "סטונר",
+        "אם יוצאים מגיעים למקומות נפלאים"
+      ]
+    },
+    {
+      "term": "ספרות קלאסית",
+      "mode": "only",
+      "mapped": true,
+      "before": 6,
+      "after": 40,
+      "rewritten": "ספרות קלאסית",
+      "beforeTop": [
+        "הרג קומנדטורה",
+        "רצח לפי הזמנה",
+        "סביב העולם בשמונים יום אוקינוס",
+        "קציר הארגמן"
+      ],
+      "afterTop": [
+        "אם יש גן עדן",
+        "כמעיין המתגבר",
+        "שלוש קומות",
+        "סיר הסירים ילדה -דפים עבים",
+        "סטונר",
+        "אם יוצאים מגיעים למקומות נפלאים"
+      ]
+    },
+    {
+      "term": "classics",
+      "mode": "only",
+      "mapped": true,
+      "before": 88,
+      "after": 40,
+      "rewritten": "classics",
+      "beforeTop": [
+        "CHILTERN CLASSICS EMMA",
+        "CHILTERN CLASSICS ILIAD",
+        "CHILTERN CLASSICS PICTURE OF DORIAN GRAY",
+        "CHILTERN CLASSICS: JANE EYRE"
+      ],
+      "afterTop": [
+        "אם יש גן עדן",
+        "כמעיין המתגבר",
+        "שלוש קומות",
+        "סיר הסירים ילדה -דפים עבים",
+        "סטונר",
+        "אם יוצאים מגיעים למקומות נפלאים"
+      ]
+    },
+    {
+      "term": "ספרי שירה",
+      "mode": "only",
+      "mapped": true,
+      "before": 53,
+      "after": 11,
+      "rewritten": "ספרי שירה",
+      "beforeTop": [
+        "כנפי שירה ומכחול",
+        "דמי טיפול עבור כתבי יד ספרי ילדים",
+        "כשנשארנו לבד",
+        "חנינה"
+      ],
+      "afterTop": [
+        "מילה שלי",
+        "הנני",
+        "כוכבת ים",
+        "אינני באף מקום אחר",
+        "שיר השירים",
+        "מורדים מופלאים"
+      ]
+    },
+    {
+      "term": "ספר שירה",
+      "mode": "only",
+      "mapped": true,
+      "before": 141,
+      "after": 11,
+      "rewritten": "ספר שירה",
+      "beforeTop": [
+        "ספר התה",
+        "שירה גאולה",
+        "משיב הרוח כיתת שירה מזמור כ”ב",
+        "שירה אומנות חזותית שירה כמה הצטלבויות"
+      ],
+      "afterTop": [
+        "מילה שלי",
+        "הנני",
+        "כוכבת ים",
+        "אינני באף מקום אחר",
+        "שיר השירים",
+        "מורדים מופלאים"
+      ]
+    },
+    {
+      "term": "אלבומים",
+      "mode": "only",
+      "mapped": true,
+      "before": 37,
+      "after": 50,
+      "rewritten": "אלבומים",
+      "beforeTop": [
+        "הייל 1 מלאך נופל 1",
+        "ירושלים שהייתה ואינה עוד",
+        "המשולש הירושלמי",
+        "אמהות"
+      ],
+      "afterTop": [
+        "דני סנדרסון הטובים לטיס -תקליט כפול",
+        "THE BITTER TRUTH 2LP",
+        "אסף אמדורסקי-הרי את תקליט",
+        "ARE YOU EXPERIENCED 2LP’S",
+        "MADE IN THE A.M. 2LP",
+        "WALLS - LP"
+      ]
+    },
+    {
+      "term": "ויניל",
+      "mode": "only",
+      "mapped": true,
+      "before": 3,
+      "after": 50,
+      "rewritten": "ויניל",
+      "beforeTop": [
+        "מגדל של אור תקליט",
+        "מלטף ומשקר תקליט",
+        "בין קירות ביתי תקליט"
+      ],
+      "afterTop": [
+        "דני סנדרסון הטובים לטיס -תקליט כפול",
+        "THE BITTER TRUTH 2LP",
+        "אסף אמדורסקי-הרי את תקליט",
+        "ARE YOU EXPERIENCED 2LP’S",
+        "MADE IN THE A.M. 2LP",
+        "WALLS - LP"
+      ]
+    },
+    {
+      "term": "vinyl",
+      "mode": "only",
+      "mapped": true,
+      "before": 56,
+      "after": 50,
+      "rewritten": "vinyl",
+      "beforeTop": [
+        "PETAL - PEARLY WHITE VINYL EDITION LP",
+        "GOODBYE LULLABY 2LP Limited Expanded White Vinyl edition",
+        "AVRIL LAVIGNE 2LP Limited Expanded Light Blue Vinyl edition",
+        "STILELIBERO -  2LP’S (ITALIAN VERSION / COLOURED VINYL)"
+      ],
+      "afterTop": [
+        "STILELIBERO -  2LP’S (ITALIAN VERSION / COLOURED VINYL)",
+        "דני סנדרסון הטובים לטיס -תקליט כפול",
+        "THE BITTER TRUTH 2LP",
+        "אסף אמדורסקי-הרי את תקליט",
+        "ARE YOU EXPERIENCED 2LP’S",
+        "MADE IN THE A.M. 2LP"
+      ]
+    },
+    {
+      "term": "מבוא לפסיכולוגיה",
+      "mode": "only",
+      "mapped": true,
+      "before": 5,
+      "after": 40,
+      "rewritten": "מבוא לפסיכולוגיה",
+      "beforeTop": [
+        "מיינדפולנס שינוי נפשי באמצעות אימון מוחי",
+        "כיצד ללמד ילדים מדיטציה",
+        "פסיכולוגיה חיסונית",
+        "פסיכולוג בישיבת ברסלב"
+      ],
+      "afterTop": [
+        "שחררו זה שלהם",
+        "מוקף באידיוטים",
+        "לחשוב על ילדים לדבר עם הורים",
+        "מוקף בשקרנים",
+        "כוחה של שיחה",
+        "אומנות קבלת ההחלטות"
+      ]
+    },
+    {
+      "term": "ספרי פסיכולוגיה",
+      "mode": "only",
+      "mapped": true,
+      "before": 7,
+      "after": 40,
+      "rewritten": "ספרי פסיכולוגיה",
+      "beforeTop": [
+        "לכי תביני גברים",
+        "רכות מברזל",
+        "תמציות / אנה מריה יוקל",
+        "מוקף בפסיכופתים"
+      ],
+      "afterTop": [
+        "שחררו זה שלהם",
+        "מוקף באידיוטים",
+        "לחשוב על ילדים לדבר עם הורים",
+        "מוקף בשקרנים",
+        "כוחה של שיחה",
+        "אומנות קבלת ההחלטות"
+      ]
+    },
+    {
+      "term": "ספרי מתנה",
+      "mode": "only",
+      "mapped": true,
+      "before": 12,
+      "after": 30,
+      "rewritten": "ספרי מתנה",
+      "beforeTop": [
+        "המתנה",
+        "חוכמת האדישות גישה בלתי צפויה להצלחה בחיים",
+        "מפוצלים",
+        "גיבורי האולימפוס 5 דם האולימפוס"
+      ],
+      "afterTop": [
+        "חוכמת האדישות גישה בלתי צפויה להצלחה בחיים",
+        "ארבע ההסכמות",
+        "בתוך הלב שלי ספר עם רגשות",
+        "אם יוצאים מגיעים למקומות נפלאים",
+        "הדרך הקלה להפסיק לעשן",
+        "מה אופים היום ?"
+      ]
+    },
+    {
+      "term": "רעיונות למתנה",
+      "mode": "only",
+      "mapped": true,
+      "before": 5,
+      "after": 30,
+      "rewritten": "רעיונות למתנה",
+      "beforeTop": [
+        "מה אופים היום ?",
+        "בזכות המורה שלי",
+        "סביבון אורות (מגדל בלוח)",
+        "דפי קסם לחנוכה"
+      ],
+      "afterTop": [
+        "חוכמת האדישות גישה בלתי צפויה להצלחה בחיים",
+        "ארבע ההסכמות",
+        "בתוך הלב שלי ספר עם רגשות",
+        "אם יוצאים מגיעים למקומות נפלאים",
+        "הדרך הקלה להפסיק לעשן",
+        "מה אופים היום ?"
+      ]
+    },
+    {
+      "term": "מתנה לספרים",
+      "mode": "only",
+      "mapped": true,
+      "before": 2,
+      "after": 30,
+      "rewritten": "מתנה לספרים",
+      "beforeTop": [
+        "מילות אהבה",
+        "הדרך הארוכה אל החכמה"
+      ],
+      "afterTop": [
+        "חוכמת האדישות גישה בלתי צפויה להצלחה בחיים",
+        "ארבע ההסכמות",
+        "בתוך הלב שלי ספר עם רגשות",
+        "אם יוצאים מגיעים למקומות נפלאים",
+        "הדרך הקלה להפסיק לעשן",
+        "מה אופים היום ?"
+      ]
+    },
+    {
+      "term": "קאטן",
+      "aliasTo": "קטאן",
+      "after": 11,
+      "afterTop": [
+        "המתיישבים של קטאן תלת מימד 3D",
+        "חתחתול משחק קלפים",
+        "חלומות קלפים",
+        "קופה ראשית משחק קופסה",
+        "פיצה בעיר - עד הלקוח האחרון משחק"
+      ]
+    },
+    {
+      "term": "catan",
+      "aliasTo": "קטאן",
+      "after": 11,
+      "afterTop": [
+        "המתיישבים של קטאן תלת מימד 3D",
+        "חתחתול משחק קלפים",
+        "חלומות קלפים",
+        "קופה ראשית משחק קופסה",
+        "פיצה בעיר - עד הלקוח האחרון משחק"
+      ]
+    },
+    {
+      "term": "קטן משחק",
+      "aliasTo": "קטאן",
+      "after": 11,
+      "afterTop": [
+        "משחק לא רציונלי",
+        "המתיישבים של קטאן תלת מימד 3D",
+        "חתחתול משחק קלפים",
+        "חלומות קלפים",
+        "קופה ראשית משחק קופסה"
+      ]
+    },
+    {
+      "term": "jjk",
+      "aliasTo": "jujutsu kaisen",
+      "after": 15,
+      "afterTop": [
+        "DRAGON BALL COLOR FREEZA 1  PA",
+        "ONE PIECE COLOR WALK 3",
+        "RECORD OF RAGNAROK  VOL. 2",
+        "MY HERO ACADEMIA  VOL. 03   PA",
+        "PERSONA 5  VOL. 9 PA"
+      ]
+    },
+    {
+      "term": "וואן פיס",
+      "aliasTo": "one piece",
+      "after": 29,
+      "afterTop": [
+        "ONE PIECE COLOR WALK 3",
+        "CREATIVE PACKAGING ONE-PIECE PACKAGING S",
+        "אוהל הקרקס של באגי הליצן לגו 75637 LEGO ONE PIECE",
+        "טוני צופר TONY TONY CHOPPER לגו 75643 LEGO ONE PIECE",
+        "הנסיכות שלגיה ואריאל שני פאזלים לגיל הרך 8-12 חלקים"
+      ]
+    },
+    {
+      "term": "מייקל גקסון",
+      "aliasTo": "michael jackson",
+      "after": 14,
+      "afterTop": [
+        "THE BITTER TRUTH 2LP",
+        "ARE YOU EXPERIENCED 2LP’S",
+        "MADE IN THE A.M. 2LP",
+        "WALLS - LP",
+        "Harry’s House LP תקליט"
+      ]
+    },
+    {
+      "term": "מייקל ג׳קסון",
+      "aliasTo": "michael jackson",
+      "after": 14,
+      "afterTop": [
+        "THE BITTER TRUTH 2LP",
+        "ARE YOU EXPERIENCED 2LP’S",
+        "MADE IN THE A.M. 2LP",
+        "WALLS - LP",
+        "Harry’s House LP תקליט"
+      ]
+    },
+    {
+      "term": "מייקל ג'קסון",
+      "aliasTo": "michael jackson",
+      "after": 14,
+      "afterTop": [
+        "THE BITTER TRUTH 2LP",
+        "ARE YOU EXPERIENCED 2LP’S",
+        "MADE IN THE A.M. 2LP",
+        "WALLS - LP",
+        "Harry’s House LP תקליט"
+      ]
+    },
+    {
+      "term": "steven king",
+      "aliasTo": "סטיבן קינג",
+      "after": 61,
+      "afterTop": [
+        "זה /סטיבן קינג כריכת הסרט",
+        "אל תמצמץ",
+        "הנרדף",
+        "עשרים ושניים לאחת עשרה שישים ושלוש 22/11/63",
+        "בהמשך"
+      ]
+    },
+    {
+      "term": "stephen king",
+      "aliasTo": "סטיבן קינג",
+      "after": 61,
+      "afterTop": [
+        "זה /סטיבן קינג כריכת הסרט",
+        "אל תמצמץ",
+        "הנרדף",
+        "עשרים ושניים לאחת עשרה שישים ושלוש 22/11/63",
+        "בהמשך"
+      ]
+    },
+    {
+      "term": "סטיבן קינג",
+      "aliasTo": "סטיבן קינג",
+      "after": 61,
+      "afterTop": [
+        "זה /סטיבן קינג כריכת הסרט",
+        "אל תמצמץ",
+        "הנרדף",
+        "עשרים ושניים לאחת עשרה שישים ושלוש 22/11/63",
+        "בהמשך"
+      ]
+    },
+    {
+      "term": "nitzche",
+      "aliasTo": "ניטשה",
+      "after": 13,
+      "afterTop": [
+        "הפילוסופים הגדולים  ניטשה",
+        "משמעות החיים סוקרטס ישו ניטשה",
+        "ניטשה-עיונים בתרבות המערב",
+        "מעבר לטוב ולרוע מהד’ חדשה",
+        "היסטוריה של מהירות"
+      ]
+    },
+    {
+      "term": "nietzsche",
+      "aliasTo": "ניטשה",
+      "after": 13,
+      "afterTop": [
+        "הפילוסופים הגדולים  ניטשה",
+        "משמעות החיים סוקרטס ישו ניטשה",
+        "ניטשה-עיונים בתרבות המערב",
+        "מעבר לטוב ולרוע מהד’ חדשה",
+        "היסטוריה של מהירות"
+      ]
+    },
+    {
+      "term": "plato",
+      "aliasTo": "אפלטון",
+      "after": 14,
+      "afterTop": [
+        "כתבי אפלטון כרך א",
+        "אפלטון כרך ב’",
+        "פיידרוס אפלטון",
+        "אפלטון כרך ג’",
+        "אפלטון כרך ד’"
+      ]
+    },
+    {
+      "term": "כארמל",
+      "aliasTo": "כראמל",
+      "after": 35,
+      "afterTop": [
+        "כראמל הקומיקס 5 חברות אמת",
+        "כראמל 1",
+        "כראמל הקומיקס 4 הרפתקה בקרקס",
+        "כראמל הקומיקס 3 איך הגעתי למצב הזה 3",
+        "כראמל 2 הנקמה"
+      ]
+    },
+    {
+      "term": "כרמאל",
+      "aliasTo": "כראמל",
+      "after": 35,
+      "afterTop": [
+        "כראמל הקומיקס 5 חברות אמת",
+        "כראמל 1",
+        "כראמל הקומיקס 4 הרפתקה בקרקס",
+        "כראמל הקומיקס 3 איך הגעתי למצב הזה 3",
+        "כראמל 2 הנקמה"
+      ]
+    },
+    {
+      "term": "כארמל משחק",
+      "aliasTo": "כראמל",
+      "after": 35,
+      "afterTop": [
+        "כראמל מה זה השטויות האלה משחק קלפים",
+        "כראמל המרדף אחר אוצרות טירת ג’רום",
+        "כראמל ויש רצף מנצח",
+        "כראמל הקומיקס 5 חברות אמת",
+        "כראמל 1"
+      ]
+    },
+    {
+      "term": "טפיתי",
+      "aliasTo": "טפיטי",
+      "after": 15,
+      "afterTop": [
+        "טפיטי 1 והמסע לקצה העולם",
+        "טפיטי 3 והתינוק הענקי",
+        "טפיטי 12 והקוסם הגדול",
+        "טפיטי 4 ואוצר הזהב של הסבא רבא רב רב רבא",
+        "טפיטי 2 ופינזל המעופף"
+      ]
+    },
+    {
+      "term": "המטפלת השקטה",
+      "aliasTo": "המטופלת השקטה",
+      "after": 2,
+      "afterTop": [
+        "המטופלת השקטה",
+        "המטופלת השקטה"
+      ]
+    },
+    {
+      "term": "הכבש השישה עשר",
+      "aliasTo": "הכבש הששה עשר",
+      "after": 1,
+      "afterTop": [
+        "הכבש הששה עשר מהד’ מאוירת"
+      ]
+    },
+    {
+      "term": "איזודורה מון",
+      "aliasTo": "איזדורה מון",
+      "after": 20,
+      "afterTop": [
+        "איזדורה מון 20 ולהקת הפופ",
+        "איזדורה מון 1 הולכת לבית ספר",
+        "איזדורה מון 14 והכוכב הנופל",
+        "איזדורה מון 11 בחוף הים",
+        "איזדורה מון 18 מנסה לעזור"
+      ]
+    },
+    {
+      "term": "אבישג צרלי",
+      "aliasTo": "אבישג צ׳רחי",
+      "after": 52,
+      "afterTop": [
+        "על הכול 10 לחתום על הכול",
+        "לוותר על הכול 1 על הכול 1",
+        "איתך עד הנצח 1",
+        "על הכול 5 למלוך על הכול",
+        "על הכול 8 להגן על הכול כרך א’"
+      ]
+    },
+    {
+      "term": "ארבעת ההסכמות",
+      "aliasTo": "ארבע ההסכמות",
+      "after": 12,
+      "afterTop": [
+        "ארבע ההסכמות",
+        "ארבע ההסכמות הספר המלווה",
+        "קלפי ארבע ההסכמות מחודש",
+        "ארבע ההסכמות",
+        "ארבע ההסכמות הספר המלווה"
+      ]
+    },
+    {
+      "term": "4 הסכמות",
+      "aliasTo": "ארבע ההסכמות",
+      "after": 12,
+      "afterTop": [
+        "ארבע ההסכמות",
+        "ארבע ההסכמות הספר המלווה",
+        "קלפי ארבע ההסכמות מחודש",
+        "ארבע ההסכמות",
+        "ארבע ההסכמות הספר המלווה"
+      ]
+    },
+    {
+      "term": "better then the movies",
+      "aliasTo": "יותר טוב מהסרטים",
+      "after": 2,
+      "afterTop": [
+        "יותר טוב מהסרטים",
+        "יותר טוב מהסרטים"
+      ]
+    },
+    {
+      "term": "קרל יונג",
+      "aliasTo": "קרל גוסטב יונג",
+      "after": 2,
+      "afterTop": [
+        "קרל גוסטב יונג",
+        "מקורות הרוע בנפש האדם"
+      ]
+    },
+    {
+      "term": "קארל יונג",
+      "aliasTo": "קרל גוסטב יונג",
+      "after": 2,
+      "afterTop": [
+        "קרל גוסטב יונג",
+        "מקורות הרוע בנפש האדם"
+      ]
+    },
+    {
+      "term": "frida mcfadden",
+      "aliasTo": "freida mcfadden",
+      "after": 16,
+      "afterTop": [
+        "קרוב כל כך 1 הרשימה השחורה",
+        "ג’נטלמן חוטא",
+        "הסודות 1 הסודות שהולכים איתנו",
+        "רחוק מדי 2 הרשימה השחורה",
+        "כשהגלים מתחזקים"
+      ]
+    },
+    {
+      "term": "פרידה מקפאדן",
+      "aliasTo": "freida mcfadden",
+      "after": 16,
+      "afterTop": [
+        "קרוב כל כך 1 הרשימה השחורה",
+        "ג’נטלמן חוטא",
+        "הסודות 1 הסודות שהולכים איתנו",
+        "רחוק מדי 2 הרשימה השחורה",
+        "כשהגלים מתחזקים"
+      ]
+    }
+  ],
+  "regressions": [
+    {
+      "q": "קטאן",
+      "v": 176,
+      "before": 1,
+      "after": 11,
+      "beforeTop": [
+        "המתיישבים של קטאן תלת מימד 3D"
+      ],
+      "afterTop": [
+        "המתיישבים של קטאן תלת מימד 3D",
+        "חתחתול משחק קלפים",
+        "חלומות קלפים"
+      ]
+    },
+    {
+      "q": "רמיקוב",
+      "v": 107,
+      "before": 2,
+      "after": 14,
+      "beforeTop": [
+        "רמיקוב סלקט ONE",
+        "רמיקוב גליל אקספרס (12)"
+      ],
+      "afterTop": [
+        "רמיקוב סלקט ONE",
+        "רמיקוב גליל אקספרס (12)",
+        "טאקי בינלאומי משחק קלפים"
+      ]
+    },
+    {
+      "q": "משחקי הירושה",
+      "v": 83,
+      "before": 2,
+      "after": 8,
+      "beforeTop": [
+        "מורשת הותורן 1 משחקי הירושה",
+        "מורשת הותורן 1 משחקי הירושה"
+      ],
+      "afterTop": [
+        "מורשת הותורן 1 משחקי הירושה",
+        "שושלת הותורן 2 מורשת הותורן 2",
+        "הגמביט האחרון 3 מורשת הותורן 3"
+      ]
+    },
+    {
+      "q": "פסיכולוגיה של כסף",
+      "v": 79,
+      "before": 2,
+      "after": 2,
+      "beforeTop": [
+        "איך הכסף עובד עלינו",
+        "הסכמים שבשתיקה"
+      ],
+      "afterTop": [
+        "הפסיכולוגיה של הכסף",
+        "הפסיכולוגיה של הכסף"
+      ]
+    },
+    {
+      "q": "stephen king",
+      "v": 56,
+      "before": 36,
+      "after": 61,
+      "beforeTop": [
+        "NEVER FLINCH",
+        "DOCTOR SLEEP",
+        "CUJO"
+      ],
+      "afterTop": [
+        "זה /סטיבן קינג כריכת הסרט",
+        "אל תמצמץ",
+        "הנרדף"
+      ]
+    },
+    {
+      "q": "רובין הוב",
+      "v": 53,
+      "before": 11,
+      "after": 16,
+      "beforeTop": [
+        "הרואים למרחק 1 שוליית הרוצח",
+        "האיש הזהוב א שליחותו של ליצן",
+        "סוחרי הספינות החיות 1 ספינת קסם"
+      ],
+      "afterTop": [
+        "הרואים למרחק 1 שוליית הרוצח",
+        "האיש הזהוב א שליחותו של ליצן",
+        "סוחרי הספינות החיות 1 ספינת קסם"
+      ]
+    }
+  ],
+  "approved": 20,
+  "empty": []
+}

@@ -1,0 +1,249 @@
+--- a/semantix-engine.js
++++ b/semantix-engine.js
+@@ -666,11 +666,41 @@
+   function ssSet(k, v) { try { sessionStorage.setItem(k, v); } catch {} }
+ 
+   // The consent bar is hard-disabled at the engine level: no configuration (site config, A/B variant, test mode)
+-  // can show it, and the visitor id is always sent. A choice a visitor made while the bar existed is not consulted.
+-  function getConsentState() {
+-    return "granted";
++  // can show it. On Shopify the store's own consent decides (Customer Privacy API, the store's cookie banner):
++  // until it allows analytics, no visitor id is created or sent and no click / cart / exposure event leaves the
++  // browser — search itself still works, anonymously. Elsewhere the merchant's site is responsible for consent.
++  function shopifyStorefront() {
++    return !!(window.Shopify && (window.Shopify.shop || window.Shopify.theme));
++  }
++  function getConsentState() {
++    if (!shopifyStorefront()) return "granted";
++    const cp = window.Shopify.customerPrivacy;
++    if (!cp || typeof cp.analyticsProcessingAllowed !== "function") return "pending";
++    try { return cp.analyticsProcessingAllowed() ? "granted" : "denied"; } catch { return "denied"; }
+   }
++  function analyticsAllowed() { return getConsentState() === "granted"; }
++  // Loads Shopify's consent API when the theme has not; re-runs `then` whenever the visitor's choice changes.
++  function watchShopifyConsent(then) {
++    if (!shopifyStorefront()) return;
++    try { document.addEventListener("visitorConsentCollected", () => then()); } catch {}
++    if (window.Shopify.customerPrivacy) { then(); return; }
++    try {
++      if (typeof window.Shopify.loadFeatures === "function") {
++        window.Shopify.loadFeatures([{ name: "consent-tracking-api", version: "0.1" }], err => { if (!err) then(); });
++      }
++    } catch {}
++  }
+ 
++  // Product data is inserted into the store's page: text is escaped and only web links are kept as links.
++  function escHtml(v) {
++    return String(v ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
++  }
++  function safeUrl(v) {
++    const u = String(v ?? "").trim();
++    if (!u) return "";
++    try { return /^https?:$/.test(new URL(u, location.href).protocol) ? u : ""; } catch { return ""; }
++  }
++
+   // Visitor identity. Persisted in localStorage, so it survives tab closes and
+   // spans visits — it identifies a browser, not a single sitting.
+   //
+@@ -695,6 +725,7 @@
+   }
+ 
+   function ensureVisitorId() {
++    if (!analyticsAllowed()) return undefined;
+     let vid = getVisitorId();
+     if (!vid) {
+       vid = "vis-" + Date.now() + "-" + Math.random().toString(36).slice(2, 10);
+@@ -959,6 +990,7 @@
+       if (seen.includes(q)) return;
+       seen.push(q);
+       ssSet(key, JSON.stringify(seen.slice(-50)));
++      if (!analyticsAllowed()) return;
+       apiPost(S.endpoints.zeroSearch, {
+         query: q,
+         session_id: ensureVisitorId(),
+@@ -1577,7 +1609,7 @@
+   function specialLabelBadge(type, value, currency, iconKey) {
+     const price = formatSpecialLabelPrice(value, currency);
+     if (!price) return "";
+-    return `<span class="semantix-special-label semantix-special-label--${type}">${SPECIAL_LABEL_ICONS[iconKey || type]}<span class="semantix-special-label__price">${price}</span></span>`;
++    return `<span class="semantix-special-label semantix-special-label--${type}">${SPECIAL_LABEL_ICONS[iconKey || type]}<span class="semantix-special-label__price">${escHtml(price)}</span></span>`;
+   }
+ 
+   /**
+@@ -1609,7 +1641,7 @@
+     const price = formatPriceValue(p.priceFormatted || p.price || "");
+ 
+     const a = pickLink(card);
+-    if (a && p.url) { a.setAttribute("href", p.url); a.style.cssText = "display:block;text-decoration:none;color:inherit"; }
++    if (a && safeUrl(p.url)) { a.setAttribute("href", safeUrl(p.url)); a.style.cssText = "display:block;text-decoration:none;color:inherit"; }
+ 
+     const t = pickTitle(card);
+     if (t && title) { t.textContent = title; t.style.cssText = "display:block;visibility:visible;opacity:1"; }
+@@ -1618,9 +1650,9 @@
+     if (pr && price) { pr.textContent = price; pr.style.cssText = "display:block;visibility:visible;opacity:1"; }
+ 
+     const img = pickImage(card);
+-    if (img && p.image) {
++    if (img && safeUrl(p.image)) {
+       ["srcset", "sizes", "data-src", "data-srcset"].forEach(attr => img.removeAttribute(attr));
+-      img.setAttribute("src", p.image);
++      img.setAttribute("src", safeUrl(p.image));
+     }
+ 
+     (cfg.nativeCard?.cleanupSelectors || []).forEach(sel => qa(sel, card).forEach(x => x.remove()));
+@@ -1737,10 +1769,10 @@
+     };
+   }
+ 
+-  function replaceSpecialLabelFields(str, fields) {
++  function replaceSpecialLabelFields(str, fields, encode = v => v) {
+     let out = str;
+     for (const key in fields) {
+-      out = out.replace(new RegExp("\\{\\{" + key.replace(/\./g, "\\.") + "\\}\\}", "g"), fields[key]);
++      out = out.replace(new RegExp("\\{\\{" + key.replace(/\./g, "\\.") + "\\}\\}", "g"), () => encode(fields[key]));
+     }
+     return out;
+   }
+@@ -1778,9 +1810,9 @@
+     }
+ 
+     // Get product data
+-    const url = product.url || product.link || product.href || "";
++    const url = safeUrl(product.url || product.link || product.href || "");
+     const name = product.name || product.title || "";
+-    const image = product.image || product.img || "";
++    const image = safeUrl(product.image || product.img || "");
+     const price = formatPriceValue(product.priceFormatted || product.price || "");
+     const id = product.id || product.product_id || product.productId || "";
+     const sku = product.sku || "";
+@@ -1810,32 +1842,16 @@
+ 
+       let html = card.innerHTML;
+ 
+-      // Replace all placeholders in HTML content
+-      html = html
+-        .replace(/\{\{url\}\}/g, url)
+-        .replace(/\{\{link\}\}/g, url)  // alias for url
+-        .replace(/\{\{name\}\}/g, name)
+-        .replace(/\{\{title\}\}/g, name)
+-        .replace(/\{\{image\}\}/g, image)
+-        .replace(/\{\{img\}\}/g, image)  // alias for image
+-        .replace(/\{\{price\}\}/g, price)
+-        .replace(/\{\{id\}\}/g, id)
+-        .replace(/\{\{product_id\}\}/g, id)
+-        .replace(/\{\{sku\}\}/g, sku)
+-        .replace(/\{\{handle\}\}/g, handle)
+-        .replace(/\{\{explanation\}\}/g, explanation)
+-        .replace(/\{\{reason\}\}/g, explanation)  // alias for explanation
+-        .replace(/\{\{author\}\}/g, author)
+-        .replace(/\{\{author\.enabled\}\}/g, author ? "true" : "")
+-        .replace(/\{\{offerId\}\}/g, String(offerId))
+-        .replace(/\{\{stockStatus\}\}/g, stockStatus)
+-        .replace(/\{\{outOfStock\}\}/g, outOfStock)
+-        .replace(/\{\{inStock\}\}/g, inStock)
+-        .replace(/\{\{onSale\}\}/g, onSale)
+-        .replace(/\{\{salePrice\}\}/g, salePrice)
+-        .replace(/\{\{regularPrice\}\}/g, regularPrice)
+-        .replace(/\{\{specialLabel\}\}/g, specialLabel);
+-      html = replaceSpecialLabelFields(html, specialLabelFields);
++      // Replace all placeholders in HTML content. Every product value is escaped; {{specialLabel}} is markup the
++      // engine builds itself from numbers.
++      const values = {
++        url, link: url, name, title: name, image, img: image, price, id, product_id: id, sku, handle,
++        explanation, reason: explanation, author, "author.enabled": author ? "true" : "", offerId: String(offerId),
++        stockStatus, outOfStock, inStock, onSale, salePrice, regularPrice
++      };
++      html = html.replace(/\{\{(url|link|name|title|image|img|price|id|product_id|sku|handle|explanation|reason|author\.enabled|author|offerId|stockStatus|outOfStock|inStock|onSale|salePrice|regularPrice)\}\}/g, (_, k) => escHtml(values[k]))
++        .replace(/\{\{specialLabel\}\}/g, () => specialLabel);
++      html = replaceSpecialLabelFields(html, specialLabelFields, escHtml);
+ 
+       card.innerHTML = html;
+ 
+@@ -2089,8 +2105,8 @@
+     
+     cards.forEach((card, index) => {
+       const name = card.getAttribute("data-semantix-name") || "";
+-      const url = card.getAttribute("data-semantix-url") || "";
+-      const image = card.getAttribute("data-semantix-image") || "";
++      const url = safeUrl(card.getAttribute("data-semantix-url"));
++      const image = safeUrl(card.getAttribute("data-semantix-image"));
+       const price = card.getAttribute("data-semantix-price") || "";
+       
+       // Mark as fixed FIRST to prevent re-processing
+@@ -3060,7 +3076,7 @@
+   }
+ 
+   function sendClick(payload) {
+-    if (!CLICK_ENABLED) return;
++    if (!CLICK_ENABLED || !analyticsAllowed()) return;
+ 
+     const url = clickUrl();
+     const body = JSON.stringify(payload);
+@@ -3092,6 +3108,7 @@
+   const _origFetchForSend = window.fetch.bind(window);
+ 
+   function sendSearchToCart(documentPayload) {
++    if (!analyticsAllowed()) return;
+     if (window.SemantixWooTracking?.serverCartTracking && documentPayload.event_type === "add_to_cart") return;
+     if (!ATC_ENABLED) return;
+     const url = atcUrl();
+@@ -3111,7 +3128,7 @@
+   }
+ 
+   async function flushQueue() {
+-    if (!CLICK_ENABLED) return;
++    if (!CLICK_ENABLED || !analyticsAllowed()) return;
+     const q = queueLoad();
+     if (!q.length) return;
+ 
+@@ -4690,11 +4707,11 @@
+         for (const prod of products) {
+           const a = document.createElement("a");
+           a.className = "sx-ac-item";
+-          a.href = prod.url;
++          a.href = safeUrl(prod.url) || "#";
+           a.setAttribute("data-sx-opt", "1");
+           a.setAttribute("data-sx-product", String(prod.id || ""));
+           a.setAttribute("role", "option");
+-          if (prod.image) { const img = document.createElement("img"); img.src = thumb(prod.image); img.alt = ""; a.appendChild(img); }
++          if (safeUrl(prod.image)) { const img = document.createElement("img"); img.src = thumb(safeUrl(prod.image)); img.alt = ""; a.appendChild(img); }
+           const name = document.createElement("span"); name.className = "sx-ac-name"; name.textContent = prod.name; a.appendChild(name);
+           if (prod.price != null && prod.price !== "" && Number.isFinite(Number(prod.price))) {
+             const price = document.createElement("span");
+@@ -4864,7 +4881,7 @@
+ 
+       console.log("[Semantix] 👻 Shadow mode — registering query on server (no DOM injection):", q);
+       const shadowSid = getConsentState() === "granted" ? ensureVisitorId() : undefined;
+-      apiPost(S.endpoints.fastSearch, { query: q, modern: true, limit: 1, ...(shadowSid ? { session_id: shadowSid } : {}), ...abTestPayloadFields() })
++      if (analyticsAllowed()) apiPost(S.endpoints.fastSearch, { query: q, modern: true, limit: 1, ...(shadowSid ? { session_id: shadowSid } : {}), ...abTestPayloadFields() })
+         .then(() => log("👻 Shadow query registered"))
+         .catch(() => {});
+ 
+@@ -4890,6 +4907,9 @@
+     attachAutocompleteNoResults();
+     attachAutocomplete();
+     maybeShowConsentBar();
++    // Events are only sent once the store's consent allows analytics: what happens before the visitor accepts is
++    // not collected; the A/B exposure goes out on the first page view after.
++    if (!window.__semantix_consent_watch) { window.__semantix_consent_watch = true; watchShopifyConsent(() => { if (analyticsAllowed()) flushQueue(); }); }
+     attachClickTracking();
+     attachCartInterceptor();
+     attachAddToCart();
+@@ -4965,7 +4985,7 @@
+     if (!isZeroResults) {
+       console.log("[Semantix] ⏭️ Normal results page — rerank & inject are hard-disabled, tracking query only");
+       const trackSid = getConsentState() === "granted" ? ensureVisitorId() : undefined;
+-      apiPost(S.endpoints.fastSearch, { query: q, modern: true, limit: 1, ...(trackSid ? { session_id: trackSid } : {}), ...abTestPayloadFields() })
++      if (analyticsAllowed()) apiPost(S.endpoints.fastSearch, { query: q, modern: true, limit: 1, ...(trackSid ? { session_id: trackSid } : {}), ...abTestPayloadFields() })
+         .then(() => log("Result query registered"))
+         .catch(() => {});
+       RUNNING = false;
+@@ -5238,7 +5258,7 @@
+       if (groups) {
+         lsSet("semantix_ab_current", JSON.stringify(groups));
+         const stamp = JSON.stringify(groups) + ":" + new Date().toISOString().slice(0, 10);
+-        if (lsGet("semantix_ab_exposed", "") !== stamp && cfg.features?.disabled !== true) {
++        if (lsGet("semantix_ab_exposed", "") !== stamp && cfg.features?.disabled !== true && analyticsAllowed()) {
+           lsSet("semantix_ab_exposed", stamp);
+           sendSearchToCart({ event_type: "ab_exposure", session_id: ensureVisitorId(), platform: detectPlatform(), page_path: location.pathname, ab_tests: groups });
+         }

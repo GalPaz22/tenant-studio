@@ -1,0 +1,218 @@
+{
+  "head": {
+    "revision": 13,
+    "digest": "733922336525d0387e7bf9f1",
+    "publishedAt": "2026-11-22T11:11:44.933Z"
+  },
+  "reports": [
+    {
+      "order": {
+        "arm": "native",
+        "at": "2026-11-20T17:30:16.871Z",
+        "total": 451.03,
+        "currency": "ILS",
+        "status": null,
+        "items": [
+          {
+            "sku": "15110800013",
+            "name": "כירת גז ניידת",
+            "quantity": 1,
+            "price": 81.2
+          },
+          {
+            "sku": "17208100003",
+            "name": "צידנית 40 ליטר | תחתית קשיחה | לקמפינג",
+            "quantity": 1,
+            "price": 105.84
+          },
+          {
+            "sku": "OT10014_010",
+            "name": "ציליה לים | Otentik Large\n גודל הצללה: 2.3 על 2.3 מטר",
+            "quantity": 1,
+            "price": 231.99
+          }
+        ]
+      },
+      "products": [],
+      "clicks": [
+        {
+          "at": "2026-11-20T17:16:54.149Z",
+          "arm": "native",
+          "query": "כירת גז",
+          "lane": "results_page",
+          "mode": null,
+          "source": "native",
+          "querySource": "provided",
+          "engine": null,
+          "revision": null,
+          "zeroResults": null,
+          "status": null,
+          "deliveredIds": null,
+          "deliveredProducts": null,
+          "pageUrl": null,
+          "referrer": null,
+          "clientAt": "2026-11-20T17:16:53.770Z",
+          "clickReferenceFound": null,
+          "product": "134992",
+          "path": "https://www.rikushet.co.il/15110800013",
+          "sameVisit": true,
+          "searchContextFound": true,
+          "botUserAgent": false
+        }
+      ],
+      "carts": [
+        {
+          "at": "2026-11-20T17:17:00.128Z",
+          "arm": "native",
+          "query": "כירת גז",
+          "lane": "clicked_result",
+          "mode": null,
+          "source": "cart-response",
+          "querySource": null,
+          "engine": null,
+          "revision": null,
+          "zeroResults": null,
+          "status": null,
+          "deliveredIds": null,
+          "deliveredProducts": null,
+          "pageUrl": null,
+          "referrer": null,
+          "clientAt": "2026-11-20T17:17:00.128Z",
+          "clickReferenceFound": true,
+          "product": "134992",
+          "path": "/15110800013",
+          "sameVisit": true,
+          "searchContextFound": true,
+          "botUserAgent": false
+        }
+      ],
+      "queryContexts": [
+        {
+          "at": "2026-11-20T17:16:55.765Z",
+          "arm": "native",
+          "query": "כירת גז",
+          "lane": null,
+          "mode": null,
+          "source": null,
+          "querySource": null,
+          "engine": null,
+          "revision": null,
+          "zeroResults": null,
+          "status": null,
+          "deliveredIds": null,
+          "deliveredProducts": [
+            "גזייה | volcano"
+          ],
+          "pageUrl": null,
+          "referrer": null,
+          "clientAt": "2026-11-20T17:16:55.765Z",
+          "clickReferenceFound": null,
+          "product": null,
+          "path": null,
+          "sameVisit": true,
+          "searchContextFound": true,
+          "botUserAgent": false
+        }
+      ]
+    }
+  ],
+  "liveSearch": {
+    "at": "2026-11-23T09:51:12.435Z",
+    "query": "כירת גז",
+    "httpStatus": 200,
+    "tenant": "rikushet@13",
+    "returned": 9,
+    "total": 9,
+    "status": "matched",
+    "metadata": {
+      "mode": "llm",
+      "llmUsed": true,
+      "llmCalls": 2,
+      "elapsedMs": 896,
+      "usage": [
+        {
+          "inputTokens": 2105,
+          "outputTokens": 110
+        },
+        {
+          "inputTokens": 4857,
+          "outputTokens": 9
+        }
+      ],
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "intent": "חיפוש כירת גז",
+      "requirements": [
+        "כירת גז"
+      ],
+      "retrievalTerms": [
+        "כירת גז",
+        "גז בישול",
+        "כירה",
+        "גזיה"
+      ],
+      "candidateCount": 0,
+      "candidatesTruncated": false,
+      "failureReason": "no-semantic-candidates",
+      "exactMatch": false,
+      "fullMatch": false,
+      "phase": "closest-alternatives",
+      "storeContext": {
+        "tenant": "5abfb35b-d727-4424-a8b1-ad3dc1940a59",
+        "platform": "magento",
+        "domain": "rikushet.co.il",
+        "schemaVersion": "studio-13"
+      },
+      "closestFallback": true,
+      "rankedByModel": false,
+      "functions": [
+        "rerank"
+      ],
+      "verifiedCount": 0,
+      "filledCount": 9,
+      "alwaysResults": true,
+      "cached": false,
+      "searchEngine": "semantix-rikushet",
+      "revision": 13
+    },
+    "products": [
+      {
+        "id": "10101800013",
+        "name": "צימידן לרכב 490 ליטר"
+      },
+      {
+        "id": "10110800012",
+        "name": "צ׳ימידן | 30 ליטר | CARGO"
+      },
+      {
+        "id": "10211800002",
+        "name": "תיק ילדים זוהר"
+      },
+      {
+        "id": "10211800004",
+        "name": "תיק ילדים מעוצב חיות"
+      },
+      {
+        "id": "10301800022",
+        "name": "תיק רחצה | נתלה"
+      },
+      {
+        "id": "10301800029",
+        "name": "תיק רחצה"
+      },
+      {
+        "id": "10310800003",
+        "name": "ALT | תיק צד"
+      },
+      {
+        "id": "10354400061",
+        "name": "Zigzag II Side Bag | יוניסקס | תיק צד"
+      },
+      {
+        "id": "10501800038",
+        "name": "תיק לצבא - 75 ליטר EFOD NIMROD"
+      }
+    ]
+  }
+}

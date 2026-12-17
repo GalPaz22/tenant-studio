@@ -1,0 +1,21 @@
+{
+  "tenant-studio": {
+    "before": "8cfdb8fc47b21be947eb04d002e29d11561bfc7f",
+    "commit": "32567e39e4a39ad585e15129aaee5b7d2f5a2bbf",
+    "files": [
+      "core/dashboard/merchandising/search-layout.js",
+      "search-demo.test.mjs"
+    ]
+  },
+  "semantix": {
+    "before": "6df3276a040abd3348e5e14237faa65f124e4f7b",
+    "commit": "07109974235c37ec2492c4dfc4631bedd0d2e882",
+    "files": [
+      "lib/dashboard-merchandising.js",
+      "lib/merchandising-config.js",
+      "src/app/components/PinnedResultsPanel.js",
+      "test/dashboard-merchandising.test.mjs",
+      "test/merchandising-config.test.mjs"
+    ]
+  }
+}

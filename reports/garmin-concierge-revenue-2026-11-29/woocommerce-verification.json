@@ -1,0 +1,86 @@
+{
+  "at": "2026-11-29T17:12:20.438Z",
+  "source": "configured WooCommerce REST API",
+  "requestedOrders": 38,
+  "returnedOrders": 38,
+  "cohorts": {
+    "sameVisit": {
+      "orders": 17,
+      "found": 17,
+      "paidDateRecorded": 14,
+      "statuses": {
+        "failed": 2,
+        "completed": 14,
+        "cancelled": 1
+      },
+      "recordedTotals": {
+        "ILS": 28444
+      },
+      "refundTotals": {},
+      "recommendedOrderTotals": {
+        "ILS": 12258
+      },
+      "paidOrders": 14,
+      "paidTotals": {
+        "ILS": 24406
+      },
+      "recommendedPaidOrders": 5,
+      "recommendedPaidTotals": {
+        "ILS": 8220
+      },
+      "missingOrders": 0
+    },
+    "within24h": {
+      "orders": 29,
+      "found": 29,
+      "paidDateRecorded": 26,
+      "statuses": {
+        "failed": 2,
+        "completed": 26,
+        "cancelled": 1
+      },
+      "recordedTotals": {
+        "ILS": 50712
+      },
+      "refundTotals": {},
+      "recommendedOrderTotals": {
+        "ILS": 17568
+      },
+      "paidOrders": 26,
+      "paidTotals": {
+        "ILS": 46674
+      },
+      "recommendedPaidOrders": 8,
+      "recommendedPaidTotals": {
+        "ILS": 13530
+      },
+      "missingOrders": 0
+    },
+    "within7d": {
+      "orders": 38,
+      "found": 38,
+      "paidDateRecorded": 35,
+      "statuses": {
+        "completed": 35,
+        "failed": 2,
+        "cancelled": 1
+      },
+      "recordedTotals": {
+        "ILS": 77676
+      },
+      "refundTotals": {},
+      "recommendedOrderTotals": {
+        "ILS": 19567
+      },
+      "paidOrders": 35,
+      "paidTotals": {
+        "ILS": 73638
+      },
+      "recommendedPaidOrders": 9,
+      "recommendedPaidTotals": {
+        "ILS": 15529
+      },
+      "missingOrders": 0
+    }
+  }
+}

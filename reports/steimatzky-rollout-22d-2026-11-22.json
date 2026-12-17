@@ -1,0 +1,181 @@
+{
+  "from": "2026-11-01T10:25:27.963Z",
+  "to": "2026-11-23T07:36:55.121Z",
+  "days": 22,
+  "currency": null,
+  "quality": {
+    "attributable": true,
+    "reasons": [],
+    "conflicts": 0,
+    "bots": 141679,
+    "split": {
+      "semantix": 80197,
+      "native": 318468,
+      "share": 0.20116388446439992,
+      "expectedShare": 0.2,
+      "z": 1.8371894150467476,
+      "mismatch": false
+    },
+    "assignment": "bucket",
+    "delivery": {
+      "semantixVisitors": 80197,
+      "gotNative": 15246
+    }
+  },
+  "semantix": {
+    "visitors": 80197,
+    "searchers": 10623,
+    "searches": 25875,
+    "clickers": 15505,
+    "clicks": 67301,
+    "carters": 9951,
+    "carts": 37043,
+    "checkoutStarters": 0,
+    "buyers": 3103,
+    "orders": 3392,
+    "revenue": 386700.37,
+    "searchersWhoClicked": 6555,
+    "searchersWhoCarted": 4262,
+    "searchersWhoBought": 1559,
+    "confirmedCarters": 9732,
+    "confirmedCarts": 31834,
+    "searchersWhoConfirmedCart": 4207,
+    "searchVisits": 13903,
+    "claimedClicks": 11001,
+    "provenClicks": 10886,
+    "provenClickVisits": 5793,
+    "claimedCarts": 4852,
+    "provenCartVisits": 2789,
+    "unproven": {
+      "search-after-event": 11,
+      "search-not-logged": 83,
+      "search-of-another-visitor": 37,
+      "click-not-proven": 27,
+      "click-on-another-product": 13,
+      "click-not-found": 3,
+      "click-after-add": 6,
+      "click-of-another-visitor": 1
+    },
+    "searchVisitClickRate": 0.4166726605768539,
+    "searchVisitCartRate": 0.20060418614687478,
+    "trackedSearches": 29839,
+    "attributedCarts": 4786,
+    "attributedOrders": 2130,
+    "attributedRevenue": 258838.51,
+    "provenOrders": 891,
+    "provenOrderRevenue": 81446.02,
+    "typedClicks": 8019,
+    "typedCarts": 3731,
+    "typedOrders": 568,
+    "conversion": 0.03869222040724715,
+    "searchConversion": 0.14675703661865763,
+    "searchClickRate": 0.6170573284382943,
+    "searchCartRate": 0.40120493269321283,
+    "searchConfirmedCartRate": 0.3960274875270639,
+    "revenuePerVisitor": 4.821880743668724,
+    "averageOrder": 114.00364681603793
+  },
+  "native": {
+    "visitors": 318468,
+    "searchers": 48342,
+    "searches": 130814,
+    "clickers": 59690,
+    "clicks": 263962,
+    "carters": 38313,
+    "carts": 144411,
+    "checkoutStarters": 0,
+    "buyers": 11898,
+    "orders": 13142,
+    "revenue": 1525605.59,
+    "searchersWhoClicked": 28925,
+    "searchersWhoCarted": 18644,
+    "searchersWhoBought": 6784,
+    "confirmedCarters": 37451,
+    "confirmedCarts": 124762,
+    "searchersWhoConfirmedCart": 18323,
+    "searchVisits": 63116,
+    "claimedClicks": 48121,
+    "provenClicks": 47615,
+    "provenClickVisits": 26443,
+    "claimedCarts": 21442,
+    "provenCartVisits": 12246,
+    "unproven": {
+      "search-not-logged": 405,
+      "search-of-another-visitor": 121,
+      "search-after-event": 19,
+      "click-not-proven": 113,
+      "click-after-add": 22,
+      "click-not-found": 15,
+      "click-of-another-visitor": 3,
+      "click-on-another-product": 1
+    },
+    "searchVisitClickRate": 0.41895874263261296,
+    "searchVisitCartRate": 0.19402370238925154,
+    "trackedSearches": 121993,
+    "attributedCarts": 21249,
+    "attributedOrders": 7132,
+    "attributedRevenue": 933455.39,
+    "provenOrders": 4298,
+    "provenOrderRevenue": 326287.37,
+    "typedClicks": 449,
+    "typedCarts": 227,
+    "typedOrders": 33,
+    "conversion": 0.03736011153396888,
+    "searchConversion": 0.14033345744900913,
+    "searchClickRate": 0.5983409871333416,
+    "searchCartRate": 0.3856687766331554,
+    "searchConfirmedCartRate": 0.3790285879773282,
+    "revenuePerVisitor": 4.790451756534382,
+    "averageOrder": 116.08625703850186
+  },
+  "unknown": {
+    "searches": 893,
+    "clicks": 81,
+    "carts": 136,
+    "orders": 0,
+    "revenue": 0,
+    "noSession": 31
+  },
+  "lift": {
+    "searchConversion": {
+      "lift": 0.045773682815322514,
+      "z": 1.720003611340866,
+      "significant": false
+    },
+    "conversion": {
+      "lift": 0.03565591264541818,
+      "z": 1.7718220686171415,
+      "significant": false
+    },
+    "searchCartRate": {
+      "lift": 0.04028367604887879,
+      "z": 2.9747135847978483,
+      "significant": true
+    },
+    "searchConfirmedCartRate": {
+      "lift": 0.04484859477341723,
+      "z": 3.264854819358666,
+      "significant": true
+    },
+    "searchClickRate": {
+      "lift": 0.03128039313272337,
+      "z": 3.5679348662154364,
+      "significant": true
+    },
+    "searchVisitClickRate": {
+      "lift": -0.005456580381624135,
+      "z": -0.4946381194302134,
+      "significant": false
+    },
+    "searchVisitCartRate": {
+      "lift": 0.03391587562029629,
+      "z": 1.7721041338161834,
+      "significant": false
+    },
+    "searchVisitOrderRate": {
+      "lift": -0.058885992213484076,
+      "z": -1.7075251346545168,
+      "significant": false
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "at": "2026-11-22T16:11:24.943Z",
+  "qaVisitor": "vis-test-rikushet",
+  "nativeObservedZero": true,
+  "semantix": {
+    "configuredSelectorMatches": 0,
+    "injectedCardCount": 0,
+    "productGridCount": 0,
+    "query": "תוצאות חיפוש עבור: 'כירת גז'",
+    "title": "תוצאות חיפוש עבור: 'כירת גז' | Rikushet",
+    "zeroNotice": [
+      "לא נמצאו תוצאות לחיפוש שלך :("
+    ]
+  },
+  "logs": [
+    {
+      "level": "log",
+      "message": "[Semantix Test] 🧪 Mode override active (local): shadow Object"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix Test] 🧪 Mode override active (local): shadow Object"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix] ⚠️ Final: No grid and no noResults element found"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix Test] 🧪 Mode override active (local): normal Object"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix Test] 🧪 Mode override active (local): normal Object"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix] ⚠️ Final: No grid and no noResults element found"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix] ⚠️ No grid and no noResults element found — aborting to avoid layout damage"
+    }
+  ]
+}

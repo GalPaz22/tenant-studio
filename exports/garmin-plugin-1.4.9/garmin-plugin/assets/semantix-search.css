@@ -1,0 +1,1340 @@
+/* Semantix search results takeover.
+   The product cards carry their own (theme) classes; this only styles the
+   wrapper grid and the surrounding chrome. */
+
+.semantix-sr-root {
+	width: 100%;
+	max-width: 1400px;
+	margin: 0 auto;
+	padding: 30px 20px;
+	box-sizing: border-box;
+}
+
+.semantix-sr-meta {
+	margin-bottom: 24px;
+	padding-bottom: 16px;
+	border-bottom: 2px solid #eee;
+}
+
+.semantix-sr-count {
+	font-size: 18px;
+	font-weight: 600;
+	color: #555;
+}
+
+/* Cards declare their own max-width (e.g. 281px); flex-wrap lays them out
+   responsively and stays centred on the last row. */
+.semantix-sr-grid {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 24px;
+	align-items: stretch;
+}
+
+.semantix-sr-loader {
+	display: none; /* toggled to flex by JS */
+	align-items: center;
+	justify-content: center;
+	gap: 12px;
+	padding: 28px;
+	margin: 24px auto;
+	color: #666;
+	font-weight: 500;
+}
+
+.semantix-sr-spinner {
+	width: 22px;
+	height: 22px;
+	border: 3px solid #eee;
+	border-top-color: #8b7355;
+	border-radius: 50%;
+	animation: semantix-sr-spin 1s linear infinite;
+	flex: 0 0 auto;
+}
+
+@keyframes semantix-sr-spin {
+	to { transform: rotate( 360deg ); }
+}
+
+.semantix-sr-more {
+	text-align: center;
+	margin: 40px 0;
+}
+
+/* Same look as the theme's own "לצפייה במוצר" card buttons: flat light grey,
+   square corners, bold black text in the theme font (.font-text is added in
+   JS). !important because themes style every <button> (e.g. a coloured
+   outline) and would otherwise win. */
+.semantix-sr-root .semantix-sr-more-btn {
+	display: inline-block !important;
+	min-width: 210px !important;
+	margin: 0 !important;
+	padding: 6px 32px !important;
+	background: #f1f2f5 !important;
+	color: #000 !important;
+	border: 0 !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	font-size: 18px !important;
+	font-weight: 700 !important;
+	line-height: 1.5 !important;
+	text-transform: none !important;
+	letter-spacing: 0 !important;
+	cursor: pointer;
+	transition: background-color .1s ease-in;
+}
+
+.semantix-sr-root .semantix-sr-more-btn:hover,
+.semantix-sr-root .semantix-sr-more-btn:focus-visible { background: #e3e5ea !important; color: #000 !important; }
+.semantix-sr-root .semantix-sr-more-btn:disabled { opacity: .6; cursor: default; }
+
+.semantix-sr-error {
+	display: none;
+	background: #fee;
+	border: 1px solid #fcc;
+	border-radius: 10px;
+	padding: 16px;
+	margin: 20px 0;
+	color: #c33;
+	text-align: center;
+	font-weight: 500;
+}
+
+@media ( max-width: 768px ) {
+	.semantix-sr-grid { gap: 12px; }
+	.semantix-sr-root { padding: 16px 10px; }
+}
+
+/* -------------------------------------------------------------------------
+ * Concierge — a narrow panel fixed to the right edge of the window, so the
+ * results grid stays in view beside it. It follows the store's own product
+ * cards: white and square-cornered on the light-grey page, the light-blue
+ * slanted corner tag of the native "מבצע" badge (here "✦ AI"), the theme's
+ * text font (.font-text, added in JS), black text, and solid black buttons.
+ * On phones it becomes a bottom sheet. --semantix-cx-accent is the tag colour
+ * ("Concierge accent color" setting).
+ * ---------------------------------------------------------------------- */
+
+.semantix-cx-panel,
+.semantix-cx-widget,
+.semantix-cx-nudge,
+.semantix-cmp-full {
+	--semantix-cx-accent: #86cdf2;
+	--semantix-cx-ink: #000;
+	--semantix-cx-grey: #6f6f6f;
+	--semantix-cx-line: #e3e5ea;
+	--semantix-cx-soft: #f1f2f5;
+}
+
+.semantix-cx-panel {
+	position: fixed;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	/* 1.3.8: above the site's cookie banner (ConsentMagic, z-index 1000002) and the Semantix consent bar (1000000),
+	   which covered the composer and the lower cards, 40% of the sheet on phones. Both stay on the page and show again
+	   once the panel closes; the widget and the nudge stay below them. */
+	z-index: 2147483000;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	width: 420px;
+	max-width: 100vw;
+	background: #fff;
+	color: var( --semantix-cx-ink );
+	box-shadow: -10px 0 30px rgba( 0, 0, 0, .14 ), 0 0 0 1px rgba( 0, 0, 0, .06 ), 40px 0 0 #fff;
+	transform: translateX( calc( 100% + 40px ) );
+	visibility: hidden;
+	transition: transform .38s cubic-bezier( .22, 1, .36, 1 ), visibility 0s linear .38s;
+	text-align: start;
+}
+
+.semantix-cx-panel.is-open {
+	transform: none;
+	visibility: visible;
+	transition: transform .38s cubic-bezier( .22, 1, .36, 1 ), visibility 0s;
+}
+
+.semantix-cx-panel *,
+.semantix-cx-panel *::before,
+.semantix-cx-panel *::after { box-sizing: border-box; }
+
+.semantix-cx-head {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 12px;
+	padding: 24px 24px 18px;
+	border-bottom: 1px solid var( --semantix-cx-line );
+}
+
+/* The native sale badge: flush to the panel's start edge, slanted inner end. */
+.semantix-cx-tag {
+	display: inline-flex;
+	align-items: center;
+	height: 31px;
+	margin-inline-start: -24px;
+	padding: 0 14px 0 28px;
+	background: var( --semantix-cx-accent );
+	color: #000;
+	font-size: 16px;
+	font-weight: 700;
+	line-height: 1;
+	white-space: nowrap;
+	-webkit-clip-path: polygon( 0 0, 100% 0, 100% 100%, 16px 100% );
+	clip-path: polygon( 0 0, 100% 0, 100% 100%, 16px 100% );
+}
+
+[dir="ltr"] .semantix-cx-tag {
+	padding: 0 28px 0 14px;
+	-webkit-clip-path: polygon( 0 0, 100% 0, calc( 100% - 16px ) 100%, 0 100% );
+	clip-path: polygon( 0 0, 100% 0, calc( 100% - 16px ) 100%, 0 100% );
+}
+
+.semantix-cx-head h2 {
+	margin: 0;
+	padding: 0;
+	color: #000;
+	font-family: inherit;
+	font-size: 22px;
+	font-weight: 700;
+	line-height: 1.25;
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+.semantix-cx-head h2:empty { display: none; }
+
+.semantix-cx-panel .semantix-cx-close {
+	position: absolute;
+	top: 20px;
+	inset-inline-end: 16px;
+	z-index: 1;
+}
+
+/* Entrance: slides in past its spot and springs back, then the AI tag gives
+   a short shake, so a shopper notices it arrived. */
+.semantix-cx-panel.is-popping {
+	animation: semantix-cx-pop .75s cubic-bezier( .22, 1, .36, 1 ) both;
+}
+
+.semantix-cx-panel.is-popping .semantix-cx-tag {
+	animation: semantix-cx-tag-shake .6s ease-in-out .7s 1 both;
+}
+
+@keyframes semantix-cx-pop {
+	0%   { transform: translateX( calc( 100% + 40px ) ); }
+	55%  { transform: translateX( -28px ); }
+	72%  { transform: translateX( 10px ); }
+	86%  { transform: translateX( -4px ); }
+	100% { transform: none; }
+}
+
+@keyframes semantix-cx-pop-up {
+	0%   { transform: translateY( calc( 100% + 40px ) ); }
+	55%  { transform: translateY( -26px ); }
+	72%  { transform: translateY( 9px ); }
+	86%  { transform: translateY( -3px ); }
+	100% { transform: none; }
+}
+
+@keyframes semantix-cx-tag-shake {
+	0%, 100% { transform: none; }
+	20% { transform: translateX( -6px ) rotate( -2deg ); }
+	40% { transform: translateX( 5px ) rotate( 2deg ); }
+	60% { transform: translateX( -3px ); }
+	80% { transform: translateX( 2px ); }
+}
+
+.semantix-cx-thread {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: 14px;
+	min-height: 0;
+	overflow-y: auto !important;
+	overflow-x: hidden;
+	padding: 20px 24px;
+	background: #fff;
+	scroll-behavior: smooth;
+	overscroll-behavior: contain;
+	-webkit-overflow-scrolling: touch;
+}
+
+.semantix-cx-thread:empty { display: none; }
+
+/* Empty state: lead, idea chips, then a slow, fading reel of popular models. */
+.semantix-cx-welcome {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: 16px;
+	min-height: 0;
+	padding: 24px 0 0;
+	overflow-x: hidden;
+	overflow-y: auto;
+	background: #fff;
+}
+.semantix-cx-welcome[hidden] { display: none; }
+.semantix-cx-welcome > * { animation: semantix-cx-fade-up .6s cubic-bezier( .22, 1, .36, 1 ) both; }
+.semantix-cx-welcome > :nth-child( 2 ) { animation-delay: .08s; }
+.semantix-cx-welcome > :nth-child( 3 ) { animation-delay: .16s; }
+.semantix-cx-welcome > :nth-child( 4 ) { animation-delay: .24s; }
+@keyframes semantix-cx-fade-up { from { opacity: 0; transform: translateY( 12px ); } to { opacity: 1; transform: none; } }
+.semantix-cx-welcome-lead { margin: 0; padding: 0 24px; font-size: 16px; line-height: 1.5; color: #000; font-weight: 600; }
+.semantix-cx-ideas { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 24px; }
+.semantix-cx-idea {
+	margin: 0;
+	padding: 9px 14px;
+	font-size: 14px;
+	line-height: 1.2;
+	font-weight: 500;
+	cursor: pointer;
+	transition: background .18s ease, color .18s ease;
+}
+.semantix-cx-welcome-sub {
+	display: none;
+	margin: 8px 0 0;
+	padding: 0 24px;
+	font-size: 12px;
+	letter-spacing: .06em;
+	color: var( --semantix-cx-grey );
+	font-weight: 700;
+}
+.semantix-cx-welcome.has-reel .semantix-cx-welcome-sub { display: block; }
+.semantix-cx-reel {
+	direction: ltr;
+	overflow: hidden;
+	-webkit-mask-image: linear-gradient( to right, transparent, #000 12%, #000 88%, transparent );
+	mask-image: linear-gradient( to right, transparent, #000 12%, #000 88%, transparent );
+}
+.semantix-cx-reel[hidden] { display: none; }
+.semantix-cx-reel-track {
+	display: flex;
+	width: max-content;
+	animation: semantix-cx-reel var( --semantix-reel-secs, 40s ) linear infinite;
+}
+.semantix-cx-reel-copy { display: flex; }
+.semantix-cx-reel:hover .semantix-cx-reel-track { animation-play-state: paused; }
+@keyframes semantix-cx-reel { to { transform: translateX( -50% ); } }
+.semantix-cx-reel-card {
+	display: flex;
+	flex: 0 0 150px;
+	flex-direction: column;
+	gap: 6px;
+	margin-inline-end: 12px;
+	padding: 10px;
+	direction: rtl;
+	border: 1px solid var( --semantix-cx-line );
+	background: #fff;
+	color: #000;
+	text-decoration: none;
+	transition: border-color .18s ease;
+}
+.semantix-cx-reel-card:hover { border-color: #000; color: #000; text-decoration: none; }
+.semantix-cx-reel-img { display: flex; align-items: center; justify-content: center; height: 120px; background: var( --semantix-cx-soft ); }
+.semantix-cx-reel-img img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.semantix-cx-reel-name { font-size: 13px; line-height: 1.3; font-weight: 600; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 34px; }
+.semantix-cx-reel-price { font-size: 14px; font-weight: 700; }
+@media ( max-width: 767px ) {
+	.semantix-cx-welcome { gap: 12px; padding-top: 16px; }
+	.semantix-cx-welcome-lead, .semantix-cx-ideas, .semantix-cx-welcome-sub { padding-inline: 16px; }
+	.semantix-cx-idea { padding: 7px 11px; font-size: 13px; }
+	.semantix-cx-idea:nth-child( n + 5 ) { display: none; }
+	.semantix-cx-welcome-sub { margin-top: 2px; }
+	.semantix-cx-reel-card { flex-basis: 128px; }
+	.semantix-cx-reel-img { height: 84px; }
+}
+
+@media ( prefers-reduced-motion: reduce ) {
+	.semantix-cx-welcome > * { animation: none; }
+	.semantix-cx-reel { overflow-x: auto; }
+	.semantix-cx-reel-track { animation: none; }
+}
+
+.semantix-cx-intro {
+	margin: 0;
+	color: var( --semantix-cx-grey );
+	font-size: 14px;
+	line-height: 1.5;
+}
+
+.semantix-cx-message {
+	max-width: 92%;
+	padding: 12px 16px;
+	font-size: 16px;
+	line-height: 1.65;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+	animation: semantix-cx-message .3s ease both;
+}
+
+.semantix-cx-message strong { font-weight: 700; }
+
+@keyframes semantix-cx-message { from { opacity: 0; transform: translateY( 6px ); } }
+
+/* Square bubbles: flat light grey for the concierge (the theme's "לצפייה
+   במוצר" button grey), solid black for the shopper. */
+.semantix-cx-agent {
+	align-self: flex-start;
+	background: var( --semantix-cx-soft );
+	color: #000;
+}
+
+.semantix-cx-user {
+	align-self: flex-end;
+	background: #000;
+	color: #fff;
+}
+
+.semantix-cx-error {
+	align-self: flex-start;
+	border-inline-start: 3px solid #000;
+	color: #000;
+	padding-block: 4px;
+}
+
+.semantix-cx-thinking {
+	display: flex;
+	align-items: center;
+	gap: 5px;
+	align-self: flex-start;
+	color: var( --semantix-cx-grey );
+	font-size: 13px;
+	padding: 6px 0;
+}
+
+.semantix-cx-thinking i {
+	display: block;
+	width: 6px;
+	height: 6px;
+	background: #000;
+	animation: semantix-cx-dot 1.05s ease-in-out infinite;
+}
+.semantix-cx-thinking i:nth-child( 2 ) { animation-delay: .12s; }
+.semantix-cx-thinking i:nth-child( 3 ) { animation-delay: .24s; margin-inline-end: 5px; }
+@keyframes semantix-cx-dot { 0%, 60%, 100% { opacity: .25; transform: none; } 30% { opacity: 1; transform: translateY( -3px ); } }
+
+.semantix-cx-skeleton { display: flex; flex-direction: column; gap: 10px; width: 100%; }
+.semantix-cx-skeleton-row { display: flex; align-items: center; gap: 14px; }
+.semantix-cx-skeleton-row span,
+.semantix-cx-skeleton-row i {
+	display: block;
+	background: var( --semantix-cx-line );
+	animation: semantix-cx-skeleton 1.3s ease-in-out infinite;
+}
+.semantix-cx-skeleton-row span { flex: 0 0 76px; height: 76px; }
+.semantix-cx-skeleton-row div { flex: 1; }
+.semantix-cx-skeleton-row i { height: 12px; margin-bottom: 10px; width: 80%; }
+.semantix-cx-skeleton-row i:last-child { margin-bottom: 0; width: 35%; }
+.semantix-cx-skeleton-row:nth-child( 2 ) span, .semantix-cx-skeleton-row:nth-child( 2 ) i { animation-delay: .15s; }
+.semantix-cx-skeleton-row:nth-child( 3 ) span, .semantix-cx-skeleton-row:nth-child( 3 ) i { animation-delay: .3s; }
+@keyframes semantix-cx-skeleton { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+
+.semantix-cx-catalog-block {
+	width: 100%;
+	animation: semantix-cx-grid-enter .42s cubic-bezier( .22, 1, .36, 1 ) both;
+}
+
+@keyframes semantix-cx-grid-enter { from { opacity: 0; transform: translateY( 10px ); } }
+
+.semantix-cx-catalog-toolbar {
+	margin-bottom: 10px;
+	padding-bottom: 8px;
+	border-bottom: 1px solid var( --semantix-cx-line );
+}
+.semantix-cx-catalog-toolbar strong { font-size: 15px; font-weight: 700; }
+
+.semantix-cx-cards { display: flex; flex-direction: column; gap: 10px; }
+
+/* A product row: the card's white tile with image, name and price. */
+.semantix-cx-panel .semantix-cx-card {
+	display: flex;
+	align-items: stretch;
+	gap: 14px;
+	padding: 10px;
+	border: 1px solid var( --semantix-cx-line );
+	background: #fff;
+	color: #000;
+	text-decoration: none;
+	transition: border-color .15s ease;
+}
+
+.semantix-cx-panel .semantix-cx-card:hover { border-color: #000; color: #000; text-decoration: none; }
+
+.semantix-cx-card-media {
+	position: relative;
+	flex: 0 0 88px;
+	height: 88px;
+	display: grid;
+	place-items: center;
+	overflow: hidden;
+}
+
+.semantix-cx-card-media img { max-width: 100%; max-height: 100%; object-fit: contain; }
+
+.semantix-cx-card-sale {
+	position: absolute;
+	top: 0;
+	right: 0;
+	height: 20px;
+	padding: 0 6px 0 14px;
+	background: var( --semantix-cx-accent );
+	color: #000;
+	font-size: 12px;
+	font-weight: 700;
+	line-height: 20px;
+	-webkit-clip-path: polygon( 0 0, 100% 0, 100% 100%, 8px 100% );
+	clip-path: polygon( 0 0, 100% 0, 100% 100%, 8px 100% );
+}
+
+.semantix-cx-card-body {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	justify-content: center;
+	gap: 6px;
+	min-width: 0;
+}
+
+.semantix-cx-card-name {
+	font-size: 15px;
+	font-weight: 400;
+	line-height: 1.35;
+	text-transform: uppercase;
+}
+
+.semantix-cx-card-price { font-size: 16px; line-height: 1.2; }
+.semantix-cx-card-price ins { color: #000; font-weight: 700; text-decoration: none; background: none; }
+.semantix-cx-card-price del {
+	margin-inline-end: 8px;
+	color: #b2b2b2;
+	font-weight: 400;
+	text-decoration: line-through;
+	text-decoration-thickness: 1px;
+}
+
+.semantix-cx-match-note {
+	color: var( --semantix-cx-grey );
+	font-size: 13px;
+	line-height: 1.4;
+}
+
+.semantix-cx-compose {
+	display: flex;
+	align-items: stretch;
+	margin: 0;
+	padding: 16px 24px 20px;
+	/* 1.3.7: keep the message box above the site's "העדפות ההסכמה שלי"
+	   consent button, which floats over the bottom of the panel. */
+	padding-bottom: 64px !important;
+	border-top: 1px solid var( --semantix-cx-line );
+	background: #fff;
+}
+
+.semantix-cx-compose input { flex: 1; min-width: 0; font-size: 16px; }
+.semantix-cx-compose input::placeholder { color: #9a9a9a; opacity: 1; }
+.semantix-cx-compose button { flex: none; cursor: pointer; }
+.semantix-cx-compose button:disabled { opacity: .45; cursor: default; }
+[dir="ltr"] .semantix-cx-compose button svg { transform: scaleX( -1 ); }
+
+/* Themes don't always ship WordPress's screen-reader-text rule. */
+.semantix-cx-compose .screen-reader-text {
+	position: absolute !important;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	clip: rect( 0 0 0 0 );
+	white-space: nowrap;
+	border: 0;
+}
+
+/* On a wide screen the page makes room for the panel instead of sliding
+   under it, so the results stay visible beside the conversation. */
+@media ( min-width: 1100px ) {
+	body { transition: padding-right .38s cubic-bezier( .22, 1, .36, 1 ); }
+	html.semantix-cx-panel-open body { padding-right: 420px; }
+}
+
+/* "חיפוש חכם" widget, bottom right: a white square-cornered tile in the
+   card style, with the slanted light-blue AI tag at its start edge. It takes
+   turns with the "didn't find it?" pop-up in the same corner. */
+.semantix-cx-widget {
+	position: fixed;
+	right: 40px; /* 1.4.3: same right edge as the theme's scroll-up arrow below it */
+	bottom: 140px; /* 1.4.2: raised again; 1.4.1: raised clear of the consent bar and the scroll-up arrow */
+	z-index: 99998;
+	display: inline-flex;
+	align-items: stretch;
+	gap: 0;
+	height: 52px;
+	margin: 0;
+	padding: 0 0 0 20px;
+	border: 1px solid #000;
+	border-radius: 0;
+	background: #fff;
+	color: #000;
+	box-shadow: 0 8px 24px rgba( 0, 0, 0, .18 );
+	text-transform: none;
+	letter-spacing: 0;
+	cursor: pointer;
+	transition: box-shadow .2s ease, transform .2s ease;
+}
+
+.semantix-cx-widget[hidden] { display: none; }
+.semantix-cx-widget[dir="ltr"] { padding: 0 20px 0 0; }
+
+.semantix-cx-widget-tag {
+	display: inline-flex;
+	align-items: center;
+	padding: 0 14px 0 24px;
+	background: var( --semantix-cx-accent );
+	color: #000;
+	font-size: 16px;
+	font-weight: 700;
+	line-height: 1;
+	white-space: nowrap;
+	-webkit-clip-path: polygon( 0 0, 100% 0, 100% 100%, 14px 100% );
+	clip-path: polygon( 0 0, 100% 0, 100% 100%, 14px 100% );
+}
+
+.semantix-cx-widget[dir="ltr"] .semantix-cx-widget-tag {
+	padding: 0 24px 0 14px;
+	-webkit-clip-path: polygon( 0 0, 100% 0, calc( 100% - 14px ) 100%, 0 100% );
+	clip-path: polygon( 0 0, 100% 0, calc( 100% - 14px ) 100%, 0 100% );
+}
+
+.semantix-cx-widget-label {
+	display: inline-flex;
+	align-items: center;
+	padding-inline-start: 12px;
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 1;
+	white-space: nowrap;
+}
+
+.semantix-cx-widget:hover,
+.semantix-cx-widget:focus-visible {
+	transform: translateY( -2px );
+	box-shadow: 0 12px 28px rgba( 0, 0, 0, .24 );
+	outline: none;
+}
+
+.semantix-cx-widget.is-in { animation: semantix-cx-widget-in .6s cubic-bezier( .22, 1, .36, 1 ) both; }
+
+@keyframes semantix-cx-widget-in {
+	0%   { opacity: 0; transform: translateY( 30px ); }
+	60%  { opacity: 1; transform: translateY( -6px ); }
+	100% { transform: none; }
+}
+
+@media ( max-width: 767px ) {
+	.semantix-cx-panel {
+		top: auto;
+		left: 0;
+		width: 100%;
+		height: 85vh;
+		height: 85dvh;
+		box-shadow: 0 -10px 30px rgba( 0, 0, 0, .18 ), 0 40px 0 #fff;
+		transform: translateY( calc( 100% + 40px ) );
+	}
+	.semantix-cx-head { padding: 16px 16px 14px; gap: 10px; }
+	.semantix-cx-tag {
+		height: 24px;
+		margin-inline-start: -16px;
+		padding: 0 10px 0 20px;
+		font-size: 14px;
+		-webkit-clip-path: polygon( 0 0, 100% 0, 100% 100%, 12px 100% );
+		clip-path: polygon( 0 0, 100% 0, 100% 100%, 12px 100% );
+	}
+	.semantix-cx-head h2 { font-size: 19px; }
+	.semantix-cx-panel .semantix-cx-close { top: 12px; inset-inline-end: 10px; }
+	.semantix-cx-panel.is-popping { animation-name: semantix-cx-pop-up; }
+	.semantix-cx-thread { padding: 16px; }
+	.semantix-cx-message { max-width: 96%; padding: 10px 13px; font-size: 15px; }
+	.semantix-cx-compose { padding: 12px 16px 16px; padding-bottom: 60px !important; }
+	.semantix-cx-card-media { flex-basis: 72px; height: 72px; }
+	.semantix-cx-widget { right: 12px; bottom: 170px; height: 44px; padding-inline-end: 14px; }
+	.semantix-cx-widget-tag { font-size: 14px; padding: 0 10px 0 20px; }
+	.semantix-cx-widget-label { font-size: 16px; padding-inline-start: 10px; }
+}
+
+@media ( prefers-reduced-motion: reduce ) {
+	.semantix-cx-widget.is-in { animation: none; }
+	.semantix-cx-skeleton-row span, .semantix-cx-skeleton-row i { animation: none !important; }
+	.semantix-cx-panel, .semantix-cx-panel * {
+		animation-duration: .01ms !important;
+		transition-duration: .01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+/* ---- Sale cards, matching the theme's own on-sale product cards ----
+   Corner "מבצע" badge with a slanted inner edge, then the sale price in bold
+   next to the regular price in grey, struck through. Scoped to cards the
+   plugin rendered (they always carry data-semantix-pid). */
+
+[data-semantix-pid] .semantix-sale-host,
+[data-semantix-pid] .css-image-wrapper {
+	position: relative;
+}
+
+[data-semantix-pid] .semantix-sale-badge {
+	position: absolute;
+	top: 24px;
+	right: 0;
+	z-index: 2;
+	display: inline-flex;
+	align-items: center;
+	height: 31px;
+	padding: 0 12px 0 26px;
+	background: #86cdf2;
+	color: #000;
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 1;
+	white-space: nowrap;
+	pointer-events: none;
+	-webkit-clip-path: polygon( 0 0, 100% 0, 100% 100%, 16px 100% );
+	clip-path: polygon( 0 0, 100% 0, 100% 100%, 16px 100% );
+}
+
+[data-semantix-pid] del,
+[data-semantix-pid] ins {
+	display: inline-block;
+	text-decoration: none;
+	background: none;
+}
+
+[data-semantix-pid] ins {
+	color: #000;
+	font-weight: 700;
+}
+
+[data-semantix-pid] del {
+	color: #b2b2b2;
+	font-weight: 400;
+	text-decoration: line-through;
+	text-decoration-thickness: 1px;
+	-webkit-margin-end: 8px;
+	margin-inline-end: 8px;
+}
+
+[data-semantix-pid] del .woocommerce-Price-amount,
+[data-semantix-pid] del .woocommerce-Price-currencySymbol {
+	color: inherit;
+	font-weight: inherit;
+}
+
+@media ( max-width: 767px ) {
+	[data-semantix-pid] .semantix-sale-badge {
+		top: 12px;
+		height: 24px;
+		padding: 0 8px 0 18px;
+		font-size: 14px;
+		-webkit-clip-path: polygon( 0 0, 100% 0, 100% 100%, 12px 100% );
+		clip-path: polygon( 0 0, 100% 0, 100% 100%, 12px 100% );
+	}
+}
+
+/* ---- Shopper-started concierge: prompt bar + no-click nudge ----
+   Styled like the store's own product cards: a white, square-cornered card on
+   the light-grey page, the light-blue corner tag of the native "מבצע" badge
+   (here reading "✦ AI"), the theme's text font (.font-text), and a solid
+   black button. Input/button basics are also pinned inline from JS, since
+   themes restyle form controls aggressively. */
+
+.semantix-cx-prompt {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 760px;
+	margin: 40px auto 8px;
+	padding: 0 24px 24px;
+	background: #fff;
+	color: #000;
+	text-align: start;
+}
+
+.semantix-cx-prompt[hidden] { display: none; }
+
+.semantix-cx-prompt-tag {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	height: 31px;
+	margin: 24px -24px 14px 0;
+	padding: 0 14px 0 28px;
+	background: #86cdf2;
+	color: #000;
+	font-size: 16px;
+	font-weight: 700;
+	line-height: 1;
+	white-space: nowrap;
+	-webkit-clip-path: polygon( 0 0, 100% 0, 100% 100%, 16px 100% );
+	clip-path: polygon( 0 0, 100% 0, 100% 100%, 16px 100% );
+}
+
+[dir="ltr"] .semantix-cx-prompt-tag {
+	margin: 24px 0 14px -24px;
+	padding: 0 28px 0 14px;
+	-webkit-clip-path: polygon( 0 0, 100% 0, calc( 100% - 16px ) 100%, 0 100% );
+	clip-path: polygon( 0 0, 100% 0, calc( 100% - 16px ) 100%, 0 100% );
+}
+
+.semantix-cx-prompt-title {
+	margin: 0 0 16px;
+	color: #000;
+	font-size: 22px;
+	font-weight: 700;
+	line-height: 1.25;
+}
+
+.semantix-cx-prompt-row {
+	display: flex;
+	align-items: stretch;
+	gap: 0;
+}
+
+.semantix-cx-prompt-row input {
+	flex: 1;
+	min-width: 0;
+	font-size: 17px;
+}
+
+.semantix-cx-prompt-row input::placeholder { color: #9a9a9a; opacity: 1; }
+
+.semantix-cx-prompt-row button {
+	flex: none;
+	cursor: pointer;
+}
+
+.semantix-cx-nudge {
+	position: fixed;
+	bottom: 140px; /* 1.4.3: same height as the widget */
+	right: 40px;
+	z-index: 99999;
+	box-sizing: border-box;
+	width: 380px;
+	max-width: calc( 100vw - 24px );
+	background: #fff;
+	box-shadow: 0 10px 30px rgba( 0, 0, 0, .16 ), 0 0 0 1px rgba( 0, 0, 0, .06 );
+	opacity: 0;
+	transform: translateY( 16px );
+	transition: opacity .25s ease, transform .35s cubic-bezier( .22, 1, .36, 1 );
+}
+
+.semantix-cx-nudge.is-open {
+	opacity: 1;
+	transform: none;
+	/* Pops in, then jumps again every few seconds until the shopper acts. */
+	animation:
+		semantix-cx-nudge-pop .8s cubic-bezier( .22, 1, .36, 1 ) both,
+		semantix-cx-nudge-jump 4.5s ease-in-out 2.2s infinite;
+}
+
+/* Once the shopper is pointing at it or typing, it holds still. */
+.semantix-cx-nudge.is-open:hover,
+.semantix-cx-nudge.is-open:focus-within {
+	animation: semantix-cx-nudge-pop .8s cubic-bezier( .22, 1, .36, 1 ) both;
+}
+
+@keyframes semantix-cx-nudge-pop {
+	0%   { opacity: 0; transform: translateY( 60px ) scale( .9 ); }
+	50%  { opacity: 1; transform: translateY( -18px ) scale( 1.03 ); }
+	70%  { transform: translateY( 6px ) scale( .99 ); }
+	85%  { transform: translateY( -3px ); }
+	100% { transform: none; }
+}
+
+@keyframes semantix-cx-nudge-jump {
+	0%, 16%, 100% { transform: none; }
+	4%  { transform: translateY( -14px ); }
+	8%  { transform: translateY( 0 ); }
+	11% { transform: translateY( -6px ); }
+}
+
+/* A spark that travels around the frame: a conic gradient with one bright
+   arc, masked down to a ring and rotated through a registered angle. ::before
+   is the sharp 4px frame; ::after is the same spark blurred into a glow just
+   outside it. Browsers without @property keep a still light-blue frame. */
+@property --semantix-cx-angle {
+	syntax: '<angle>';
+	initial-value: 0deg;
+	inherits: false;
+}
+
+.semantix-cx-nudge::before,
+.semantix-cx-nudge::after {
+	content: '';
+	position: absolute;
+	pointer-events: none;
+	-webkit-mask: linear-gradient( #000 0 0 ) content-box, linear-gradient( #000 0 0 );
+	-webkit-mask-composite: xor;
+	mask: linear-gradient( #000 0 0 ) content-box exclude, linear-gradient( #000 0 0 );
+	animation: semantix-cx-frame-run 2.2s linear infinite;
+}
+
+.semantix-cx-nudge::before {
+	inset: -4px;
+	padding: 4px;
+	z-index: 1;
+	background: conic-gradient(
+		from var( --semantix-cx-angle ),
+		var( --semantix-cx-accent ) 0deg,
+		var( --semantix-cx-accent ) 250deg,
+		#1f9ad6 285deg,
+		#fff 312deg,
+		#fff 322deg,
+		#1f9ad6 340deg,
+		var( --semantix-cx-accent ) 360deg
+	);
+}
+
+.semantix-cx-nudge::after {
+	inset: -18px;
+	padding: 14px;
+	z-index: -1;
+	background: conic-gradient(
+		from var( --semantix-cx-angle ),
+		transparent 0deg,
+		transparent 260deg,
+		rgba( 31, 154, 214, .9 ) 300deg,
+		#86cdf2 318deg,
+		rgba( 31, 154, 214, .9 ) 336deg,
+		transparent 360deg
+	);
+	filter: blur( 7px );
+}
+
+@keyframes semantix-cx-frame-run { to { --semantix-cx-angle: 360deg; } }
+
+/* A shine that sweeps across the AI tag every few seconds. */
+.semantix-cx-nudge .semantix-cx-prompt-tag { position: relative; overflow: hidden; }
+.semantix-cx-nudge .semantix-cx-prompt-tag::after {
+	content: '';
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: -60%;
+	width: 50%;
+	background: linear-gradient( 100deg, transparent, rgba( 255, 255, 255, .85 ), transparent );
+	transform: skewX( -20deg );
+	animation: semantix-cx-tag-shine 3.2s ease-in-out .8s infinite;
+}
+
+@keyframes semantix-cx-tag-shine {
+	0%   { left: -60%; }
+	35%  { left: 130%; }
+	100% { left: 130%; }
+}
+
+.semantix-cx-nudge .semantix-cx-prompt {
+	max-width: none;
+	margin: 0;
+	padding: 0 20px 20px;
+}
+
+.semantix-cx-nudge .semantix-cx-prompt-tag {
+	margin: 20px -20px 12px 0;
+}
+
+.semantix-cx-nudge[dir="ltr"] .semantix-cx-prompt-tag {
+	margin: 20px 0 12px -20px;
+}
+
+.semantix-cx-nudge .semantix-cx-prompt-title {
+	font-size: 19px;
+	margin-bottom: 14px;
+}
+
+.semantix-cx-nudge-close {
+	position: absolute;
+	top: 18px;
+	inset-inline-end: 12px;
+	z-index: 1;
+}
+
+@media ( max-width: 767px ) {
+	.semantix-cx-prompt { margin-top: 28px; padding: 0 14px 16px; }
+	.semantix-cx-prompt-tag {
+		height: 24px;
+		margin: 14px -14px 10px 0;
+		padding: 0 10px 0 20px;
+		font-size: 14px;
+		-webkit-clip-path: polygon( 0 0, 100% 0, 100% 100%, 12px 100% );
+		clip-path: polygon( 0 0, 100% 0, 100% 100%, 12px 100% );
+	}
+	.semantix-cx-prompt-title { font-size: 18px; margin-bottom: 12px; }
+	.semantix-cx-nudge { left: 10px; right: 10px; bottom: 170px; width: auto; max-width: none; }
+	.semantix-cx-nudge .semantix-cx-prompt { padding: 0 14px 14px; }
+	.semantix-cx-nudge .semantix-cx-prompt-tag { margin: 14px -14px 10px 0; }
+	.semantix-cx-nudge .semantix-cx-prompt-title { font-size: 17px; }
+	.semantix-cx-nudge-close { top: 10px; }
+}
+
+@media ( prefers-reduced-motion: reduce ) {
+	.semantix-cx-nudge { transition-duration: .01ms; }
+	.semantix-cx-nudge.is-open,
+	.semantix-cx-nudge::before,
+	.semantix-cx-nudge::after,
+	.semantix-cx-nudge .semantix-cx-prompt-tag::after { animation: none; }
+	.semantix-cx-nudge::after { display: none; }
+}
+
+/* ------------------------------------------------------------------ *
+ * 1.4.0 comparison: "השווה" picks on the concierge cards, the summary
+ * table in the panel and the full spec sheet over the page.
+ * ------------------------------------------------------------------ */
+
+.semantix-cmp-item { position: relative; }
+/* The pick gets its own strip under the card text, so it never covers a price or a note. */
+.semantix-cx-panel .semantix-cmp-item .semantix-cx-card { padding-bottom: 40px; }
+.semantix-cmp-pick {
+	position: absolute;
+	bottom: 9px;
+	inset-inline-end: 10px;
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 3px 8px;
+	background: #fff;
+	border: 1px solid var( --semantix-cx-line );
+	font-size: 13px;
+	line-height: 1.4;
+	cursor: pointer;
+	user-select: none;
+}
+.semantix-cmp-pick input { width: 15px; height: 15px; margin: 0; accent-color: #000; cursor: pointer; }
+.semantix-cmp-pick:has( input:checked ) { border-color: #000; font-weight: 700; }
+.semantix-cmp-pick:has( input:disabled ) { opacity: .45; cursor: default; }
+
+.semantix-cmp-bar {
+	position: sticky;
+	bottom: 0;
+	display: none;
+	padding: 10px 0 2px;
+	background: linear-gradient( to bottom, rgba( 255, 255, 255, 0 ), #fff 30% );
+}
+.semantix-cmp-bar.is-shown { display: block; }
+.semantix-cmp-go,
+.semantix-cmp-expand {
+	display: block;
+	width: 100%;
+	min-height: 44px;
+	padding: 10px 16px;
+	border: 1px solid #000;
+	border-radius: 0;
+	background: #000;
+	color: #fff;
+	font: inherit;
+	font-size: 15px;
+	font-weight: 700;
+	cursor: pointer;
+}
+.semantix-cmp-go:disabled { background: #fff; color: var( --semantix-cx-grey ); border-color: var( --semantix-cx-line ); cursor: default; }
+.semantix-cmp-expand { margin-top: 12px; background: #fff; color: #000; }
+.semantix-cmp-expand:hover { background: #000; color: #fff; }
+
+/* Summary in the panel */
+.semantix-cmp { margin: 4px 0 8px; }
+.semantix-cmp-title {
+	margin-bottom: 10px;
+	padding-bottom: 8px;
+	border-bottom: 1px solid var( --semantix-cx-line );
+	font-size: 15px;
+	font-weight: 700;
+}
+.semantix-cmp-products,
+.semantix-cmp-values {
+	display: grid;
+	grid-template-columns: repeat( var( --semantix-cmp-cols, 2 ), minmax( 0, 1fr ) );
+	gap: 8px;
+}
+.semantix-cmp .semantix-cmp-product {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 4px;
+	padding: 8px 6px;
+	border: 1px solid var( --semantix-cx-line );
+	background: #fff;
+	color: #000;
+	text-align: center;
+	text-decoration: none;
+}
+.semantix-cmp .semantix-cmp-product:hover { border-color: #000; color: #000; text-decoration: none; }
+.semantix-cmp-media { display: grid; place-items: center; width: 100%; height: 72px; }
+.semantix-cmp-media img { width: auto; max-width: 100%; height: auto; max-height: 72px; object-fit: contain; }
+.semantix-cmp-name {
+	display: -webkit-box;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+	font-size: 12.5px;
+	line-height: 1.3;
+	text-transform: uppercase;
+	overflow-wrap: anywhere;
+}
+.semantix-cmp-price { font-size: 13.5px; line-height: 1.2; }
+.semantix-cmp-price ins { color: #000; font-weight: 700; text-decoration: none; background: none; }
+.semantix-cmp-price del { margin-inline-end: 4px; color: var( --semantix-cx-grey ); font-size: 12px; }
+.semantix-cmp-oos {
+	padding: 1px 6px;
+	background: #f1f1f1;
+	color: #000;
+	font-size: 11.5px;
+	font-weight: 700;
+}
+.semantix-cmp-view { margin-top: 2px; font-size: 13px; font-weight: 700; text-decoration: underline; }
+
+.semantix-cmp-rows { margin-top: 10px; }
+.semantix-cmp-row { padding: 8px 0; border-bottom: 1px solid var( --semantix-cx-line ); }
+.semantix-cmp-label { margin-bottom: 4px; color: var( --semantix-cx-grey ); font-size: 12.5px; }
+.semantix-cmp-value {
+	display: block;
+	font-size: 13.5px;
+	line-height: 1.35;
+	text-align: center;
+	overflow-wrap: anywhere;
+}
+.semantix-cmp-value.is-empty { color: #b3b3b3; }
+.semantix-cmp-value.is-best { font-weight: 700; }
+.semantix-cmp-value.is-best::after {
+	content: "";
+	display: block;
+	width: 28px;
+	height: 3px;
+	margin: 3px auto 0;
+	background: var( --semantix-cx-accent );
+}
+.semantix-cmp-same { margin: 10px 0 0; color: var( --semantix-cx-grey ); font-size: 13.5px; }
+
+/* Full sheet, over the page and the panel */
+html.semantix-cmp-locked,
+html.semantix-cmp-locked body { overflow: hidden; }
+.semantix-cmp-full {
+	position: fixed;
+	inset: 0;
+	z-index: 2147483001;
+	display: flex;
+	align-items: stretch;
+	justify-content: center;
+	padding: 24px;
+	background: rgba( 0, 0, 0, .45 );
+	color: var( --semantix-cx-ink );
+	text-align: start;
+}
+.semantix-cmp-full *,
+.semantix-cmp-full *::before,
+.semantix-cmp-full *::after { box-sizing: border-box; }
+.semantix-cmp-sheet {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	max-width: 1100px;
+	min-height: 0;
+	background: #fff;
+	box-shadow: 0 20px 60px rgba( 0, 0, 0, .25 );
+}
+.semantix-cmp-top {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	padding: 14px 20px;
+	border-bottom: 1px solid var( --semantix-cx-line );
+}
+.semantix-cmp-top strong { font-size: 18px; }
+.semantix-cmp-only { display: inline-flex; align-items: center; gap: 6px; margin-inline-start: auto; font-size: 14px; cursor: pointer; }
+.semantix-cmp-only input { width: 16px; height: 16px; margin: 0; accent-color: #000; }
+.semantix-cmp-close {
+	width: 40px;
+	height: 40px;
+	padding: 0;
+	border: 0;
+	background: none;
+	color: #000;
+	font-size: 28px;
+	line-height: 1;
+	cursor: pointer;
+}
+.semantix-cmp-scroll { flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; }
+.semantix-cmp-table {
+	width: 100%;
+	min-width: calc( 130px + var( --semantix-cmp-cols, 2 ) * 150px );
+	border-collapse: separate;
+	border-spacing: 0;
+	table-layout: fixed;
+	font-size: 14px;
+}
+.semantix-cmp-table th,
+.semantix-cmp-table td {
+	padding: 10px 12px;
+	border-bottom: 1px solid var( --semantix-cx-line );
+	background: #fff;
+	vertical-align: top;
+	text-align: center;
+	font-weight: 400;
+}
+.semantix-cmp-table .semantix-cmp-corner,
+.semantix-cmp-table tbody th[scope="row"] {
+	position: sticky;
+	inset-inline-start: 0;
+	z-index: 1;
+	width: 130px;
+	color: var( --semantix-cx-grey );
+	text-align: start;
+	font-size: 13px;
+	box-shadow: inset -1px 0 0 var( --semantix-cx-line );
+}
+.semantix-cmp-table thead th { position: sticky; top: 0; z-index: 2; vertical-align: bottom; }
+.semantix-cmp-table thead .semantix-cmp-corner { z-index: 3; }
+.semantix-cmp-table thead .semantix-cmp-product {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 4px;
+	color: #000;
+	text-decoration: none;
+}
+.semantix-cmp-table thead .semantix-cmp-media { height: 90px; }
+.semantix-cmp-table thead .semantix-cmp-media img { max-height: 90px; }
+.semantix-cmp-table .semantix-cmp-value { font-size: 14px; }
+.semantix-cmp-table .semantix-cmp-value.is-long:not( .is-open ) {
+	display: -webkit-box;
+	-webkit-line-clamp: 4;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+	cursor: pointer;
+}
+.semantix-cmp-table .semantix-cmp-value.is-long:not( .is-open )::after { content: none; }
+.semantix-cmp-table .semantix-cmp-value.is-long { cursor: pointer; font-size: 13px; }
+.semantix-cmp-group-head th {
+	position: static;
+	padding: 0;
+	background: #f6f7f9;
+	text-align: start;
+}
+.semantix-cmp-group-head button {
+	position: sticky;
+	inset-inline-start: 0;
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 10px 12px;
+	border: 0;
+	background: none;
+	color: #000;
+	font: inherit;
+	font-size: 14px;
+	font-weight: 700;
+	cursor: pointer;
+}
+.semantix-cmp-group-head button::before { content: "−"; display: inline-block; width: 12px; }
+.semantix-cmp-group.is-collapsed .semantix-cmp-group-head button::before { content: "+"; }
+.semantix-cmp-count { color: var( --semantix-cx-grey ); font-size: 12px; font-weight: 400; }
+.semantix-cmp-group.is-collapsed .semantix-cmp-tr { display: none; }
+.semantix-cmp-full.is-only-diff .semantix-cmp-tr.is-same,
+.semantix-cmp-full.is-only-diff .semantix-cmp-group.is-all-same { display: none; }
+.semantix-cmp-full.is-only-diff .semantix-cmp-count { display: none; }
+
+@media ( max-width: 767px ) {
+	.semantix-cmp-full { padding: 0; }
+	.semantix-cmp-top { padding: 10px 12px; gap: 10px; }
+	.semantix-cmp-top strong { font-size: 16px; }
+	.semantix-cmp-table { min-width: calc( 104px + var( --semantix-cmp-cols, 2 ) * 132px ); font-size: 13px; }
+	.semantix-cmp-table .semantix-cmp-corner,
+	.semantix-cmp-table tbody th[scope="row"] { width: 104px; padding: 8px; }
+	.semantix-cmp-table th,
+	.semantix-cmp-table td { padding: 8px; }
+	.semantix-cmp-table thead .semantix-cmp-media { height: 64px; }
+	.semantix-cmp-table thead .semantix-cmp-media img { max-height: 64px; }
+}
+
+/* The theme's reset paints every button pink ([type=button], button:hover/:focus → #cc3366, nowrap). These
+   selectors outrank it in every state, so the comparison buttons keep the store's black. */
+.semantix-cx-panel .semantix-cmp-expand,
+.semantix-cx-panel .semantix-cmp-expand:hover,
+.semantix-cx-panel .semantix-cmp-expand:focus,
+.semantix-cx-panel .semantix-cmp-expand:active,
+.semantix-cx-panel .semantix-cmp-go,
+.semantix-cx-panel .semantix-cmp-go:hover,
+.semantix-cx-panel .semantix-cmp-go:focus,
+.semantix-cx-panel .semantix-cmp-go:active {
+	display: block;
+	width: 100%;
+	padding: 10px 16px;
+	border: 1px solid #000;
+	border-radius: 0;
+	background: #000;
+	color: #fff;
+	font-weight: 700;
+	white-space: normal;
+	text-decoration: none;
+	box-shadow: none;
+}
+.semantix-cx-panel .semantix-cmp-expand:hover,
+.semantix-cx-panel .semantix-cmp-go:not( :disabled ):hover { background: #333; border-color: #333; }
+.semantix-cx-panel .semantix-cmp-go:disabled,
+.semantix-cx-panel .semantix-cmp-go:disabled:hover,
+.semantix-cx-panel .semantix-cmp-go:disabled:focus { background: #fff; color: var( --semantix-cx-grey ); border-color: var( --semantix-cx-line ); }
+.semantix-cx-panel .semantix-cmp-expand:focus-visible,
+.semantix-cx-panel .semantix-cmp-go:focus-visible { outline: 2px solid var( --semantix-cx-accent ); outline-offset: 2px; }
+
+.semantix-cmp-full .semantix-cmp-close,
+.semantix-cmp-full .semantix-cmp-close:hover,
+.semantix-cmp-full .semantix-cmp-close:focus,
+.semantix-cmp-full .semantix-cmp-close:active,
+.semantix-cmp-full .semantix-cmp-group-head button,
+.semantix-cmp-full .semantix-cmp-group-head button:hover,
+.semantix-cmp-full .semantix-cmp-group-head button:focus,
+.semantix-cmp-full .semantix-cmp-group-head button:active {
+	border: 0;
+	border-radius: 0;
+	background: none;
+	color: #000;
+	white-space: normal;
+	text-decoration: none;
+	box-shadow: none;
+}
+.semantix-cmp-full .semantix-cmp-close { padding: 0; }
+.semantix-cmp-full .semantix-cmp-group-head button { padding: 10px 12px; font-weight: 700; }
+/* The theme also animates every button's colours (transition .3s): without this the pink flashes in first. */
+.semantix-cx-panel .semantix-cmp-expand,
+.semantix-cx-panel .semantix-cmp-go,
+.semantix-cmp-full .semantix-cmp-close,
+.semantix-cmp-full .semantix-cmp-group-head button { transition: none; }
+
+/* 1.4.6: reply buttons under an answer. !important: the theme paints every <button> (#cc3366, .3s transition). */
+.semantix-cx-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-self: flex-start;
+	max-width: 100%;
+	animation: semantix-cx-message .3s ease both;
+}
+.semantix-cx-chips .semantix-cx-chip {
+	display: inline-block !important;
+	margin: 0 !important;
+	padding: 7px 14px !important;
+	background: #fff !important;
+	color: #000 !important;
+	border: 1px solid #000 !important;
+	border-radius: 999px !important;
+	box-shadow: none !important;
+	font-size: 14px !important;
+	font-weight: 500 !important;
+	line-height: 1.3 !important;
+	text-transform: none !important;
+	letter-spacing: 0 !important;
+	white-space: nowrap;
+	cursor: pointer;
+	transition: none !important;
+}
+.semantix-cx-chips .semantix-cx-chip:hover,
+.semantix-cx-chips .semantix-cx-chip:focus-visible { background: #000 !important; color: #fff !important; }

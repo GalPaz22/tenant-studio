@@ -156,9 +156,13 @@ export function typo(s){
 export const prefixed=s=>hebrew(s)&&!/^[הוב]/.test(s)&&!s.includes(' ')?'ה'+s:null;
 
 // Menu words are what the store itself calls its popular departments.
+// Menu links that are site furniture, not things a shopper searches for: skip links, phone numbers, compare/wishlist
+// counters, accessibility and language switches.
+const NOT_QUERY=/(דף בית|דף הבית|עמוד הבית|ראשי|גלריה|gallery|כל הקטגוריות|כל המחלקות|מוצרים משלימים|جميع|الأقسام|الرئيسية|דלג|לדלג|skip|השוואה|מועדפים|wishlist|compare|נגישות|accessibility|english|עברית|русский|العربية|חיפוש|search|תפריט|menu|סגור|close|whatsapp|וואטסאפ|טלפון|הצהרת)/i;
+export const junkQuery=t=>NOT_QUERY.test(t)||/\d{3}[-\s]?\d{3,}/.test(t)||/^[\d\s()+*.-]+$/.test(t)||/[a-z\u0590-\u05ff]\d+$/i.test(t);
 export function navTerms(html){
  const $=load(html),out=new Set();
- $('nav a,header a,[class*="menu"] a,[role="navigation"] a').each((_,a)=>{const t=clean($(a).text());if(t.length>=2&&t.length<=24&&t.split(' ').length<=3&&!/(צור קשר|אודות|בלוג|מבצע|תקנון|החשבון|התחבר|הרשמ|סל|עגלה|דף הבית|כל המוצרים|חדש|contact|about|blog|sale|login|account|cart|home|shop all|faq|שאלות|משלוח|החזר|מועדון|גיפט|gift card|כרטיס)/i.test(t))out.add(t);});
+ $('nav a,header a,[class*="menu"] a,[role="navigation"] a').each((_,a)=>{const t=clean($(a).text());if(t.length>=2&&t.length<=24&&t.split(' ').length<=3&&!junkQuery(t)&&!/(צור קשר|אודות|בלוג|מבצע|תקנון|החשבון|התחבר|הרשמ|סל|עגלה|דף הבית|כל המוצרים|חדש|contact|about|blog|sale|login|account|cart|home|shop all|faq|שאלות|משלוח|החזר|מועדון|גיפט|gift card|כרטיס)/i.test(t))out.add(t);});
  return [...out].slice(0,40);
 }
 export async function catalogSample(origin,platform,get){
@@ -186,7 +190,7 @@ Return JSON {"queries":[{"q":"...","kind":"head|product|brand|translit|synonym|n
 Use only brands and product words that appear in the sample above; never the store's own name.
 - natural (2): a short descriptive need ("מתנה לאבא", "נעלי ריצה לנשים עד 300")`;
   try{base=(await ask(prompt)).queries||[];}catch{base=[];}
-  base=base.filter(x=>x&&typeof x.q==='string'&&LLM_KINDS.includes(x.kind)).map(x=>({q:clean(x.q).slice(0,60),kind:x.kind,intent:clean(x.intent)}));
+  base=base.filter(x=>x&&typeof x.q==='string'&&LLM_KINDS.includes(x.kind)&&!junkQuery(x.q)&&!(norm(title).includes(norm(x.q))&&norm(x.q).length>=3)).map(x=>({q:clean(x.q).slice(0,60),kind:x.kind,intent:clean(x.intent)}));
  }
  if(!base.length){
   const brands=[...new Set(products.map(p=>p.brand).filter(Boolean))].slice(0,2),types=[...new Set(products.flatMap(p=>p.type.split(', ')).filter(Boolean))];
@@ -276,9 +280,11 @@ export function contactPages(html,origin){
 // ---------- one store ----------
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 export async function auditStore(input,options={}){
- const {get=pageFetcher(),ask=null,delayMs=1500,threshold=70,maxQueries=22,onEvent=()=>{},movedFrom=null}=options;
+ const {get=pageFetcher(),browser=null,ask=null,delayMs=1500,threshold=70,maxQueries=22,onEvent=()=>{},movedFrom=null}=options;
  const origin=storeHome(input),host=bareHost(new URL(origin).hostname),audit={host,origin,...(movedFrom&&{movedFrom}),auditedAt:new Date().toISOString()};
  const home=await get(origin).catch(e=>({error:e.message}));
+ // A certificate issued only for www.<domain>: the store lives at www.
+ if(home.error&&/altnames|certificate/i.test(home.error)&&!/^https?:\/\/www\./i.test(origin)&&!options.wwwTried)return auditStore(origin.replace(/^(https?:\/\/)/i,'$1www.'),{...options,wwwTried:true});
  // A store that moved to a new domain is audited there.
  if(home.offsite&&!movedFrom)return auditStore(home.url,{...options,movedFrom:host});
  if(home.error||home.offsite||home.blocked||home.status!==200)return {...audit,status:'unreachable',note:home.error||(home.blocked?'הגנת בוטים':home.offsite?'מפנה לאתר אחר: '+home.url:'HTTP '+home.status)};
@@ -293,27 +299,56 @@ export async function auditStore(input,options={}){
  const queries=(await planQueries({title:audit.title,nav,products},{ask})).slice(0,maxQueries);
  onEvent({type:'queries',host,count:queries.length});
  // A nonsense control query shows whether the page parser counts real results or page furniture.
- const run=async(plan,q)=>{const r=await get(plan.url(q),{json:plan.kind!=='html'});if(r.blocked)throw Object.assign(Error('הגנת בוטים'),{blocked:true});if(r.status!==200)throw Error('HTTP '+r.status);return {url:plan.url(q),...(plan.kind==='json'?parseSuggest(r.text):plan.kind==='wc'?parseStoreApi(r.text):parseResults(r.text,q,r.url))};};
- let plan=null,control=null;
- for(const p of searchPlan(audit.platform,form,origin,audit.providers)){
-  try{const probe=await run(p,queries[0]?.q||'a');await wait(delayMs);const c=await run(p,'zqxjv');await wait(delayMs);if(probe.measurable&&c.measurable){plan=p;control=c;break;}}
-  catch(e){if(e.blocked)return {...audit,status:'blocked',note:'הגנת בוטים בזמן חיפוש'};}
- }
- if(!plan)return {...audit,status:'unmeasurable',note:audit.providers.length?`החיפוש נטען בדפדפן (${audit.providers.join(', ')})`:'לא נמצא דף תוצאות שאפשר לקרוא בלי דפדפן'};
- audit.searchUrl=plan.url('{q}');audit.measuredVia=plan.kind==='html'?'results-page':'api';audit.shopperUrl=plan.kind==='html'?audit.searchUrl:origin+(audit.platform==='shopify'?'search?q={q}':'?s={q}&post_type=product');audit.robotsAllowsSearch=robotsAllows(robots,plan.url('x'));
- if(control.count>2)return {...audit,status:'unmeasurable',note:'דף התוצאות מציג מוצרים גם לחיפוש חסר משמעות — אי אפשר לספור תוצאות בצורה אמינה'};
- const results=[];
- for(const x of queries){
-  try{results.push({...x,...await run(plan,x.q)});}catch(e){if(e.blocked)break;results.push({...x,measurable:false,count:0,titles:[],error:e.message});}
-  onEvent({type:'search',host,q:x.q,count:results.at(-1).count});await wait(delayMs);
- }
- const measured=results.filter(r=>r.measurable).length;
- if(measured<Math.max(3,results.length*0.6))return {...audit,status:'unmeasurable',note:`רק ${measured} מתוך ${results.length} חיפושים נקראו (דף תוצאות ריק בלי הודעה — כנראה נטען בדפדפן)`,results};
- // A site that ignores the query shows the same list for every search: that is not a score, it is a page we cannot read.
- const lists=results.filter(r=>r.measurable&&r.count>0).map(r=>r.titles.slice(0,5).join('|')),top=Math.max(0,...Object.values(lists.reduce((m,k)=>(m[k]=(m[k]||0)+1,m),{})));
- if(lists.length>=4&&top/lists.length>0.5)return {...audit,status:'unmeasurable',note:'רוב החיפושים מחזירים אותה רשימת מוצרים — ייתכן שהאתר מתעלם מהחיפוש או שהדף לא נקרא נכון',results};
+ // Each plan is tried over plain HTTP first; when no plan can be read that way, the results pages are read again in a
+ // browser (options.browser), which is what client-rendered results and search vendors need.
+ const run=async(plan,q)=>{const r=await (plan.render?browser:get)(plan.url(q),{json:plan.kind!=='html'});if(r.blocked)throw Object.assign(Error('הגנת בוטים'),{blocked:true});if(r.status!==200)throw Error('HTTP '+r.status);return {url:plan.url(q),...(plan.kind==='json'?parseSuggest(r.text):plan.kind==='wc'?parseStoreApi(r.text):parseResults(r.text,q,r.url))};};
+ const httpPlans=searchPlan(audit.platform,form,origin,audit.providers);
+ const browserPlans=browser?httpPlans.filter(p=>p.kind==='html').map(p=>({...p,render:true})):[];
+ // A plan whose nonsense search still lists products is kept aside: such a store never says "no results", so it is
+ // measured on relevance alone (the model judges the titles), and only when no clean plan exists.
+ let noisy=null;
+ const pick=async plans=>{
+  for(const p of plans){
+   try{const probe=await run(p,queries[0]?.q||'a');await wait(delayMs);const c=await run(p,'zqxjv');await wait(delayMs);
+    if(probe.measurable&&c.measurable){if(c.count>2){noisy||={plan:p,control:c};continue;}return {plan:p,control:c};}}
+   catch(e){if(e.blocked)throw e;}
+  }
+  return null;
+ };
+ const measure=async plan=>{
+  const results=[];
+  for(const x of queries){
+   try{results.push({...x,...await run(plan,x.q)});}catch(e){if(e.blocked)break;results.push({...x,measurable:false,count:0,titles:[],error:e.message});}
+   onEvent({type:'search',host,q:x.q,count:results.at(-1).count});await wait(delayMs);
+  }
+  const measured=results.filter(r=>r.measurable).length;
+  if(measured<Math.max(3,results.length*0.6))return {results,fail:`רק ${measured} מתוך ${results.length} חיפושים נקראו (דף תוצאות ריק בלי הודעה — כנראה נטען בדפדפן)`};
+  // A site that ignores the query shows the same list for every search: that is not a score, it is a page we cannot read.
+  const lists=results.filter(r=>r.measurable&&r.count>0).map(r=>r.titles.slice(0,5).join('|')),top=Math.max(0,...Object.values(lists.reduce((m,k)=>(m[k]=(m[k]||0)+1,m),{})));
+  if(lists.length>=4&&top/lists.length>0.5)return {results,fail:'רוב החיפושים מחזירים אותה רשימת מוצרים — ייתכן שהאתר מתעלם מהחיפוש או שהדף לא נקרא נכון'};
+  return {results};
+ };
+ let found,outcome;
+ try{
+  found=await pick(httpPlans);
+  if(found)outcome=await measure(found.plan);
+  if((!found||outcome.fail)&&browserPlans.length){
+   onEvent({type:'browser',host});
+   const viaBrowser=await pick(browserPlans);
+   if(viaBrowser){const o=await measure(viaBrowser.plan);if(!o.fail||!found){found=viaBrowser;outcome=o;}}
+  }
+  if(!found&&noisy&&ask){found=noisy;outcome=await measure(noisy.plan);audit.noise={q:'zqxjv',count:noisy.control.count,titles:noisy.control.titles.slice(0,5)};}
+ }catch(e){if(e.blocked)return {...audit,status:'blocked',note:'הגנת בוטים בזמן חיפוש'};throw e;}
+ if(!found)return {...audit,status:'unmeasurable',note:noisy?'דף התוצאות מציג מוצרים גם לחיפוש חסר משמעות — אי אפשר לספור תוצאות בצורה אמינה':audit.providers.length?`החיפוש נטען בדפדפן (${audit.providers.join(', ')})${browser?' וגם בדפדפן לא נקרא':''}`:browser?'לא נמצא דף תוצאות שאפשר לקרוא, גם בדפדפן':'לא נמצא דף תוצאות שאפשר לקרוא בלי דפדפן'};
+ const {plan}=found;
+ audit.searchUrl=plan.url('{q}');audit.measuredVia=plan.render?'browser':plan.kind==='html'?'results-page':'api';audit.shopperUrl=plan.kind==='html'?audit.searchUrl:origin+(audit.platform==='shopify'?'search?q={q}':'?s={q}&post_type=product');audit.robotsAllowsSearch=robotsAllows(robots,plan.url('x'));
+ if(outcome.fail)return {...audit,status:'unmeasurable',note:outcome.fail,results:outcome.results};
+ const {results}=outcome;
  const judged=await judge(results,{ask});
  Object.assign(audit,{status:'audited',results:judged,...scoreSearch(judged)});
+ // With a fallback list on every page, "0 results" never shows: the miss rate is the share of searches with nothing relevant.
+ if(audit.noise){audit.zeroRate=null;audit.missRate=Math.round(judged.filter(r=>r.pass===false).length/Math.max(1,judged.filter(r=>r.pass!==null).length)*100);
+  audit.fixes.unshift({kind:'noise',label:'אין "לא נמצאו תוצאות"',fix:`חיפוש חסר משמעות ("${audit.noise.q}") מחזיר ${audit.noise.count} מוצרים. לקוח שטעה לא מקבל "האם התכוונת ל…" אלא רשימה אקראית, ולא מבין שהחיפוש פספס.`,examples:[audit.noise.q]});}
  // Everything at zero usually means the page was read wrong, not that the search is that broken: flag it for a human look.
  if(judged.filter(r=>r.pass!==null).every(r=>!r.count))audit.confidence='low';
  if(audit.providers.length&&plan.kind==='json')audit.confidence='low'; // storefront uses a vendor; we measured the platform's engine

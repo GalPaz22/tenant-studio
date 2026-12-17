@@ -1,0 +1,192 @@
+{
+  "snapshotAt": "2026-11-21T20:08:22.761Z",
+  "identityRows": 296,
+  "profiles": 289,
+  "buyers": 281,
+  "profilesWithoutRecordedOrders": 8,
+  "linkedOrders": 296,
+  "linkedOrdersWithConflictingBaskets": 0,
+  "watchBuyers": 258,
+  "watchBuyerPctOfBuyers": 91.8,
+  "watchBuyersWithDirectOrderContact": 258,
+  "watchBuyersWithoutDirectOrderContact": 0,
+  "buyersWithNamedWatchModel": 258,
+  "buyersWithDirectContactNamedWatchModel": 258,
+  "buyersWithExactlyOneNamedModel": 253,
+  "buyersWithMultipleNamedModels": 5,
+  "buyersWithSingleDeviceSku": 252,
+  "buyersWithMultipleDeviceSkus": 6,
+  "watchBuyersViaBundleOnly": 186,
+  "watchBuyersViaStandaloneOnly": 72,
+  "watchBuyersViaBoth": 0,
+  "buyersWithoutWatch": 23,
+  "buyersOnlyAccessories": 11,
+  "buyersWithoutWatchByKinds": {
+    "accessory": 11,
+    "other-device": 10,
+    "accessory+other-device": 1,
+    "service": 1
+  },
+  "buyersWithUnclassifiedProduct": 0,
+  "watchBuyersWithTitleCatalogModelConflict": 11,
+  "watchBuyersWithOnlyOneSkuAndNoTitleCatalogModelConflict": 241,
+  "watchBuyersWithSizeInAllWatchTitles": 211,
+  "familyBuyers": {
+    "Forerunner": 91,
+    "Fenix": 74,
+    "Venu": 42,
+    "Vivoactive": 27,
+    "Instinct": 19,
+    "Tactix": 4,
+    "Lily": 4,
+    "Enduro": 1
+  },
+  "models": [
+    {
+      "model": "Fenix 8",
+      "buyers": 41,
+      "directContactBuyers": 40
+    },
+    {
+      "model": "Forerunner 970",
+      "buyers": 34,
+      "directContactBuyers": 33
+    },
+    {
+      "model": "Venu 4",
+      "buyers": 29,
+      "directContactBuyers": 29
+    },
+    {
+      "model": "Fenix 8 pro",
+      "buyers": 29,
+      "directContactBuyers": 29
+    },
+    {
+      "model": "Forerunner 165 music",
+      "buyers": 23,
+      "directContactBuyers": 23
+    },
+    {
+      "model": "Vivoactive 6",
+      "buyers": 22,
+      "directContactBuyers": 20
+    },
+    {
+      "model": "Forerunner 570",
+      "buyers": 14,
+      "directContactBuyers": 14
+    },
+    {
+      "model": "Instinct 3 tactical",
+      "buyers": 10,
+      "directContactBuyers": 10
+    },
+    {
+      "model": "Venu X1",
+      "buyers": 7,
+      "directContactBuyers": 7
+    },
+    {
+      "model": "Forerunner 265",
+      "buyers": 5,
+      "directContactBuyers": 5
+    },
+    {
+      "model": "Vivoactive 5",
+      "buyers": 5,
+      "directContactBuyers": 5
+    },
+    {
+      "model": "Instinct 3 amoled",
+      "buyers": 4,
+      "directContactBuyers": 4
+    },
+    {
+      "model": "Forerunner 170 music",
+      "buyers": 4,
+      "directContactBuyers": 4
+    },
+    {
+      "model": "Instinct 3 solar",
+      "buyers": 4,
+      "directContactBuyers": 4
+    },
+    {
+      "model": "Tactix 8",
+      "buyers": 4,
+      "directContactBuyers": 4
+    },
+    {
+      "model": "Forerunner 965",
+      "buyers": 4,
+      "directContactBuyers": 4
+    },
+    {
+      "model": "Venu 3s",
+      "buyers": 4,
+      "directContactBuyers": 4
+    },
+    {
+      "model": "Lily 2 active",
+      "buyers": 4,
+      "directContactBuyers": 4
+    },
+    {
+      "model": "Fenix 9 pro",
+      "buyers": 3,
+      "directContactBuyers": 3
+    },
+    {
+      "model": "Forerunner 70",
+      "buyers": 3,
+      "directContactBuyers": 3
+    },
+    {
+      "model": "Forerunner 55",
+      "buyers": 2,
+      "directContactBuyers": 2
+    },
+    {
+      "model": "Fenix 7x pro",
+      "buyers": 2,
+      "directContactBuyers": 2
+    },
+    {
+      "model": "Forerunner 265s",
+      "buyers": 2,
+      "directContactBuyers": 2
+    },
+    {
+      "model": "Venu 3",
+      "buyers": 2,
+      "directContactBuyers": 2
+    },
+    {
+      "model": "Enduro 3",
+      "buyers": 1,
+      "directContactBuyers": 1
+    },
+    {
+      "model": "Instinct 2x solar",
+      "buyers": 1,
+      "directContactBuyers": 1
+    }
+  ],
+  "coverage": {
+    "purchasedProductIds": 99,
+    "catalogMatchedProductIds": 99,
+    "unclassifiedProductIds": 0,
+    "watchProductsWithSku": 80,
+    "watchProductsWithNamedModel": 80
+  },
+  "limitations": [
+    "Customer counts follow existing dashboard email-first merging.",
+    "A recorded checkout completion is not verified payment, fulfillment or current ownership.",
+    "Device models are extracted from purchased item titles; catalog package contents and specifications are not authoritative compatibility checks.",
+    "Bundles are counted only when a named watch is in the purchased product title; no health status or motivation is inferred.",
+    "One model does not imply one physical unit. SKU differences may reflect color, size or edition.",
+    "Model and family rows can overlap when one customer purchased multiple models.",
+    "No customer contacts, browser identifiers or order identifiers are persisted."
+  ]
+}

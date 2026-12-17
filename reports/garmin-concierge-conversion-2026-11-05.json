@@ -1,0 +1,191 @@
+{
+ "period": {
+  "from": "2026-10-31T22:00:00.000Z",
+  "to": "2026-11-05T11:24:23.156Z",
+  "baselineFrom": "2026-10-10T14:51:00.000Z"
+ },
+ "table": [
+  {
+   "group": "קונסיירז׳ נפתח",
+   "sessions": 323,
+   "click": "53.3%",
+   "cart": "3.7%",
+   "order": "1.5%",
+   "orders": 5,
+   "revenue": 10922
+  },
+  {
+   "group": "  מתוכם הלקוח כתב",
+   "sessions": 24,
+   "click": "50.0%",
+   "cart": "4.2%",
+   "order": "0.0%",
+   "orders": 0,
+   "revenue": 0
+  },
+  {
+   "group": "  מתוכם לא כתב",
+   "sessions": 299,
+   "click": "53.5%",
+   "cart": "3.7%",
+   "order": "1.7%",
+   "orders": 5,
+   "revenue": 10922
+  },
+  {
+   "group": "אותן שאילתות, 14 יום לפני 24.10",
+   "sessions": 609,
+   "click": "61.4%",
+   "cart": "4.9%",
+   "order": "0.5%",
+   "orders": 3,
+   "revenue": 5772
+  },
+  {
+   "group": "אותן שאילתות, מאז 1.11, בלי קונסיירז׳",
+   "sessions": 81,
+   "click": "59.3%",
+   "cart": "8.6%",
+   "order": "1.2%",
+   "orders": 1,
+   "revenue": 1479
+  },
+  {
+   "group": "כל מחפש, 14 יום לפני 24.10",
+   "sessions": 2039,
+   "click": "59.8%",
+   "cart": "5.9%",
+   "order": "1.3%",
+   "orders": 27,
+   "revenue": 53561
+  },
+  {
+   "group": "כל מחפש, מאז 1.11",
+   "sessions": 700,
+   "click": "59.9%",
+   "cart": "6.0%",
+   "order": "2.0%",
+   "orders": 14,
+   "revenue": 21782
+  }
+ ],
+ "byReason": [
+  {
+   "group": "out_of_stock",
+   "sessions": 192,
+   "click": "62.5%",
+   "cart": "3.6%",
+   "order": "0.5%",
+   "orders": 1,
+   "revenue": 1750
+  },
+  {
+   "group": "non_literal",
+   "sessions": 132,
+   "click": "47.7%",
+   "cart": "3.8%",
+   "order": "3.0%",
+   "orders": 4,
+   "revenue": 9172
+  },
+  {
+   "group": "shopper",
+   "sessions": 20,
+   "click": "40.0%",
+   "cart": "5.0%",
+   "order": "0.0%",
+   "orders": 0,
+   "revenue": 0
+  }
+ ],
+ "attribution": {
+  "cardClick": 73,
+  "cartPresented": 4,
+  "orderPresented": 2,
+  "revenuePresented": 3248
+ },
+ "vsBefore": {
+  "matched": 192,
+  "click": {
+   "observed": 114,
+   "expected": 122,
+   "ratio": 0.93,
+   "p_over": 0.779
+  },
+  "cart": {
+   "observed": 9,
+   "expected": 7,
+   "ratio": 1.28,
+   "p_over": 0.276
+  },
+  "order": {
+   "observed": 4,
+   "expected": 0.7,
+   "ratio": 5.4,
+   "p_over": 0.007
+  }
+ },
+ "vsNowWithout": {
+  "matched": 40,
+  "click": {
+   "observed": 21,
+   "expected": 18.4,
+   "ratio": 1.14,
+   "p_over": 0.3
+  },
+  "cart": {
+   "observed": 0,
+   "expected": 3.5,
+   "ratio": 0,
+   "p_over": 1
+  },
+  "order": {
+   "observed": 1,
+   "expected": 0.2,
+   "ratio": 6,
+   "p_over": 0.154
+  }
+ },
+ "standardised": {
+  "matchedSessions": 192,
+  "of": 323,
+  "cart": {
+   "observed": 9,
+   "expected": 7,
+   "z": "0.75"
+  },
+  "order": {
+   "observed": 4,
+   "expected": 0.7,
+   "z": "3.79"
+  }
+ },
+ "coverage": {
+  "ordersTotalSinceStart": 549,
+  "ordersWithDashId": 158,
+  "conversationsSinceStart": 441,
+  "conversationsWithoutSession": 0
+ },
+ "daily": [
+  [
+   "2026-11-01",
+   102
+  ],
+  [
+   "2026-11-02",
+   84
+  ],
+  [
+   "2026-11-03",
+   98
+  ],
+  [
+   "2026-11-04",
+   103
+  ],
+  [
+   "2026-11-05",
+   54
+  ]
+ ]
+}

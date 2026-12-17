@@ -1,0 +1,43 @@
+diff --git a/shipi-hook-budget.test.mjs b/shipi-hook-budget.test.mjs
+new file mode 100644
+index 0000000..cb59968
+--- /dev/null
++++ b/shipi-hook-budget.test.mjs
+@@ -0,0 +1,15 @@
++import {test} from 'node:test';
++import assert from 'node:assert/strict';
++import {createHookRunner} from './tenants/shipi/engine/core/tenant-hooks.mjs';
++
++test('Shipi can rerank a broad collection with megabytes of source attributes',async()=>{
++ const hooks=createHookRunner({rerank:{code:'function rerank(matches){return matches.filter(p=>p.tags.includes("cases")).map(p=>p.id);}'}},{},{tenant:'shipi-budget'});
++ const matches=Array.from({length:5000},(_,i)=>({id:String(i),title:'כיסוי לסמארטפון',tags:['cases'],categories:['כיסויים'],specifications:{source:'x'.repeat(1200)}}));
++ try{const result=await hooks.rerank(matches,'כיסויים');assert.equal(result.length,5000);assert.equal(result[4999].id,'4999');}finally{hooks.close();}
++});
++test('Shipi still stops runaway functions for small and large requests',async()=>{
++ for(const large of [false,true]){
++  const hooks=createHookRunner({rerank:{code:'function rerank(matches){while(true){}}'}},{},{tenant:'shipi-loop-'+large,timeoutMs:30});
++  try{const start=Date.now();await assert.rejects(hooks.rerank([{id:'1',specifications:{source:large?'x'.repeat(3*1048576):''}}],'כיסויים'),/timed out|חרגה|Script execution/);assert.ok(Date.now()-start<2000,'Deadline must stay bounded');}finally{hooks.close();}
++ }
++});
+diff --git a/tenants/shipi/engine/core/tenant-hooks.mjs b/tenants/shipi/engine/core/tenant-hooks.mjs
+index 4e439d3..4ff7b87 100644
+--- a/tenants/shipi/engine/core/tenant-hooks.mjs
++++ b/tenants/shipi/engine/core/tenant-hooks.mjs
+@@ -67,11 +67,15 @@ export function createHookRunner(hooks,data={},{tenant='',timeoutMs=100,batchTim
+  }
+  function call(name,args,timeout){
+   if(!worker)spawn();const id=++seq,w=worker;
++  const input=JSON.stringify(args);
++  // Broad collection reranks include megabytes of source attributes. JSON parsing runs inside the
++  // same VM deadline as the merchant function; allow 100ms per full MiB, capped at 900ms extra.
++  const budget=timeout+(name==='rerank'?Math.min(900,Math.floor(input.length/1048576)*100):0);
+   return new Promise((resolve,reject)=>{
+    // The VM limit stops a runaway loop inside the worker; this outer limit also covers a stuck or memory-starved worker.
+-   const timer=setTimeout(()=>{pending.delete(id);reject(Error(`הפונקציה ${name} חרגה מזמן הריצה`));w.terminate();if(worker===w)worker=null;},timeout+1000);
++   const timer=setTimeout(()=>{pending.delete(id);reject(Error(`הפונקציה ${name} חרגה מזמן הריצה`));w.terminate();if(worker===w)worker=null;},budget+1000);
+    pending.set(id,{resolve:out=>{try{resolve(JSON.parse(out));}catch{reject(Error('הפונקציה החזירה ערך לא תקין'));}},reject,timer});
+-   w.postMessage({id,name,input:JSON.stringify(args),timeout});
++   w.postMessage({id,name,input,timeout:budget});
+   });
+  }
+  const runner={

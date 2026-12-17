@@ -34,7 +34,7 @@ test('a tenant mini server plugs into a dashboard-server-shaped app behind its f
   // Live Mongo also carries the feed's label fields, and v2 was taken out of the catalog (visibility "hidden").
   const live=[...rows.map(r=>r.id==='s1'?{...r,price:9}:r.id==='v1'?{...r,stockStatus:'outofstock'}:r.id==='v2'?{...r,catalog_visibility:'hidden'}:r.id==='v3'?{...r,offerId:333,salePrice:6,specialLabel:{printed:{enabled:true,value:8},digital:{enabled:true,value:3}}}:r),{id:'n1',name:'עגבניה חדשה',categories:['ירקות'],stockStatus:'instock',price:7}];
   const {createSemantixTenants}=await import(pathToFileURL(join(dir,'tenants/semantix-registry.mjs')).href);
-  let userSwitch=null;const db=fakeDb(live),tenants=createSemantixTenants({getDb:async name=>(assert.equal(name,'carmella-db'),db)});
+  let userSwitch=null,merchandising=null;const db=fakeDb(live),tenants=createSemantixTenants({getDb:async name=>(assert.equal(name,'carmella-db'),db),merchandise:(req,matches)=>merchandising?merchandising(req,matches):matches});
   const app=express();app.use(express.json());app.use((req,_res,next)=>{req.store={dbName:req.get('X-Store'),semantix:userSwitch};next();});
   app.post('/search',tenants.search,(_req,res)=>res.json({legacy:true}));app.get('/search/load-more',tenants.loadMore,(_req,res)=>res.json({legacy:true}));
   app.get('/autocomplete',tenants.autocomplete,(_req,res)=>res.json([{legacy:true}]));
@@ -70,6 +70,16 @@ test('a tenant mini server plugs into a dashboard-server-shaped app behind its f
    const wide=await fetch(base+'/autocomplete?limit=24&query='+encodeURIComponent('עגבניות'),{headers:{'X-Store':'carmella-db'}}).then(r=>r.json());
    assert.equal(wide.at(-1).id.endsWith('s1'),true,'ranking rules order suggestions too: the sauce comes after fresh tomatoes');
    assert.deepEqual(await suggest('zzzqqq'),[{legacy:true}]);assert.deepEqual(await suggest('עגב','someone-else'),[{legacy:true}]);
+   let arranged,calls=0;merchandising=async(req,matches)=>{assert.equal(req.body.query,'עגבניות');calls++;arranged=[...matches].reverse().slice(1);return arranged;};
+   const edited=await post({query:'עגבניות',modern:true,limit:4});
+   assert.deepEqual(edited.products.map(p=>p.id),arranged.slice(0,4).map(p=>p.id));assert.equal(edited.total,arranged.length);
+   merchandising=()=>assert.fail('Existing cursors must keep their saved order');
+   const editedMore=await fetch(base+'/search/load-more?token='+encodeURIComponent(edited.pagination.nextToken)+'&limit=50',{headers:{'X-Store':'carmella-db'}}).then(r=>r.json());
+   assert.deepEqual([...edited.products,...editedMore.products].map(p=>p.id),arranged.map(p=>p.id));assert.equal(calls,1);
+   merchandising=async(req,matches)=>{assert.equal(req.method,'GET');assert.equal(req.query.query,'עגבניות');arranged=[...matches].reverse().slice(1);return arranged;};
+   const editedSuggestions=await suggest('עגבניות');assert.deepEqual(editedSuggestions.map(p=>p.id),arranged.slice(0,8).map(p=>p.id));
+   merchandising=async()=>[];assert.deepEqual(await suggest('עגבניות'),[],'an intentionally cleared autocomplete cannot fall through to legacy');
+   assert.deepEqual(await suggest('zzzqqq'),[{legacy:true}],'an unhandled empty query retains legacy fallback');
   }finally{server.close();}
  }finally{await rm(dir,{recursive:true,force:true});}
 });
@@ -195,7 +205,7 @@ test('approved revisions are published to the store database and the running mod
   assert.equal((await ask('עגבניה')).metadata.revision,1,'the head is checked at most every 30 s');
   // The new edition is built in the background: the request that finds it is still answered by revision 1, without waiting.
   clock+=30000;assert.equal((await ask('עגבניה')).metadata.revision,1,'no shopper waits for the rebuild');await new Promise(r=>setTimeout(r,50));
-  const r2=await ask('עגבניה');assert.equal(r2.metadata.revision,2,'picked up without a deploy');assert.deepEqual(r2.metadata.ranking,['sauces']);assert.match(String(r2.matches[0].id),/2$/);
+  let r2;for(let i=0;i<100;i++){r2=await ask('עגבניה');if(r2.metadata.revision===2)break;await new Promise(r=>setTimeout(r,5));}assert.equal(r2.metadata.revision,2,'picked up without a deploy');assert.deepEqual(r2.metadata.ranking,['sauces']);assert.match(String(r2.matches[0].id),/2$/);
   const reads=col.reads;await ask('עגבניה');await ask('רוטב');assert.equal(col.reads,reads,'searches between checks do not touch the module collection');
   assert.deepEqual([...col.docs.values()].filter(d=>d.kind==='part').map(d=>d.digest).sort(),[first.digest,second.digest].sort(),'the previous edition is kept for readers mid-switch');
   p.revisions.push({number:3,profile:p.revisions[0].profile});await publishModule(p,manifest.slug,{client});
@@ -209,6 +219,56 @@ test('approved revisions are published to the store database and the running mod
   assert.deepEqual(await loadRows(coll),[{id:1}]);t=2000;
   assert.deepEqual(await loadRows(coll),[{id:1}],'expired rows answer at once');assert.equal(loads,2,'and are refreshed in the background');
   gate();await new Promise(r=>setTimeout(r,0));assert.deepEqual(await loadRows(coll),[{id:2}]);
+ }finally{await rm(dir,{recursive:true,force:true});}
+});
+
+test('a completed catalog sync refreshes text, stock, new and removed products within seconds without a new edition',async()=>{
+ const {publishModule}=await import('./core/module-publish.mjs');
+ const root=fileURLToPath(new URL('.',import.meta.url)),dir=await mkdtemp(join(tmpdir(),'dash-catalog-sync-'));
+ let live=[{id:'1',name:'עגבניה',categories:['ירקות'],stockStatus:'instock',price:5},{id:'2',name:'מלפפון',categories:['ירקות'],stockStatus:'instock',price:4}];
+ const p=existingProject('fresh',{dbName:'fresh-db'},live);p.revisions[0].profile.pipeline.expansion='off';
+ const col=fakeModuleCollection(),client={db:()=>({collection:()=>col})};
+ try{
+  const {manifest,files}=buildMiniServer(p);for(const [name,content] of Object.entries(files)){if(/\/(snapshot|profile)\.json$/.test(name))continue;await mkdir(dirname(join(dir,name)),{recursive:true});await writeFile(join(dir,name),content);}
+  await symlink(join(root,'node_modules'),join(dir,'node_modules'));await publishModule(p,manifest.slug,{client});
+  const {createTenantSearch,createRowLoader}=await import(pathToFileURL(join(dir,'tenants',manifest.slug,'search.mjs')).href);
+  let clock=0,reads=0;
+  const products={find(){reads++;const cursor={toArray:async()=>structuredClone(live),close:async()=>{}};cursor.limit=cursor.batchSize=()=>cursor;return cursor;}};
+  const search=createTenantSearch({loadRows:createRowLoader({now:()=>clock}),now:()=>clock});
+  const ask=q=>search({collection:products,moduleStore:col,request:{query:q,limit:10}});
+  const suggest=q=>search.suggest({collection:products,moduleStore:col,query:q,limit:10});
+  assert.equal((await ask('מלפפון')).matches.length,1);
+  live=[{...live[0],name:'פלפל אדום',description:'פלפל מהחנות',sourceContentHash:'changed',price:11},{...live[1],notInStore:true},{id:'3',name:'חציל',stockStatus:'instock',price:6,sourceContentHash:'new'}];
+  col.docs.set('catalog:head',{_id:'catalog:head',catalogVersion:'sync-1'});clock=15001;
+  await suggest('חציל');await new Promise(r=>setTimeout(r,0));await suggest('חציל');await new Promise(r=>setTimeout(r,50));
+  assert.equal((await ask('חציל')).matches.length,1);assert.equal((await suggest('מלפפון')).matches.length,0,'removed product is not suggested');
+  const changed=(await ask('פלפל')).matches.find(m=>String(m.id).endsWith('1'));assert.equal(changed.title,'פלפל אדום');assert.equal(changed.price,11);
+  assert.equal((await ask('פלפל')).metadata.revision,1);assert.equal(reads,2,'one full read per catalog version');
+  // Changing just the approved profile must not lose fresh source text when
+  // the loader holds slim rows against the older snapshot.
+  p.revisions.push({number:2,profile:{...p.revisions[0].profile,name:'עדכון כללים'}});await publishModule(p,manifest.slug,{client});clock=45002;
+  await ask('פלפל');await new Promise(r=>setTimeout(r,50));assert.equal((await ask('פלפל')).matches[0].title,'פלפל אדום');
+ }finally{await rm(dir,{recursive:true,force:true});}
+});
+
+test('the catalog version check holds no search, and a sync finishing during a read is read again',async()=>{
+ const root=fileURLToPath(new URL('.',import.meta.url)),dir=await mkdtemp(join(tmpdir(),'dash-catalog-check-'));
+ const p=existingProject('held',{dbName:'held-db'},[{id:'1',name:'עגבניה',stockStatus:'instock',price:5}]);
+ try{
+  const {manifest,files}=buildMiniServer(p);for(const [name,content] of Object.entries(files)){if(/\/(snapshot|profile)\.json$/.test(name))continue;await mkdir(dirname(join(dir,name)),{recursive:true});await writeFile(join(dir,name),content);}
+  await symlink(join(root,'node_modules'),join(dir,'node_modules'));
+  const {createRowLoader}=await import(pathToFileURL(join(dir,'tenants',manifest.slug,'search.mjs')).href);
+  let clock=0,reads=0,head={catalogVersion:'a'},holdCheck=false,holdRead=false,openCheck=()=>{},openRead=()=>{};
+  const tick=()=>new Promise(r=>setTimeout(r,5));
+  const products={find(){const read=++reads;const cursor={toArray:async()=>{if(read===3)await new Promise(r=>openRead=r);return [{id:'1',price:read}];},close:async()=>{}};cursor.limit=cursor.batchSize=()=>cursor;return cursor;}};
+  const store={findOne:async()=>{if(holdCheck)await new Promise(r=>openCheck=r);return head;}};
+  const load=createRowLoader({now:()=>clock}),first=await load(products,store);assert.equal(first.catalogVersion,'a');
+  head={catalogVersion:'b'};holdCheck=true;clock=15001;
+  assert.equal(await load(products,store),first,'an open check holds no search');assert.equal(reads,1);
+  holdCheck=false;openCheck();await tick();assert.equal(reads,2);assert.equal((await load(products,store)).catalogVersion,'b');
+  clock=43300000;await load(products,store);await tick();assert.equal(reads,3);head={catalogVersion:'c'};clock+=15001;await load(products,store);await tick();
+  openRead();await tick();assert.equal((await load(products)).catalogVersion,'b','rows are labelled with the version they were read after');
+  await tick();assert.equal(reads,4);assert.equal((await load(products)).catalogVersion,'c');
  }finally{await rm(dir,{recursive:true,force:true});}
 });
 
@@ -235,12 +295,13 @@ test('between builds the module holds slim rows and no parsed edition cards, and
   const hit=(await ask('עגבניה')).matches.find(m=>String(m.id).endsWith('1'));assert.equal(hit.ItemID,11);assert.equal(hit.price,5);
   assert.equal((await ask('חציל')).matches.length,1,'a product added since the edition is searchable');
   const cached=await loadRows(products),byId=Object.fromEntries(cached.map(r=>[r.id,r]));
-  assert.deepEqual(byId['1'],{id:'1',stockStatus:'instock',price:5,ItemID:11},'covered rows keep only live, hidden and source fields');
+  assert.deepEqual(byId['1'],{id:'1',stockStatus:'instock',price:5,categories:['ירקות'],ItemID:11},'covered rows keep live fields, source fields and taxonomy memberships');
   assert.equal(byId['4'].description,'חציל לקלייה','a row the edition lacks keeps its text');
   // The next edition drops product 3: its slimmed row is read again in full before the build, so it stays searchable.
   p.productCards=p.productCards.filter(c=>!String(c.id).endsWith('3'));p.revisions.push({number:2,profile:p.revisions[0].profile});
   await publishModule(p,manifest.slug,{client});clock+=30000;
   assert.equal(finds,1);await ask('מלפפון');await new Promise(r=>setTimeout(r,50));
+  for(let i=0;i<100&&finds<2;i++){await ask('מלפפון');await new Promise(r=>setTimeout(r,5));}
   assert.equal(finds,2,'the build reloaded the catalog');
   const r=await ask('מלפפון');assert.equal(r.metadata.revision,2);assert.equal(r.matches.length,1);assert.equal(r.matches[0].name??r.matches[0].title,'מלפפון');
   // Twice a day the live rows are folded in: the edition's cards were let go after its build, so they are downloaded again.

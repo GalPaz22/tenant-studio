@@ -1,0 +1,20 @@
+{
+  "at": "2026-11-19T10:39:08.759Z",
+  "publication": {
+    "kind": "head",
+    "slug": "rikushet",
+    "revision": 10,
+    "digest": "395876419d198eefb9ef8b24",
+    "parts": 1,
+    "bytes": 259491,
+    "rawBytes": 3137537,
+    "products": 1437,
+    "previous": "74162469a4b1c416c05f7866",
+    "publishedAt": "2026-11-19T10:39:08.759Z",
+    "publishedBy": "tenant-studio"
+  },
+  "backup": "data/backups/5abfb35b-d727-4424-a8b1-ad3dc1940a59.before-search-fix-r9-1795084748760.json",
+  "splitUnchanged": true,
+  "oldEditionsRetained": true,
+  "verification": "reports/rikushet-search-fix-2026-11-19/verification.json"
+}

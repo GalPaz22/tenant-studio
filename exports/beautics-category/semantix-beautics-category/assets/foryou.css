@@ -1,0 +1,10 @@
+.semantix-foryou { margin: 0 0 28px; animation: semantix-foryou-in .35s ease-out; }
+.semantix-foryou-title { font-size: 20px; font-weight: 700; margin: 0 0 12px; }
+/* One swipeable line of the store's own cards; the cards keep the theme's column widths. */
+.semantix-foryou .semantix-foryou-track { display: flex !important; flex-wrap: nowrap !important; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: thin; margin-bottom: 0; padding-bottom: 6px; }
+.semantix-foryou .semantix-foryou-track { gap: 16px; grid-template-columns: none !important; }
+.semantix-foryou .semantix-foryou-track > * { flex: 0 0 calc((100% - 48px) / 4) !important; width: auto !important; max-width: none !important; margin: 0 !important; position: relative; scroll-snap-align: start; float: none !important; clear: none !important; }
+@media (max-width: 991px) { .semantix-foryou .semantix-foryou-track > * { flex-basis: calc((100% - 32px) / 3) !important; } }
+@media (max-width: 767px) { .semantix-foryou .semantix-foryou-track { gap: 10px; } .semantix-foryou .semantix-foryou-track > * { flex-basis: 44% !important; } }
+@keyframes semantix-foryou-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .semantix-foryou { animation: none; } }

@@ -1,0 +1,3044 @@
+{
+  "experiment": {
+    "key": "semantix_takeover",
+    "label": "ניסוי החיפוש החכם",
+    "active": true,
+    "configuredSplit": {
+      "semantix": 0.5,
+      "native": 0.5
+    },
+    "revision": 10,
+    "configurationUpdatedAt": "2026-11-16T10:33:29.831Z"
+  },
+  "window": {
+    "from": "2026-11-16T10:33:29.831Z",
+    "to": "2026-11-21T19:01:57.897Z",
+    "cohortFrom": "2026-11-16T10:33:29.831Z",
+    "measurementId": "rikushet-search-2026-11-16-split-50",
+    "locked": true,
+    "timeZone": "Asia/Jerusalem"
+  },
+  "generatedAt": "2026-11-21T19:01:57.897Z",
+  "store": {
+    "dbName": "rikushet",
+    "name": "ריקושט",
+    "site": "rikushet.co.il",
+    "eyebrow": "RIKUSHET × SEMANTIX"
+  },
+  "groups": {
+    "semantix": {
+      "exposedVisitors": 12658,
+      "searches": 2417,
+      "searchers": 1220,
+      "clickedProducts": 831,
+      "addedProducts": 120,
+      "directAddedProducts": 0,
+      "clickEvents": 4524,
+      "linkedClickEvents": 914,
+      "cartEvents": 1090,
+      "linkedCartEvents": 133,
+      "excludedClicks": {
+        "missingIds": 3602,
+        "noMatchingSearch": 8
+      },
+      "excludedCarts": {
+        "missingIds": 944,
+        "noMatchingClick": 13
+      },
+      "productCartRate": 0.1444043321299639,
+      "clickLinkCoverage": 0.20203359858532272,
+      "cartLinkCoverage": 0.12201834862385322,
+      "queryTagCoverage": 1,
+      "searchIdCoverage": 1,
+      "medianElapsedMs": 1583,
+      "p95ElapsedMs": 3152,
+      "latencySamples": 2142,
+      "purchases": null,
+      "revenue": null
+    },
+    "native": {
+      "exposedVisitors": 13502,
+      "searches": 2274,
+      "searchers": 1133,
+      "clickedProducts": 417,
+      "addedProducts": 99,
+      "directAddedProducts": 0,
+      "clickEvents": 4758,
+      "linkedClickEvents": 464,
+      "cartEvents": 1339,
+      "linkedCartEvents": 105,
+      "excludedClicks": {
+        "missingIds": 4287,
+        "noMatchingSearch": 7
+      },
+      "excludedCarts": {
+        "missingIds": 1230,
+        "noMatchingClick": 4
+      },
+      "productCartRate": 0.23741007194244604,
+      "clickLinkCoverage": 0.0975199663724254,
+      "cartLinkCoverage": 0.07841672890216579,
+      "queryTagCoverage": 1,
+      "searchIdCoverage": 1,
+      "medianElapsedMs": null,
+      "p95ElapsedMs": null,
+      "latencySamples": 0,
+      "purchases": null,
+      "revenue": null
+    }
+  },
+  "orders": {
+    "available": true,
+    "complete": true,
+    "source": "checkout_events:checkout_completed:order-page",
+    "basis": "order-success-page",
+    "groups": {
+      "semantix": {
+        "measuredVisitors": 12659,
+        "orderingVisitors": 68,
+        "visitorOrderRate": 0.005371672327987993,
+        "reportedOrders": 68,
+        "searchLinkedOrders": 19,
+        "productLinkedOrders": 12,
+        "purchasedProducts": 12,
+        "productPurchaseRate": 0.01444043321299639,
+        "searchLinkCoverage": 0.27941176470588236
+      },
+      "native": {
+        "measuredVisitors": 13504,
+        "orderingVisitors": 72,
+        "visitorOrderRate": 0.00533175355450237,
+        "reportedOrders": 73,
+        "searchLinkedOrders": 12,
+        "productLinkedOrders": 1,
+        "purchasedProducts": 1,
+        "productPurchaseRate": 0.002398081534772182,
+        "searchLinkCoverage": 0.1643835616438356
+      }
+    },
+    "coverage": {
+      "completedEvents": 176,
+      "uniqueCompletedOrders": 176,
+      "duplicateEvents": 0,
+      "excluded": {
+        "missingSearchId": 100,
+        "unassignedOrConflictingArm": 35,
+        "noMatchingVisit": 9,
+        "noMatchingProductInteraction": 18,
+        "noMatchingSearch": 1
+      }
+    },
+    "note": "הזמנות שדווחו מעמוד ההצלחה. קישור דורש אותו מבקר, מזהה חיפוש וביקור; קישור מוצר דורש גם פריט הזמנה תואם ואינטראקציה קודמת בחיפוש. לא נכללים אימות תשלום, ביטולים או החזרים."
+  },
+  "searchConversion": {
+    "complete": true,
+    "window": {
+      "from": "2026-11-20T19:01:57.897Z",
+      "to": "2026-11-21T17:01:57.897Z",
+      "observedUntil": "2026-11-21T19:01:57.897Z",
+      "minimumFollowUpHours": 2,
+      "followUpHours": 2,
+      "outcomeWindow": "fixed-per-search"
+    },
+    "timing": {
+      "version": "server-request-start-v1",
+      "groups": {
+        "semantix": {
+          "serverStartedSearches": 247,
+          "legacyTimestampSearches": 0
+        },
+        "native": {
+          "serverStartedSearches": 301,
+          "legacyTimestampSearches": 0
+        }
+      }
+    },
+    "groups": {
+      "semantix": {
+        "searches": 247,
+        "cartedSearches": 16,
+        "searchCartRate": 0.06477732793522267,
+        "orderingSearches": 2,
+        "productOrderedSearches": 1
+      },
+      "native": {
+        "searches": 301,
+        "cartedSearches": 16,
+        "searchCartRate": 0.053156146179401995,
+        "orderingSearches": 2,
+        "productOrderedSearches": 0
+      }
+    },
+    "exclusions": {
+      "autocomplete": 44,
+      "immature": 97,
+      "ambiguous": 0
+    },
+    "comparison": {
+      "differencePP": 1.1621181755820678,
+      "relativeLift": 0.21862348178137658,
+      "interval95PP": [
+        -3.0620587422257866,
+        5.386295093389922
+      ],
+      "extraCartedSearches": 2.8704318936877073,
+      "inference": "descriptive-browser-clustered; attribution symmetry and causality not established"
+    },
+    "financialImpact": {
+      "currency": "ILS",
+      "observed": {
+        "semantix": {
+          "matchedProductValue": 318.44,
+          "valuedOrders": 1,
+          "missingValueOrders": 0
+        },
+        "native": {
+          "matchedProductValue": 0,
+          "valuedOrders": 0,
+          "missingValueOrders": 0
+        }
+      },
+      "incrementalRevenueStatus": "not-established",
+      "monthlyProjection": {
+        "status": "insufficient-data",
+        "days": 30,
+        "volume": {
+          "from": "2026-11-16T10:33:29.831Z",
+          "to": "2026-11-21T19:01:57.897Z",
+          "observedDays": 5.353102615740741,
+          "regularSearches": 3457,
+          "projectedSearches": 19373.811309919944,
+          "basis": "all eligible regular searches in both experiment arms; average since measurement start"
+        },
+        "extraCartedSearches": null,
+        "matchedProductValueEstimate": null,
+        "fullOrderValueEstimate": null,
+        "fullOrderValueInterval95": null,
+        "baselineOrderValuePerPurchasedSearch": null,
+        "baselineCartToProductOrderRate": null,
+        "assumption": "30-day projection over measured search traffic in both arms. Requires the observed cart uplift to persist and be causal, representative search volume, native purchase realization, and entire additional baskets to be incremental. Full order value includes products not proven to originate from search; it is a scenario, not measured incremental revenue."
+      },
+      "model": {
+        "status": "insufficient-data",
+        "estimate": null,
+        "interval95": null,
+        "baselineCartedSearches": 16,
+        "baselineCartedProductOrderedSearches": 0,
+        "baselineCartToProductOrderRate": null,
+        "baselineValuePerPurchasedSearch": null,
+        "scope": "current Semantix search volume; same analysis window; no full-traffic or monthly extrapolation",
+        "assumption": "If the observed cart-rate difference is causal and extra carted searches realize the native matched-product value per carted search."
+      }
+    }
+  },
+  "observedSplit": {
+    "semantix": 0.483868501529052,
+    "native": 0.516131498470948,
+    "visitors": 26160
+  },
+  "topProducts": [
+    {
+      "productId": "sku:gt10014_041",
+      "productName": "רצועה לנשק | רצועה לנשק ברק",
+      "semantix": {
+        "clicked": 12,
+        "added": 1
+      },
+      "native": {
+        "clicked": 7,
+        "added": 0
+      }
+    },
+    {
+      "productId": "sku:tn09_001",
+      "productName": "טבע נאות | אביב | נשים",
+      "semantix": {
+        "clicked": 13,
+        "added": 0
+      },
+      "native": {
+        "clicked": 4,
+        "added": 2
+      }
+    },
+    {
+      "productId": "sku:ds10663_041",
+      "productName": "מעיל פליז צבאי | נשים",
+      "semantix": {
+        "clicked": 6,
+        "added": 0
+      },
+      "native": {
+        "clicked": 10,
+        "added": 1
+      }
+    },
+    {
+      "productId": "sku:12014100003",
+      "productName": "שק שינה מעלות נוחות ’0’ צלסיוס | MUMMY 180 | שמאל",
+      "semantix": {
+        "clicked": 10,
+        "added": 0
+      },
+      "native": {
+        "clicked": 4,
+        "added": 0
+      }
+    },
+    {
+      "productId": "sku:tn08_001",
+      "productName": "טבע נאות | אביב | גברים",
+      "semantix": {
+        "clicked": 12,
+        "added": 2
+      },
+      "native": {
+        "clicked": 2,
+        "added": 0
+      }
+    },
+    {
+      "productId": "sku:ds10664_041",
+      "productName": "מעיל פליז צבאי | גברים",
+      "semantix": {
+        "clicked": 4,
+        "added": 1
+      },
+      "native": {
+        "clicked": 8,
+        "added": 2
+      }
+    },
+    {
+      "productId": "sku:20205300995",
+      "productName": "שעון ג׳י שוק | GD100-1A",
+      "semantix": {
+        "clicked": 8,
+        "added": 0
+      },
+      "native": {
+        "clicked": 1,
+        "added": 0
+      }
+    },
+    {
+      "productId": "sku:kg10322_041",
+      "productName": "Bayron Pro Softshell | מעיל",
+      "semantix": {
+        "clicked": 7,
+        "added": 2
+      },
+      "native": {
+        "clicked": 2,
+        "added": 0
+      }
+    },
+    {
+      "productId": "sku:kg10359_010",
+      "productName": "X ULTRA 5 MID GORE-TEX | נעלי נשים",
+      "semantix": {
+        "clicked": 3,
+        "added": 1
+      },
+      "native": {
+        "clicked": 6,
+        "added": 2
+      }
+    },
+    {
+      "productId": "sku:nm1639_010",
+      "productName": "גרב קומנדו | תרמולייט",
+      "semantix": {
+        "clicked": 7,
+        "added": 3
+      },
+      "native": {
+        "clicked": 2,
+        "added": 1
+      }
+    },
+    {
+      "productId": "sku:tn07_801",
+      "productName": "טבע נאות | שחר | גברים",
+      "semantix": {
+        "clicked": 8,
+        "added": 5
+      },
+      "native": {
+        "clicked": 1,
+        "added": 0
+      }
+    },
+    {
+      "productId": "sku:12158800015",
+      "productName": "שק שינה | שמאל |DS VORAS",
+      "semantix": {
+        "clicked": 6,
+        "added": 1
+      },
+      "native": {
+        "clicked": 2,
+        "added": 0
+      }
+    },
+    {
+      "productId": "sku:br10022_001",
+      "productName": "נעליים טקטיות לגברים | SOL",
+      "semantix": {
+        "clicked": 7,
+        "added": 1
+      },
+      "native": {
+        "clicked": 1,
+        "added": 0
+      }
+    },
+    {
+      "productId": "sku:br10022_084",
+      "productName": "נעליים טקטיות לגברים | SOL",
+      "semantix": {
+        "clicked": 2,
+        "added": 1
+      },
+      "native": {
+        "clicked": 6,
+        "added": 1
+      }
+    },
+    {
+      "productId": "sku:nm10328_001",
+      "productName": "מארז 2 חולצות מנדפות | לצבא | יוניסקס",
+      "semantix": {
+        "clicked": 7,
+        "added": 4
+      },
+      "native": {
+        "clicked": 1,
+        "added": 1
+      }
+    },
+    {
+      "productId": "sku:nm10444_010",
+      "productName": "מגבת מנדפת | עם סקוץ",
+      "semantix": {
+        "clicked": 7,
+        "added": 2
+      },
+      "native": {
+        "clicked": 1,
+        "added": 1
+      }
+    },
+    {
+      "productId": "sku:12114100008",
+      "productName": "שק שינה שמאל 5 מעלות | GN MUMMY light",
+      "semantix": {
+        "clicked": 4,
+        "added": 0
+      },
+      "native": {
+        "clicked": 3,
+        "added": 0
+      }
+    },
+    {
+      "productId": "sku:12201800001",
+      "productName": "מזרן מתקפל",
+      "semantix": {
+        "clicked": 5,
+        "added": 0
+      },
+      "native": {
+        "clicked": 2,
+        "added": 0
+      }
+    },
+    {
+      "productId": "sku:18701800001",
+      "productName": "שק כביסה",
+      "semantix": {
+        "clicked": 7,
+        "added": 2
+      },
+      "native": {
+        "clicked": 0,
+        "added": 0
+      }
+    },
+    {
+      "productId": "sku:20205300241",
+      "productName": "שעון יד ג׳י שוק | DW-9052-2",
+      "semantix": {
+        "clicked": 5,
+        "added": 0
+      },
+      "native": {
+        "clicked": 2,
+        "added": 1
+      }
+    },
+    {
+      "productId": "sku:nm5050_001",
+      "productName": "גרבי coolmax תרמולייט",
+      "semantix": {
+        "clicked": 7,
+        "added": 0
+      },
+      "native": {
+        "clicked": 0,
+        "added": 0
+      }
+    },
+    {
+      "productId": "sku:so101021_sty",
+      "productName": "סנדלי שורש לגברים | סטרים",
+      "semantix": {
+        "clicked": 6,
+        "added": 0
+      },
+      "native": {
+        "clicked": 1,
+        "added": 0
+      }
+    },
+    {
+      "productId": "sku:12105200013",
+      "productName": "Deuter Dreamlite 500 שק שינה",
+      "semantix": {
+        "clicked": 3,
+        "added": 0
+      },
+      "native": {
+        "clicked": 3,
+        "added": 0
+      }
+    },
+    {
+      "productId": "sku:12114100009",
+      "productName": "שק שינה ימין | GN MUMMY light",
+      "semantix": {
+        "clicked": 3,
+        "added": 0
+      },
+      "native": {
+        "clicked": 3,
+        "added": 0
+      }
+    },
+    {
+      "productId": "sku:18605300314",
+      "productName": "אולר לדרמן | REV",
+      "semantix": {
+        "clicked": 4,
+        "added": 2
+      },
+      "native": {
+        "clicked": 2,
+        "added": 0
+      }
+    },
+    {
+      "productId": "sku:18715700015",
+      "productName": "חוגרון שחור",
+      "semantix": {
+        "clicked": 5,
+        "added": 1
+      },
+      "native": {
+        "clicked": 1,
+        "added": 0
+      }
+    },
+    {
+      "productId": "sku:24558800359",
+      "productName": "חם צוואר | מיקרו פליס",
+      "semantix": {
+        "clicked": 3,
+        "added": 1
+      },
+      "native": {
+        "clicked": 3,
+        "added": 2
+      }
+    },
+    {
+      "productId": "sku:bp1017_041",
+      "productName": "מכנס טקטי | ירוק",
+      "semantix": {
+        "clicked": 5,
+        "added": 0
+      },
+      "native": {
+        "clicked": 1,
+        "added": 0
+      }
+    },
+    {
+      "productId": "sku:ch10004_001",
+      "productName": "תרמיל גב | Osprey | Atmos AG 65",
+      "semantix": {
+        "clicked": 5,
+        "added": 1
+      },
+      "native": {
+        "clicked": 1,
+        "added": 1
+      }
+    },
+    {
+      "productId": "sku:nm10404_041",
+      "productName": "חולצה תרמית יוניסקס | חימום ונוחות מושלמת לכל תנאי מזג האוויר",
+      "semantix": {
+        "clicked": 4,
+        "added": 0
+      },
+      "native": {
+        "clicked": 2,
+        "added": 2
+      }
+    }
+  ],
+  "daily": [
+    {
+      "day": "2026-11-16",
+      "semantixSearches": 270,
+      "nativeSearches": 262
+    },
+    {
+      "day": "2026-11-17",
+      "semantixSearches": 414,
+      "nativeSearches": 428
+    },
+    {
+      "day": "2026-11-18",
+      "semantixSearches": 482,
+      "nativeSearches": 316
+    },
+    {
+      "day": "2026-11-19",
+      "semantixSearches": 434,
+      "nativeSearches": 472
+    },
+    {
+      "day": "2026-11-20",
+      "semantixSearches": 416,
+      "nativeSearches": 420
+    },
+    {
+      "day": "2026-11-21",
+      "semantixSearches": 401,
+      "nativeSearches": 376
+    }
+  ],
+  "topQueries": [
+    {
+      "query": "שק שינה",
+      "semantix": 54,
+      "native": 59
+    },
+    {
+      "query": "תרמי",
+      "semantix": 62,
+      "native": 45
+    },
+    {
+      "query": "שעון",
+      "semantix": 91,
+      "native": 0
+    },
+    {
+      "query": "כפפות",
+      "semantix": 37,
+      "native": 27
+    },
+    {
+      "query": "פליז",
+      "semantix": 32,
+      "native": 24
+    },
+    {
+      "query": "מעיל",
+      "semantix": 24,
+      "native": 31
+    },
+    {
+      "query": "צופים",
+      "semantix": 21,
+      "native": 27
+    },
+    {
+      "query": "חגורה",
+      "semantix": 26,
+      "native": 22
+    },
+    {
+      "query": "the north face",
+      "semantix": 18,
+      "native": 21
+    },
+    {
+      "query": "טבע נאות",
+      "semantix": 38,
+      "native": 0
+    },
+    {
+      "query": "מגבת",
+      "semantix": 21,
+      "native": 17
+    },
+    {
+      "query": "סופטשל",
+      "semantix": 15,
+      "native": 23
+    },
+    {
+      "query": "אוהל",
+      "semantix": 14,
+      "native": 20
+    },
+    {
+      "query": "כומתה",
+      "semantix": 19,
+      "native": 14
+    },
+    {
+      "query": "רצועה לנשק",
+      "semantix": 14,
+      "native": 18
+    },
+    {
+      "query": "חימום",
+      "semantix": 16,
+      "native": 15
+    },
+    {
+      "query": "דרגות",
+      "semantix": 18,
+      "native": 12
+    },
+    {
+      "query": "שקיות חימום",
+      "semantix": 13,
+      "native": 17
+    },
+    {
+      "query": "פנס ראש",
+      "semantix": 15,
+      "native": 14
+    },
+    {
+      "query": "חאקי",
+      "semantix": 11,
+      "native": 17
+    }
+  ],
+  "measurement": {
+    "status": "collecting",
+    "productAttribution": "confirmed-search-product-v2",
+    "complete": true,
+    "exposureEvents": 39705,
+    "includedExposureEvents": 30380,
+    "exposureCoverage": 0.7651429291021282,
+    "conflictingVisitors": 1682,
+    "unattributedSearches": 1287,
+    "purchaseTracking": false,
+    "orderTracking": true,
+    "note": "תוצאות ראשוניות המבוססות על פעילות שניתן לשייך בעקביות. עדיין אין מסקנה על יתרון של אחת הקבוצות.",
+    "cartSource": "tracking_events:add_to_cart_confirmed",
+    "startedAt": "2026-11-16T10:33:29.831Z",
+    "historicalAccess": false,
+    "readerVersion": "complete-cursor-v1",
+    "searchTimingVersion": "server-request-start-v1",
+    "sources": {
+      "queries": {
+        "available": true,
+        "truncated": false,
+        "rows": 5978
+      },
+      "confirmedCarts": {
+        "available": true,
+        "truncated": false,
+        "rows": 3318
+      },
+      "checkoutEvidence": {
+        "available": true,
+        "truncated": false,
+        "rows": 0
+      },
+      "orders": {
+        "available": true,
+        "truncated": false,
+        "rows": 176
+      },
+      "exposures": {
+        "available": true,
+        "truncated": false,
+        "rows": 39705,
+        "groupedRows": 34985
+      },
+      "product_clicks": {
+        "available": true,
+        "truncated": false,
+        "rows": 14109
+      },
+      "productIdentity": {
+        "available": true,
+        "truncated": false,
+        "rows": 1100
+      }
+    }
+  },
+  "purchases": {
+    "version": "exact-product-same-visit-24h-v1",
+    "complete": true,
+    "window": {
+      "from": "2026-11-16T10:33:29.831Z",
+      "to": "2026-11-20T19:01:57.897Z",
+      "observedUntil": "2026-11-21T19:01:57.897Z",
+      "followUpHours": 24
+    },
+    "groups": {
+      "semantix": {
+        "searches": 1709,
+        "browsers": 1169,
+        "visits": 1280,
+        "clickedSearches": 422,
+        "cartedSearches": 86,
+        "purchasedSearches": 11,
+        "orders": 10,
+        "confirmedCartOrders": 9,
+        "purchaseRate": 0.006436512580456407,
+        "matchedOrderLines": 12,
+        "value": [
+          {
+            "currency": "ILS",
+            "amount": 2933.92
+          }
+        ],
+        "unknownValueLines": 0,
+        "products": [
+          "טבע נאות | שחר | גברים",
+          "מגף עבודה | דגם 587 | שחור רסטיק | גברים",
+          "משחת נעליים | שחורה קטנה",
+          "פליס נשים | עם רוכסן | 100 GLACIER",
+          "מעיל מיקרו פליז לנשים | Fast Trek II"
+        ]
+      },
+      "native": {
+        "searches": 1950,
+        "browsers": 1191,
+        "visits": 1302,
+        "clickedSearches": 299,
+        "cartedSearches": 92,
+        "purchasedSearches": 10,
+        "orders": 8,
+        "confirmedCartOrders": 6,
+        "purchaseRate": 0.005128205128205128,
+        "matchedOrderLines": 12,
+        "value": [
+          {
+            "currency": "ILS",
+            "amount": 2011.25
+          }
+        ],
+        "unknownValueLines": 0,
+        "products": [
+          "כירת גז ניידת",
+          "צידנית 40 ליטר | תחתית קשיחה | לקמפינג",
+          "ציליה לים | Otentik Large\n גודל הצללה: 2.3 על 2.3 מטר",
+          "כפכפים | LIMESTONE",
+          "אבן אש CACTUS קקטוס"
+        ]
+      }
+    },
+    "typed": {
+      "semantix": {
+        "searches": null,
+        "browsers": 1266,
+        "visits": 1388,
+        "clickedSearches": 227,
+        "cartedSearches": 42,
+        "purchasedSearches": 7,
+        "orders": 6,
+        "confirmedCartOrders": 6,
+        "purchaseRate": null,
+        "matchedOrderLines": 8,
+        "value": [
+          {
+            "currency": "ILS",
+            "amount": 1235.64
+          }
+        ],
+        "unknownValueLines": 0,
+        "products": [
+          "תחתון בוקסר ארוך | PRO | מנדף זיעה",
+          "שק כביסה",
+          "נעלי ריצה | Challenger 8 | גברים",
+          "מארז 2 חולצות מנדפות | לצבא | יוניסקס",
+          "מארז 5 זוגות גרבי לחייל ולחיילת | אנטי בקטריאלי"
+        ]
+      },
+      "native": {
+        "searches": null,
+        "browsers": 1191,
+        "visits": 1302,
+        "clickedSearches": 0,
+        "cartedSearches": 0,
+        "purchasedSearches": 0,
+        "orders": 0,
+        "confirmedCartOrders": 0,
+        "purchaseRate": null,
+        "matchedOrderLines": 0,
+        "value": [],
+        "unknownValueLines": 0,
+        "products": []
+      }
+    },
+    "totals": {
+      "semantix": {
+        "searches": 1877,
+        "browsers": 1266,
+        "visits": 1388,
+        "clickedSearches": 618,
+        "cartedSearches": 126,
+        "purchasedSearches": 18,
+        "orders": 14,
+        "confirmedCartOrders": 13,
+        "purchaseRate": null,
+        "matchedOrderLines": 20,
+        "value": [
+          {
+            "currency": "ILS",
+            "amount": 4169.56
+          }
+        ],
+        "unknownValueLines": 0,
+        "products": [
+          "טבע נאות | שחר | גברים",
+          "מגף עבודה | דגם 587 | שחור רסטיק | גברים",
+          "משחת נעליים | שחורה קטנה",
+          "תחתון בוקסר ארוך | PRO | מנדף זיעה",
+          "שק כביסה"
+        ]
+      },
+      "native": {
+        "searches": 1950,
+        "browsers": 1191,
+        "visits": 1302,
+        "clickedSearches": 299,
+        "cartedSearches": 92,
+        "purchasedSearches": 10,
+        "orders": 8,
+        "confirmedCartOrders": 6,
+        "purchaseRate": null,
+        "matchedOrderLines": 12,
+        "value": [
+          {
+            "currency": "ILS",
+            "amount": 2011.25
+          }
+        ],
+        "unknownValueLines": 0,
+        "products": [
+          "כירת גז ניידת",
+          "צידנית 40 ליטר | תחתית קשיחה | לקמפינג",
+          "ציליה לים | Otentik Large\n גודל הצללה: 2.3 על 2.3 מטר",
+          "כפכפים | LIMESTONE",
+          "אבן אש CACTUS קקטוס"
+        ]
+      }
+    },
+    "recent": {
+      "semantix": {
+        "pendingSearches": 346
+      },
+      "native": {
+        "pendingSearches": 439
+      }
+    },
+    "queries": [
+      {
+        "query": "תרמי",
+        "semantix": {
+          "searches": 39,
+          "browsers": 30,
+          "visits": 39,
+          "clickedSearches": 4,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 38,
+          "browsers": 34,
+          "visits": 36,
+          "clickedSearches": 14,
+          "cartedSearches": 2,
+          "purchasedSearches": 1,
+          "orders": 1,
+          "confirmedCartOrders": 1,
+          "purchaseRate": 0.02631578947368421,
+          "matchedOrderLines": 2,
+          "value": [
+            {
+              "currency": "ILS",
+              "amount": 369.55
+            }
+          ],
+          "unknownValueLines": 0,
+          "products": [
+            "חולצה תרמית Olympus | יוניסקס",
+            "מכנס תרמי | יונסיקס | SILVER IONS"
+          ]
+        }
+      },
+      {
+        "query": "שק שינה",
+        "semantix": {
+          "searches": 21,
+          "browsers": 21,
+          "visits": 21,
+          "clickedSearches": 10,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 35,
+          "browsers": 28,
+          "visits": 35,
+          "clickedSearches": 14,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "שעון",
+        "semantix": {
+          "searches": 53,
+          "browsers": 42,
+          "visits": 53,
+          "clickedSearches": 16,
+          "cartedSearches": 3,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 0,
+          "browsers": 0,
+          "visits": 0,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": null,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "מעיל",
+        "semantix": {
+          "searches": 21,
+          "browsers": 20,
+          "visits": 21,
+          "clickedSearches": 6,
+          "cartedSearches": 1,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 28,
+          "browsers": 22,
+          "visits": 23,
+          "clickedSearches": 7,
+          "cartedSearches": 2,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "כפפות",
+        "semantix": {
+          "searches": 18,
+          "browsers": 17,
+          "visits": 18,
+          "clickedSearches": 10,
+          "cartedSearches": 2,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 28,
+          "browsers": 18,
+          "visits": 25,
+          "clickedSearches": 5,
+          "cartedSearches": 3,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "צופים",
+        "semantix": {
+          "searches": 12,
+          "browsers": 12,
+          "visits": 12,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 32,
+          "browsers": 24,
+          "visits": 26,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "פליז",
+        "semantix": {
+          "searches": 20,
+          "browsers": 18,
+          "visits": 19,
+          "clickedSearches": 10,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 23,
+          "browsers": 22,
+          "visits": 22,
+          "clickedSearches": 7,
+          "cartedSearches": 2,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "אוהל",
+        "semantix": {
+          "searches": 18,
+          "browsers": 14,
+          "visits": 18,
+          "clickedSearches": 4,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 17,
+          "browsers": 17,
+          "visits": 17,
+          "clickedSearches": 7,
+          "cartedSearches": 1,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "חימום",
+        "semantix": {
+          "searches": 15,
+          "browsers": 13,
+          "visits": 14,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 16,
+          "browsers": 12,
+          "visits": 13,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "חגורה",
+        "semantix": {
+          "searches": 16,
+          "browsers": 15,
+          "visits": 16,
+          "clickedSearches": 7,
+          "cartedSearches": 1,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 14,
+          "browsers": 13,
+          "visits": 13,
+          "clickedSearches": 3,
+          "cartedSearches": 1,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "חאקי",
+        "semantix": {
+          "searches": 9,
+          "browsers": 8,
+          "visits": 8,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 20,
+          "browsers": 17,
+          "visits": 17,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "סופטשל",
+        "semantix": {
+          "searches": 12,
+          "browsers": 11,
+          "visits": 11,
+          "clickedSearches": 4,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 16,
+          "browsers": 12,
+          "visits": 12,
+          "clickedSearches": 4,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "טרמי",
+        "semantix": {
+          "searches": 10,
+          "browsers": 10,
+          "visits": 10,
+          "clickedSearches": 3,
+          "cartedSearches": 1,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 18,
+          "browsers": 15,
+          "visits": 16,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "כומתה",
+        "semantix": {
+          "searches": 15,
+          "browsers": 14,
+          "visits": 15,
+          "clickedSearches": 5,
+          "cartedSearches": 1,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 11,
+          "browsers": 11,
+          "visits": 11,
+          "clickedSearches": 9,
+          "cartedSearches": 3,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "מגבת",
+        "semantix": {
+          "searches": 11,
+          "browsers": 11,
+          "visits": 11,
+          "clickedSearches": 5,
+          "cartedSearches": 2,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 15,
+          "browsers": 14,
+          "visits": 15,
+          "clickedSearches": 3,
+          "cartedSearches": 1,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "שקיות חימום",
+        "semantix": {
+          "searches": 11,
+          "browsers": 10,
+          "visits": 10,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 15,
+          "browsers": 13,
+          "visits": 14,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "טבע נאות",
+        "semantix": {
+          "searches": 25,
+          "browsers": 24,
+          "visits": 25,
+          "clickedSearches": 14,
+          "cartedSearches": 5,
+          "purchasedSearches": 1,
+          "orders": 1,
+          "confirmedCartOrders": 1,
+          "purchaseRate": 0.04,
+          "matchedOrderLines": 1,
+          "value": [
+            {
+              "currency": "ILS",
+              "amount": 328.93
+            }
+          ],
+          "unknownValueLines": 0,
+          "products": [
+            "טבע נאות | שחר | גברים"
+          ]
+        },
+        "native": {
+          "searches": 0,
+          "browsers": 0,
+          "visits": 0,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": null,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "סכין",
+        "semantix": {
+          "searches": 11,
+          "browsers": 10,
+          "visits": 11,
+          "clickedSearches": 1,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 14,
+          "browsers": 14,
+          "visits": 14,
+          "clickedSearches": 2,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "columbia",
+        "semantix": {
+          "searches": 6,
+          "browsers": 5,
+          "visits": 6,
+          "clickedSearches": 3,
+          "cartedSearches": 1,
+          "purchasedSearches": 1,
+          "orders": 1,
+          "confirmedCartOrders": 1,
+          "purchaseRate": 0.16666666666666666,
+          "matchedOrderLines": 1,
+          "value": [
+            {
+              "currency": "ILS",
+              "amount": 202.43
+            }
+          ],
+          "unknownValueLines": 0,
+          "products": [
+            "מעיל מיקרו פליז לנשים | Fast Trek II"
+          ]
+        },
+        "native": {
+          "searches": 19,
+          "browsers": 10,
+          "visits": 11,
+          "clickedSearches": 3,
+          "cartedSearches": 2,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "דרגות",
+        "semantix": {
+          "searches": 15,
+          "browsers": 15,
+          "visits": 15,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 8,
+          "browsers": 8,
+          "visits": 8,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "the north face",
+        "semantix": {
+          "searches": 10,
+          "browsers": 8,
+          "visits": 9,
+          "clickedSearches": 6,
+          "cartedSearches": 2,
+          "purchasedSearches": 1,
+          "orders": 1,
+          "confirmedCartOrders": 1,
+          "purchaseRate": 0.1,
+          "matchedOrderLines": 1,
+          "value": [
+            {
+              "currency": "ILS",
+              "amount": 209.94
+            }
+          ],
+          "unknownValueLines": 0,
+          "products": [
+            "פליס נשים | עם רוכסן | 100 GLACIER"
+          ]
+        },
+        "native": {
+          "searches": 12,
+          "browsers": 5,
+          "visits": 6,
+          "clickedSearches": 2,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "אולר",
+        "semantix": {
+          "searches": 10,
+          "browsers": 9,
+          "visits": 9,
+          "clickedSearches": 1,
+          "cartedSearches": 1,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 11,
+          "browsers": 9,
+          "visits": 11,
+          "clickedSearches": 2,
+          "cartedSearches": 1,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "lowa",
+        "semantix": {
+          "searches": 6,
+          "browsers": 6,
+          "visits": 6,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 14,
+          "browsers": 12,
+          "visits": 12,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "רצועה לנשק",
+        "semantix": {
+          "searches": 9,
+          "browsers": 8,
+          "visits": 9,
+          "clickedSearches": 5,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 9,
+          "browsers": 9,
+          "visits": 9,
+          "clickedSearches": 4,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "גז",
+        "semantix": {
+          "searches": 10,
+          "browsers": 8,
+          "visits": 10,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 7,
+          "browsers": 6,
+          "visits": 6,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "אביבית",
+        "semantix": {
+          "searches": 8,
+          "browsers": 8,
+          "visits": 8,
+          "clickedSearches": 2,
+          "cartedSearches": 1,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 8,
+          "browsers": 8,
+          "visits": 8,
+          "clickedSearches": 4,
+          "cartedSearches": 3,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "בלנסטון",
+        "semantix": {
+          "searches": 9,
+          "browsers": 9,
+          "visits": 9,
+          "clickedSearches": 2,
+          "cartedSearches": 1,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 7,
+          "browsers": 7,
+          "visits": 7,
+          "clickedSearches": 3,
+          "cartedSearches": 1,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "חולצה תרמית",
+        "semantix": {
+          "searches": 8,
+          "browsers": 8,
+          "visits": 8,
+          "clickedSearches": 4,
+          "cartedSearches": 3,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 8,
+          "browsers": 7,
+          "visits": 8,
+          "clickedSearches": 3,
+          "cartedSearches": 1,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "חם צוואר",
+        "semantix": {
+          "searches": 4,
+          "browsers": 4,
+          "visits": 4,
+          "clickedSearches": 2,
+          "cartedSearches": 1,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 12,
+          "browsers": 10,
+          "visits": 12,
+          "clickedSearches": 4,
+          "cartedSearches": 2,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "סוודר",
+        "semantix": {
+          "searches": 10,
+          "browsers": 9,
+          "visits": 9,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 6,
+          "browsers": 5,
+          "visits": 5,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "osprey",
+        "semantix": {
+          "searches": 8,
+          "browsers": 8,
+          "visits": 8,
+          "clickedSearches": 3,
+          "cartedSearches": 1,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 8,
+          "browsers": 8,
+          "visits": 8,
+          "clickedSearches": 1,
+          "cartedSearches": 1,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "desert snow",
+        "semantix": {
+          "searches": 10,
+          "browsers": 9,
+          "visits": 9,
+          "clickedSearches": 1,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 5,
+          "browsers": 4,
+          "visits": 4,
+          "clickedSearches": 1,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "שעונים",
+        "semantix": {
+          "searches": 8,
+          "browsers": 7,
+          "visits": 8,
+          "clickedSearches": 4,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 7,
+          "browsers": 7,
+          "visits": 7,
+          "clickedSearches": 1,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "פנס",
+        "semantix": {
+          "searches": 6,
+          "browsers": 5,
+          "visits": 5,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 9,
+          "browsers": 8,
+          "visits": 8,
+          "clickedSearches": 1,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "גרביים",
+        "semantix": {
+          "searches": 15,
+          "browsers": 12,
+          "visits": 15,
+          "clickedSearches": 9,
+          "cartedSearches": 5,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 0,
+          "browsers": 0,
+          "visits": 0,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": null,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "לדרמן",
+        "semantix": {
+          "searches": 15,
+          "browsers": 14,
+          "visits": 15,
+          "clickedSearches": 4,
+          "cartedSearches": 2,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 0,
+          "browsers": 0,
+          "visits": 0,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": null,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "לואה",
+        "semantix": {
+          "searches": 8,
+          "browsers": 7,
+          "visits": 7,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 6,
+          "browsers": 6,
+          "visits": 6,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "סנדלי שורש",
+        "semantix": {
+          "searches": 7,
+          "browsers": 6,
+          "visits": 6,
+          "clickedSearches": 4,
+          "cartedSearches": 1,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 7,
+          "browsers": 5,
+          "visits": 6,
+          "clickedSearches": 1,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "מזוודה",
+        "semantix": {
+          "searches": 5,
+          "browsers": 4,
+          "visits": 5,
+          "clickedSearches": 1,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 9,
+          "browsers": 8,
+          "visits": 9,
+          "clickedSearches": 2,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "פנס ראש",
+        "semantix": {
+          "searches": 9,
+          "browsers": 9,
+          "visits": 9,
+          "clickedSearches": 4,
+          "cartedSearches": 4,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 5,
+          "browsers": 5,
+          "visits": 5,
+          "clickedSearches": 1,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "טבע",
+        "semantix": {
+          "searches": 6,
+          "browsers": 5,
+          "visits": 5,
+          "clickedSearches": 2,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 3,
+          "browsers": 3,
+          "visits": 3,
+          "clickedSearches": 3,
+          "cartedSearches": 1,
+          "purchasedSearches": 1,
+          "orders": 1,
+          "confirmedCartOrders": 1,
+          "purchaseRate": 0.3333333333333333,
+          "matchedOrderLines": 1,
+          "value": [
+            {
+              "currency": "ILS",
+              "amount": 352.42
+            }
+          ],
+          "unknownValueLines": 0,
+          "products": [
+            "טבע נאות | שחר | גברים"
+          ]
+        }
+      },
+      {
+        "query": "חולצות",
+        "semantix": {
+          "searches": 4,
+          "browsers": 3,
+          "visits": 3,
+          "clickedSearches": 3,
+          "cartedSearches": 3,
+          "purchasedSearches": 1,
+          "orders": 1,
+          "confirmedCartOrders": 1,
+          "purchaseRate": 0.25,
+          "matchedOrderLines": 1,
+          "value": [
+            {
+              "currency": "ILS",
+              "amount": 36.7
+            }
+          ],
+          "unknownValueLines": 0,
+          "products": [
+            "מארז 2 חולצות מנדפות | לצבא | יוניסקס"
+          ]
+        },
+        "native": {
+          "searches": 5,
+          "browsers": 4,
+          "visits": 4,
+          "clickedSearches": 3,
+          "cartedSearches": 2,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "צידנית",
+        "semantix": {
+          "searches": 3,
+          "browsers": 3,
+          "visits": 3,
+          "clickedSearches": 1,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 5,
+          "browsers": 4,
+          "visits": 5,
+          "clickedSearches": 1,
+          "cartedSearches": 1,
+          "purchasedSearches": 1,
+          "orders": 1,
+          "confirmedCartOrders": 1,
+          "purchaseRate": 0.2,
+          "matchedOrderLines": 1,
+          "value": [
+            {
+              "currency": "ILS",
+              "amount": 105.84
+            }
+          ],
+          "unknownValueLines": 0,
+          "products": [
+            "צידנית 40 ליטר | תחתית קשיחה | לקמפינג"
+          ]
+        }
+      },
+      {
+        "query": "תרמיל",
+        "semantix": {
+          "searches": 2,
+          "browsers": 2,
+          "visits": 2,
+          "clickedSearches": 1,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 4,
+          "browsers": 4,
+          "visits": 4,
+          "clickedSearches": 3,
+          "cartedSearches": 2,
+          "purchasedSearches": 1,
+          "orders": 1,
+          "confirmedCartOrders": 1,
+          "purchaseRate": 0.25,
+          "matchedOrderLines": 1,
+          "value": [
+            {
+              "currency": "ILS",
+              "amount": 269.93
+            }
+          ],
+          "unknownValueLines": 0,
+          "products": [
+            "תיק טיולים וחיילים | 90 ליטר"
+          ]
+        }
+      },
+      {
+        "query": "בלנדסטון",
+        "semantix": {
+          "searches": 3,
+          "browsers": 3,
+          "visits": 3,
+          "clickedSearches": 1,
+          "cartedSearches": 1,
+          "purchasedSearches": 1,
+          "orders": 1,
+          "confirmedCartOrders": 1,
+          "purchaseRate": 0.3333333333333333,
+          "matchedOrderLines": 1,
+          "value": [
+            {
+              "currency": "ILS",
+              "amount": 512.92
+            }
+          ],
+          "unknownValueLines": 0,
+          "products": [
+            "מגף עבודה | דגם 587 | שחור רסטיק | גברים"
+          ]
+        },
+        "native": {
+          "searches": 2,
+          "browsers": 2,
+          "visits": 2,
+          "clickedSearches": 2,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "משחת נעליים",
+        "semantix": {
+          "searches": 2,
+          "browsers": 2,
+          "visits": 2,
+          "clickedSearches": 2,
+          "cartedSearches": 1,
+          "purchasedSearches": 1,
+          "orders": 1,
+          "confirmedCartOrders": 1,
+          "purchaseRate": 0.5,
+          "matchedOrderLines": 1,
+          "value": [
+            {
+              "currency": "ILS",
+              "amount": 18.03
+            }
+          ],
+          "unknownValueLines": 0,
+          "products": [
+            "משחת נעליים | שחורה קטנה"
+          ]
+        },
+        "native": {
+          "searches": 3,
+          "browsers": 3,
+          "visits": 3,
+          "clickedSearches": 1,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "limestone",
+        "semantix": {
+          "searches": 1,
+          "browsers": 1,
+          "visits": 1,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 2,
+          "browsers": 1,
+          "visits": 2,
+          "clickedSearches": 2,
+          "cartedSearches": 1,
+          "purchasedSearches": 1,
+          "orders": 1,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0.5,
+          "matchedOrderLines": 1,
+          "value": [
+            {
+              "currency": "ILS",
+              "amount": 49.77
+            }
+          ],
+          "unknownValueLines": 0,
+          "products": [
+            "כפכפים | LIMESTONE"
+          ]
+        }
+      },
+      {
+        "query": "אבן אש",
+        "semantix": {
+          "searches": 0,
+          "browsers": 0,
+          "visits": 0,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": null,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 2,
+          "browsers": 2,
+          "visits": 2,
+          "clickedSearches": 2,
+          "cartedSearches": 2,
+          "purchasedSearches": 1,
+          "orders": 1,
+          "confirmedCartOrders": 1,
+          "purchaseRate": 0.5,
+          "matchedOrderLines": 1,
+          "value": [
+            {
+              "currency": "ILS",
+              "amount": 18.84
+            }
+          ],
+          "unknownValueLines": 0,
+          "products": [
+            "אבן אש CACTUS קקטוס"
+          ]
+        }
+      },
+      {
+        "query": "cooper",
+        "semantix": {
+          "searches": 0,
+          "browsers": 0,
+          "visits": 0,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": null,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 2,
+          "browsers": 1,
+          "visits": 2,
+          "clickedSearches": 2,
+          "cartedSearches": 1,
+          "purchasedSearches": 1,
+          "orders": 1,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0.5,
+          "matchedOrderLines": 2,
+          "value": [
+            {
+              "currency": "ILS",
+              "amount": 404.85
+            }
+          ],
+          "unknownValueLines": 0,
+          "products": [
+            "מעיל סופטשל | COOPER | יוניסקס"
+          ]
+        }
+      },
+      {
+        "query": "hydroflask",
+        "semantix": {
+          "searches": 1,
+          "browsers": 1,
+          "visits": 1,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 0,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 1,
+          "browsers": 1,
+          "visits": 1,
+          "clickedSearches": 1,
+          "cartedSearches": 1,
+          "purchasedSearches": 1,
+          "orders": 1,
+          "confirmedCartOrders": 1,
+          "purchaseRate": 1,
+          "matchedOrderLines": 1,
+          "value": [
+            {
+              "currency": "ILS",
+              "amount": 126.86
+            }
+          ],
+          "unknownValueLines": 0,
+          "products": [
+            "בקבוק שתייה טרמי | 532 מ״ל | פיה סטנדרטית עם ידית"
+          ]
+        }
+      },
+      {
+        "query": "ציליה",
+        "semantix": {
+          "searches": 0,
+          "browsers": 0,
+          "visits": 0,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": null,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 1,
+          "browsers": 1,
+          "visits": 1,
+          "clickedSearches": 1,
+          "cartedSearches": 1,
+          "purchasedSearches": 1,
+          "orders": 1,
+          "confirmedCartOrders": 1,
+          "purchaseRate": 1,
+          "matchedOrderLines": 1,
+          "value": [
+            {
+              "currency": "ILS",
+              "amount": 231.99
+            }
+          ],
+          "unknownValueLines": 0,
+          "products": [
+            "ציליה לים | Otentik Large\n גודל הצללה: 2.3 על 2.3 מטר"
+          ]
+        }
+      },
+      {
+        "query": "כירת גז",
+        "semantix": {
+          "searches": 0,
+          "browsers": 0,
+          "visits": 0,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": null,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        },
+        "native": {
+          "searches": 1,
+          "browsers": 1,
+          "visits": 1,
+          "clickedSearches": 1,
+          "cartedSearches": 1,
+          "purchasedSearches": 1,
+          "orders": 1,
+          "confirmedCartOrders": 1,
+          "purchaseRate": 1,
+          "matchedOrderLines": 1,
+          "value": [
+            {
+              "currency": "ILS",
+              "amount": 81.2
+            }
+          ],
+          "unknownValueLines": 0,
+          "products": [
+            "כירת גז ניידת"
+          ]
+        }
+      },
+      {
+        "query": "גרביים מצמר מרינו",
+        "semantix": {
+          "searches": 1,
+          "browsers": 1,
+          "visits": 1,
+          "clickedSearches": 1,
+          "cartedSearches": 0,
+          "purchasedSearches": 1,
+          "orders": 1,
+          "confirmedCartOrders": 0,
+          "purchaseRate": 1,
+          "matchedOrderLines": 1,
+          "value": [
+            {
+              "currency": "ILS",
+              "amount": 154.04
+            }
+          ],
+          "unknownValueLines": 0,
+          "products": [
+            "גרב ULTRA PRO"
+          ]
+        },
+        "native": {
+          "searches": 0,
+          "browsers": 0,
+          "visits": 0,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": null,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "מעיל גשם לגברים",
+        "semantix": {
+          "searches": 1,
+          "browsers": 1,
+          "visits": 1,
+          "clickedSearches": 1,
+          "cartedSearches": 1,
+          "purchasedSearches": 1,
+          "orders": 1,
+          "confirmedCartOrders": 1,
+          "purchaseRate": 1,
+          "matchedOrderLines": 1,
+          "value": [
+            {
+              "currency": "ILS",
+              "amount": 0
+            }
+          ],
+          "unknownValueLines": 0,
+          "products": [
+            "מעיל גשם לגברים | Resolve Insulated"
+          ]
+        },
+        "native": {
+          "searches": 0,
+          "browsers": 0,
+          "visits": 0,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": null,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "ג'ק וולפסקין",
+        "semantix": {
+          "searches": 1,
+          "browsers": 1,
+          "visits": 1,
+          "clickedSearches": 1,
+          "cartedSearches": 1,
+          "purchasedSearches": 1,
+          "orders": 1,
+          "confirmedCartOrders": 1,
+          "purchaseRate": 1,
+          "matchedOrderLines": 2,
+          "value": [
+            {
+              "currency": "ILS",
+              "amount": 934.38
+            }
+          ],
+          "unknownValueLines": 0,
+          "products": [
+            "מעיל נשים | Heidelstein Ins Jkt W"
+          ]
+        },
+        "native": {
+          "searches": 0,
+          "browsers": 0,
+          "visits": 0,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": null,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "כפפות נורא פייס",
+        "semantix": {
+          "searches": 1,
+          "browsers": 1,
+          "visits": 1,
+          "clickedSearches": 1,
+          "cartedSearches": 1,
+          "purchasedSearches": 1,
+          "orders": 1,
+          "confirmedCartOrders": 1,
+          "purchaseRate": 1,
+          "matchedOrderLines": 1,
+          "value": [
+            {
+              "currency": "ILS",
+              "amount": 148.43
+            }
+          ],
+          "unknownValueLines": 0,
+          "products": [
+            "כפפות טאץ׳ | Etip™ Recycled | יוניסקס"
+          ]
+        },
+        "native": {
+          "searches": 0,
+          "browsers": 0,
+          "visits": 0,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": null,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      },
+      {
+        "query": "g sh",
+        "semantix": {
+          "searches": 1,
+          "browsers": 1,
+          "visits": 1,
+          "clickedSearches": 1,
+          "cartedSearches": 1,
+          "purchasedSearches": 1,
+          "orders": 1,
+          "confirmedCartOrders": 1,
+          "purchaseRate": 1,
+          "matchedOrderLines": 1,
+          "value": [
+            {
+              "currency": "ILS",
+              "amount": 388.12
+            }
+          ],
+          "unknownValueLines": 0,
+          "products": [
+            "שעון יד | ג’י-שוק | G-7900-1"
+          ]
+        },
+        "native": {
+          "searches": 0,
+          "browsers": 0,
+          "visits": 0,
+          "clickedSearches": 0,
+          "cartedSearches": 0,
+          "purchasedSearches": 0,
+          "orders": 0,
+          "confirmedCartOrders": 0,
+          "purchaseRate": null,
+          "matchedOrderLines": 0,
+          "value": [],
+          "unknownValueLines": 0,
+          "products": []
+        }
+      }
+    ],
+    "distinctQueries": 1461,
+    "financialComparison": {
+      "version": "reported-merchandise-per-search-v1",
+      "rows": [
+        {
+          "currency": "ILS",
+          "complete": true,
+          "semantix": {
+            "amount": 2933.92,
+            "searches": 1709,
+            "per100Searches": 171.67
+          },
+          "native": {
+            "amount": 2011.25,
+            "searches": 1950,
+            "per100Searches": 103.14
+          },
+          "rawDifference": 922.67,
+          "expectedNativeAtSemantixVolume": 1762.68,
+          "normalizedDifference": 1171.24,
+          "relativeLift": 0.6644653519680295
+        }
+      ],
+      "complete": true,
+      "incrementalRevenueStatus": "not-established",
+      "method": "Reported matched item prices × quantity, proportionally capped at the reported order total. Separate shipping, tax and discount amounts are unavailable; this is not verified net receipts. No extra credit for shipping or unrelated items, currency conversion or monthly extrapolation. Normalized difference = Semantix value minus native value per search × Semantix searches. Descriptive comparison, not proven incremental revenue or net profit."
+    },
+    "comparison": {
+      "relativeLift": 0.2551199531889994,
+      "differencePP": 0.1308307452251279,
+      "convertedSearches": 21,
+      "interpretation": "descriptive-not-causal"
+    },
+    "coverage": {
+      "searchContexts": 1,
+      "productIdentity": 0.8829487900956668,
+      "orderItemsAndVisit": 1
+    },
+    "diagnostics": {
+      "missingSearchContext": 0,
+      "ambiguousSearchContexts": 1,
+      "fallbackSearchRows": 63,
+      "duplicateClicks": 1750,
+      "duplicateOrders": 0,
+      "conflictingOrders": 0,
+      "clickClaims": 1777,
+      "unresolvedClickProducts": 208,
+      "rejectedClicks": 233,
+      "rejectedAdds": 45,
+      "recordedOrders": 176,
+      "ordersWithItemsAndVisit": 176
+    },
+    "method": "Exact SKU verified by catalog or by a same-store product path matching a recorded order SKU; explicit search → product click or confirmed add → matching item in a completed order, same browser, visit and arm, within 24h. Last eligible touch per purchased item. Order search_id is not attribution evidence. Typed picks have no exposure denominator; no rate or revenue projection is computed for them."
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "summary": {
+    "snapshotAt": "2026-11-20T20:05:51.365Z",
+    "dbName": "manoVino",
+    "windowDays": 30,
+    "identityRows": 261,
+    "contactProfiles": 261,
+    "checkoutEvents": 6779,
+    "matchedCartEvents": 1666,
+    "candidates": 0,
+    "sameBasketManualReview": 1,
+    "tooRecent": 0,
+    "purchasedOrAmbiguous": 260,
+    "noRecentCart": 0,
+    "hasCartProfiles": 150,
+    "hasCheckoutProfiles": 261
+  },
+  "limitations": [
+    "Checkout completion is browser gtag_purchase, not a verified payment status.",
+    "Cart events record additions, not a verified current cart; removals and final quantities are unavailable.",
+    "Contact profiles may miss anonymous or cross-device purchases.",
+    "Candidate means no later recorded checkout completion across matched email, phone and sessions; it does not prove nonpayment."
+  ],
+  "candidates": [
+    {
+      "name": "ירדן",
+      "email": "dendosh.my@gmail.com",
+      "phone": "0502090334",
+      "sessionCount": 1,
+      "lastIntentAt": "2026-11-20T13:53:44.846Z",
+      "ageHours": 6.2,
+      "lastCartAt": null,
+      "lastCheckoutAt": "2026-11-20T13:53:44.846Z",
+      "checkoutValue": 202,
+      "checkoutItems": [
+        {
+          "product_id": "69152",
+          "product_name": "ורגה פינו גריגיו דה לה ונציה",
+          "quantity": 1,
+          "price": 42,
+          "search_query": null
+        },
+        {
+          "product_id": "48043",
+          "product_name": "חוף רוזה | המלצה של מנו",
+          "quantity": 1,
+          "price": 42,
+          "search_query": null
+        },
+        {
+          "product_id": "48133",
+          "product_name": "קסטלני אורבייטו קלאסיקו",
+          "quantity": 1,
+          "price": 42,
+          "search_query": null
+        },
+        {
+          "product_id": "48338",
+          "product_name": "צילו פינו גריגו",
+          "quantity": 1,
+          "price": 42,
+          "search_query": null
+        },
+        {
+          "product_id": "47947",
+          "product_name": "פאריני רוזה",
+          "quantity": 1,
+          "price": 42,
+          "search_query": null
+        },
+        {
+          "product_id": "77581",
+          "product_name": "אוגרטה ריוחה רוזה",
+          "quantity": 1,
+          "price": 42,
+          "search_query": null
+        }
+      ],
+      "cartEventsSinceLastPurchase": 0,
+      "products": [],
+      "recordedCompletedOrders": 1,
+      "lastCompletedAt": "2026-11-19T23:39:50.654Z",
+      "lastCompletedOrderId": "613559",
+      "sources": [
+        "order",
+        "checkout_customer"
+      ],
+      "classification": "manual_review_same_basket_as_prior_order",
+      "previousOrderTotal": 221.9
+    }
+  ]
+}

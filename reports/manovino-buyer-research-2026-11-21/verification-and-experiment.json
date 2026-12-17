@@ -1,0 +1,26 @@
+{
+  "snapshotAt": "2026-11-21T19:04:02.374Z",
+  "dataChecks": {
+    "buyerOrderSum": 366,
+    "distinctLinkedOrders": 366,
+    "completedEventReconciliation": true,
+    "hasNoPersonalContactsInReport": true
+  },
+  "eligibilityPotential": {
+    "allLastProductsAvailableAndNoKnownColorConflict": 261,
+    "hasUnknownCatalogProduct": 45,
+    "hasKnownUnavailableProduct": 5,
+    "knownConsentAndDeliveryStatus": "not connected; potential counts are not approved messaging recipients"
+  },
+  "sampleSizeIllustrations": {
+    "assumptions": "Two-sided 5% alpha, 80% power, normal approximation, independent customer conversion outcomes; hypothetical baselines, not observed Mano Vino rates.",
+    "baseline10pctTo13pct": {
+      "perArm": 1774,
+      "total": 3548
+    },
+    "baseline10pctTo15pct": {
+      "perArm": 686,
+      "total": 1372
+    }
+  }
+}

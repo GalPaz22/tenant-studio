@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: a long query whose every word is in a title keeps that product when the model rejects it; a negation does not
+not ok 1 - a long query whose every word is in a title keeps that product when the model rejects it; a negation does not
+  ---
+  duration_ms: 8.524208
+  location: '/Users/galpaz/Desktop/tenant-studio/.shipi-baseline-semantic.test.mjs:11:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    undefined !== 1
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 1
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/galpaz/Desktop/tenant-studio/.shipi-baseline-semantic.test.mjs:14:118)
+    async Test.run (node:internal/test_runner/test:931:9)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:289:3)
+  ...
+# Subtest: lexicalFirst: index matches answer even long requests without the model; empty results and negations still reach it
+not ok 2 - lexicalFirst: index matches answer even long requests without the model; empty results and negations still reach it
+  ---
+  duration_ms: 0.571167
+  location: '/Users/galpaz/Desktop/tenant-studio/.shipi-baseline-semantic.test.mjs:109:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'deep-llm'
+    - 'lexical-first'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'lexical-first'
+  actual: 'deep-llm'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/galpaz/Desktop/tenant-studio/.shipi-baseline-semantic.test.mjs:116:9)
+    async Test.run (node:internal/test_runner/test:931:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:629:7)
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 0
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 200.940416

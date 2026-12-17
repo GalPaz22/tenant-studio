@@ -1,0 +1,105 @@
+TAP version 13
+# Subtest: source-derived food families and main-ingredient terms keep the requested item, including future products
+ok 1 - source-derived food families and main-ingredient terms keep the requested item, including future products
+  ---
+  duration_ms: 63.563959
+  ...
+# Subtest: dietary evidence comes from explicit source declarations, and staple ingredients lead prepared foods
+ok 2 - dietary evidence comes from explicit source declarations, and staple ingredients lead prepared foods
+  ---
+  duration_ms: 24.757833
+  ...
+# Subtest: transforms are idempotent, retain the previous source rules and protect commercial fields
+ok 3 - transforms are idempotent, retain the previous source rules and protect commercial fields
+  ---
+  duration_ms: 22.792584
+  ...
+# Subtest: missing exact matches still yield closest source-backed candidates and encode constraints for alternative labels
+ok 4 - missing exact matches still yield closest source-backed candidates and encode constraints for alternative labels
+  ---
+  duration_ms: 18.722708
+  ...
+# Subtest: migrated tenant predicates include future products and reject related product kinds
+ok 5 - migrated tenant predicates include future products and reject related product kinds
+  ---
+  duration_ms: 44.774042
+  ...
+# Subtest: autocomplete prepares attribute tags for future products before the first search
+ok 6 - autocomplete prepares attribute tags for future products before the first search
+  ---
+  duration_ms: 13.827792
+  ...
+# Subtest: migration preserves the prior transform, source protections and unrelated hooks, and is idempotent
+ok 7 - migration preserves the prior transform, source protections and unrelated hooks, and is idempotent
+  ---
+  duration_ms: 13.0895
+  ...
+# Subtest: large enriched catalogs are transformed in bounded batches within the worker heap
+ok 8 - large enriched catalogs are transformed in bounded batches within the worker heap
+  ---
+  duration_ms: 138.343417
+  ...
+# Subtest: always-results survives an exact guard that rejects every candidate and marks alternatives truthfully
+ok 9 - always-results survives an exact guard that rejects every candidate and marks alternatives truthfully
+  ---
+  duration_ms: 12.882292
+  ...
+# Subtest: unknown queries and a failed model still return sellable results
+ok 10 - unknown queries and a failed model still return sellable results
+  ---
+  duration_ms: 7.265625
+  ...
+# Subtest: relaxed tenant matches are alternatives, matching family results remain direct, and pagination preserves the labels
+ok 11 - relaxed tenant matches are alternatives, matching family results remain direct, and pagination preserves the labels
+  ---
+  duration_ms: 0.654125
+  ...
+# Subtest: the fallback is opt-in and cannot invent results for an empty eligible catalog
+ok 12 - the fallback is opt-in and cannot invent results for an empty eligible catalog
+  ---
+  duration_ms: 0.894167
+  ...
+# Subtest: autocomplete returns source-backed alternatives without calling a model for an unknown query
+ok 13 - autocomplete returns source-backed alternatives without calling a model for an unknown query
+  ---
+  duration_ms: 73.753
+  ...
+# Subtest: Shipi recurring guards cover future models, explicit multi-model compatibility, subtype, units, maker and color
+ok 14 - Shipi recurring guards cover future models, explicit multi-model compatibility, subtype, units, maker and color
+  ---
+  duration_ms: 113.315708
+  ...
+# Subtest: Shipi rules use structured source fields and remain idempotent without changing commercial fields
+ok 15 - Shipi rules use structured source fields and remain idempotent without changing commercial fields
+  ---
+  duration_ms: 32.308917
+  ...
+# Subtest: canonical vocabulary unifies spacing, transliteration and two-word color typos
+ok 16 - canonical vocabulary unifies spacing, transliteration and two-word color typos
+  ---
+  duration_ms: 24.822667
+  ...
+# Subtest: hard predicates preserve availability, budgets, structured unit fields and stable device-first ranking
+ok 17 - hard predicates preserve availability, budgets, structured unit fields and stable device-first ranking
+  ---
+  duration_ms: 35.907875
+  ...
+# Subtest: generation-only requests cover the series, regular leads, and unavailable exact requests keep closest candidates
+ok 18 - generation-only requests cover the series, regular leads, and unavailable exact requests keep closest candidates
+  ---
+  duration_ms: 39.473666
+  ...
+# Subtest: source title restores missing product types using tenant vocabulary, with specific phrases first
+ok 19 - source title restores missing product types using tenant vocabulary, with specific phrases first
+  ---
+  duration_ms: 26.696917
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 495.75825

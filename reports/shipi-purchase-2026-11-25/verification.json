@@ -1,0 +1,53 @@
+{
+  "verified": true,
+  "generatedAt": "2026-11-25T08:09:26.000Z",
+  "window": {
+    "from": "2026-11-16T06:31:31.000Z",
+    "matureSearchesUntil": "2026-11-24T08:09:26.000Z",
+    "observedUntil": "2026-11-25T08:09:26.000Z",
+    "followUpHours": 24
+  },
+  "method": "shipi-paid-order-product-evidence-v1",
+  "allNativeQueriesValid": 137,
+  "zeroQueries": 35,
+  "summary": {
+    "orders": 30,
+    "buyers": 30,
+    "matchedLines": 38,
+    "quantity": 46,
+    "reportedItemValue": [
+      {
+        "currency": "ILS",
+        "amount": 4134
+      }
+    ],
+    "unknownValueLines": 0
+  },
+  "previousAmount": 3480,
+  "changeAmount": 654,
+  "queryMoneyTotalsReconciled": true,
+  "noConflictingOrders": true,
+  "noTruncation": true,
+  "unknownMatchedAmounts": 0,
+  "dashboardSnapshotMatchesRecomputedReport": true,
+  "unitTests": {
+    "passed": 168,
+    "failed": 0
+  },
+  "productionBuild": "passed",
+  "commit": "06534ba3696d65ac1afcad73d20dbe548752bfce",
+  "builtServerSnapshotVerified": true,
+  "pullRequest": "https://github.com/GalPaz22/semantix/pull/15",
+  "mergeCommit": "2aead813560d6c9d370078fbbc5cc8f07bf2bb80",
+  "previewDeployment": "success",
+  "productionDeployment": "success",
+  "production": {
+    "verifiedAt": "2026-11-25T08:22:18.905Z",
+    "url": "https://www.semantix.co.il/dashboard/client?store=shipi",
+    "status": 200,
+    "unauthenticatedApiStatus": 401,
+    "mergeCommit": "2aead813560d6c9d370078fbbc5cc8f07bf2bb80",
+    "deploymentUrl": "https://vercel.com/galpaz22s-projects/semantix/3E6cLp1Xq9Vk24NxrdUpzTbetHjS",
+    "scope": "Exact merged source and compiled server snapshot verified against the recomputed report; Vercel production deployment and public dashboard availability verified. No authenticated production session created."
+  }
+}

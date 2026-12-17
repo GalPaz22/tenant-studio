@@ -1,0 +1,7 @@
+(function($){vibes_deferred_cart_fragments();vibes_minimal_fragment_handler()})(jQuery);function vibes_deferred_cart_fragments(){if(typeof vibes_cart_config==='undefined'||!vibes_cart_config.cart_has_items){return}
+var fragmentsUrl=vibes_cart_config.cart_fragments_url;if(!fragmentsUrl){return}
+var loadFragments=function(){if(vibes_cart_config.wc_cart_fragments_params&&typeof wc_cart_fragments_params==='undefined'){window.wc_cart_fragments_params=vibes_cart_config.wc_cart_fragments_params}
+var script=document.createElement('script');script.src=fragmentsUrl;script.async=!0;document.body.appendChild(script)};var scheduleLoad=function(){if('requestIdleCallback' in window){requestIdleCallback(loadFragments,{timeout:2000})}else{setTimeout(loadFragments,100)}};if(document.readyState==='complete'){scheduleLoad()}else{jQuery(window).on('load',scheduleLoad)}}
+function vibes_minimal_fragment_handler(){jQuery(document.body).on('added_to_cart removed_from_cart',function(e,fragments){if(typeof wc_cart_fragments_params!=='undefined'){return}
+if(fragments){jQuery.each(fragments,function(key,value){jQuery(key).replaceWith(value)})}
+jQuery('.header-mini-cart').removeClass('cart-empty');jQuery(document.body).trigger('wc_fragments_refreshed')})}

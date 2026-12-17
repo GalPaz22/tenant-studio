@@ -1,0 +1,86 @@
+[
+  {
+    "order": {
+      "arm": "native",
+      "at": "2026-11-19T19:37:47.451Z",
+      "total": 436.85,
+      "currency": "ILS",
+      "status": null,
+      "items": [
+        {
+          "sku": "NM10416_071",
+          "name": "מעיל מיקרו פליז לנשים | Fast Trek II",
+          "quantity": 1,
+          "price": 202.42
+        },
+        {
+          "sku": "NM10416_060",
+          "name": "מעיל מיקרו פליז לנשים | Fast Trek II",
+          "quantity": 1,
+          "price": 202.43
+        }
+      ]
+    },
+    "products": [
+      {
+        "id": "nm10416_071",
+        "name": "מעיל מיקרו פליז לנשים | Fast Trek II",
+        "sku": null
+      }
+    ],
+    "clicks": [
+      {
+        "at": "2026-11-19T19:11:33.141Z",
+        "arm": "native",
+        "query": "מעיל מיקרו פליז",
+        "lane": "results_page",
+        "mode": null,
+        "product": "159616",
+        "path": "https://www.rikushet.co.il/nm10416_071",
+        "sameVisit": true,
+        "searchContextFound": true,
+        "botUserAgent": false
+      }
+    ],
+    "carts": [
+      {
+        "at": "2026-11-19T19:12:08.048Z",
+        "arm": "native",
+        "query": "מעיל מיקרו פליז",
+        "lane": "clicked_result",
+        "mode": null,
+        "product": "159616",
+        "path": "/nm10416_071",
+        "sameVisit": true,
+        "searchContextFound": true,
+        "botUserAgent": false
+      },
+      {
+        "at": "2026-11-19T19:12:57.014Z",
+        "arm": "native",
+        "query": "מעיל מיקרו פליז",
+        "lane": "clicked_result",
+        "mode": null,
+        "product": "154233",
+        "path": "/nm10416_071",
+        "sameVisit": true,
+        "searchContextFound": true,
+        "botUserAgent": false
+      }
+    ],
+    "queryContexts": [
+      {
+        "at": "2026-11-19T19:11:28.967Z",
+        "arm": "native",
+        "query": "מעיל מיקרו פליז",
+        "lane": null,
+        "mode": null,
+        "product": null,
+        "path": null,
+        "sameVisit": true,
+        "searchContextFound": true,
+        "botUserAgent": false
+      }
+    ]
+  }
+]

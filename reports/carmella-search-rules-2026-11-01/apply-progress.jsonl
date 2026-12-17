@@ -1,0 +1,63 @@
+{"stage":"prepare","revision":17,"liveRows":8527,"cards":8527}
+{"stage":"index-screen","queries":60,"approved":[{"query":"קמח ללג","missing":[],"leaks":[]},{"query":"סלרי","missing":[],"leaks":[]},{"query":"עגבניות","missing":[],"leaks":[]},{"query":"עגבניה","missing":[],"leaks":[]},{"query":"תפוח","missing":[],"leaks":[]},{"query":"אורז","missing":[],"leaks":[]},{"query":"מיץ תפוזים סחוט","missing":[],"leaks":[]},{"query":"שוקולד","missing":[],"leaks":[]}],"checks":[{"query":"שמן זית","total":12,"passed":true},{"query":"שמן חמניות","total":2,"passed":true},{"query":"שמן קוקוס","total":2,"passed":true},{"query":"חומץ בלסמי","total":3,"passed":true},{"query":"טחינה","total":6,"passed":true},{"query":"רוטב עגבניות","total":9,"passed":true},{"query":"מיץ תפוזים","total":2,"passed":true},{"query":"קמח ללא גלוטן","total":9,"passed":true},{"query":"עגבניות","total":5,"passed":true},{"query":"פריכיות","total":13,"passed":true},{"query":"סלאמי","total":1,"passed":true},{"query":"המבורגר","total":1,"passed":true}],"lostAll":["טחינה גולמית"]}
+{"stage":"full-search","query":"קמח ללג","total":8,"phase":"deep-llm","ms":7841}
+{"stage":"full-search","query":"עוגיות ללג","total":17,"phase":"deep-llm","ms":13357}
+{"stage":"full-search","query":"תבלינים","total":47,"phase":"lexical-first","ms":14}
+{"stage":"full-search","query":"סלרי","total":2,"phase":"lexical-first","ms":2}
+{"stage":"full-search","query":"מיץ תפוזים","total":2,"phase":"lexical-first","ms":2}
+{"stage":"full-search","query":"ירקות למרק","total":1,"phase":"lexical-first","ms":1}
+{"stage":"full-search","query":"שמן זית","total":12,"phase":"lexical-first","ms":4}
+{"stage":"full-search","query":"שמן זית כתית מעולה","total":4,"phase":"lexical-first","ms":3}
+{"stage":"full-search","query":"שמן זית אורגני","total":1,"phase":"lexical-first","ms":2}
+{"stage":"full-search","query":"תרסיס שמן זית","total":2,"phase":"lexical-first","ms":1}
+{"stage":"full-search","query":"שמן חמניות","total":2,"phase":"lexical-first","ms":1}
+{"stage":"full-search","query":"שמן קנולה","total":4,"phase":"lexical-first","ms":3}
+{"stage":"full-search","query":"שמן קוקוס","total":2,"phase":"lexical-first","ms":2}
+{"stage":"full-search","query":"חומץ בלסמי","total":3,"phase":"lexical-first","ms":1}
+{"stage":"full-search","query":"טחינה","total":6,"phase":"lexical-first","ms":2}
+{"stage":"full-search","query":"טחינה גולמית","total":5,"phase":"closest-alternatives","ms":6947}
+{"stage":"full-search","query":"רוטב עגבניות","total":9,"phase":"lexical-first","ms":7}
+{"stage":"full-search","query":"מיץ תפוזים סחוט","total":2,"phase":"lexical-first","ms":4}
+{"stage":"full-search","query":"מיץ רימון","total":1,"phase":"lexical-first","ms":3}
+{"stage":"full-search","query":"עגבניות","total":5,"phase":"lexical-first","ms":3}
+{"stage":"full-search","query":"עגבניה","total":5,"phase":"lexical-first","ms":2}
+{"stage":"full-search","query":"עגבניות שרי","total":2,"phase":"lexical-first","ms":1}
+{"stage":"full-search","query":"תפוח","total":4,"phase":"lexical-first","ms":2}
+{"stage":"full-search","query":"תפוח אדמה","total":2,"phase":"lexical-first","ms":2}
+{"stage":"full-search","query":"מלפפונים","total":5,"phase":"lexical-first","ms":1}
+{"stage":"full-search","query":"בצל","total":6,"phase":"lexical-first","ms":3}
+{"stage":"full-search","query":"בננות","total":1,"phase":"lexical-first","ms":0}
+{"stage":"full-search","query":"אבוקדו","total":1,"phase":"lexical-first","ms":0}
+{"stage":"full-search","query":"פטריות","total":10,"phase":"lexical-first","ms":2}
+{"stage":"full-search","query":"אורז","total":11,"phase":"lexical-first","ms":4}
+{"stage":"full-search","query":"אורז בסמטי","total":4,"phase":"lexical-first","ms":2}
+{"stage":"full-search","query":"אורז מלא","total":3,"phase":"lexical-first","ms":2}
+{"stage":"full-search","query":"פסטה","total":35,"phase":"lexical-first","ms":6}
+{"stage":"full-search","query":"קמח","total":32,"phase":"lexical-first","ms":7}
+{"stage":"full-search","query":"קמח אורז","total":1,"phase":"lexical-first","ms":2}
+{"stage":"full-search","query":"קמח ללא גלוטן","total":7,"phase":"deep-llm","ms":6517}
+{"stage":"full-search","query":"עוגיות ללא גלוטן","total":8,"phase":"deep-llm","ms":10972}
+{"stage":"full-search","query":"עוגיות דבש","total":5,"phase":"closest-alternatives","ms":10529}
+{"stage":"full-search","query":"גבינה","total":64,"phase":"lexical-first","ms":16}
+{"stage":"full-search","query":"גבינת עיזים","total":10,"phase":"lexical-first","ms":4}
+{"stage":"full-search","query":"יוגורט","total":22,"phase":"lexical-first","ms":5}
+{"stage":"full-search","query":"חלב","total":3,"phase":"lexical-first","ms":2}
+{"stage":"full-search","query":"חלב סויה","total":5,"phase":"lexical-first","ms":2}
+{"stage":"full-search","query":"שוקולד","total":33,"phase":"lexical-first","ms":6}
+{"stage":"full-search","query":"שוקולד מריר","total":9,"phase":"lexical-first","ms":3}
+{"stage":"full-search","query":"קפה","total":3,"phase":"lexical-first","ms":2}
+{"stage":"full-search","query":"תה","total":9,"phase":"lexical-first","ms":3}
+{"stage":"full-search","query":"דבש","total":5,"phase":"lexical-first","ms":2}
+{"stage":"full-search","query":"לחם","total":20,"phase":"lexical-first","ms":4}
+{"stage":"full-search","query":"לחמניות המבורגר","total":1,"phase":"lexical-first","ms":1}
+{"stage":"full-search","query":"המבורגר","total":1,"phase":"lexical-first","ms":10}
+{"stage":"full-search","query":"סלאמי","total":1,"phase":"lexical-first","ms":1}
+{"stage":"full-search","query":"סלמי","total":1,"phase":"lexical-first","ms":0}
+{"stage":"full-search","query":"פריכיות","total":13,"phase":"lexical-first","ms":3}
+{"stage":"full-search","query":"פירכיות","total":13,"phase":"lexical-first","ms":1}
+{"stage":"full-search","query":"טונה בשמן זית","total":1,"phase":"lexical-first","ms":1}
+{"stage":"full-search","query":"זיתים","total":6,"phase":"lexical-first","ms":2}
+{"stage":"full-search","query":"שמן אבוקדו מאדים","total":1,"phase":"deep-llm","ms":4787}
+{"stage":"full-search","query":"zxqv999999","total":2,"phase":"closest-alternatives","ms":7038}
+{"stage":"full-search","query":"פילים מעופפים","total":1,"phase":"closest-alternatives","ms":5483}
+{"stage":"published","publication":{"slug":"carmella","dbName":"carmella","kind":"head","revision":18,"digest":"7b9d57b0820e9d96630bd36e","parts":1,"bytes":2165667,"rawBytes":16429635,"products":8421,"previous":"bb520e5d323a8980670acde3","publishedAt":"2026-11-01T10:08:12.456Z","publishedBy":"tenant-studio","unchanged":false},"backup":"/Users/galpaz/Desktop/tenant-studio/data/backups/f9100ae3-1498-4d25-b3fe-68c6ea8a1767.before-food-search-r17-1793527691126.json"}

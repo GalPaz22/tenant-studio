@@ -1,0 +1,1367 @@
+{
+  "at": "2026-11-18T14:39:32.055Z",
+  "preview": true,
+  "publicStorefrontVerified": {
+    "url": "https://www.beautics-shop.co.il/",
+    "config": "SemantixAC",
+    "apiBase": "https://api.semantix-ai.com",
+    "keyMatches": true
+  },
+  "control": {
+    "module": "tenant-b553bbf7",
+    "enabled": true,
+    "percent": 100,
+    "revision": 24,
+    "updatedAt": "2026-11-05T05:26:27.136Z",
+    "updatedBy": "tenant-studio"
+  },
+  "head": {
+    "_id": "tenant-b553bbf7:head",
+    "slug": "tenant-b553bbf7",
+    "revision": 25,
+    "digest": "0975610e9d551726c02abb4f",
+    "products": 3438,
+    "previous": "666e2feb5ee89946d7cb1549",
+    "publishedAt": "2026-11-16T10:59:21.170Z"
+  },
+  "searches": [
+    {
+      "query": "פיקסר",
+      "http": 200,
+      "tenant": "tenant-b553bbf7@25",
+      "engine": null,
+      "decision": "tenant-b553bbf7 on",
+      "ms": 462,
+      "total": 50,
+      "returned": 24,
+      "status": "matched",
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "scoped": false,
+        "expansionPolicy": "sparse",
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-tenant-b553bbf7",
+        "revision": 25
+      },
+      "top": [
+        {
+          "id": "woo_product_217672",
+          "title": "fixer gel - tres jolie (סופט קליר)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-soft-clear"
+        },
+        {
+          "id": "woo_product_217746",
+          "title": "fixer gel - tres jolie (ניוד)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-%d7%a1%d7%95%d7%a4%d7%98-%d7%a7%d7%9c%d7%99%d7%a8-%d7%a0%d7%99%d7%95%d7%93"
+        },
+        {
+          "id": "woo_product_217747",
+          "title": "fixer gel - tres jolie (אייס פינק)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-%d7%90%d7%99%d7%99%d7%a1-%d7%a4%d7%99%d7%a0%d7%a7"
+        },
+        {
+          "id": "woo_product_217748",
+          "title": "fixer gel - tres jolie (קרם)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-cream"
+        },
+        {
+          "id": "woo_product_217750",
+          "title": "fixer gel - tres jolie (בייבי פינק)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-%d7%91%d7%99%d7%99%d7%91%d7%99-%d7%a4%d7%99%d7%a0%d7%a7"
+        },
+        {
+          "id": "woo_product_217751",
+          "title": "fixer gel - tres jolie (מוקה)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-%d7%9e%d7%95%d7%a7%d7%94"
+        },
+        {
+          "id": "woo_product_217752",
+          "title": "fixer gel - tres jolie (דארק אמבר)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-%d7%93%d7%90%d7%a8%d7%a7-%d7%90%d7%9e%d7%91%d7%a8"
+        },
+        {
+          "id": "woo_product_217753",
+          "title": "fixer gel - tres jolie (קפוצינו)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-%d7%a7%d7%a4%d7%95%d7%a6%d7%99%d7%a0%d7%95"
+        },
+        {
+          "id": "woo_product_217754",
+          "title": "fixer gel - tres jolie (קאבר)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-%d7%a7%d7%90%d7%91%d7%a8"
+        },
+        {
+          "id": "woo_product_231530",
+          "title": "fixer gel - tres jolie (פינקיש)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-%d7%a4%d7%99%d7%a0%d7%a7%d7%99%d7%a9"
+        },
+        {
+          "id": "woo_product_231531",
+          "title": "fixer gel - tres jolie (לאטה)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-%d7%9c%d7%90%d7%98%d7%94"
+        },
+        {
+          "id": "woo_product_231532",
+          "title": "fixer gel - tres jolie (בז')",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-%d7%91%d7%96"
+        },
+        {
+          "id": "woo_product_231533",
+          "title": "fixer gel - tres jolie (לילך)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-%d7%9c%d7%99%d7%9c%d7%9a"
+        },
+        {
+          "id": "woo_product_232410",
+          "title": "fixer gel - tres jolie (apricot) |(אפריקוט)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-apricot"
+        },
+        {
+          "id": "woo_product_242043",
+          "title": "fixer gel no.16 - tres jolie (silk nude) |(סילק ניוד)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-silk-nude"
+        },
+        {
+          "id": "woo_product_242044",
+          "title": "fixer gel no.17 - tres jolie (vanilla chai) |(ונילה צ'אי)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-vanilla-chai"
+        },
+        {
+          "id": "woo_product_242045",
+          "title": "fixer gel no.18 - tres jolie (vintage rose) |(וינטאג' רוז)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-vintage-rose"
+        },
+        {
+          "id": "woo_product_242046",
+          "title": "fixer gel no.19 - tres jolie (vanilla glaze) |(ונילה גלאז)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-vanilla-glaze"
+        },
+        {
+          "id": "woo_product_242047",
+          "title": "fixer gel no.20 - tres jolie (latte art) |(לאטה ארט)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-latte-art"
+        },
+        {
+          "id": "woo_product_242048",
+          "title": "fixer gel no.21 - tres jolie (urban nude) |(אורבן ניוד)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-urban-nude"
+        },
+        {
+          "id": "woo_product_242049",
+          "title": "fixer gel no.22 - tres jolie (sandstone) | (סנדסטון)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-sandstone"
+        },
+        {
+          "id": "woo_product_242050",
+          "title": "fixer gel no.23 - tres jolie (desert cream)(דזרט קרם)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-desert-cream"
+        },
+        {
+          "id": "woo_product_242052",
+          "title": "fixer gel no.24 - tres jolie (rose tea) |(רוזי תה)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-rose-tea"
+        },
+        {
+          "id": "woo_product_242053",
+          "title": "fixer gel no.25 - tres jolie (rose clay) |(רוזי קליי)",
+          "price": 149,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/fixer-gel-tres-jolie-rose-clay"
+        }
+      ],
+      "nextToken": "tenant-b553bbf7-v3:daf32623-ecd6-48ce-a548-28b9bbac4379:24"
+    },
+    {
+      "query": "טופ",
+      "http": 200,
+      "tenant": "tenant-b553bbf7@25",
+      "engine": null,
+      "decision": "tenant-b553bbf7 on",
+      "ms": 496,
+      "total": 123,
+      "returned": 24,
+      "status": "matched",
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "scoped": false,
+        "expansionPolicy": "sparse",
+        "llmUsed": false,
+        "llmCalls": 0,
+        "ranking": [
+          "צבעים ולקים לפני מוצרים אחרים",
+          "קידום מבצעי סוף שנה"
+        ],
+        "functions": [
+          "rerank"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-tenant-b553bbf7",
+        "revision": 25
+      },
+      "top": [
+        {
+          "id": "woo_product_199054",
+          "title": "Glowing Top - טופ לאלרגיות",
+          "price": 119,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/glowing-top-%d7%98%d7%95%d7%a4-%d7%9c%d7%90%d7%9c%d7%a8%d7%92%d7%99%d7%95%d7%aa"
+        },
+        {
+          "id": "woo_product_199381",
+          "title": "Build up 24 (בילד אפ בצבעים)",
+          "price": 75,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/build-up-24-%d7%91%d7%99%d7%9c%d7%93-%d7%90%d7%a4-%d7%91%d7%a6%d7%91%d7%a2%d7%99%d7%9d"
+        },
+        {
+          "id": "woo_product_210671",
+          "title": "Build up 37 (בילד אפ בצבעים)",
+          "price": 75,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/build-up-37-%d7%91%d7%99%d7%9c%d7%93-%d7%90%d7%a4-%d7%91%d7%a6%d7%91%d7%a2%d7%99%d7%9d"
+        },
+        {
+          "id": "woo_product_221087",
+          "title": "10 י\"ח - tres jolie- no sticky top (טופ ללא נטרול)",
+          "price": 399,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/10-%d7%99%d7%97-tres-jolie-no-sticky-top-%d7%98%d7%95%d7%a4-%d7%9c%d7%9c%d7%90-%d7%a0%d7%98%d7%a8%d7%95%d7%9c"
+        },
+        {
+          "id": "woo_product_198978",
+          "title": "Top Flash (לק ג'ל פלאש טופ)",
+          "price": 49,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/top-flash-%d7%a4%d7%9c%d7%90%d7%a9-%d7%98%d7%95%d7%a4"
+        },
+        {
+          "id": "woo_product_239541",
+          "title": "Top Flash (לק ג'ל פלאש טופ) - כסוף",
+          "price": 39,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/top-flash-%d7%9c%d7%a7-%d7%92%d7%9c-%d7%a4%d7%9c%d7%90%d7%a9-%d7%98%d7%95%d7%a4-%d7%9b%d7%a1%d7%95%d7%a3"
+        },
+        {
+          "id": "woo_product_195719",
+          "title": "שמן הזנה לבנדר | 15 מ״ל | טופ נייל",
+          "price": 15,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a9%d7%9e%d7%9f-%d7%94%d7%96%d7%a0%d7%94-%d7%9c%d7%91%d7%a0%d7%93%d7%a8-15ml"
+        },
+        {
+          "id": "woo_product_195780",
+          "title": "טופ ללא נטרול ליילה מילאנו",
+          "price": 49,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%98%d7%95%d7%a4-%d7%9c%d7%9c%d7%90-%d7%a0%d7%98%d7%a8%d7%95%d7%9c-%d7%9c%d7%99%d7%99%d7%9c%d7%94-%d7%9e%d7%99%d7%9c%d7%90%d7%a0%d7%95"
+        },
+        {
+          "id": "woo_product_196239",
+          "title": "מייבש לק מגה גלוס | טופ ניייל",
+          "price": 26,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%9e%d7%99%d7%99%d7%91%d7%a9-%d7%9c%d7%a7-%d7%9e%d7%92%d7%94-%d7%92%d7%9c%d7%95%d7%a1-topnail"
+        },
+        {
+          "id": "woo_product_196240",
+          "title": "שמן הזנה אננס | 15 מ״ל | טופ נייל",
+          "price": 15,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a9%d7%9e%d7%9f-%d7%94%d7%96%d7%a0%d7%94-%d7%a4%d7%a8%d7%95%d7%98%d7%90%d7%99%d7%9f-15-%d7%9e%d7%b4%d7%9c-topnail"
+        },
+        {
+          "id": "woo_product_196392",
+          "title": "tres jolie - top matte(טופ מאט)",
+          "price": 49,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/tres-jolie-top-matte%d7%98%d7%95%d7%a4-%d7%9e%d7%90%d7%98"
+        },
+        {
+          "id": "woo_product_196460",
+          "title": "tres jolie- no sticky top (טופ ללא נטרול)",
+          "price": 57,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/tres-jolie-no-sticky-top-%d7%98%d7%95%d7%a4-%d7%9c%d7%9c%d7%90-%d7%a0%d7%98%d7%a8%d7%95%d7%9c"
+        },
+        {
+          "id": "woo_product_196462",
+          "title": "tres jolie -hard top (טופ עם נטרול)",
+          "price": 57,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/tres-jolie-top-%d7%98%d7%95%d7%a4-%d7%a8%d7%92%d7%99%d7%9c"
+        },
+        {
+          "id": "woo_product_197296",
+          "title": "מחזק ציפורן טופ נייל",
+          "price": 26,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%9e%d7%97%d7%96%d7%a7-%d7%a6%d7%99%d7%a4%d7%95%d7%a8%d7%9f-%d7%98%d7%95%d7%a4-%d7%a0%d7%99%d7%99%d7%9c"
+        },
+        {
+          "id": "woo_product_197442",
+          "title": "שמן הזנה בלון | 75 מ\"ל | אננס | טופ נייל",
+          "price": 45,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a9%d7%9e%d7%9f-%d7%94%d7%96%d7%a0%d7%94-%d7%91%d7%9c%d7%95%d7%9f-75-%d7%9e%d7%9c-%d7%90%d7%a0%d7%a0%d7%a1-topnail"
+        },
+        {
+          "id": "woo_product_197443",
+          "title": "מייבש לק בלון 75 מ\"ל | טופ נייל",
+          "price": 45,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%9e%d7%99%d7%99%d7%91%d7%a9-%d7%9c%d7%a7-%d7%91%d7%9c%d7%95%d7%9f-75-%d7%9e%d7%9c-topnail"
+        },
+        {
+          "id": "woo_product_197445",
+          "title": "אקולייזר בונד 15 מ\"ל | טופ נייל",
+          "price": 27.5,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%90%d7%a7%d7%95%d7%9c%d7%99%d7%99%d7%96%d7%a8-%d7%91%d7%95%d7%a0%d7%93-15-%d7%9e%d7%9c-topnail"
+        },
+        {
+          "id": "woo_product_197450",
+          "title": "קאלוס לימון המקורי 150 מ\"ל | טופ נייל",
+          "price": 65,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a7%d7%90%d7%9c%d7%95%d7%a1-%d7%9c%d7%99%d7%9e%d7%95%d7%9f-%d7%94%d7%9e%d7%a7%d7%95%d7%a8%d7%99-%d7%9e%d7%a1%d7%99%d7%a8-%d7%a2%d7%95%d7%a8-%d7%a7%d7%a9%d7%94-150-%d7%9e%d7%9c-topnail"
+        },
+        {
+          "id": "woo_product_197623",
+          "title": "טופ ללא נטרול נייל קריאטיביטי",
+          "price": 65,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%98%d7%95%d7%a4-%d7%9c%d7%9c%d7%90-%d7%a0%d7%98%d7%a8%d7%95%d7%9c-%d7%a0%d7%99%d7%99%d7%9c-%d7%a7%d7%a8%d7%99%d7%90%d7%98%d7%99%d7%91%d7%99%d7%98%d7%99"
+        },
+        {
+          "id": "woo_product_197702",
+          "title": "פריימר ללא חומצה | טופ נייל",
+          "price": 45,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a4%d7%a8%d7%99%d7%99%d7%9e%d7%a8-%d7%9c%d7%9c%d7%90-%d7%97%d7%95%d7%9e%d7%a6%d7%94-top-nail"
+        },
+        {
+          "id": "woo_product_197804",
+          "title": "אבקת אקריל - nano - טופ נייל   לבן / 42 ג'",
+          "price": 49,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%90%d7%91%d7%a7%d7%aa-%d7%90%d7%a7%d7%a8%d7%99%d7%9c-nano-%d7%98%d7%95%d7%a4-%d7%a0%d7%99%d7%99%d7%9c-%d7%9c%d7%91%d7%9f-42-%d7%92"
+        },
+        {
+          "id": "woo_product_197991",
+          "title": "שמן הזנה בלון | 75 מ\"ל | לבנדר | טופ נייל",
+          "price": 45,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a9%d7%9e%d7%9f-%d7%94%d7%96%d7%a0%d7%94-%d7%91%d7%9c%d7%95%d7%9f-75-%d7%9e%d7%9c-%d7%9c%d7%91%d7%a0%d7%93%d7%a8"
+        },
+        {
+          "id": "woo_product_198194",
+          "title": "SUPER SHINY TOP COAT - טופ לילה מילאנו",
+          "price": 100,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/super-shiny-top-coat-%d7%98%d7%95%d7%a4-%d7%9c%d7%99%d7%9c%d7%94-%d7%9e%d7%99%d7%9c%d7%90%d7%a0%d7%95"
+        },
+        {
+          "id": "woo_product_198470",
+          "title": "shiny top tres jolie | שייני טופ (טופ ללא נטרול)",
+          "price": 57,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/shiny-top-tres-jolie-%d7%a9%d7%99%d7%99%d7%a0%d7%99-%d7%98%d7%95%d7%a4-%d7%98%d7%95%d7%a4-%d7%9c%d7%9c%d7%90-%d7%a0%d7%98%d7%a8%d7%95%d7%9c"
+        }
+      ],
+      "nextToken": "tenant-b553bbf7-v3:61874552-6c8d-4784-a81a-ca1f14b2e045:24"
+    },
+    {
+      "query": "ראש הסרה קרבייט",
+      "http": 200,
+      "tenant": "tenant-b553bbf7@25",
+      "engine": null,
+      "decision": "tenant-b553bbf7 on",
+      "ms": 839,
+      "total": 37,
+      "returned": 24,
+      "status": "matched",
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "scoped": false,
+        "expansionPolicy": "sparse",
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-tenant-b553bbf7",
+        "revision": 25
+      },
+      "top": [
+        {
+          "id": "woo_product_198023",
+          "title": "ראש להסרה לשמאליות- קרמי DL (גסות בינונית)",
+          "price": 69,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%9c%d7%94%d7%a1%d7%a8%d7%94-%d7%9c%d7%a9%d7%9e%d7%90%d7%9c%d7%99%d7%95%d7%aa-%d7%a7%d7%a8%d7%9e%d7%99-dl-%d7%92%d7%a1%d7%95%d7%aa-%d7%91%d7%99%d7%a0%d7%95%d7%a0%d7%99%d7%aa"
+        },
+        {
+          "id": "woo_product_198024",
+          "title": "ראש להסרה לשמאליות- קרמי DL (גסות עדינה)",
+          "price": 69,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%9c%d7%94%d7%a1%d7%a8%d7%94-%d7%9c%d7%a9%d7%9e%d7%90%d7%9c%d7%99%d7%95%d7%aa-%d7%a7%d7%a8%d7%9e%d7%99-dl-%d7%92%d7%a1%d7%95%d7%aa-%d7%a2%d7%93%d7%99%d7%a0%d7%94"
+        },
+        {
+          "id": "woo_product_198025",
+          "title": "ראש להסרה לשמאליות- קרמי ספירלה (גס)",
+          "price": 69,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%9c%d7%94%d7%a1%d7%a8%d7%94-%d7%9c%d7%a9%d7%9e%d7%90%d7%9c%d7%99%d7%95%d7%aa-%d7%a7%d7%a8%d7%9e%d7%99-%d7%a1%d7%a4%d7%99%d7%a8%d7%9c%d7%94-%d7%92%d7%a1"
+        },
+        {
+          "id": "woo_product_198642",
+          "title": "ראש תירס קרבייט - אדום (21236) kristal",
+          "price": 81,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%aa%d7%99%d7%a8%d7%a1-%d7%a7%d7%a8%d7%91%d7%99%d7%99%d7%98-%d7%90%d7%93%d7%95%d7%9d-21236"
+        },
+        {
+          "id": "woo_product_195675",
+          "title": "ראש להסרת ג'ל שפיץ | כחול",
+          "price": 81,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%9c%d7%94%d7%a1%d7%a8%d7%aa-%d7%92%d7%9c-%d7%a9%d7%a4%d7%99%d7%a5%d7%9b%d7%97%d7%95%d7%9c"
+        },
+        {
+          "id": "woo_product_195754",
+          "title": "ראש להסרת לק ג'ל (סגול) | פרזה",
+          "price": 65,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%9c%d7%94%d7%a1%d7%a8%d7%aa-%d7%9c%d7%a7-%d7%92%d7%9c-%d7%a1%d7%92%d7%95%d7%9c"
+        },
+        {
+          "id": "woo_product_195755",
+          "title": "ראש להסרת לק ג’ל (צהוב) | פרזה",
+          "price": 69,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%9c%d7%94%d7%a1%d7%a8%d7%aa-%d7%9c%d7%a7-%d7%92%d7%9c-%d7%a6%d7%94%d7%95%d7%91"
+        },
+        {
+          "id": "woo_product_196278",
+          "title": "ראש להסרת לק ג'ל (כחול) | פרזה",
+          "price": 65,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%9c%d7%94%d7%a1%d7%a8%d7%aa-%d7%9c%d7%a7-%d7%92%d7%9c-%d7%9b%d7%97%d7%95%d7%9c"
+        },
+        {
+          "id": "woo_product_196279",
+          "title": "ראש להסרת לק ג'ל (אדום) | פרזה",
+          "price": 65,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%9c%d7%94%d7%a1%d7%a8%d7%aa-%d7%9c%d7%a7-%d7%92%d7%9c-%d7%90%d7%93%d7%95%d7%9d"
+        },
+        {
+          "id": "woo_product_196291",
+          "title": "ראש להסרת לק ג'ל (ירוק) | פרזה",
+          "price": 65,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%9c%d7%94%d7%a1%d7%a8%d7%aa-%d7%9c%d7%a7-%d7%92%d7%9c-%d7%99%d7%a8%d7%95%d7%a7"
+        },
+        {
+          "id": "woo_product_198058",
+          "title": "ראש להסרת ג'ל מבנייה כתום (80360)",
+          "price": 69,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%9c%d7%94%d7%a1%d7%a8%d7%aa-%d7%92%d7%9c-%d7%9e%d7%91%d7%a0%d7%99%d7%99%d7%94-%d7%9b%d7%aa%d7%95%d7%9d-80360"
+        },
+        {
+          "id": "woo_product_198059",
+          "title": "ראש להסרת לק ג'ל כתום (80235)",
+          "price": 69,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%9c%d7%94%d7%a1%d7%a8%d7%aa-%d7%9c%d7%a7-%d7%92%d7%9c-%d7%9b%d7%aa%d7%95%d7%9d-80235"
+        },
+        {
+          "id": "woo_product_198078",
+          "title": "ראש קרחת להסרת לק ג'ל (תוצרת רוסיה) | פרזה",
+          "price": 81,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%a7%d7%a8%d7%97%d7%aa-%d7%9c%d7%94%d7%a1%d7%a8%d7%aa-%d7%9c%d7%a7-%d7%92%d7%9c-%d7%aa%d7%95%d7%a6%d7%a8%d7%aa-%d7%a8%d7%95%d7%a1%d7%99%d7%94"
+        },
+        {
+          "id": "woo_product_198643",
+          "title": "ראש תירס קרבייד - אדום תוצרת רוסיה (21350)",
+          "price": 69,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%aa%d7%99%d7%a8%d7%a1-%d7%a7%d7%a8%d7%91%d7%99%d7%99%d7%98-%d7%90%d7%93%d7%95%d7%9d-%d7%aa%d7%95%d7%a6%d7%a8%d7%aa-%d7%a8%d7%95%d7%a1%d7%99%d7%94-21350"
+        },
+        {
+          "id": "woo_product_198734",
+          "title": "ראש חבית להסרת לק ג'ל תוצרת רוסיה 41550 (ירוק) kristal",
+          "price": 81,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%97%d7%91%d7%99%d7%aa-%d7%9c%d7%94%d7%a1%d7%a8%d7%aa-%d7%9c%d7%a7-%d7%92%d7%9c-%d7%aa%d7%95%d7%a6%d7%a8%d7%aa-%d7%a8%d7%95%d7%a1%d7%99%d7%94-41550-%d7%99%d7%a8%d7%95%d7%a7"
+        },
+        {
+          "id": "woo_product_198846",
+          "title": "ראש תירס קרבייד - כחול תוצרת רוסיה (31350) kristal",
+          "price": 81,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%aa%d7%99%d7%a8%d7%a1-%d7%a7%d7%a8%d7%91%d7%99%d7%99%d7%98-%d7%9b%d7%97%d7%95%d7%9c-%d7%aa%d7%95%d7%a6%d7%a8%d7%aa-%d7%a8%d7%95%d7%a1%d7%99%d7%94-31350"
+        },
+        {
+          "id": "woo_product_199410",
+          "title": "ראש להסרת לק ג'ל מבנייה (שפיץ) - סגול (907102)",
+          "price": 65,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%9c%d7%94%d7%a1%d7%a8%d7%aa-%d7%9c%d7%a7-%d7%92%d7%9c-%d7%9e%d7%91%d7%a0%d7%99%d7%99%d7%94-%d7%a1%d7%92%d7%95%d7%9c-907102"
+        },
+        {
+          "id": "woo_product_231189",
+          "title": "ראש להסרת לק ג'ל מבנייה (31160) כחול | kristal",
+          "price": 50,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/31160"
+        },
+        {
+          "id": "woo_product_243619",
+          "title": "ראש להסרת לק ג'ל | צהוב",
+          "price": 40,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%9c%d7%94%d7%a1%d7%a8%d7%aa-%d7%9c%d7%a7-%d7%92%d7%9c-%d7%a6%d7%94%d7%95%d7%91-2"
+        },
+        {
+          "id": "woo_product_197426",
+          "title": "ראש סגירות לאקריל - חבית (קרבייט)",
+          "price": 56,
+          "stockStatus": "outofstock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%a1%d7%92%d7%99%d7%a8%d7%95%d7%aa-%d7%9c%d7%90%d7%a7%d7%a8%d7%99%d7%9c-%d7%97%d7%91%d7%99%d7%aa-%d7%a7%d7%a8%d7%91%d7%99%d7%99%d7%98"
+        },
+        {
+          "id": "woo_product_198026",
+          "title": "ראש להסרה לשמאליות- קרמי ספירלה (גסות בינונית)",
+          "price": 69,
+          "stockStatus": "outofstock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%9c%d7%94%d7%a1%d7%a8%d7%94-%d7%9c%d7%a9%d7%9e%d7%90%d7%9c%d7%99%d7%95%d7%aa-%d7%a7%d7%a8%d7%9e%d7%99-%d7%a1%d7%a4%d7%99%d7%a8%d7%9c%d7%94-%d7%92%d7%a1%d7%95%d7%aa-%d7%91%d7%99"
+        },
+        {
+          "id": "woo_product_198027",
+          "title": "ראש להסרה לשמאליות- קרמי ספירלה (גסות עדינה)",
+          "price": 69,
+          "stockStatus": "outofstock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%9c%d7%94%d7%a1%d7%a8%d7%94-%d7%9c%d7%a9%d7%9e%d7%90%d7%9c%d7%99%d7%95%d7%aa-%d7%a7%d7%a8%d7%9e%d7%99-%d7%a1%d7%a4%d7%99%d7%a8%d7%9c%d7%94-%d7%92%d7%a1%d7%95%d7%aa-%d7%a2%d7%93"
+        },
+        {
+          "id": "woo_product_198028",
+          "title": "ראש להסרה לשמאליות- קרבייד DL (גס)",
+          "price": 69,
+          "stockStatus": "outofstock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%9c%d7%94%d7%a1%d7%a8%d7%94-%d7%9c%d7%a9%d7%9e%d7%90%d7%9c%d7%99%d7%95%d7%aa-%d7%a7%d7%a8%d7%91%d7%99%d7%99%d7%98-dl-%d7%92%d7%a1"
+        },
+        {
+          "id": "woo_product_198029",
+          "title": "ראש להסרה לשמאליות- קרבייד DL (גסות בינונית)",
+          "price": 69,
+          "stockStatus": "outofstock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%9c%d7%94%d7%a1%d7%a8%d7%94-%d7%9c%d7%a9%d7%9e%d7%90%d7%9c%d7%99%d7%95%d7%aa-%d7%a7%d7%a8%d7%91%d7%99%d7%99%d7%98-dl-%d7%92%d7%a1%d7%95%d7%aa-%d7%91%d7%99%d7%a0%d7%95%d7%a0"
+        }
+      ],
+      "nextToken": "tenant-b553bbf7-v3:c1906a3f-a8ed-47a8-92aa-35726d78862e:24"
+    },
+    {
+      "query": "9219",
+      "http": 200,
+      "tenant": "tenant-b553bbf7@25",
+      "engine": null,
+      "decision": "tenant-b553bbf7 on",
+      "ms": 387,
+      "total": 1,
+      "returned": 1,
+      "status": "matched",
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "scoped": false,
+        "expansionPolicy": "sparse",
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-tenant-b553bbf7",
+        "revision": 25
+      },
+      "top": [
+        {
+          "id": "woo_product_196555",
+          "title": "ערכת פדיקור מהודרת",
+          "price": 549,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a2%d7%a8%d7%9b%d7%aa-%d7%a4%d7%93%d7%99%d7%a7%d7%95%d7%a8-%d7%9e%d7%94%d7%95%d7%93%d7%a8%d7%aa"
+        }
+      ],
+      "nextToken": null
+    },
+    {
+      "query": "מק״ט 9219",
+      "http": 200,
+      "tenant": "tenant-b553bbf7@25",
+      "engine": null,
+      "decision": "tenant-b553bbf7 on",
+      "ms": 2664,
+      "total": 0,
+      "returned": 0,
+      "status": "matched",
+      "message": "לא נמצאה התאמה מלאה — אלה החלופות הקרובות ביותר מבין המוצרים שנבדקו.",
+      "metadata": {
+        "mode": "llm",
+        "llmUsed": true,
+        "llmCalls": 3,
+        "elapsedMs": 2478,
+        "usage": [
+          {
+            "inputTokens": 967,
+            "outputTokens": 40
+          },
+          {
+            "inputTokens": 2984,
+            "outputTokens": 112
+          },
+          {
+            "inputTokens": 924,
+            "outputTokens": 52
+          }
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "intent": "חיפוש לפי מקט 9219",
+        "requirements": [
+          "מקט 9219"
+        ],
+        "retrievalTerms": [
+          "מקט",
+          "9219"
+        ],
+        "candidateCount": 1,
+        "candidatesTruncated": false,
+        "rejectedSelections": 0,
+        "failureReason": "llm-rejected-all",
+        "exactMatch": false,
+        "fullMatch": false,
+        "phase": "closest-alternatives",
+        "storeContext": {
+          "tenant": "b553bbf7-58f9-4412-b0d9-9a11fad0697b",
+          "platform": "woocommerce",
+          "domain": "retail",
+          "schemaVersion": "studio-25"
+        },
+        "routerRoute": "lexical",
+        "routerMs": 504,
+        "routerFallback": "rewrites-without-matches",
+        "closestFallback": true,
+        "rankedByModel": true,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-tenant-b553bbf7",
+        "revision": 25,
+        "concierge": {
+          "enabled": true,
+          "should_open": true,
+          "display": "auto",
+          "reason": "no_results",
+          "query": "מק״ט 9219",
+          "conversation_id": "cnv_2856ed6298290d7d73",
+          "opener": "לא מצאתי מוצר שתואם בדיוק למה שחיפשת — אבל בוא נראה יחד מה כן מתאים.",
+          "product_ids": []
+        }
+      },
+      "top": [],
+      "nextToken": null
+    },
+    {
+      "query": "טופ מתפשט",
+      "http": 200,
+      "tenant": "tenant-b553bbf7@25",
+      "engine": null,
+      "decision": "tenant-b553bbf7 on",
+      "ms": 3953,
+      "total": 8,
+      "returned": 8,
+      "status": "matched",
+      "message": "לא נמצאה התאמה מלאה — אלה החלופות הקרובות ביותר מבין המוצרים שנבדקו.",
+      "metadata": {
+        "mode": "llm",
+        "llmUsed": true,
+        "llmCalls": 3,
+        "elapsedMs": 3086,
+        "usage": [
+          {
+            "inputTokens": 964,
+            "outputTokens": 37
+          },
+          {
+            "inputTokens": 2990,
+            "outputTokens": 147
+          },
+          {
+            "inputTokens": 11926,
+            "outputTokens": 324
+          }
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "intent": "חיפוש טופ מתפשט",
+        "requirements": [
+          "טופ מתפשט"
+        ],
+        "retrievalTerms": [
+          "טופ",
+          "מתפשט"
+        ],
+        "candidateCount": 40,
+        "candidatesTruncated": true,
+        "rejectedSelections": 0,
+        "failureReason": "llm-rejected-all",
+        "exactMatch": false,
+        "fullMatch": false,
+        "phase": "closest-alternatives",
+        "storeContext": {
+          "tenant": "b553bbf7-58f9-4412-b0d9-9a11fad0697b",
+          "platform": "woocommerce",
+          "domain": "retail",
+          "schemaVersion": "studio-25"
+        },
+        "routerRoute": "lexical",
+        "routerMs": 597,
+        "routerFallback": "rewrites-without-matches",
+        "closestFallback": true,
+        "rankedByModel": true,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-tenant-b553bbf7",
+        "revision": 25
+      },
+      "top": [
+        {
+          "id": "woo_product_199056",
+          "title": "Rubber Top (טופ סמיך ללא נטרול)",
+          "price": 69,
+          "stockStatus": "instock",
+          "hidden": false,
+          "matchQuality": "alternative",
+          "url": "https://www.beautics-shop.co.il/product/rubber-top-%d7%98%d7%95%d7%a4-%d7%a1%d7%9e%d7%99%d7%9a-%d7%9c%d7%9c%d7%90-%d7%a0%d7%98%d7%a8%d7%95%d7%9c"
+        },
+        {
+          "id": "woo_product_199466",
+          "title": "Glossy top-טופ ללא נטרול (סמיך)",
+          "price": 69,
+          "stockStatus": "instock",
+          "hidden": false,
+          "matchQuality": "alternative",
+          "url": "https://www.beautics-shop.co.il/product/glossy-top-%d7%98%d7%95%d7%a4-%d7%9c%d7%9c%d7%90-%d7%a0%d7%98%d7%a8%d7%95%d7%9c"
+        },
+        {
+          "id": "woo_product_240738",
+          "title": "10 י״ח Rubber Top (טופ סמיך ללא נטרול)",
+          "price": 399,
+          "stockStatus": "instock",
+          "hidden": false,
+          "matchQuality": "alternative",
+          "url": "https://www.beautics-shop.co.il/product/10-%d7%99%d7%b4%d7%97-rubber-top-%d7%98%d7%95%d7%a4-%d7%a1%d7%9e%d7%99%d7%9a-%d7%9c%d7%9c%d7%90-%d7%a0%d7%98%d7%a8%d7%95%d7%9c"
+        },
+        {
+          "id": "woo_product_240740",
+          "title": "10 י\"ח Glossy top-טופ ללא נטרול (סמיך)",
+          "price": 399,
+          "stockStatus": "instock",
+          "hidden": false,
+          "matchQuality": "alternative",
+          "url": "https://www.beautics-shop.co.il/product/10-%d7%99%d7%97-glossy-top-%d7%98%d7%95%d7%a4-%d7%9c%d7%9c%d7%90-%d7%a0%d7%98%d7%a8%d7%95%d7%9c-%d7%a1%d7%9e%d7%99%d7%9a"
+        },
+        {
+          "id": "woo_product_199053",
+          "title": "mirror top (טופ לאבקות קישוטים)",
+          "price": 39,
+          "stockStatus": "instock",
+          "hidden": false,
+          "matchQuality": "alternative",
+          "url": "https://www.beautics-shop.co.il/product/mirror-top-%d7%98%d7%95%d7%a4-%d7%9c%d7%90%d7%91%d7%a7%d7%95%d7%aa-%d7%a7%d7%99%d7%a9%d7%95%d7%98%d7%99%d7%9d"
+        },
+        {
+          "id": "woo_product_196460",
+          "title": "tres jolie- no sticky top (טופ ללא נטרול)",
+          "price": 57,
+          "stockStatus": "instock",
+          "hidden": false,
+          "matchQuality": "alternative",
+          "url": "https://www.beautics-shop.co.il/product/tres-jolie-no-sticky-top-%d7%98%d7%95%d7%a4-%d7%9c%d7%9c%d7%90-%d7%a0%d7%98%d7%a8%d7%95%d7%9c"
+        },
+        {
+          "id": "woo_product_196462",
+          "title": "tres jolie -hard top (טופ עם נטרול)",
+          "price": 57,
+          "stockStatus": "instock",
+          "hidden": false,
+          "matchQuality": "alternative",
+          "url": "https://www.beautics-shop.co.il/product/tres-jolie-top-%d7%98%d7%95%d7%a4-%d7%a8%d7%92%d7%99%d7%9c"
+        },
+        {
+          "id": "woo_product_198470",
+          "title": "shiny top tres jolie | שייני טופ (טופ ללא נטרול)",
+          "price": 57,
+          "stockStatus": "instock",
+          "hidden": false,
+          "matchQuality": "alternative",
+          "url": "https://www.beautics-shop.co.il/product/shiny-top-tres-jolie-%d7%a9%d7%99%d7%99%d7%a0%d7%99-%d7%98%d7%95%d7%a4-%d7%98%d7%95%d7%a4-%d7%9c%d7%9c%d7%90-%d7%a0%d7%98%d7%a8%d7%95%d7%9c"
+        }
+      ],
+      "nextToken": null
+    },
+    {
+      "query": "567",
+      "http": 200,
+      "tenant": "tenant-b553bbf7@25",
+      "engine": null,
+      "decision": "tenant-b553bbf7 on",
+      "ms": 188,
+      "total": 0,
+      "returned": 0,
+      "status": "matched",
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "scoped": false,
+        "expansionPolicy": "sparse",
+        "llmUsed": false,
+        "llmCalls": 0,
+        "ranking": [
+          "צבעים ולקים לפני מוצרים אחרים"
+        ],
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-tenant-b553bbf7",
+        "revision": 25,
+        "concierge": {
+          "enabled": true,
+          "should_open": true,
+          "display": "auto",
+          "reason": "no_results",
+          "query": "567",
+          "conversation_id": "cnv_8982bb93acce533d20",
+          "opener": "לא מצאתי מוצר שתואם בדיוק למה שחיפשת — אבל בוא נראה יחד מה כן מתאים.",
+          "product_ids": []
+        }
+      },
+      "top": [],
+      "nextToken": null
+    },
+    {
+      "query": "פרו 32",
+      "http": 200,
+      "tenant": "tenant-b553bbf7@25",
+      "engine": null,
+      "decision": "tenant-b553bbf7 on",
+      "ms": 190,
+      "total": 0,
+      "returned": 0,
+      "status": "matched",
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "scoped": false,
+        "expansionPolicy": "sparse",
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-tenant-b553bbf7",
+        "revision": 25,
+        "concierge": {
+          "enabled": true,
+          "should_open": true,
+          "display": "auto",
+          "reason": "no_results",
+          "query": "פרו 32",
+          "conversation_id": "cnv_98163f57d9a126d71e",
+          "opener": "לא מצאתי מוצר שתואם בדיוק למה שחיפשת — אבל בוא נראה יחד מה כן מתאים.",
+          "product_ids": []
+        }
+      },
+      "top": [],
+      "nextToken": null
+    },
+    {
+      "query": "מקט 9219",
+      "http": 200,
+      "tenant": "tenant-b553bbf7@25",
+      "engine": null,
+      "decision": "tenant-b553bbf7 on",
+      "ms": 2601,
+      "total": 0,
+      "returned": 0,
+      "status": "matched",
+      "message": "לא נמצאה התאמה מלאה — אלה החלופות הקרובות ביותר מבין המוצרים שנבדקו.",
+      "metadata": {
+        "mode": "llm",
+        "llmUsed": true,
+        "llmCalls": 3,
+        "elapsedMs": 2391,
+        "usage": [
+          {
+            "inputTokens": 966,
+            "outputTokens": 36
+          },
+          {
+            "inputTokens": 2983,
+            "outputTokens": 98
+          },
+          {
+            "inputTokens": 923,
+            "outputTokens": 94
+          }
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "intent": "חיפוש לפי מקט 9219",
+        "requirements": [
+          "מקט 9219"
+        ],
+        "retrievalTerms": [
+          "9219",
+          "מקט"
+        ],
+        "candidateCount": 1,
+        "candidatesTruncated": false,
+        "rejectedSelections": 0,
+        "failureReason": "llm-rejected-all",
+        "exactMatch": false,
+        "fullMatch": false,
+        "phase": "closest-alternatives",
+        "storeContext": {
+          "tenant": "b553bbf7-58f9-4412-b0d9-9a11fad0697b",
+          "platform": "woocommerce",
+          "domain": "retail",
+          "schemaVersion": "studio-25"
+        },
+        "routerRoute": "lexical",
+        "routerMs": 519,
+        "routerFallback": "rewrites-without-matches",
+        "closestFallback": true,
+        "rankedByModel": true,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-tenant-b553bbf7",
+        "revision": 25,
+        "concierge": {
+          "enabled": true,
+          "should_open": true,
+          "display": "auto",
+          "reason": "no_results",
+          "query": "מקט 9219",
+          "conversation_id": "cnv_40ab914652bdbf1bc2",
+          "opener": "לא מצאתי מוצר שתואם בדיוק למה שחיפשת — אבל בוא נראה יחד מה כן מתאים.",
+          "product_ids": []
+        }
+      },
+      "top": [],
+      "nextToken": null
+    },
+    {
+      "query": "build up pro 28",
+      "http": 200,
+      "tenant": "tenant-b553bbf7@25",
+      "engine": null,
+      "decision": "tenant-b553bbf7 on",
+      "ms": 2220,
+      "total": 0,
+      "returned": 0,
+      "status": "matched",
+      "message": null,
+      "metadata": {
+        "mode": "llm",
+        "llmUsed": true,
+        "llmCalls": 2,
+        "elapsedMs": 2023,
+        "usage": [
+          {
+            "inputTokens": 3008,
+            "outputTokens": 179
+          },
+          {
+            "inputTokens": 13294,
+            "outputTokens": 79
+          }
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "intent": "חיפוש בילד אפ פרו 28",
+        "requirements": [
+          "build up pro 28"
+        ],
+        "retrievalTerms": [
+          "build up",
+          "pro",
+          "28",
+          "בילד אפ פרו",
+          "בילד אפ"
+        ],
+        "candidateCount": 40,
+        "candidatesTruncated": true,
+        "rejectedSelections": 0,
+        "exactMatch": true,
+        "verifiedCount": 1,
+        "filledCount": 0,
+        "phase": "deep-llm",
+        "storeContext": {
+          "tenant": "b553bbf7-58f9-4412-b0d9-9a11fad0697b",
+          "platform": "woocommerce",
+          "domain": "retail",
+          "schemaVersion": "studio-25"
+        },
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-tenant-b553bbf7",
+        "revision": 25,
+        "concierge": {
+          "enabled": true,
+          "should_open": true,
+          "display": "auto",
+          "reason": "no_results",
+          "query": "build up pro 28",
+          "conversation_id": "cnv_c8912869b5b31e0736",
+          "opener": "לא מצאתי מוצר שתואם בדיוק למה שחיפשת — אבל בוא נראה יחד מה כן מתאים.",
+          "product_ids": []
+        }
+      },
+      "top": [],
+      "nextToken": null
+    },
+    {
+      "query": "290",
+      "http": 200,
+      "tenant": "tenant-b553bbf7@25",
+      "engine": null,
+      "decision": "tenant-b553bbf7 on",
+      "ms": 190,
+      "total": 2,
+      "returned": 2,
+      "status": "matched",
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "scoped": false,
+        "expansionPolicy": "sparse",
+        "llmUsed": false,
+        "llmCalls": 0,
+        "ranking": [
+          "צבעים ולקים לפני מוצרים אחרים"
+        ],
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-tenant-b553bbf7",
+        "revision": 25
+      },
+      "top": [
+        {
+          "id": "woo_product_196277",
+          "title": "לק ג'ל 290 - tres jolie",
+          "price": 49,
+          "stockStatus": "outofstock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%9c%d7%a7-%d7%92%d7%9c-290-tres-jolie"
+        },
+        {
+          "id": "woo_product_197511",
+          "title": "סט לק ג'ל - lady in red set tres jolie",
+          "price": 315,
+          "stockStatus": "outofstock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a1%d7%98-%d7%9c%d7%a7-%d7%92%d7%9c-lady-in-red-set-tres-jolie"
+        }
+      ],
+      "nextToken": null
+    }
+  ],
+  "autocomplete": [
+    {
+      "query": "מק״ט 9219",
+      "http": 200,
+      "tenant": null,
+      "engine": null,
+      "decision": "tenant-b553bbf7 on",
+      "ms": 2371,
+      "top": []
+    },
+    {
+      "query": "9219",
+      "http": 200,
+      "tenant": "tenant-b553bbf7@25",
+      "engine": null,
+      "decision": "tenant-b553bbf7 on",
+      "ms": 188,
+      "top": [
+        {
+          "id": "woo_product_196555",
+          "title": "ערכת פדיקור מהודרת",
+          "price": 549,
+          "stockStatus": "instock",
+          "hidden": false,
+          "url": "https://www.beautics-shop.co.il/product/%d7%a2%d7%a8%d7%9b%d7%aa-%d7%a4%d7%93%d7%99%d7%a7%d7%95%d7%a8-%d7%9e%d7%94%d7%95%d7%93%d7%a8%d7%aa"
+        }
+      ]
+    }
+  ],
+  "pagination": [],
+  "legacy": [],
+  "issues": [],
+  "completedAt": "2026-11-18T14:39:41.805Z",
+  "outOfStockPolicy": "last",
+  "availabilityObservations": [
+    {
+      "query": "ראש הסרה קרבייט",
+      "kind": "out-of-stock",
+      "product": {
+        "id": "woo_product_197426",
+        "title": "ראש סגירות לאקריל - חבית (קרבייט)",
+        "price": 56,
+        "stockStatus": "outofstock",
+        "hidden": false,
+        "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%a1%d7%92%d7%99%d7%a8%d7%95%d7%aa-%d7%9c%d7%90%d7%a7%d7%a8%d7%99%d7%9c-%d7%97%d7%91%d7%99%d7%aa-%d7%a7%d7%a8%d7%91%d7%99%d7%99%d7%98"
+      },
+      "sourceStock": "outofstock"
+    },
+    {
+      "query": "ראש הסרה קרבייט",
+      "kind": "out-of-stock",
+      "product": {
+        "id": "woo_product_198026",
+        "title": "ראש להסרה לשמאליות- קרמי ספירלה (גסות בינונית)",
+        "price": 69,
+        "stockStatus": "outofstock",
+        "hidden": false,
+        "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%9c%d7%94%d7%a1%d7%a8%d7%94-%d7%9c%d7%a9%d7%9e%d7%90%d7%9c%d7%99%d7%95%d7%aa-%d7%a7%d7%a8%d7%9e%d7%99-%d7%a1%d7%a4%d7%99%d7%a8%d7%9c%d7%94-%d7%92%d7%a1%d7%95%d7%aa-%d7%91%d7%99"
+      },
+      "sourceStock": "outofstock"
+    },
+    {
+      "query": "ראש הסרה קרבייט",
+      "kind": "out-of-stock",
+      "product": {
+        "id": "woo_product_198027",
+        "title": "ראש להסרה לשמאליות- קרמי ספירלה (גסות עדינה)",
+        "price": 69,
+        "stockStatus": "outofstock",
+        "hidden": false,
+        "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%9c%d7%94%d7%a1%d7%a8%d7%94-%d7%9c%d7%a9%d7%9e%d7%90%d7%9c%d7%99%d7%95%d7%aa-%d7%a7%d7%a8%d7%9e%d7%99-%d7%a1%d7%a4%d7%99%d7%a8%d7%9c%d7%94-%d7%92%d7%a1%d7%95%d7%aa-%d7%a2%d7%93"
+      },
+      "sourceStock": "outofstock"
+    },
+    {
+      "query": "ראש הסרה קרבייט",
+      "kind": "out-of-stock",
+      "product": {
+        "id": "woo_product_198028",
+        "title": "ראש להסרה לשמאליות- קרבייד DL (גס)",
+        "price": 69,
+        "stockStatus": "outofstock",
+        "hidden": false,
+        "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%9c%d7%94%d7%a1%d7%a8%d7%94-%d7%9c%d7%a9%d7%9e%d7%90%d7%9c%d7%99%d7%95%d7%aa-%d7%a7%d7%a8%d7%91%d7%99%d7%99%d7%98-dl-%d7%92%d7%a1"
+      },
+      "sourceStock": "outofstock"
+    },
+    {
+      "query": "ראש הסרה קרבייט",
+      "kind": "out-of-stock",
+      "product": {
+        "id": "woo_product_198029",
+        "title": "ראש להסרה לשמאליות- קרבייד DL (גסות בינונית)",
+        "price": 69,
+        "stockStatus": "outofstock",
+        "hidden": false,
+        "url": "https://www.beautics-shop.co.il/product/%d7%a8%d7%90%d7%a9-%d7%9c%d7%94%d7%a1%d7%a8%d7%94-%d7%9c%d7%a9%d7%9e%d7%90%d7%9c%d7%99%d7%95%d7%aa-%d7%a7%d7%a8%d7%91%d7%99%d7%99%d7%98-dl-%d7%92%d7%a1%d7%95%d7%aa-%d7%91%d7%99%d7%a0%d7%95%d7%a0"
+      },
+      "sourceStock": "outofstock"
+    },
+    {
+      "query": "290",
+      "kind": "out-of-stock",
+      "product": {
+        "id": "woo_product_196277",
+        "title": "לק ג'ל 290 - tres jolie",
+        "price": 49,
+        "stockStatus": "outofstock",
+        "hidden": false,
+        "url": "https://www.beautics-shop.co.il/product/%d7%9c%d7%a7-%d7%92%d7%9c-290-tres-jolie"
+      },
+      "sourceStock": "outofstock"
+    },
+    {
+      "query": "290",
+      "kind": "out-of-stock",
+      "product": {
+        "id": "woo_product_197511",
+        "title": "סט לק ג'ל - lady in red set tres jolie",
+        "price": 315,
+        "stockStatus": "outofstock",
+        "hidden": false,
+        "url": "https://www.beautics-shop.co.il/product/%d7%a1%d7%98-%d7%9c%d7%a7-%d7%92%d7%9c-lady-in-red-set-tres-jolie"
+      },
+      "sourceStock": "outofstock"
+    }
+  ]
+}

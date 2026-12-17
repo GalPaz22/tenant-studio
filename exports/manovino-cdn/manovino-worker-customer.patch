@@ -1,0 +1,79 @@
+diff --git a/manoVino.js b/manoVino.js
+index 34137d5..7518630 100644
+--- a/manoVino.js
++++ b/manoVino.js
+@@ -310,6 +310,30 @@
+       });
+     },
+ 
++    // {email, first_name, phone} from the checkout post (urlencoded, FormData or JSON), or null. Field names are
++    // matched loosely because the platform's form is not ours.
++    customerFromBody(body) {
++      try {
++        const pairs = [];
++        if (typeof body === 'string') {
++          const t = body.trim();
++          if (t.charAt(0) === '{') { const o = JSON.parse(t); Object.keys(o).forEach(k => pairs.push([k, o[k]])); }
++          else new URLSearchParams(t).forEach((v, k) => pairs.push([k, v]));
++        } else if (body && typeof body.forEach === 'function') {
++          body.forEach((v, k) => pairs.push([k, v]));
++        }
++        const out = {};
++        pairs.forEach(([k, raw]) => {
++          const key = String(k), v = String(raw == null ? '' : raw).trim();
++          if (!v || v.length > 120) return;
++          if (!out.email && /mail/i.test(key) && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) out.email = v.toLowerCase();
++          else if (!out.phone && /phone|mobile|cell|tel/i.test(key) && v.replace(/\D/g, '').length >= 9) out.phone = v;
++          else if (!out.first_name && /first.?name|fname|full.?name|^(user)?name$/i.test(key)) out.first_name = v.split(/\s+/)[0];
++        });
++        return out.email || out.phone ? out : null;
++      } catch { return null; }
++    },
++
+     markSubmitted() {
+       const pending = Storage.get('pending_order');
+       if (!pending) return;
+@@ -338,6 +362,7 @@
+       if (!orderId || done.includes(orderId)) return;
+       Storage.set('completed_orders', done.concat(orderId).slice(-20));
+ 
++      const customer = Storage.get('pending_customer') || null;
+       const purchaseProducts = purchaseParams ? this.normalizeProducts(purchaseParams.items) : [];
+       const products = purchaseProducts.length ? purchaseProducts : (pendingFresh ? pending.products : []);
+       const total = purchaseParams
+@@ -359,11 +384,14 @@
+           currency: (purchaseParams && purchaseParams.currency) || (pendingFresh && pending.currency) || 'ILS',
+           products,
+           order_submitted: !!(pendingFresh && pending.submitted),
+-          completion_source: purchaseParams ? 'gtag_purchase' : 'thanks_page'
++          completion_source: purchaseParams ? 'gtag_purchase' : 'thanks_page',
++          // The customer who placed it, for the store's own profiles page (never shown to shoppers).
++          ...(customer ? { customer } : {})
+         }
+       });
+ 
+       Storage.remove('pending_order');
++      Storage.remove('pending_customer');
+       CartAttribution.clear();
+     }
+   };
+@@ -423,12 +451,17 @@
+       this.__mvUrl = String(url || '');
+       return origOpen.apply(this, arguments);
+     };
+-    proto.send = function () {
++    proto.send = function (body) {
+       if (this.__mvUrl && this.__mvUrl.indexOf(CONFIG.CHECKOUT_SUBMIT_PATH) !== -1) {
++        // Who is ordering: the details typed into the checkout form travel in this post.
++        const customer = Checkout.customerFromBody(body);
+         this.addEventListener('load', () => {
+           try {
+             const reply = String(this.responseText || '').trim().replace(/^"|"$/g, '');
+-            if (ACCEPTED.includes(reply)) Checkout.markSubmitted();
++            if (ACCEPTED.includes(reply)) {
++              Checkout.markSubmitted();
++              if (customer) Storage.set('pending_customer', customer);
++            }
+           } catch {}
+         });
+       }

@@ -62,6 +62,19 @@
     const field = first(form, selectors.searchInput) || first(form, ['input[name="s"]']);
     if (field?.value?.trim()) cfg.rememberQuery(field.value.trim().slice(0, 500));
   }, true);
+  // A product picked from the theme's live suggestions never reaches the results page, so the typed query is logged
+  // at that click. On window, to run before the click and cart tracking read the remembered query. Typing is not logged.
+  let lastSuggested = '';
+  addEventListener('click', event => {
+    const suggestions = list(selectors.suggestions).join(',');
+    if (!suggestions || !event.target?.closest?.('a[href]')?.closest(suggestions)) return;
+    const query = first(document, selectors.searchInput)?.value?.trim().slice(0, 500);
+    if (!query) return;
+    const context = cfg.rememberQuery(query);
+    if (query === lastSuggested) return;
+    lastSuggested = query;
+    post('/log-query', {query, session_id: context.session_id, zero_results: false});
+  }, true);
   function ready() {
     measure();
     for (const method of ['pushState', 'replaceState']) {

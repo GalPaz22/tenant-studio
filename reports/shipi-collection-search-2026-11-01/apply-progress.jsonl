@@ -1,0 +1,114 @@
+{"baseRevision":22,"cards":9227,"stage":"prepare"}
+{"stage":"prepared","beforeMs":2546,"afterMs":2521}
+{"stage":"index-screening","lostAll":[],"regressions":[{"query":"כבל סמסונג","before":17,"after":17,"lost":[]},{"query":"מעמד לטאבלט","before":66,"after":66,"lost":[]},{"query":"רינג תאורה","before":14,"after":14,"lost":[]},{"query":"מקל סלפי","before":12,"after":12,"lost":[]},{"query":"רמקול jbl","before":65,"after":65,"lost":[]},{"query":"כיסוי לגלקסי s25 אולטרה","before":80,"after":80,"lost":[]}],"checks":[{"query":"כיסוי אייפון 17","total":494,"top":[{"id":"379494","title":"מגן שקוף לאייפון 17 OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי","price":114.9,"stockStatus":"instock"},{"id":"378383","title":"כיסוי קשיח לאייפון 17 שחור OtterBox Defender Pro | תומך MagSafe עם הגנה מקיפה כולל לשקע טעינה ולכפתורים","price":198.9,"stockStatus":"instock"},{"id":"378330","title":"כיסוי שקוף לאייפון 17 תומך MagSafe וקשיח במיוחד | Toiko Chiron","price":65,"stockStatus":"instock"},{"id":"378901","title":"מגן קשיח לאייפון 17 שקוף/שחור OtterBox Defender Pro XT | תומך MagSafe עם עמידות צבאית","price":179,"stockStatus":"instock"}],"passed":true},{"query":"כיסוי אייפון 18","total":145,"top":[{"id":"379588","title":"מגן שקוף לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי","price":114.9,"stockStatus":"instock"},{"id":"379553","title":"מגן שקוף לאייפון 17 פרו / אייפון 18 פרו OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי","price":114.9,"stockStatus":"instock"},{"id":"379623","title":"מגן שקוף נצנצים לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי","price":114.9,"stockStatus":"instock"},{"id":"379583","title":"מגן שקוף נצנצים לאייפון 17 פרו / אייפון 18 פרו OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי","price":114.9,"stockStatus":"instock"}],"passed":true},{"query":"כיסוי אייפון 18 פרו","total":74,"top":[{"id":"379553","title":"מגן שקוף לאייפון 17 פרו / אייפון 18 פרו OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי","price":114.9,"stockStatus":"instock"},{"id":"379583","title":"מגן שקוף נצנצים לאייפון 17 פרו / אייפון 18 פרו OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי","price":114.9,"stockStatus":"instock"},{"id":"460598","title":"כיסוי שקוף לאייפון 18 פרו / אייפון 17 פרו תומך MagSafe להגנה מנפילות קשות במיוחד | ZAGG Crystal Palace Snap","price":119,"stockStatus":"instock"},{"id":"461853","title":"כיסוי שקוף לאייפון 18 פרו / אייפון 17 פרו תומך MagSafe להגנה מנפילות קשות במיוחד | ZAGG Crystal Palace Snap Kickstand","price":94.4,"stockStatus":"instock"}],"passed":true},{"query":"כיסוי אייפון 18 פרו מקס","total":72,"top":[{"id":"379588","title":"מגן שקוף לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי","price":114.9,"stockStatus":"instock"},{"id":"379623","title":"מגן שקוף נצנצים לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי","price":114.9,"stockStatus":"instock"},{"id":"379619","title":"מגן שקוף שחור לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי","price":114.9,"stockStatus":"instock"},{"id":"460594","title":"כיסוי שקוף לאייפון 18 פרו מקס / אייפון 17 פרו מקס תומך MagSafe להגנה מנפילות קשות במיוחד | ZAGG Crystal Palace Snap","price":119,"stockStatus":"instock"}],"passed":true},{"query":"כיסוי שקוף 17 פרו","total":44,"top":[{"id":"379553","title":"מגן שקוף לאייפון 17 פרו / אייפון 18 פרו OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי","price":114.9,"stockStatus":"instock"},{"id":"380623","title":"כיסוי דק לאייפון 17 פרו שקוף OtterBox Symmetry Clear | תומך MagSafe עם כפתור Camera Control","price":149,"stockStatus":"instock"},{"id":"379583","title":"מגן שקוף נצנצים לאייפון 17 פרו / אייפון 18 פרו OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי","price":114.9,"stockStatus":"instock"},{"id":"384121","title":"כיסוי סטנד לאייפון 17 פרו שקוף תומך MagSafe להגנה מנפילות קשות במיוחד | ZAGG Crystal Palace Snap KS","price":149,"stockStatus":"instock"}],"passed":true},{"query":"כיסוי כתום לאייפון 15","total":11,"top":[{"id":"260762","title":"כיסוי לאייפון 15 קטיפה דמוי עור כתום תומך MagSafe","price":44,"stockStatus":"onbackorder"},{"id":"261776","title":"כיסוי מקורי לאייפון 15 פרו כתום בהיר סיליקון תומך MagSafe","price":99,"stockStatus":"instock"},{"id":"261874","title":"כיסוי מקורי לאייפון 15 פרו מקס כתום בהיר סיליקון תומך MagSafe","price":99,"stockStatus":"instock"},{"id":"261459","title":"כיסוי לאייפון 15 פרו כתום Otterbox Symmetry תומך MagSafe חזק ועמיד","price":149,"stockStatus":"instock"}],"passed":true},{"query":"ארנק אייפון 17","total":11,"top":[{"id":"380854","title":"כיסוי ספר לאייפון 17 שחור עם מקום לכרטיסים | Pouchino TASCA","price":69,"stockStatus":"instock"},{"id":"380881","title":"כיסוי ספר לאייפון 17 ורוד זהב עם מקום לכרטיסים | Pouchino TASCA","price":69,"stockStatus":"instock"},{"id":"380877","title":"כיסוי ספר לאייפון 17 ורוד עם מקום לכרטיסים | Pouchino TASCA","price":69,"stockStatus":"instock"},{"id":"380960","title":"כיסוי ספר לאייפון 17 פרו מקס שחור עם מקום לכרטיסים | Pouchino TASCA","price":69,"stockStatus":"instock"}],"passed":true},{"query":"כיסוי מקלדת לאייפד a16","total":3,"top":[{"id":"293472","title":"כיסוי מקלדת מקורי לאייפד 11 A16 ואייפד 10.9\" לבן | Apple Magic Keyboard Folio","price":1149,"stockStatus":"instock"},{"id":"468458","title":"כיסוי מקלדת לאייפד 10.9 אינץ' דור 10/11 A16 שחור עם משטח מגע ומקום ייעודי לעט | Power-tech","price":289,"stockStatus":"instock"},{"id":"469565","title":"כיסוי ומקלדת מגנטית אלחוטית עם תאורת RGB ל-iPad 10.9 אינץ׳ (10th Gen) / 11 אינץ׳ (A16) | PureGear Magnetic Keyboard Case","price":429,"stockStatus":"instock"}],"passed":true},{"query":"כבל 5 מטר","total":6,"top":[{"id":"192609","title":"כבל HDMI באורך 5 מטר תומך 4K HDR ואינטרנט Gold Touch V2.0","price":44.9,"stockStatus":"instock"},{"id":"362774","title":"כבל HDMI 8K איכותי באורך 5 מטר | UNITEK","price":75,"stockStatus":"instock"},{"id":"398460","title":"כבל USB מאריך אקטיבי באורך 5 מטר עם צ׳יפסט פנימי וחיבור לחשמל חיצוני | UNITEK Y-277","price":48,"stockStatus":"instock"},{"id":"336254","title":"כבל DP ברזולוציית 8K עם קצב רענון גבוה ואיכות תמונה מרהיבה 5 מטר Baseus","price":149,"stockStatus":"instock"}],"passed":true},{"query":"רצועת אפל","total":105,"top":[{"id":"283099","title":"רצועה מתכת כסוף לאפל ווטש מידה Apple Watch 42/44/45/49 מבית Target","price":99,"stockStatus":"instock"},{"id":"283095","title":"רצועה מתכת שחור לאפל ווטש מידה Apple Watch 42/44/45/49 מבית Target","price":99,"stockStatus":"instock"},{"id":"282661","title":"רצועה לאפל ווטש מבד שחור מידה Apple Watch 42/44/45/49 מבית Traget","price":69,"stockStatus":"instock"},{"id":"282635","title":"רצועה לאפל ווטש בד שחור מידה Apple Watch 38/40/41 מבית Traget","price":49,"stockStatus":"instock"}],"passed":true},{"query":"פוקו","total":17,"top":[{"id":"466959","title":"טלפון סלולרי שיאומי POCO X8 Pro 12GB/512GB שחור עם סוללה עוצמתית וביצועים לגיימינג | Xiaomi Poco X8 Pro 5G","price":1679,"stockStatus":"instock"},{"id":"190571","title":"כיסוי שקוף ל Poco X3 Pro עם פינות בולמות זעזועים","price":34.9,"stockStatus":"instock"},{"id":"239718","title":"כיסוי שקוף לשיאומי Poco X5 Pro קשיח עם פינות בולמות זעזועים","price":35,"stockStatus":"instock"},{"id":"250650","title":"מגן זכוכית מחוסמת לשיאומי POCO X5 PRO","price":22.9,"stockStatus":"instock"}],"passed":true},{"query":"xiaomi","total":162,"top":[{"id":"466959","title":"טלפון סלולרי שיאומי POCO X8 Pro 12GB/512GB שחור עם סוללה עוצמתית וביצועים לגיימינג | Xiaomi Poco X8 Pro 5G","price":1679,"stockStatus":"instock"},{"id":"397224","title":"צמיד כושר חכם Xiaomi Smart Band 10 בצבע שחור | עם מסך AMOLED, ניטור בריאות מתקדם וסוללה ל-21 ימים","price":209,"stockStatus":"instock"},{"id":"401511","title":"צמיד כושר חכם Xiaomi Smart Band 10 בצבע ורוד | עם מסך AMOLED, ניטור בריאות מתקדם וסוללה ל-21 ימים","price":209,"stockStatus":"instock"},{"id":"464462","title":"צמיד כושר חכם Xiaomi Smart Band 10 בצבע לבן כסוף | עם מסך AMOLED, ניטור בריאות מתקדם וסוללה ל-21 ימים","price":209,"stockStatus":"instock"}],"passed":true},{"query":"כיסוי מקורי לאייפון 15 פרו מקס","total":2,"top":[{"id":"261870","title":"כיסוי מקורי לאייפון 15 פרו מקס אדום גויאבה סיליקון תומך MagSafe","price":99,"stockStatus":"instock"},{"id":"261874","title":"כיסוי מקורי לאייפון 15 פרו מקס כתום בהיר סיליקון תומך MagSafe","price":99,"stockStatus":"instock"}],"passed":true}]}
+{"stage":"full-replay","query":"כיסוי לגלקסי s25 אולטרה","total":80,"phase":"lexical-first","ms":10}
+{"stage":"full-replay","query":"מעמד לטאבלט","total":66,"phase":"lexical-first","ms":6}
+{"stage":"full-replay","query":"מתכוונן","total":330,"phase":"lexical-first","ms":29}
+{"stage":"full-replay","query":"מעמד","total":305,"phase":"lexical-first","ms":27}
+{"stage":"full-replay","query":"כבל סמסונג","total":17,"phase":"lexical-first","ms":3}
+{"stage":"full-replay","query":"כיסוי אייפון 17","total":494,"phase":"lexical-first","ms":55}
+{"stage":"full-replay","query":"מקל סלפי","total":12,"phase":"lexical-first","ms":2}
+{"stage":"full-replay","query":"otterbox","total":701,"phase":"lexical-first","ms":64}
+{"stage":"full-replay","query":"רמקול jbl","total":65,"phase":"lexical-first","ms":7}
+{"stage":"full-replay","query":"מגן מצלמה","total":127,"phase":"lexical-first","ms":9}
+{"stage":"full-replay","query":"כיסוי מקורי לאייפון 15 פרו מקס","total":2,"phase":"lexical-first","ms":4}
+{"stage":"full-replay","query":"כבל","total":338,"phase":"lexical-first","ms":32}
+{"stage":"full-replay","query":"a56","total":23,"phase":"lexical-first","ms":2}
+{"stage":"full-replay","query":"מטען לרכב","total":104,"phase":"lexical-first","ms":7}
+{"stage":"full-replay","query":"בוסטר","total":15,"phase":"lexical-first","ms":2}
+{"stage":"full-replay","query":"מעמד ואקום","total":16,"phase":"lexical-first","ms":4}
+{"stage":"full-replay","query":"מעמד לרכב","total":146,"phase":"lexical-first","ms":10}
+{"stage":"full-replay","query":"כיסוי מאגסייף 15","total":136,"phase":"lexical-first","ms":14}
+{"stage":"full-replay","query":"מעמד לטלפון","total":44,"phase":"lexical-first","ms":4}
+{"stage":"full-replay","query":"כיסוי שקוף 15","total":100,"phase":"lexical-first","ms":10}
+{"stage":"full-replay","query":"מגן","total":4999,"phase":"lexical-first","ms":440}
+{"stage":"full-replay","query":"ipad air","total":40,"phase":"lexical-first","ms":4}
+{"stage":"full-replay","query":"כיסוי אייפון 16 פרו","total":144,"phase":"lexical-first","ms":15}
+{"stage":"full-replay","query":"רינג","total":52,"phase":"lexical-first","ms":4}
+{"stage":"full-replay","query":"איירפודס","total":55,"phase":"lexical-first","ms":6}
+{"stage":"full-replay","query":"כיסוי שקוף 13","total":86,"phase":"lexical-first","ms":8}
+{"stage":"full-replay","query":"כיסוי שקוף 17","total":131,"phase":"lexical-first","ms":14}
+{"stage":"full-replay","query":"כיסוי מקלדת","total":34,"phase":"lexical-first","ms":5}
+{"stage":"full-replay","query":"אגום יין","total":5,"phase":"lexical-first","ms":1}
+{"stage":"full-replay","query":"כיסוי ארנק","total":355,"phase":"lexical-first","ms":30}
+{"stage":"full-replay","query":"כיסוי 15","total":291,"phase":"lexical-first","ms":25}
+{"stage":"full-replay","query":"אייפון 15","total":363,"phase":"lexical-first","ms":38}
+{"stage":"full-replay","query":"jbl tour","total":5,"phase":"lexical-first","ms":1}
+{"stage":"full-replay","query":"מעמד לאוטו","total":12,"phase":"closest-alternatives","ms":8032}
+{"stage":"full-replay","query":"כסוי מקלדת","total":34,"phase":"lexical-first","ms":14}
+{"stage":"full-replay","query":"ארנק אייפון 17","total":11,"phase":"lexical-first","ms":10}
+{"stage":"full-replay","query":"כיסוי כתום לאייפון 15","total":11,"phase":"lexical-first","ms":10}
+{"stage":"full-replay","query":"כיסוי שקוף 17 פרו","total":44,"phase":"lexical-first","ms":10}
+{"stage":"full-replay","query":"מטען נייד אפל ווטש","total":2,"phase":"closest-alternatives","ms":2935}
+{"stage":"full-replay","query":"כיסוי מאגסייף","total":1326,"phase":"lexical-first","ms":173}
+{"stage":"full-replay","query":"אייפון 17","total":558,"phase":"lexical-first","ms":61}
+{"stage":"full-replay","query":"אייפון 17 פרו","total":182,"phase":"lexical-first","ms":19}
+{"stage":"full-replay","query":"אייפון 17 פרו 256","total":10,"phase":"closest-alternatives","ms":6755}
+{"stage":"full-replay","query":"xiaomi","total":162,"phase":"lexical-first","ms":58}
+{"stage":"full-replay","query":"שיאומי","total":162,"phase":"lexical-first","ms":1}
+{"stage":"full-replay","query":"פוקו","total":17,"phase":"lexical-first","ms":3}
+{"stage":"full-replay","query":"סאמסונג גלאקסי","total":2503,"phase":"lexical-first","ms":321}
+{"stage":"full-replay","query":"סמסונג","total":2536,"phase":"lexical-first","ms":250}
+{"stage":"full-replay","query":"כיסוי לשיאומי","total":8,"phase":"lexical-first","ms":3}
+{"stage":"full-replay","query":"כיסוי מאג סייף","total":1326,"phase":"lexical-first","ms":148}
+{"stage":"full-replay","query":"שיאומי כיסוי","total":85,"phase":"lexical-first","ms":7}
+{"stage":"full-replay","query":"כבל 5 מטר","total":6,"phase":"lexical-first","ms":2}
+{"stage":"full-replay","query":"כבל 3 מטר","total":30,"phase":"lexical-first","ms":3}
+{"stage":"full-replay","query":"כבל 10 מטר","total":5,"phase":"lexical-first","ms":2}
+{"stage":"full-replay","query":"כיסוי ארנק אייפון 17","total":11,"phase":"lexical-first","ms":5}
+{"stage":"full-replay","query":"מגן מסך זכוכית 15","total":33,"phase":"lexical-first","ms":3}
+{"stage":"full-replay","query":"מגן מסך סיליקון 15","total":16,"phase":"lexical-first","ms":3}
+{"stage":"full-replay","query":"אוזניות מקוריות סמסונג","total":10,"phase":"lexical-first","ms":2}
+{"stage":"full-replay","query":"אוזניות מקוריות אפל","total":20,"phase":"lexical-first","ms":3}
+{"stage":"full-replay","query":"מטען לאייפון הישן","total":8,"phase":"lexical-first","ms":3}
+{"stage":"full-replay","query":"מטען אייפון חדש","total":10,"phase":"lexical-first","ms":4}
+{"stage":"full-replay","query":"סדרת הגלקסי s24 פלוס","total":20,"phase":"lexical-first","ms":2}
+{"stage":"full-replay","query":"30000mah","total":2,"phase":"lexical-first","ms":2}
+{"stage":"full-replay","query":"32 גיגה","total":14,"phase":"lexical-first","ms":1}
+{"stage":"full-replay","query":"airpods pro 3","total":44,"phase":"lexical-first","ms":5}
+{"stage":"full-replay","query":"מקלדת אייפד","total":7,"phase":"lexical-first","ms":2}
+{"stage":"full-replay","query":"כבל אפל מקורי","total":30,"phase":"lexical-first","ms":6}
+{"stage":"full-replay","query":"אוטרבוקס","total":701,"phase":"lexical-first","ms":75}
+{"stage":"full-replay","query":"מטען גארמין","total":1,"phase":"lexical-first","ms":4}
+{"stage":"full-replay","query":"רצועת אפל","total":105,"phase":"lexical-first","ms":13}
+{"stage":"full-replay","query":"כיסוי ספר","total":203,"phase":"lexical-first","ms":19}
+{"stage":"full-replay","query":"כיסוי ארנק s26","total":9,"phase":"lexical-first","ms":3}
+{"stage":"full-replay","query":"כיסוי לפוקו","total":10,"phase":"lexical-first","ms":17}
+{"stage":"full-replay","query":"מגן אדום יין","total":2,"phase":"lexical-first","ms":1}
+{"stage":"full-replay","query":"אדום יין","total":5,"phase":"lexical-first","ms":1}
+{"stage":"full-replay","query":"כיסוי ארנק 26","total":3,"phase":"closest-alternatives","ms":3711}
+{"stage":"full-replay","query":"מגן לאייפון 17","total":494,"phase":"lexical-first","ms":103}
+{"stage":"full-replay","query":"כיסוי לאיייפון 17","total":494,"phase":"lexical-first","ms":61}
+{"stage":"full-replay","query":"פאוור באנק","total":81,"phase":"lexical-first","ms":9}
+{"stage":"full-replay","query":"טייפ סי אפל ארוך","total":41,"phase":"lexical-first","ms":8}
+{"stage":"full-replay","query":"רמקול bose","total":12,"phase":"lexical-first","ms":2}
+{"stage":"full-replay","query":"גנרטור","total":3,"phase":"lexical-first","ms":5}
+{"stage":"full-replay","query":"כבל שעון אפל","total":1,"phase":"lexical-first","ms":5}
+{"stage":"full-replay","query":"כיסוי מקלדת לאייפד a16","total":3,"phase":"lexical-first","ms":2}
+{"stage":"full-replay","query":"אגום יים","total":5,"phase":"lexical-first","ms":4}
+{"stage":"full-replay","query":"כיסוי אייפון 18","total":145,"phase":"lexical-first","ms":19}
+{"stage":"full-replay","query":"כיסוי אייפון 18 רגיל","total":12,"phase":"closest-alternatives","ms":5503}
+{"stage":"full-replay","query":"כיסוי אייפון 18 פרו","total":74,"phase":"lexical-first","ms":54}
+{"stage":"full-replay","query":"כיסוי אייפון 18 פרו מקס","total":72,"phase":"lexical-first","ms":12}
+{"stage":"full-replay","query":"סוני אוזניות קשת","total":1,"phase":"closest-alternatives","ms":4863}
+{"stage":"full-replay","query":"כיסוי אייפון 99 פרו","total":2,"phase":"closest-alternatives","ms":4678}
+{"stage":"full-replay","query":"zxqv999999","total":12,"phase":"closest-alternatives","ms":3465}
+{"stage":"full-replay","query":"פילים מעופפים","total":1,"phase":"closest-alternatives","ms":3594}
+{"stage":"full-replay","query":"מיקרופון קריוקי","total":2,"phase":"lexical-first","ms":5}
+{"stage":"full-replay","query":"מיקרופון לקריוקי","total":2,"phase":"lexical-first","ms":1}
+{"stage":"full-replay","query":"מיקרופונים לקריוקי","total":2,"phase":"lexical-first","ms":3}
+{"stage":"full-replay","query":"מיקרפון karaoke","total":2,"phase":"lexical-first","ms":1}
+{"stage":"full-replay","query":"מסכי מחשב","total":10,"phase":"lexical-first","ms":4}
+{"stage":"full-replay","query":"מסך מחשב","total":10,"phase":"lexical-first","ms":0}
+{"stage":"full-replay","query":"כיסויים","total":4999,"phase":"lexical-first","ms":515}
+{"stage":"full-replay","query":"מיקרופונים","total":60,"phase":"lexical-first","ms":6}
+{"stage":"full-replay","query":"אוזניות ומיקרופונים","total":226,"phase":"lexical-first","ms":21}
+{"stage":"full-replay","query":"גלאקסי ווטש","total":16,"phase":"lexical-first","ms":4}
+{"stage":"full-replay","query":"galaxy watch","total":16,"phase":"lexical-first","ms":1}
+{"stage":"full-replay","query":"גלקסי וואטש","total":16,"phase":"lexical-first","ms":0}
+{"stage":"full-replay","query":"galaxy watch 9","total":2,"phase":"lexical-first","ms":2}
+{"stage":"full-replay","query":"גלקסי ווטש 9","total":2,"phase":"lexical-first","ms":0}
+{"stage":"full-replay","query":"אפל ווטש","total":113,"phase":"lexical-first","ms":12}
+{"stage":"full-replay","query":"Apple Watch Series 11","total":1,"phase":"lexical-first","ms":3}
+{"stage":"full-catalog","products":16906,"transformMs":4302}
+{"published":{"slug":"shipi","dbName":"shipi","kind":"head","revision":23,"digest":"d01aedeb0e4c0ba6a3c82ff1","parts":2,"bytes":9579587,"rawBytes":141648573,"products":16906,"previous":"92f5b883cddc73ff31afbe31","publishedAt":"2026-11-01T11:20:35.923Z","publishedBy":"tenant-studio","unchanged":false},"backup":"/Users/galpaz/Desktop/tenant-studio/data/backups/a6e8f510-d27c-4776-95e6-3f7c5d3db2dc.before-search-rules-r22-1793532029258.json"}

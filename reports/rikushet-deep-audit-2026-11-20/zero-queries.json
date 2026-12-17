@@ -1,0 +1,363 @@
+{
+  "at": "2026-11-20T17:04:33.334Z",
+  "cutoff": "2026-11-20T16:51:48.145Z",
+  "note": "Raw per-context diagnostic, no native zero-result field is available. Before/after query mix and routing differ; this is not a causal test of worse search quality. Bot exposure filtering used in the main audit is not applied here.",
+  "top": [
+    {
+      "searches": 6,
+      "zeroFlags": 6,
+      "statuses": [
+        "clarify",
+        "empty"
+      ],
+      "query": "דרגות",
+      "period": "after",
+      "before": {
+        "searches": 9,
+        "zeroFlags": 3,
+        "statuses": [
+          "empty",
+          "matched",
+          "clarify"
+        ],
+        "query": "דרגות",
+        "period": "before"
+      }
+    },
+    {
+      "searches": 4,
+      "zeroFlags": 4,
+      "statuses": [
+        "empty"
+      ],
+      "query": "שקיות חימום",
+      "period": "after",
+      "before": {
+        "searches": 7,
+        "zeroFlags": 2,
+        "statuses": [
+          "matched",
+          "empty"
+        ],
+        "query": "שקיות חימום",
+        "period": "before"
+      }
+    },
+    {
+      "searches": 4,
+      "zeroFlags": 4,
+      "statuses": [
+        "empty"
+      ],
+      "query": "Lowa",
+      "period": "after",
+      "before": {
+        "searches": 2,
+        "zeroFlags": 1,
+        "statuses": [
+          "matched",
+          "empty"
+        ],
+        "query": "Lowa",
+        "period": "before"
+      }
+    },
+    {
+      "searches": 3,
+      "zeroFlags": 3,
+      "statuses": [
+        "clarify"
+      ],
+      "query": "קסדה",
+      "period": "after",
+      "before": {
+        "searches": 1,
+        "zeroFlags": 0,
+        "statuses": [
+          "matched"
+        ],
+        "query": "קסדה",
+        "period": "before"
+      }
+    },
+    {
+      "searches": 3,
+      "zeroFlags": 3,
+      "statuses": [
+        "clarify"
+      ],
+      "query": "דר",
+      "period": "after",
+      "before": {
+        "searches": 1,
+        "zeroFlags": 1,
+        "statuses": [
+          "clarify"
+        ],
+        "query": "דר",
+        "period": "before"
+      }
+    },
+    {
+      "searches": 2,
+      "zeroFlags": 2,
+      "statuses": [
+        "clarify"
+      ],
+      "query": "סניפים",
+      "period": "after",
+      "before": {
+        "searches": 5,
+        "zeroFlags": 2,
+        "statuses": [
+          "matched",
+          "clarify"
+        ],
+        "query": "סניפים",
+        "period": "before"
+      }
+    },
+    {
+      "searches": 2,
+      "zeroFlags": 2,
+      "statuses": [
+        "empty"
+      ],
+      "query": "סוודר א",
+      "period": "after",
+      "before": {
+        "searches": 1,
+        "zeroFlags": 0,
+        "statuses": [
+          "matched"
+        ],
+        "query": "סוודר א",
+        "period": "before"
+      }
+    },
+    {
+      "searches": 2,
+      "zeroFlags": 2,
+      "statuses": [
+        "clarify"
+      ],
+      "query": "אוזניות",
+      "period": "after",
+      "before": null
+    },
+    {
+      "searches": 2,
+      "zeroFlags": 2,
+      "statuses": [
+        "empty"
+      ],
+      "query": "צופים",
+      "period": "after",
+      "before": {
+        "searches": 8,
+        "zeroFlags": 4,
+        "statuses": [
+          "matched",
+          "empty"
+        ],
+        "query": "צופים",
+        "period": "before"
+      }
+    },
+    {
+      "searches": 2,
+      "zeroFlags": 2,
+      "statuses": [
+        "empty"
+      ],
+      "query": "אביבית",
+      "period": "after",
+      "before": {
+        "searches": 6,
+        "zeroFlags": 4,
+        "statuses": [
+          "empty",
+          "matched"
+        ],
+        "query": "אביבית",
+        "period": "before"
+      }
+    },
+    {
+      "searches": 3,
+      "zeroFlags": 2,
+      "statuses": [
+        "matched",
+        "empty"
+      ],
+      "query": "מדי ב",
+      "period": "after",
+      "before": {
+        "searches": 1,
+        "zeroFlags": 1,
+        "statuses": [
+          "empty"
+        ],
+        "query": "מדי ב",
+        "period": "before"
+      }
+    },
+    {
+      "searches": 2,
+      "zeroFlags": 2,
+      "statuses": [
+        "clarify",
+        "empty"
+      ],
+      "query": "משקפי מגן",
+      "period": "after",
+      "before": {
+        "searches": 1,
+        "zeroFlags": 0,
+        "statuses": [
+          "matched"
+        ],
+        "query": "משקפי מגן",
+        "period": "before"
+      }
+    },
+    {
+      "searches": 2,
+      "zeroFlags": 2,
+      "statuses": [
+        "empty"
+      ],
+      "query": "סיכה לכומתה",
+      "period": "after",
+      "before": null
+    },
+    {
+      "searches": 1,
+      "zeroFlags": 1,
+      "statuses": [
+        "empty"
+      ],
+      "query": "zulu",
+      "period": "after",
+      "before": null
+    },
+    {
+      "searches": 1,
+      "zeroFlags": 1,
+      "statuses": [
+        "clarify"
+      ],
+      "query": "נעלי הרים",
+      "period": "after",
+      "before": {
+        "searches": 1,
+        "zeroFlags": 0,
+        "statuses": [
+          "matched"
+        ],
+        "query": "נעלי הרים",
+        "period": "before"
+      }
+    },
+    {
+      "searches": 1,
+      "zeroFlags": 1,
+      "statuses": [
+        "empty"
+      ],
+      "query": "מדים טקטים",
+      "period": "after",
+      "before": null
+    },
+    {
+      "searches": 1,
+      "zeroFlags": 1,
+      "statuses": [
+        "clarify"
+      ],
+      "query": "סריג א",
+      "period": "after",
+      "before": null
+    },
+    {
+      "searches": 1,
+      "zeroFlags": 1,
+      "statuses": [
+        "empty"
+      ],
+      "query": "דרגות סמל",
+      "period": "after",
+      "before": null
+    },
+    {
+      "searches": 1,
+      "zeroFlags": 1,
+      "statuses": [
+        "empty"
+      ],
+      "query": "סכין קומנדו",
+      "period": "after",
+      "before": null
+    },
+    {
+      "searches": 1,
+      "zeroFlags": 1,
+      "statuses": [
+        "empty"
+      ],
+      "query": "פנס לאקדח",
+      "period": "after",
+      "before": null
+    },
+    {
+      "searches": 1,
+      "zeroFlags": 1,
+      "statuses": [
+        "clarify"
+      ],
+      "query": "גרביים out",
+      "period": "after",
+      "before": null
+    },
+    {
+      "searches": 1,
+      "zeroFlags": 1,
+      "statuses": [
+        "empty"
+      ],
+      "query": "שרוכים לבן",
+      "period": "after",
+      "before": null
+    },
+    {
+      "searches": 1,
+      "zeroFlags": 1,
+      "statuses": [
+        "empty"
+      ],
+      "query": "תיק בהצלב לנשק",
+      "period": "after",
+      "before": null
+    },
+    {
+      "searches": 1,
+      "zeroFlags": 1,
+      "statuses": [
+        "clarify"
+      ],
+      "query": "שייטת",
+      "period": "after",
+      "before": null
+    },
+    {
+      "searches": 1,
+      "zeroFlags": 1,
+      "statuses": [
+        "clarify"
+      ],
+      "query": "סופצל",
+      "period": "after",
+      "before": null
+    }
+  ]
+}

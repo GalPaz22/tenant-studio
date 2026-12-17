@@ -1,0 +1,13 @@
+{
+  "commit": "0b99b102750ba5050ea0c695bd548544e8108416",
+  "pushed": true,
+  "lastObservedEngine": "d307b84a7749d56033c4fca85d734e7db9cc7885",
+  "status": "awaiting-deployment",
+  "tests": {
+    "collectionPolicy": 20,
+    "hookSafety": 7,
+    "engineBudget": 2
+  },
+  "note": "Native Chrome is reserved by the user until they notify it is available. No browser deployment was attempted.",
+  "checkedAt": "2026-11-01T11:25:25.917Z"
+}

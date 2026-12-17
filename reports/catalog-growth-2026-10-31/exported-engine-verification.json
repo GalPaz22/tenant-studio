@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "slug": "shipi",
+      "query": "רינג תאורה",
+      "total": 13,
+      "phase": "lexical-first",
+      "llmUsed": false,
+      "ms": 7195
+    },
+    {
+      "slug": "shipi",
+      "query": "מעמד לטאבלט",
+      "total": 64,
+      "phase": "lexical-first",
+      "llmUsed": false,
+      "ms": 25
+    },
+    {
+      "slug": "shipi",
+      "query": "כבל סמסונג",
+      "total": 17,
+      "phase": "lexical-first",
+      "llmUsed": false,
+      "ms": 7
+    },
+    {
+      "slug": "carmella",
+      "query": "קמח ללג",
+      "total": 52,
+      "phase": "lexical",
+      "llmUsed": false,
+      "ms": 1716
+    },
+    {
+      "slug": "carmella",
+      "query": "עוגיות ללג",
+      "total": 53,
+      "phase": "lexical",
+      "llmUsed": false,
+      "ms": 13
+    },
+    {
+      "slug": "carmella",
+      "query": "תבלינים",
+      "total": 225,
+      "phase": "lexical",
+      "llmUsed": false,
+      "ms": 35
+    },
+    {
+      "slug": "carmella",
+      "query": "סלרי",
+      "total": 15,
+      "phase": "lexical",
+      "llmUsed": false,
+      "ms": 8
+    },
+    {
+      "slug": "carmella",
+      "query": "מיץ תפוזים",
+      "total": 6,
+      "phase": "lexical",
+      "llmUsed": false,
+      "ms": 6
+    },
+    {
+      "slug": "carmella",
+      "query": "ירקות למרק",
+      "total": 8,
+      "phase": "lexical",
+      "llmUsed": false,
+      "ms": 5
+    }
+  ]
+}

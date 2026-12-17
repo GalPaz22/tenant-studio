@@ -1,0 +1,27 @@
+<article class="group relative flex flex-col items-center overflow-visible semantix-product-card"
+    data-semantix-custom="1"
+    data-semantix-ai="1"
+    data-semantix-injected="1"
+    data-semantix-pid="{{id}}"
+    data-semantix-name="{{name}}"
+    data-stock-status="{{stockStatus}}"
+    data-on-sale="{{onSale}}"
+    style="width: clamp(170px, 15.625vw, 300px); height: 100%; min-height: clamp(330px, 28.125vw, 540px);">
+  <div class="absolute bottom-0 w-full bg-product-card-bg rounded-[15px]" style="height: 82%;"></div>
+  <div class="relative shrink-0" style="width: clamp(197px, 16.5667vw, 318px); height: clamp(217px, 18.2vw, 349px); margin-top: clamp(4px, 0.2604vw, 5px);">
+    <a class="relative block w-full h-full overflow-hidden" href="{{url}}">
+      <div class="absolute inset-x-0 bottom-0 h-[94%]">
+        <img alt="{{name}}" decoding="async" class="mix-blend-multiply object-contain object-bottom origin-bottom transition-transform duration-300 ease-out group-hover:scale-[1.03]" src="{{image}}" style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;">
+      </div>
+    </a>
+  </div>
+  <div class="relative z-10 flex flex-1 w-full flex-col items-center px-2 justify-start" style="padding-top: clamp(9px, 0.5689vw, 10.923px); padding-bottom: clamp(10px, 0.6638vw, 12.744px);">
+    <h3 class="w-full flex items-center justify-center" style="min-height: clamp(33px, 2.4179vw, 46.424px);">
+      <a class="font-normal no-underline line-clamp-2 hover:underline text-center w-full text-foreground" href="{{url}}" style="font-size: clamp(15px, 1.0805vw, 20.7453px); line-height: clamp(16px, 1.2184vw, 23.394px);">{{name}}</a>
+    </h3>
+    <div class="flex flex-wrap items-baseline justify-center" style="margin-top: clamp(8px, 0.5689vw, 10.923px); gap: clamp(4px, 0.3125vw, 6px);">
+      <div class="product_price font-medium text-foreground block whitespace-break-spaces" style="font-size: clamp(15px, 1.0717vw, 20.577px);"><div class="direction-ltr inline notranslate" translate="no"><span class="price_currency inline">₪</span><span class="price_amount inline">{{price}}</span></div></div>
+      <span class="font-normal line-through text-[#8A8A8A]" data-semantix-if="onSale" style="font-size: clamp(14px, 0.9815vw, 18.8442px);">₪{{regularPrice}}</span>
+    </div>
+  </div>
+</article>

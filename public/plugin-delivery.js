@@ -92,13 +92,20 @@ export async function renderDelivery({root,project,api,download,streamInto,el,to
    ['מחפשים שלחצו על מוצר',pct(r.semantix.searchClickRate),pct(r.native.searchClickRate),lift(r.lift.searchClickRate)],
    ['מחפשים שהוסיפו לסל',pct(r.semantix.searchCartRate),pct(r.native.searchCartRate),lift(r.lift.searchCartRate)],
    ['הוספה לסל שאושרה על ידי החנות',pct(r.semantix.searchConfirmedCartRate),pct(r.native.searchConfirmedCartRate),lift(r.lift.searchConfirmedCartRate)],
+   ['סשנים עם חיפוש',n(r.semantix.searchVisits),n(r.native.searchVisits),''],
+   ['סשני חיפוש עם קליק שהוכח מהחיפוש',pct(r.semantix.searchVisitClickRate),pct(r.native.searchVisitClickRate),lift(r.lift.searchVisitClickRate)],
+   ['סשני חיפוש עם הוספה לסל שהוכחה מהחיפוש',pct(r.semantix.searchVisitCartRate),pct(r.native.searchVisitCartRate),lift(r.lift.searchVisitCartRate)],
    ['מחפשים שרכשו (המרה מחיפוש)',pct(r.semantix.searchConversion),pct(r.native.searchConversion),lift(r.lift.searchConversion)],
    ['כל הגולשים שרכשו',pct(r.semantix.conversion),pct(r.native.conversion),lift(r.lift.conversion)],
    ['הזמנות',n(r.semantix.orders),n(r.native.orders),''],
    ['הזמנות שמקורן בחיפוש (לפי מזהה חיפוש)',n(r.semantix.attributedOrders),n(r.native.attributedOrders),''],
+   ['הזמנות מוכחות מחיפוש (המוצר נוסף לסל מחיפוש)',n(r.semantix.provenOrders),n(r.native.provenOrders),''],
+   ['הכנסה ממוצרים מוכחים',n(r.semantix.provenOrderRevenue),n(r.native.provenOrderRevenue),''],
+   ['בחירות מרשימת ההקלדה (קליקים / הוספות)',n(r.semantix.typedClicks)+' / '+n(r.semantix.typedCarts),n(r.native.typedClicks)+' / '+n(r.native.typedCarts),''],
    ['הכנסות',money(r.semantix.revenue),money(r.native.revenue),''],
    ['הכנסה לגולש',money(r.semantix.revenuePerVisitor),money(r.native.revenuePerVisitor),''],
    ['הזמנה ממוצעת',money(r.semantix.averageOrder),money(r.native.averageOrder),'']];
+  const d=r.quality?.delivery,assigned=d?.semantixVisitors?`הקבוצות לפי ה־hash של מזהה הגולש (מה שהוקצה, לא מה שהוצג): ${n(d.gotNative)} מתוך ${n(d.semantixVisitors)} גולשי Semantix קיבלו לפחות פעם אחת את החיפוש המקורי, וזה מקרב את ההפרש לאפס. `:'';
   const missing=Object.entries(r.sources||{}).filter(([,v])=>v.status!=='ok').map(([k])=>k);
   const WHY={'no-verified-orders':'אין עדיין הזמנות מאומתות','split-mismatch':`החלוקה בפועל (${pct(r.quality?.split?.share)}) לא תואמת את ההגדרה (${pct(r.quality?.split?.expectedShare)})`,'split-changed-in-window':'החלוקה השתנתה בתוך התקופה','group-conflicts':`${n(r.quality?.conflicts)} גולשים נראו בשתי הקבוצות`};
   const caution=r.quality&&!r.quality.attributable?el('p',{class:'error'},'אי אפשר עדיין לייחס הבדל בהמרה לחיפוש: '+r.quality.reasons.map(x=>WHY[x]||x).join(' · ')):null;
@@ -106,7 +113,7 @@ export async function renderDelivery({root,project,api,download,streamInto,el,to
    ...(caution?[caution]:[]),
    el('table',{class:'tk-table tk-compare'},el('thead',{},el('tr',{},el('th',{},`${r.days} הימים האחרונים`),el('th',{},'Semantix'),el('th',{},'חיפוש מקורי'),el('th',{},'הפרש'))),
     el('tbody',{},...rows.map(([label,a,b,d])=>el('tr',{},el('th',{},label),el('td',{},a),el('td',{},b),el('td',{},d))))),
-   el('p',{class:'meta'},`מחוץ לקבוצות (גולשים בלי שיוך): ${n(r.unknown.searches)} חיפושים${r.unknown.noSession?` (מתוכם ${n(r.unknown.noSession)} בלי מזהה גולש)`:''} · ${n(r.unknown.orders)} הזמנות · ${money(r.unknown.revenue)}.${missing.length?' מקורות שלא נקראו: '+missing.join(', ')+'.':''} "מובהק" = הפער גדול ממה שמקרה מסביר (95%).`));
+   el('p',{class:'meta'},`${assigned}מחוץ לקבוצות (גולשים בלי שיוך): ${n(r.unknown.searches)} חיפושים${r.unknown.noSession?` (מתוכם ${n(r.unknown.noSession)} בלי מזהה גולש)`:''} · ${n(r.unknown.orders)} הזמנות · ${money(r.unknown.revenue)}.${missing.length?' מקורות שלא נקראו: '+missing.join(', ')+'.':''} "מובהק" = הפער גדול ממה שמקרה מסביר (95%).`));
  };
  reportBox.append(el('div',{class:'row'},...[7,14,30].map(d=>el('button',{type:'button',class:'ghost',onclick:guarded(()=>drawReport(d))},`מדידה: ${d} ימים`))),reportResult);
  drawRollout();

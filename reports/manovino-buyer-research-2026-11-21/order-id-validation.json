@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-11-21T19:08:15.780Z",
+  "completedEvents": 2943,
+  "uniqueOrderIds": 2703,
+  "nonNumericOrderIds": 0,
+  "duplicateOrderIds": 225,
+  "conflictingAmounts": 0,
+  "conflictingBaskets": 0,
+  "conflictingContact": 0
+}

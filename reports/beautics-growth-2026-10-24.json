@@ -1,0 +1,5340 @@
+{
+  "generatedAt": "2026-10-24T15:07:17.045Z",
+  "window": {
+    "from": "2026-09-26T15:07:17.045Z",
+    "to": "2026-10-24T15:07:17.045Z",
+    "days": 28
+  },
+  "methodology": {
+    "sessions": "Persistent visitor IDs split by >30-minute gaps in observed events. No pageview stream; approximate visits.",
+    "paidOrders": "Distinct positive ILS completed orders from woocommerce_order_completed server paid hook only. Gross order revenue, not net profit; no refund or COGS data.",
+    "queryRates": "Distinct reconstructed search visits with later commerce in same visit. A visit can include multiple queries; a query association is not proof the query caused the sale.",
+    "cart": "Successful server hook only; checkout completion rates concern only matchable visitor IDs.",
+    "pairs": "Order co-occurrence, not causal recommendations or validated technical compatibility.",
+    "threshold": "Gross order totals include tax/shipping; counts below 399 are proxies, not exact merchandise subtotal eligibility. Existing site rules must be used at checkout.",
+    "coverage": "Sources loaded without row limit and with explicit projections; no truncated source is treated as complete. Older paid tracking regimes excluded from current metrics."
+  },
+  "inventory": {
+    "catalog": 3416,
+    "inStockVisible": 2536,
+    "totalHistoricalQueries": 29146,
+    "totalHistoricalClicks": 22122,
+    "totalHistoricalCartEvents": 32649,
+    "totalHistoricalCheckoutEvents": 12725,
+    "totalHistoricalConversations": 917,
+    "firstQuery": "2026-08-03T15:01:27.877Z",
+    "recentSearchEvents": 7550,
+    "recentSuccessCartEvents": 15216
+  },
+  "orders": {
+    "orders": 904,
+    "grossILS": 516090.59,
+    "aov": 570.9,
+    "median": 417,
+    "p25": 267.8,
+    "p75": 654,
+    "p90": 1100,
+    "averageUnits": 7.88,
+    "medianUnits": 5,
+    "averageDistinctProducts": 4.72,
+    "missingVisitor": 105,
+    "buckets": [
+      {
+        "from": 0,
+        "to": 100,
+        "orders": 32
+      },
+      {
+        "from": 100,
+        "to": 200,
+        "orders": 111
+      },
+      {
+        "from": 200,
+        "to": 300,
+        "orders": 137
+      },
+      {
+        "from": 300,
+        "to": 350,
+        "orders": 56
+      },
+      {
+        "from": 350,
+        "to": 399,
+        "orders": 39
+      },
+      {
+        "from": 399,
+        "to": 450,
+        "orders": 138
+      },
+      {
+        "from": 450,
+        "to": 600,
+        "orders": 137
+      },
+      {
+        "from": 600,
+        "to": 1000,
+        "orders": 146
+      },
+      {
+        "from": 1000,
+        "to": 2000,
+        "orders": 83
+      },
+      {
+        "from": 2000,
+        "to": null,
+        "orders": 25
+      }
+    ],
+    "singleUnitOrders": 183,
+    "oneDistinctProductOrders": 229
+  },
+  "last7Days": {
+    "orders": 212,
+    "grossILS": 130476.1,
+    "aov": 615.45,
+    "median": 441.5,
+    "p25": 302,
+    "p75": 718.9,
+    "p90": 1106.5,
+    "averageUnits": 9.6,
+    "medianUnits": 6,
+    "averageDistinctProducts": 5.25,
+    "missingVisitor": 23,
+    "buckets": [
+      {
+        "from": 0,
+        "to": 100,
+        "orders": 4
+      },
+      {
+        "from": 100,
+        "to": 200,
+        "orders": 19
+      },
+      {
+        "from": 200,
+        "to": 300,
+        "orders": 29
+      },
+      {
+        "from": 300,
+        "to": 350,
+        "orders": 11
+      },
+      {
+        "from": 350,
+        "to": 399,
+        "orders": 5
+      },
+      {
+        "from": 399,
+        "to": 450,
+        "orders": 48
+      },
+      {
+        "from": 450,
+        "to": 600,
+        "orders": 30
+      },
+      {
+        "from": 600,
+        "to": 1000,
+        "orders": 37
+      },
+      {
+        "from": 1000,
+        "to": 2000,
+        "orders": 24
+      },
+      {
+        "from": 2000,
+        "to": null,
+        "orders": 5
+      }
+    ],
+    "singleUnitOrders": 31,
+    "oneDistinctProductOrders": 38
+  },
+  "weeks": [
+    {
+      "weekEnding": "2026-10-24T15:07:17.045Z",
+      "orders": 212,
+      "grossILS": 130476.1,
+      "aov": 615.45,
+      "median": 441.5,
+      "p25": 302,
+      "p75": 718.9,
+      "p90": 1106.5,
+      "averageUnits": 9.6,
+      "medianUnits": 6,
+      "averageDistinctProducts": 5.25,
+      "missingVisitor": 23,
+      "buckets": [
+        {
+          "from": 0,
+          "to": 100,
+          "orders": 4
+        },
+        {
+          "from": 100,
+          "to": 200,
+          "orders": 19
+        },
+        {
+          "from": 200,
+          "to": 300,
+          "orders": 29
+        },
+        {
+          "from": 300,
+          "to": 350,
+          "orders": 11
+        },
+        {
+          "from": 350,
+          "to": 399,
+          "orders": 5
+        },
+        {
+          "from": 399,
+          "to": 450,
+          "orders": 48
+        },
+        {
+          "from": 450,
+          "to": 600,
+          "orders": 30
+        },
+        {
+          "from": 600,
+          "to": 1000,
+          "orders": 37
+        },
+        {
+          "from": 1000,
+          "to": 2000,
+          "orders": 24
+        },
+        {
+          "from": 2000,
+          "to": null,
+          "orders": 5
+        }
+      ],
+      "singleUnitOrders": 31,
+      "oneDistinctProductOrders": 38,
+      "search": {
+        "visits": 907,
+        "searchVisits": 907,
+        "clickVisits": 440,
+        "cartVisits": 277,
+        "checkoutVisits": 134,
+        "purchaseVisits": 88,
+        "orders": 88,
+        "grossILS": 55346.8,
+        "cartThenCheckout": 117,
+        "cartThenPurchase": 77,
+        "checkoutThenPurchase": 88,
+        "purchaseRatePct": 9.7,
+        "cartToPurchasePct": 27.8,
+        "checkoutToPurchasePct": 65.67
+      }
+    },
+    {
+      "weekEnding": "2026-10-17T15:07:17.045Z",
+      "orders": 272,
+      "grossILS": 142164.09,
+      "aov": 522.66,
+      "median": 400,
+      "p25": 242,
+      "p75": 611,
+      "p90": 992,
+      "averageUnits": 7.23,
+      "medianUnits": 5,
+      "averageDistinctProducts": 4.86,
+      "missingVisitor": 28,
+      "buckets": [
+        {
+          "from": 0,
+          "to": 100,
+          "orders": 12
+        },
+        {
+          "from": 100,
+          "to": 200,
+          "orders": 35
+        },
+        {
+          "from": 200,
+          "to": 300,
+          "orders": 42
+        },
+        {
+          "from": 300,
+          "to": 350,
+          "orders": 25
+        },
+        {
+          "from": 350,
+          "to": 399,
+          "orders": 16
+        },
+        {
+          "from": 399,
+          "to": 450,
+          "orders": 31
+        },
+        {
+          "from": 450,
+          "to": 600,
+          "orders": 41
+        },
+        {
+          "from": 600,
+          "to": 1000,
+          "orders": 44
+        },
+        {
+          "from": 1000,
+          "to": 2000,
+          "orders": 19
+        },
+        {
+          "from": 2000,
+          "to": null,
+          "orders": 7
+        }
+      ],
+      "singleUnitOrders": 58,
+      "oneDistinctProductOrders": 79,
+      "search": {
+        "visits": 1017,
+        "searchVisits": 1017,
+        "clickVisits": 528,
+        "cartVisits": 324,
+        "checkoutVisits": 157,
+        "purchaseVisits": 92,
+        "orders": 93,
+        "grossILS": 52508.2,
+        "cartThenCheckout": 142,
+        "cartThenPurchase": 84,
+        "checkoutThenPurchase": 92,
+        "purchaseRatePct": 9.05,
+        "cartToPurchasePct": 25.93,
+        "checkoutToPurchasePct": 58.6
+      }
+    },
+    {
+      "weekEnding": "2026-10-10T15:07:17.045Z",
+      "orders": 234,
+      "grossILS": 137170.15,
+      "aov": 586.2,
+      "median": 423,
+      "p25": 260.6,
+      "p75": 653,
+      "p90": 1095,
+      "averageUnits": 7.09,
+      "medianUnits": 4,
+      "averageDistinctProducts": 4.32,
+      "missingVisitor": 29,
+      "buckets": [
+        {
+          "from": 0,
+          "to": 100,
+          "orders": 11
+        },
+        {
+          "from": 100,
+          "to": 200,
+          "orders": 29
+        },
+        {
+          "from": 200,
+          "to": 300,
+          "orders": 37
+        },
+        {
+          "from": 300,
+          "to": 350,
+          "orders": 13
+        },
+        {
+          "from": 350,
+          "to": 399,
+          "orders": 11
+        },
+        {
+          "from": 399,
+          "to": 450,
+          "orders": 28
+        },
+        {
+          "from": 450,
+          "to": 600,
+          "orders": 36
+        },
+        {
+          "from": 600,
+          "to": 1000,
+          "orders": 38
+        },
+        {
+          "from": 1000,
+          "to": 2000,
+          "orders": 24
+        },
+        {
+          "from": 2000,
+          "to": null,
+          "orders": 7
+        }
+      ],
+      "singleUnitOrders": 53,
+      "oneDistinctProductOrders": 62,
+      "search": {
+        "visits": 941,
+        "searchVisits": 941,
+        "clickVisits": 433,
+        "cartVisits": 270,
+        "checkoutVisits": 131,
+        "purchaseVisits": 79,
+        "orders": 80,
+        "grossILS": 43051.4,
+        "cartThenCheckout": 111,
+        "cartThenPurchase": 71,
+        "checkoutThenPurchase": 79,
+        "purchaseRatePct": 8.4,
+        "cartToPurchasePct": 26.3,
+        "checkoutToPurchasePct": 60.31
+      }
+    },
+    {
+      "weekEnding": "2026-10-03T15:07:17.045Z",
+      "orders": 186,
+      "grossILS": 106280.25,
+      "aov": 571.4,
+      "median": 415,
+      "p25": 258,
+      "p75": 625,
+      "p90": 1147,
+      "averageUnits": 7.85,
+      "medianUnits": 4,
+      "averageDistinctProducts": 4.39,
+      "missingVisitor": 25,
+      "buckets": [
+        {
+          "from": 0,
+          "to": 100,
+          "orders": 5
+        },
+        {
+          "from": 100,
+          "to": 200,
+          "orders": 28
+        },
+        {
+          "from": 200,
+          "to": 300,
+          "orders": 29
+        },
+        {
+          "from": 300,
+          "to": 350,
+          "orders": 7
+        },
+        {
+          "from": 350,
+          "to": 399,
+          "orders": 7
+        },
+        {
+          "from": 399,
+          "to": 450,
+          "orders": 31
+        },
+        {
+          "from": 450,
+          "to": 600,
+          "orders": 30
+        },
+        {
+          "from": 600,
+          "to": 1000,
+          "orders": 27
+        },
+        {
+          "from": 1000,
+          "to": 2000,
+          "orders": 16
+        },
+        {
+          "from": 2000,
+          "to": null,
+          "orders": 6
+        }
+      ],
+      "singleUnitOrders": 41,
+      "oneDistinctProductOrders": 50,
+      "search": {
+        "visits": 822,
+        "searchVisits": 822,
+        "clickVisits": 320,
+        "cartVisits": 203,
+        "checkoutVisits": 92,
+        "purchaseVisits": 57,
+        "orders": 59,
+        "grossILS": 33220.2,
+        "cartThenCheckout": 82,
+        "cartThenPurchase": 51,
+        "checkoutThenPurchase": 57,
+        "purchaseRatePct": 6.93,
+        "cartToPurchasePct": 25.12,
+        "checkoutToPurchasePct": 61.96
+      }
+    }
+  ],
+  "funnelAllObserved": {
+    "visits": 8914,
+    "searchVisits": 3687,
+    "clickVisits": 2126,
+    "cartVisits": 3286,
+    "checkoutVisits": 4288,
+    "purchaseVisits": 795,
+    "orders": 799,
+    "grossILS": 436021.49,
+    "cartThenCheckout": 1220,
+    "cartThenPurchase": 616,
+    "checkoutThenPurchase": 741,
+    "purchaseRatePct": 8.92,
+    "cartToPurchasePct": 18.75,
+    "checkoutToPurchasePct": 17.28
+  },
+  "funnelSearch": {
+    "visits": 3687,
+    "searchVisits": 3687,
+    "clickVisits": 1721,
+    "cartVisits": 1074,
+    "checkoutVisits": 514,
+    "purchaseVisits": 316,
+    "orders": 320,
+    "grossILS": 184126.6,
+    "cartThenCheckout": 452,
+    "cartThenPurchase": 283,
+    "checkoutThenPurchase": 316,
+    "purchaseRatePct": 8.57,
+    "cartToPurchasePct": 26.35,
+    "checkoutToPurchasePct": 61.48
+  },
+  "conciergeReach": {
+    "visits": 185,
+    "searchVisitsWithConcierge": 185
+  },
+  "funnelCart": {
+    "visits": 3286,
+    "searchVisits": 968,
+    "clickVisits": 960,
+    "cartVisits": 3286,
+    "checkoutVisits": 1220,
+    "purchaseVisits": 616,
+    "orders": 620,
+    "grossILS": 329369.4,
+    "cartThenCheckout": 1220,
+    "cartThenPurchase": 616,
+    "checkoutThenPurchase": 607,
+    "purchaseRatePct": 18.75,
+    "cartToPurchasePct": 18.75,
+    "checkoutToPurchasePct": 49.75
+  },
+  "funnelCheckout": {
+    "visits": 4288,
+    "searchVisits": 168,
+    "clickVisits": 145,
+    "cartVisits": 306,
+    "checkoutVisits": 4288,
+    "purchaseVisits": 741,
+    "orders": 745,
+    "grossILS": 391825.5,
+    "cartThenCheckout": 134,
+    "cartThenPurchase": 129,
+    "checkoutThenPurchase": 741,
+    "purchaseRatePct": 17.28,
+    "cartToPurchasePct": 42.16,
+    "checkoutToPurchasePct": 17.28
+  },
+  "topQueries": [
+    {
+      "query": "fixer",
+      "visits": 189,
+      "searches": 204,
+      "zeroVisits": 0,
+      "clickVisits": 44,
+      "cartVisits": 18,
+      "purchaseVisits": 3,
+      "results": [
+        "fixer gel - tres jolie (סופט קליר)",
+        "fixer gel - tres jolie (ניוד)",
+        "fixer gel - tres jolie (אייס פינק)",
+        "fixer gel - tres jolie (קרם)",
+        "fixer gel - tres jolie (פאני באני)"
+      ],
+      "distinctVisitors": 158,
+      "largestVisitorVisitSharePct": 5.82,
+      "clickRatePct": 23.28,
+      "cartRatePct": 9.52,
+      "purchaseRatePct": 1.59
+    },
+    {
+      "query": "טופ",
+      "visits": 71,
+      "searches": 101,
+      "zeroVisits": 0,
+      "clickVisits": 43,
+      "cartVisits": 42,
+      "purchaseVisits": 12,
+      "results": [
+        "Glowing Top - טופ לאלרגיות",
+        "Build up 37 (בילד אפ בצבעים)",
+        "10 י\"ח - tres jolie- no sticky top (טופ ללא נטרול)",
+        "Top Flash (לק ג'ל פלאש טופ)",
+        "Top Flash (לק ג'ל פלאש טופ) - כסוף"
+      ],
+      "distinctVisitors": 64,
+      "largestVisitorVisitSharePct": 2.82,
+      "clickRatePct": 60.56,
+      "cartRatePct": 59.15,
+      "purchaseRatePct": 16.9
+    },
+    {
+      "query": "שואב",
+      "visits": 67,
+      "searches": 74,
+      "zeroVisits": 0,
+      "clickVisits": 34,
+      "cartVisits": 11,
+      "purchaseVisits": 7,
+      "results": [
+        "שואב אבק לציפורניים | DustPro",
+        "שואב אבק קוסמטי למניקור ופדיקור",
+        "שואב SHEMAX דגם PRO עם שתי מנועי שאיבה, עוצמתי ידידותי לתפעול",
+        "משייף משולב שואב אבק 40000 סל\"ד Saeyang Cyclone-VAC | מרתון",
+        "שואב אבק למניקור שולחני MARATHON LEVENT"
+      ],
+      "distinctVisitors": 55,
+      "largestVisitorVisitSharePct": 11.94,
+      "clickRatePct": 50.75,
+      "cartRatePct": 16.42,
+      "purchaseRatePct": 10.45
+    },
+    {
+      "query": "אלכוהול",
+      "visits": 66,
+      "searches": 75,
+      "zeroVisits": 0,
+      "clickVisits": 53,
+      "cartVisits": 39,
+      "purchaseVisits": 19,
+      "results": [
+        "מסיר לק ג'ל",
+        "ג׳ל אלכוהול",
+        "אלכוהול 96% - 1 ליטר",
+        "פד אלכוהול סטרילי 100 יח MEDI PLUS",
+        "בקבוק ספריי לאלכוהול"
+      ],
+      "distinctVisitors": 60,
+      "largestVisitorVisitSharePct": 3.03,
+      "clickRatePct": 80.3,
+      "cartRatePct": 59.09,
+      "purchaseRatePct": 28.79
+    },
+    {
+      "query": "מכונת שיוף",
+      "visits": 59,
+      "searches": 65,
+      "zeroVisits": 0,
+      "clickVisits": 29,
+      "cartVisits": 17,
+      "purchaseVisits": 6,
+      "results": [
+        "מכונת שיוף מרתון אסקורט x",
+        "מכונת שיוף Strong 207b המקורית יבואן רשמי (משלוח חינם)",
+        "מכונת שיוף JD700",
+        "מכונת שיוף נינג'ה לילה מילאנו (NINJA)",
+        "מכונת שיוף STRONG 350B"
+      ],
+      "distinctVisitors": 54,
+      "largestVisitorVisitSharePct": 5.08,
+      "clickRatePct": 49.15,
+      "cartRatePct": 28.81,
+      "purchaseRatePct": 10.17
+    },
+    {
+      "query": "מנורה",
+      "visits": 59,
+      "searches": 71,
+      "zeroVisits": 0,
+      "clickVisits": 37,
+      "cartVisits": 20,
+      "purchaseVisits": 5,
+      "results": [
+        "מנורת ייבוש | promax",
+        "מנורה לופה לד ללא דימר 5 אינטצ’ | לבן",
+        "מנורת פיירבול  - GELLO",
+        "מנורת ייבוש סהרה נטענת",
+        "מנורת לופה לד | 3d כולל דימר"
+      ],
+      "distinctVisitors": 57,
+      "largestVisitorVisitSharePct": 3.39,
+      "clickRatePct": 62.71,
+      "cartRatePct": 33.9,
+      "purchaseRatePct": 8.47
+    },
+    {
+      "query": "בייס",
+      "visits": 55,
+      "searches": 73,
+      "zeroVisits": 0,
+      "clickVisits": 25,
+      "cartVisits": 24,
+      "purchaseVisits": 7,
+      "results": [
+        "10 י\"ח - tres jolie – hard base (בייס גומי-בסיס גמיש)",
+        "hard base 13 (בייס גומי בצבעים)",
+        "hard base 5 (בייס גומי בצבעים)",
+        "hard base 11 (בייס גומי בצבעים)",
+        "hard base 10 (בייס גומי בצבעים)"
+      ],
+      "distinctVisitors": 50,
+      "largestVisitorVisitSharePct": 5.45,
+      "clickRatePct": 45.45,
+      "cartRatePct": 43.64,
+      "purchaseRatePct": 12.73
+    },
+    {
+      "query": "כפפות",
+      "visits": 55,
+      "searches": 61,
+      "zeroVisits": 0,
+      "clickVisits": 25,
+      "cartVisits": 25,
+      "purchaseVisits": 12,
+      "results": [
+        "כפפות ניטריל שחורות liss - מידה m",
+        "קרטון כפפות ניטריל שחורות tres jolie -  מדיום",
+        "כפפות ניטריל tres jolie - סמול",
+        "כפפות ניטריל tres jolie - מדיום",
+        "זוג כפפות uv"
+      ],
+      "distinctVisitors": 48,
+      "largestVisitorVisitSharePct": 5.45,
+      "clickRatePct": 45.45,
+      "cartRatePct": 45.45,
+      "purchaseRatePct": 21.82
+    },
+    {
+      "query": "hard base",
+      "visits": 45,
+      "searches": 73,
+      "zeroVisits": 0,
+      "clickVisits": 31,
+      "cartVisits": 30,
+      "purchaseVisits": 7,
+      "results": [
+        "10 י\"ח - tres jolie – hard base (בייס גומי-בסיס גמיש)",
+        "hard base 13 (בייס גומי בצבעים)",
+        "hard base 5 (בייס גומי בצבעים)",
+        "hard base 11 (בייס גומי בצבעים)",
+        "hard base 10 (בייס גומי בצבעים)"
+      ],
+      "distinctVisitors": 34,
+      "largestVisitorVisitSharePct": 11.11,
+      "clickRatePct": 68.89,
+      "cartRatePct": 66.67,
+      "purchaseRatePct": 15.56
+    },
+    {
+      "query": "פדיקור",
+      "visits": 43,
+      "searches": 56,
+      "zeroVisits": 0,
+      "clickVisits": 28,
+      "cartVisits": 22,
+      "purchaseVisits": 4,
+      "results": [
+        "ערכת פדיקור אקספרס מקצועית",
+        "גליל פדיקור ביוטיקס",
+        "כסא פדיקור + מגירות",
+        "שרפרף פדיקור",
+        "ערכת פדיקור מהודרת"
+      ],
+      "distinctVisitors": 39,
+      "largestVisitorVisitSharePct": 4.65,
+      "clickRatePct": 65.12,
+      "cartRatePct": 51.16,
+      "purchaseRatePct": 9.3
+    },
+    {
+      "query": "חיטוי",
+      "visits": 41,
+      "searches": 78,
+      "zeroVisits": 0,
+      "clickVisits": 23,
+      "cartVisits": 16,
+      "purchaseVisits": 5,
+      "results": [
+        "מיכל חיטוי פלסטיק שחור",
+        "מיכל חיטוי פלסטיק",
+        "חומר חיטוי -ברבסייד 1.89 ל'",
+        "חומר חיטוי - ברבסייד 473 מ\"ל",
+        "חומר חיטוי צ'אסטסייד קמקו 500 מ\"ל"
+      ],
+      "distinctVisitors": 21,
+      "largestVisitorVisitSharePct": 51.22,
+      "clickRatePct": 56.1,
+      "cartRatePct": 39.02,
+      "purchaseRatePct": 12.2
+    },
+    {
+      "query": "בייס בצבעים",
+      "visits": 41,
+      "searches": 47,
+      "zeroVisits": 0,
+      "clickVisits": 19,
+      "cartVisits": 1,
+      "purchaseVisits": 0,
+      "results": [
+        "hard base 13 (בייס גומי בצבעים)",
+        "hard base 5 (בייס גומי בצבעים)",
+        "hard base 11 (בייס גומי בצבעים)",
+        "hard base 10 (בייס גומי בצבעים)",
+        "hard base 4 (בייס גומי בצבעים)"
+      ],
+      "distinctVisitors": 12,
+      "largestVisitorVisitSharePct": 73.17,
+      "clickRatePct": 46.34,
+      "cartRatePct": 2.44,
+      "purchaseRatePct": 0
+    },
+    {
+      "query": "בילד אפ פרו",
+      "visits": 40,
+      "searches": 45,
+      "zeroVisits": 0,
+      "clickVisits": 19,
+      "cartVisits": 10,
+      "purchaseVisits": 0,
+      "results": [
+        "Build up pro ((בילד אפ פרו-שקוף)",
+        "Build up pro 28 (בילד אפ פרו)",
+        "Build up pro 20(בילד אפ פרו)",
+        "Build up pro 35 (בילד אפ פרו)",
+        "Build up pro 32(בילד אפ פרו)"
+      ],
+      "distinctVisitors": 34,
+      "largestVisitorVisitSharePct": 7.5,
+      "clickRatePct": 47.5,
+      "cartRatePct": 25,
+      "purchaseRatePct": 0
+    },
+    {
+      "query": "שעווה",
+      "visits": 40,
+      "searches": 52,
+      "zeroVisits": 0,
+      "clickVisits": 20,
+      "cartVisits": 14,
+      "purchaseVisits": 3,
+      "results": [
+        "שמן לניקוי שעווה sharon's בניחוח אוקיינוס (1 ליטר)",
+        "שמן לניקוי שעווה sharon's בניחוח לבנדר (1 ליטר)",
+        "שמן לניקוי שעווה sharon's בניחוח ונילה שוגר (1 ליטר)",
+        "רול שעווה ורודה פראנס ביוטי",
+        "רול שעווה לוונדר- פראנס ביוטי"
+      ],
+      "distinctVisitors": 38,
+      "largestVisitorVisitSharePct": 5,
+      "clickRatePct": 50,
+      "cartRatePct": 35,
+      "purchaseRatePct": 7.5
+    },
+    {
+      "query": "build up",
+      "visits": 39,
+      "searches": 53,
+      "zeroVisits": 0,
+      "clickVisits": 17,
+      "cartVisits": 11,
+      "purchaseVisits": 4,
+      "results": [
+        "Build up 4 (בילד אפ בצבעים)",
+        "Build up 2 (בילד אפ בצבעים)",
+        "Build up 5 (בילד אפ בצבעים)",
+        "Build up 10 (בילד אפ בצבעים)",
+        "Build up 8 (בילד אפ בצבעים)"
+      ],
+      "distinctVisitors": 36,
+      "largestVisitorVisitSharePct": 5.13,
+      "clickRatePct": 43.59,
+      "cartRatePct": 28.21,
+      "purchaseRatePct": 10.26
+    },
+    {
+      "query": "כיסא",
+      "visits": 38,
+      "searches": 44,
+      "zeroVisits": 0,
+      "clickVisits": 13,
+      "cartVisits": 8,
+      "purchaseVisits": 4,
+      "results": [
+        "כיסא איפור גבות גב מתכוונן | לבן",
+        "כיסא פדיקור קצר - לבן",
+        "כיסא עיסוי שיאצו מתקפל (שחור)",
+        "כיסא פדיקור וגבות מקצועי עם משענת גב ורגליים מתכווננות | לבן",
+        "כיסא מניקור פרו | לבן"
+      ],
+      "distinctVisitors": 37,
+      "largestVisitorVisitSharePct": 5.26,
+      "clickRatePct": 34.21,
+      "cartRatePct": 21.05,
+      "purchaseRatePct": 10.53
+    },
+    {
+      "query": "shemax",
+      "visits": 38,
+      "searches": 43,
+      "zeroVisits": 0,
+      "clickVisits": 17,
+      "cartVisits": 8,
+      "purchaseVisits": 6,
+      "results": [
+        "שואב SHEMAX דגם PRO עם שתי מנועי שאיבה, עוצמתי ידידותי לתפעול",
+        "שואב אבק SHEMAX - DUO PRO",
+        "פילטר רב פעמי מקורי לשואב SHEMAX PRO",
+        "מנורת ייבוש | SHEMAX PRO",
+        "פילטר לשואב אבק duo pro | SHEMAX"
+      ],
+      "distinctVisitors": 36,
+      "largestVisitorVisitSharePct": 5.26,
+      "clickRatePct": 44.74,
+      "cartRatePct": 21.05,
+      "purchaseRatePct": 15.79
+    },
+    {
+      "query": "טיפסים",
+      "visits": 38,
+      "searches": 62,
+      "zeroVisits": 0,
+      "clickVisits": 30,
+      "cartVisits": 25,
+      "purchaseVisits": 6,
+      "results": [
+        "טיפסים לבקבוק",
+        "גליל מדבקות לבנייה 500 יח (גלגל טיפסים)",
+        "טיפסים מניפה",
+        "מעמד טיפסים שקופים",
+        "מעמד טיפסים נשלפים"
+      ],
+      "distinctVisitors": 38,
+      "largestVisitorVisitSharePct": 2.63,
+      "clickRatePct": 78.95,
+      "cartRatePct": 65.79,
+      "purchaseRatePct": 15.79
+    },
+    {
+      "query": "בילד אפ בצבעים",
+      "visits": 38,
+      "searches": 39,
+      "zeroVisits": 0,
+      "clickVisits": 7,
+      "cartVisits": 2,
+      "purchaseVisits": 1,
+      "results": [
+        "Build up 4 (בילד אפ בצבעים)",
+        "Build up 2 (בילד אפ בצבעים)",
+        "Build up 5 (בילד אפ בצבעים)",
+        "Build up 10 (בילד אפ בצבעים)",
+        "Build up 8 (בילד אפ בצבעים)"
+      ],
+      "distinctVisitors": 37,
+      "largestVisitorVisitSharePct": 5.26,
+      "clickRatePct": 18.42,
+      "cartRatePct": 5.26,
+      "purchaseRatePct": 2.63
+    },
+    {
+      "query": "מספריים",
+      "visits": 37,
+      "searches": 46,
+      "zeroVisits": 0,
+      "clickVisits": 23,
+      "cartVisits": 21,
+      "purchaseVisits": 8,
+      "results": [
+        "מספרי מניקור | דגם 23/1 | staleks pro EXCLUSIV",
+        "מספרי מניקור עבודת יד אולטון (olton) דגם - H-90 (מספריים)",
+        "מספרי מניקור expert 22-1 (מספריים)",
+        "מספרי מניקור expert 50-1 (מספריים)",
+        "מספרי מניקור 21-2 exclusive (מספריים)"
+      ],
+      "distinctVisitors": 34,
+      "largestVisitorVisitSharePct": 5.41,
+      "clickRatePct": 62.16,
+      "cartRatePct": 56.76,
+      "purchaseRatePct": 21.62
+    },
+    {
+      "query": "פצירה",
+      "visits": 36,
+      "searches": 44,
+      "zeroVisits": 0,
+      "clickVisits": 28,
+      "cartVisits": 25,
+      "purchaseVisits": 14,
+      "results": [
+        "פצירה חד פעמית חצי ירח-100/180 tres jolie",
+        "פצירה חד פעמית  ישרה - 100/180 tres jolie",
+        "פצירה חצי ירח-ליילה מילאנו",
+        "פצירה אפורה -ליילה מילאנו",
+        "פצירה חד פעמית טיפה - 100/180 tres jolie"
+      ],
+      "distinctVisitors": 36,
+      "largestVisitorVisitSharePct": 2.78,
+      "clickRatePct": 77.78,
+      "cartRatePct": 69.44,
+      "purchaseRatePct": 38.89
+    },
+    {
+      "query": "מניקור",
+      "visits": 36,
+      "searches": 37,
+      "zeroVisits": 0,
+      "clickVisits": 5,
+      "cartVisits": 4,
+      "purchaseVisits": 2,
+      "results": [
+        "ערכת מניקור ולק ג'ל מהודרת",
+        "לק ג'ל 503– tres jolie",
+        "לק ג'ל 501– tres jolie",
+        "לק ג'ל 500– tres jolie",
+        "לק ג'ל 499– tres jolie"
+      ],
+      "distinctVisitors": 36,
+      "largestVisitorVisitSharePct": 2.78,
+      "clickRatePct": 13.89,
+      "cartRatePct": 11.11,
+      "purchaseRatePct": 5.56
+    },
+    {
+      "query": "ראש הסרה",
+      "visits": 35,
+      "searches": 42,
+      "zeroVisits": 0,
+      "clickVisits": 23,
+      "cartVisits": 23,
+      "purchaseVisits": 7,
+      "results": [
+        "ראש הסרה לשמאליות | 407102",
+        "ראש להסרת ג'ל שפיץ | כחול",
+        "ראש להסרת לק ג'ל (סגול) | פרזה",
+        "ראש להסרת לק ג’ל (צהוב) | פרזה",
+        "ראש להסרת לק ג'ל (כחול) | פרזה"
+      ],
+      "distinctVisitors": 33,
+      "largestVisitorVisitSharePct": 5.71,
+      "clickRatePct": 65.71,
+      "cartRatePct": 65.71,
+      "purchaseRatePct": 20
+    },
+    {
+      "query": "מנורת ייבוש",
+      "visits": 34,
+      "searches": 38,
+      "zeroVisits": 0,
+      "clickVisits": 20,
+      "cartVisits": 9,
+      "purchaseVisits": 4,
+      "results": [
+        "מנורת ייבוש | promax",
+        "מנורת ייבוש sun 2 המקורית",
+        "מנורת ייבוש X8 - לבנה",
+        "מנורת ייבוש X8 | שחורה",
+        "מנורת ייבוש X8 נטענת אלחוטית - שחורה"
+      ],
+      "distinctVisitors": 27,
+      "largestVisitorVisitSharePct": 8.82,
+      "clickRatePct": 58.82,
+      "cartRatePct": 26.47,
+      "purchaseRatePct": 11.76
+    },
+    {
+      "query": "build up pro",
+      "visits": 34,
+      "searches": 49,
+      "zeroVisits": 0,
+      "clickVisits": 21,
+      "cartVisits": 15,
+      "purchaseVisits": 2,
+      "results": [
+        "Build up pro 32(בילד אפ פרו)",
+        "קולקציית בילד אפ פרו | tres jolie",
+        "Build up pro ((בילד אפ פרו-שקוף)",
+        "Build up pro 3(בילד אפ פרו)",
+        "Build up pro 4(בילד אפ פרו)"
+      ],
+      "distinctVisitors": 30,
+      "largestVisitorVisitSharePct": 8.82,
+      "clickRatePct": 61.76,
+      "cartRatePct": 44.12,
+      "purchaseRatePct": 5.88
+    },
+    {
+      "query": "23/1",
+      "visits": 34,
+      "searches": 35,
+      "zeroVisits": 0,
+      "clickVisits": 17,
+      "cartVisits": 7,
+      "purchaseVisits": 0,
+      "results": [
+        "ערכת מניקור ולק ג'ל מהודרת",
+        "מספרי מניקור | דגם 23/1 | staleks pro EXCLUSIV",
+        "3 י\"ח - מספרי exclusive 23/1 (מספריים)"
+      ],
+      "distinctVisitors": 28,
+      "largestVisitorVisitSharePct": 14.71,
+      "clickRatePct": 50,
+      "cartRatePct": 20.59,
+      "purchaseRatePct": 0
+    },
+    {
+      "query": "צבתית",
+      "visits": 32,
+      "searches": 33,
+      "zeroVisits": 0,
+      "clickVisits": 17,
+      "cartVisits": 15,
+      "purchaseVisits": 5,
+      "results": [
+        "צבתית 8 מ\"מ | דגם NE-10-8 | סטאלקס קלאסיק STALEKS CLASSIC",
+        "Royalty Cutter tres jolie - 5 מ\"מ (צבתית בעבודת יד)",
+        "Royalty Cutter tres jolie - 8 מ\"מ (צבתית בעבודת יד)",
+        "Royalty Cutter tres jolie - 7 מ\"מ (צבתית בעבודת יד)",
+        "צבתית לציפורניים דגם  EXPERT 61-16"
+      ],
+      "distinctVisitors": 29,
+      "largestVisitorVisitSharePct": 9.38,
+      "clickRatePct": 53.13,
+      "cartRatePct": 46.88,
+      "purchaseRatePct": 15.63
+    },
+    {
+      "query": "ראש",
+      "visits": 32,
+      "searches": 44,
+      "zeroVisits": 0,
+      "clickVisits": 24,
+      "cartVisits": 20,
+      "purchaseVisits": 7,
+      "results": [
+        "ראש להסרת לק ג'ל (סגול) | פרזה",
+        "ראש להסרת לק ג'ל (כחול) | פרזה",
+        "ראש להסרת לק ג'ל (ירוק) | פרזה",
+        "ראש אגס ירוק (ירוק)-50 מ\"מ",
+        "ראש להסרת ג'ל שפיץ | כחול"
+      ],
+      "distinctVisitors": 31,
+      "largestVisitorVisitSharePct": 6.25,
+      "clickRatePct": 75,
+      "cartRatePct": 62.5,
+      "purchaseRatePct": 21.88
+    },
+    {
+      "query": "מכחול",
+      "visits": 31,
+      "searches": 37,
+      "zeroVisits": 0,
+      "clickVisits": 19,
+      "cartVisits": 13,
+      "purchaseVisits": 3,
+      "results": [
+        "מכחול למריחת לק ג'ל 4  - Tres jolie",
+        "מכחול למריחת לק ג'ל 4  - Tres jolie (סדרת k)3",
+        "מכחול למריחת לק ג'ל 3 - Tres jolie (סדרת k )",
+        "מכחול בנייה 8 - tres jolie",
+        "מכחול 00 - tres jolie s4"
+      ],
+      "distinctVisitors": 25,
+      "largestVisitorVisitSharePct": 9.68,
+      "clickRatePct": 61.29,
+      "cartRatePct": 41.94,
+      "purchaseRatePct": 9.68
+    },
+    {
+      "query": "opi",
+      "visits": 30,
+      "searches": 34,
+      "zeroVisits": 0,
+      "clickVisits": 18,
+      "cartVisits": 11,
+      "purchaseVisits": 3,
+      "results": [
+        "OPI- BIG APPLE RED #N25",
+        "BUBBLE BATH | OPI",
+        "ALPINE SNOW | OPI",
+        "MALAGA WINE -OPI",
+        "LESS IS NORSE -OPI"
+      ],
+      "distinctVisitors": 28,
+      "largestVisitorVisitSharePct": 6.67,
+      "clickRatePct": 60,
+      "cartRatePct": 36.67,
+      "purchaseRatePct": 10
+    },
+    {
+      "query": "שולחן",
+      "visits": 30,
+      "searches": 32,
+      "zeroVisits": 0,
+      "clickVisits": 12,
+      "cartVisits": 2,
+      "purchaseVisits": 1,
+      "results": [
+        "שולחן לבניית ציפורניים - דגם \"איתי\"",
+        "שולחן לבניית ציפורניים (מתקפל) - דגם \"נועם\"",
+        "מנורת שולחן LED דקורטיבית - לבנה",
+        "שולחן לבניית ציפורניים - מתקפל דגם \"סיגל\"",
+        "מנורת שולחן LED דקורטיבית - שחורה"
+      ],
+      "distinctVisitors": 29,
+      "largestVisitorVisitSharePct": 6.67,
+      "clickRatePct": 40,
+      "cartRatePct": 6.67,
+      "purchaseRatePct": 3.33
+    },
+    {
+      "query": "דוחף עור",
+      "visits": 29,
+      "searches": 31,
+      "zeroVisits": 0,
+      "clickVisits": 21,
+      "cartVisits": 20,
+      "purchaseVisits": 9,
+      "results": [
+        "דוחף עור | דגם 30/3 | staleks pro EXPERT",
+        "דוחף עור דו צדדי שטוח",
+        "דוחף עור | דגם 52/1 | staleks pro EXPERT",
+        "דוחף עור | דגם 50/6 | staleks pro SMART",
+        "דוחף עור | דגם 30/1 | staleks pro EXPERT"
+      ],
+      "distinctVisitors": 28,
+      "largestVisitorVisitSharePct": 6.9,
+      "clickRatePct": 72.41,
+      "cartRatePct": 68.97,
+      "purchaseRatePct": 31.03
+    },
+    {
+      "query": "כסא",
+      "visits": 28,
+      "searches": 31,
+      "zeroVisits": 0,
+      "clickVisits": 9,
+      "cartVisits": 2,
+      "purchaseVisits": 1,
+      "results": [
+        "כסא קוסמטיקאית עגול | ללא משענת - לבן",
+        "כסא עבודה (פניאומטי) #1 - לבן",
+        "כסא פדיקור + מגירות",
+        "כסא עבודה (פניאומטי) #1 - שחור",
+        "כסא עבודה | דגם נועם"
+      ],
+      "distinctVisitors": 23,
+      "largestVisitorVisitSharePct": 7.14,
+      "clickRatePct": 32.14,
+      "cartRatePct": 7.14,
+      "purchaseRatePct": 3.57
+    },
+    {
+      "query": "stalexs",
+      "visits": 28,
+      "searches": 32,
+      "zeroVisits": 0,
+      "clickVisits": 12,
+      "cartVisits": 8,
+      "purchaseVisits": 0,
+      "results": [
+        "ערכת מניקור ולק ג'ל מהודרת",
+        "מספרי מניקור | דגם 23/1 | staleks pro EXCLUSIV",
+        "צבתית 8 מ\"מ | דגם NE-10-8 | סטאלקס קלאסיק STALEKS CLASSIC",
+        "דוחף עור | דגם 30/3 | staleks pro EXPERT",
+        "צבתית 10 מ\"מ | דגם NE-10-11 | סטאלקס קלאסיק STALEKS CLASSIC"
+      ],
+      "distinctVisitors": 28,
+      "largestVisitorVisitSharePct": 3.57,
+      "clickRatePct": 42.86,
+      "cartRatePct": 28.57,
+      "purchaseRatePct": 0
+    },
+    {
+      "query": "top",
+      "visits": 27,
+      "searches": 33,
+      "zeroVisits": 0,
+      "clickVisits": 18,
+      "cartVisits": 23,
+      "purchaseVisits": 15,
+      "results": [
+        "LAYLA MILANO 106 - PURE SILVER TOP COAT",
+        "Glowing Top - טופ לאלרגיות",
+        "tres jolie - berry mist top (top-it collection)",
+        "tres jolie - peach veil top (top-it collection)",
+        "tres jolie - amber glow top (top-it collection)"
+      ],
+      "distinctVisitors": 27,
+      "largestVisitorVisitSharePct": 3.7,
+      "clickRatePct": 66.67,
+      "cartRatePct": 85.19,
+      "purchaseRatePct": 55.56
+    },
+    {
+      "query": "פצירות",
+      "visits": 27,
+      "searches": 36,
+      "zeroVisits": 0,
+      "clickVisits": 25,
+      "cartVisits": 17,
+      "purchaseVisits": 5,
+      "results": [
+        "שישיית פצירות DOT",
+        "פצירות מדבקה חד פעמי tres jolie - גסות 80",
+        "פצירות מדבקה חד פעמי tres jolie - גסות 100",
+        "פצירות מדבקה חד פעמי tres jolie - גסות 180",
+        "פצירה מתכת tres jolie (פצירות מדבקה)"
+      ],
+      "distinctVisitors": 23,
+      "largestVisitorVisitSharePct": 14.81,
+      "clickRatePct": 92.59,
+      "cartRatePct": 62.96,
+      "purchaseRatePct": 18.52
+    },
+    {
+      "query": "שואב אבק",
+      "visits": 26,
+      "searches": 30,
+      "zeroVisits": 0,
+      "clickVisits": 13,
+      "cartVisits": 5,
+      "purchaseVisits": 1,
+      "results": [
+        "שואב אבק לציפורניים | DustPro",
+        "שואב אבק קוסמטי למניקור ופדיקור",
+        "משייף משולב שואב אבק 40000 סל\"ד Saeyang Cyclone-VAC | מרתון",
+        "שואב אבק למניקור שולחני MARATHON LEVENT",
+        "שואב אבק בלאק הול Black Hole | גלו GELLO"
+      ],
+      "distinctVisitors": 24,
+      "largestVisitorVisitSharePct": 7.69,
+      "clickRatePct": 50,
+      "cartRatePct": 19.23,
+      "purchaseRatePct": 3.85
+    },
+    {
+      "query": "staleks",
+      "visits": 26,
+      "searches": 28,
+      "zeroVisits": 0,
+      "clickVisits": 9,
+      "cartVisits": 4,
+      "purchaseVisits": 0,
+      "results": [
+        "ערכת מניקור ולק ג'ל מהודרת",
+        "צבתית 8 מ\"מ | דגם NE-10-8 | סטאלקס קלאסיק STALEKS CLASSIC",
+        "דוחף עור | דגם 30/3 | staleks pro EXPERT",
+        "צבתית 10 מ\"מ | דגם NE-10-11 | סטאלקס קלאסיק STALEKS CLASSIC",
+        "צבתית 7 מ\"מ | דגם NE-11-7 | סטאלקס סמארט STALEKS SMART"
+      ],
+      "distinctVisitors": 19,
+      "largestVisitorVisitSharePct": 19.23,
+      "clickRatePct": 34.62,
+      "cartRatePct": 15.38,
+      "purchaseRatePct": 0
+    },
+    {
+      "query": "פינצטה",
+      "visits": 26,
+      "searches": 35,
+      "zeroVisits": 0,
+      "clickVisits": 9,
+      "cartVisits": 6,
+      "purchaseVisits": 4,
+      "results": [
+        "פינצטה לגבות beauty&care 10/2",
+        "פינצטה לגבות classic 13/3",
+        "פינצטה לגבות classic 12/3",
+        "פינצטה לגבות classic 10/3",
+        "פינצטה לגבות 4/expert 65"
+      ],
+      "distinctVisitors": 19,
+      "largestVisitorVisitSharePct": 23.08,
+      "clickRatePct": 34.62,
+      "cartRatePct": 23.08,
+      "purchaseRatePct": 15.38
+    },
+    {
+      "query": "gixer",
+      "visits": 25,
+      "searches": 28,
+      "zeroVisits": 0,
+      "clickVisits": 6,
+      "cartVisits": 3,
+      "purchaseVisits": 2,
+      "results": [
+        "fixer gel - tres jolie (סופט קליר)",
+        "fixer gel - tres jolie (ניוד)",
+        "fixer gel - tres jolie (אייס פינק)",
+        "fixer gel - tres jolie (קרם)",
+        "fixer gel - tres jolie (פאני באני)"
+      ],
+      "distinctVisitors": 24,
+      "largestVisitorVisitSharePct": 8,
+      "clickRatePct": 24,
+      "cartRatePct": 12,
+      "purchaseRatePct": 8
+    }
+  ],
+  "searchLeaks": [
+    {
+      "query": "fixer",
+      "visits": 189,
+      "searches": 204,
+      "zeroVisits": 0,
+      "clickVisits": 44,
+      "cartVisits": 18,
+      "purchaseVisits": 3,
+      "results": [
+        "fixer gel - tres jolie (סופט קליר)",
+        "fixer gel - tres jolie (ניוד)",
+        "fixer gel - tres jolie (אייס פינק)",
+        "fixer gel - tres jolie (קרם)",
+        "fixer gel - tres jolie (פאני באני)"
+      ],
+      "distinctVisitors": 158,
+      "largestVisitorVisitSharePct": 5.82,
+      "clickRatePct": 23.28,
+      "cartRatePct": 9.52,
+      "purchaseRatePct": 1.59
+    },
+    {
+      "query": "שואב",
+      "visits": 67,
+      "searches": 74,
+      "zeroVisits": 0,
+      "clickVisits": 34,
+      "cartVisits": 11,
+      "purchaseVisits": 7,
+      "results": [
+        "שואב אבק לציפורניים | DustPro",
+        "שואב אבק קוסמטי למניקור ופדיקור",
+        "שואב SHEMAX דגם PRO עם שתי מנועי שאיבה, עוצמתי ידידותי לתפעול",
+        "משייף משולב שואב אבק 40000 סל\"ד Saeyang Cyclone-VAC | מרתון",
+        "שואב אבק למניקור שולחני MARATHON LEVENT"
+      ],
+      "distinctVisitors": 55,
+      "largestVisitorVisitSharePct": 11.94,
+      "clickRatePct": 50.75,
+      "cartRatePct": 16.42,
+      "purchaseRatePct": 10.45
+    },
+    {
+      "query": "מכונת שיוף",
+      "visits": 59,
+      "searches": 65,
+      "zeroVisits": 0,
+      "clickVisits": 29,
+      "cartVisits": 17,
+      "purchaseVisits": 6,
+      "results": [
+        "מכונת שיוף מרתון אסקורט x",
+        "מכונת שיוף Strong 207b המקורית יבואן רשמי (משלוח חינם)",
+        "מכונת שיוף JD700",
+        "מכונת שיוף נינג'ה לילה מילאנו (NINJA)",
+        "מכונת שיוף STRONG 350B"
+      ],
+      "distinctVisitors": 54,
+      "largestVisitorVisitSharePct": 5.08,
+      "clickRatePct": 49.15,
+      "cartRatePct": 28.81,
+      "purchaseRatePct": 10.17
+    },
+    {
+      "query": "בייס בצבעים",
+      "visits": 41,
+      "searches": 47,
+      "zeroVisits": 0,
+      "clickVisits": 19,
+      "cartVisits": 1,
+      "purchaseVisits": 0,
+      "results": [
+        "hard base 13 (בייס גומי בצבעים)",
+        "hard base 5 (בייס גומי בצבעים)",
+        "hard base 11 (בייס גומי בצבעים)",
+        "hard base 10 (בייס גומי בצבעים)",
+        "hard base 4 (בייס גומי בצבעים)"
+      ],
+      "distinctVisitors": 12,
+      "largestVisitorVisitSharePct": 73.17,
+      "clickRatePct": 46.34,
+      "cartRatePct": 2.44,
+      "purchaseRatePct": 0
+    },
+    {
+      "query": "מנורה",
+      "visits": 59,
+      "searches": 71,
+      "zeroVisits": 0,
+      "clickVisits": 37,
+      "cartVisits": 20,
+      "purchaseVisits": 5,
+      "results": [
+        "מנורת ייבוש | promax",
+        "מנורה לופה לד ללא דימר 5 אינטצ’ | לבן",
+        "מנורת פיירבול  - GELLO",
+        "מנורת ייבוש סהרה נטענת",
+        "מנורת לופה לד | 3d כולל דימר"
+      ],
+      "distinctVisitors": 57,
+      "largestVisitorVisitSharePct": 3.39,
+      "clickRatePct": 62.71,
+      "cartRatePct": 33.9,
+      "purchaseRatePct": 8.47
+    },
+    {
+      "query": "בילד אפ בצבעים",
+      "visits": 38,
+      "searches": 39,
+      "zeroVisits": 0,
+      "clickVisits": 7,
+      "cartVisits": 2,
+      "purchaseVisits": 1,
+      "results": [
+        "Build up 4 (בילד אפ בצבעים)",
+        "Build up 2 (בילד אפ בצבעים)",
+        "Build up 5 (בילד אפ בצבעים)",
+        "Build up 10 (בילד אפ בצבעים)",
+        "Build up 8 (בילד אפ בצבעים)"
+      ],
+      "distinctVisitors": 37,
+      "largestVisitorVisitSharePct": 5.26,
+      "clickRatePct": 18.42,
+      "cartRatePct": 5.26,
+      "purchaseRatePct": 2.63
+    },
+    {
+      "query": "מניקור",
+      "visits": 36,
+      "searches": 37,
+      "zeroVisits": 0,
+      "clickVisits": 5,
+      "cartVisits": 4,
+      "purchaseVisits": 2,
+      "results": [
+        "ערכת מניקור ולק ג'ל מהודרת",
+        "לק ג'ל 503– tres jolie",
+        "לק ג'ל 501– tres jolie",
+        "לק ג'ל 500– tres jolie",
+        "לק ג'ל 499– tres jolie"
+      ],
+      "distinctVisitors": 36,
+      "largestVisitorVisitSharePct": 2.78,
+      "clickRatePct": 13.89,
+      "cartRatePct": 11.11,
+      "purchaseRatePct": 5.56
+    },
+    {
+      "query": "בייס",
+      "visits": 55,
+      "searches": 73,
+      "zeroVisits": 0,
+      "clickVisits": 25,
+      "cartVisits": 24,
+      "purchaseVisits": 7,
+      "results": [
+        "10 י\"ח - tres jolie – hard base (בייס גומי-בסיס גמיש)",
+        "hard base 13 (בייס גומי בצבעים)",
+        "hard base 5 (בייס גומי בצבעים)",
+        "hard base 11 (בייס גומי בצבעים)",
+        "hard base 10 (בייס גומי בצבעים)"
+      ],
+      "distinctVisitors": 50,
+      "largestVisitorVisitSharePct": 5.45,
+      "clickRatePct": 45.45,
+      "cartRatePct": 43.64,
+      "purchaseRatePct": 12.73
+    },
+    {
+      "query": "בילד אפ פרו",
+      "visits": 40,
+      "searches": 45,
+      "zeroVisits": 0,
+      "clickVisits": 19,
+      "cartVisits": 10,
+      "purchaseVisits": 0,
+      "results": [
+        "Build up pro ((בילד אפ פרו-שקוף)",
+        "Build up pro 28 (בילד אפ פרו)",
+        "Build up pro 20(בילד אפ פרו)",
+        "Build up pro 35 (בילד אפ פרו)",
+        "Build up pro 32(בילד אפ פרו)"
+      ],
+      "distinctVisitors": 34,
+      "largestVisitorVisitSharePct": 7.5,
+      "clickRatePct": 47.5,
+      "cartRatePct": 25,
+      "purchaseRatePct": 0
+    },
+    {
+      "query": "כיסא",
+      "visits": 38,
+      "searches": 44,
+      "zeroVisits": 0,
+      "clickVisits": 13,
+      "cartVisits": 8,
+      "purchaseVisits": 4,
+      "results": [
+        "כיסא איפור גבות גב מתכוונן | לבן",
+        "כיסא פדיקור קצר - לבן",
+        "כיסא עיסוי שיאצו מתקפל (שחור)",
+        "כיסא פדיקור וגבות מקצועי עם משענת גב ורגליים מתכווננות | לבן",
+        "כיסא מניקור פרו | לבן"
+      ],
+      "distinctVisitors": 37,
+      "largestVisitorVisitSharePct": 5.26,
+      "clickRatePct": 34.21,
+      "cartRatePct": 21.05,
+      "purchaseRatePct": 10.53
+    },
+    {
+      "query": "shemax",
+      "visits": 38,
+      "searches": 43,
+      "zeroVisits": 0,
+      "clickVisits": 17,
+      "cartVisits": 8,
+      "purchaseVisits": 6,
+      "results": [
+        "שואב SHEMAX דגם PRO עם שתי מנועי שאיבה, עוצמתי ידידותי לתפעול",
+        "שואב אבק SHEMAX - DUO PRO",
+        "פילטר רב פעמי מקורי לשואב SHEMAX PRO",
+        "מנורת ייבוש | SHEMAX PRO",
+        "פילטר לשואב אבק duo pro | SHEMAX"
+      ],
+      "distinctVisitors": 36,
+      "largestVisitorVisitSharePct": 5.26,
+      "clickRatePct": 44.74,
+      "cartRatePct": 21.05,
+      "purchaseRatePct": 15.79
+    },
+    {
+      "query": "כפפות",
+      "visits": 55,
+      "searches": 61,
+      "zeroVisits": 0,
+      "clickVisits": 25,
+      "cartVisits": 25,
+      "purchaseVisits": 12,
+      "results": [
+        "כפפות ניטריל שחורות liss - מידה m",
+        "קרטון כפפות ניטריל שחורות tres jolie -  מדיום",
+        "כפפות ניטריל tres jolie - סמול",
+        "כפפות ניטריל tres jolie - מדיום",
+        "זוג כפפות uv"
+      ],
+      "distinctVisitors": 48,
+      "largestVisitorVisitSharePct": 5.45,
+      "clickRatePct": 45.45,
+      "cartRatePct": 45.45,
+      "purchaseRatePct": 21.82
+    },
+    {
+      "query": "טופ",
+      "visits": 71,
+      "searches": 101,
+      "zeroVisits": 0,
+      "clickVisits": 43,
+      "cartVisits": 42,
+      "purchaseVisits": 12,
+      "results": [
+        "Glowing Top - טופ לאלרגיות",
+        "Build up 37 (בילד אפ בצבעים)",
+        "10 י\"ח - tres jolie- no sticky top (טופ ללא נטרול)",
+        "Top Flash (לק ג'ל פלאש טופ)",
+        "Top Flash (לק ג'ל פלאש טופ) - כסוף"
+      ],
+      "distinctVisitors": 64,
+      "largestVisitorVisitSharePct": 2.82,
+      "clickRatePct": 60.56,
+      "cartRatePct": 59.15,
+      "purchaseRatePct": 16.9
+    },
+    {
+      "query": "build up",
+      "visits": 39,
+      "searches": 53,
+      "zeroVisits": 0,
+      "clickVisits": 17,
+      "cartVisits": 11,
+      "purchaseVisits": 4,
+      "results": [
+        "Build up 4 (בילד אפ בצבעים)",
+        "Build up 2 (בילד אפ בצבעים)",
+        "Build up 5 (בילד אפ בצבעים)",
+        "Build up 10 (בילד אפ בצבעים)",
+        "Build up 8 (בילד אפ בצבעים)"
+      ],
+      "distinctVisitors": 36,
+      "largestVisitorVisitSharePct": 5.13,
+      "clickRatePct": 43.59,
+      "cartRatePct": 28.21,
+      "purchaseRatePct": 10.26
+    },
+    {
+      "query": "שולחן",
+      "visits": 30,
+      "searches": 32,
+      "zeroVisits": 0,
+      "clickVisits": 12,
+      "cartVisits": 2,
+      "purchaseVisits": 1,
+      "results": [
+        "שולחן לבניית ציפורניים - דגם \"איתי\"",
+        "שולחן לבניית ציפורניים (מתקפל) - דגם \"נועם\"",
+        "מנורת שולחן LED דקורטיבית - לבנה",
+        "שולחן לבניית ציפורניים - מתקפל דגם \"סיגל\"",
+        "מנורת שולחן LED דקורטיבית - שחורה"
+      ],
+      "distinctVisitors": 29,
+      "largestVisitorVisitSharePct": 6.67,
+      "clickRatePct": 40,
+      "cartRatePct": 6.67,
+      "purchaseRatePct": 3.33
+    },
+    {
+      "query": "23/1",
+      "visits": 34,
+      "searches": 35,
+      "zeroVisits": 0,
+      "clickVisits": 17,
+      "cartVisits": 7,
+      "purchaseVisits": 0,
+      "results": [
+        "ערכת מניקור ולק ג'ל מהודרת",
+        "מספרי מניקור | דגם 23/1 | staleks pro EXCLUSIV",
+        "3 י\"ח - מספרי exclusive 23/1 (מספריים)"
+      ],
+      "distinctVisitors": 28,
+      "largestVisitorVisitSharePct": 14.71,
+      "clickRatePct": 50,
+      "cartRatePct": 20.59,
+      "purchaseRatePct": 0
+    },
+    {
+      "query": "אלכוהול",
+      "visits": 66,
+      "searches": 75,
+      "zeroVisits": 0,
+      "clickVisits": 53,
+      "cartVisits": 39,
+      "purchaseVisits": 19,
+      "results": [
+        "מסיר לק ג'ל",
+        "ג׳ל אלכוהול",
+        "אלכוהול 96% - 1 ליטר",
+        "פד אלכוהול סטרילי 100 יח MEDI PLUS",
+        "בקבוק ספריי לאלכוהול"
+      ],
+      "distinctVisitors": 60,
+      "largestVisitorVisitSharePct": 3.03,
+      "clickRatePct": 80.3,
+      "cartRatePct": 59.09,
+      "purchaseRatePct": 28.79
+    },
+    {
+      "query": "שעווה",
+      "visits": 40,
+      "searches": 52,
+      "zeroVisits": 0,
+      "clickVisits": 20,
+      "cartVisits": 14,
+      "purchaseVisits": 3,
+      "results": [
+        "שמן לניקוי שעווה sharon's בניחוח אוקיינוס (1 ליטר)",
+        "שמן לניקוי שעווה sharon's בניחוח לבנדר (1 ליטר)",
+        "שמן לניקוי שעווה sharon's בניחוח ונילה שוגר (1 ליטר)",
+        "רול שעווה ורודה פראנס ביוטי",
+        "רול שעווה לוונדר- פראנס ביוטי"
+      ],
+      "distinctVisitors": 38,
+      "largestVisitorVisitSharePct": 5,
+      "clickRatePct": 50,
+      "cartRatePct": 35,
+      "purchaseRatePct": 7.5
+    },
+    {
+      "query": "כסא",
+      "visits": 28,
+      "searches": 31,
+      "zeroVisits": 0,
+      "clickVisits": 9,
+      "cartVisits": 2,
+      "purchaseVisits": 1,
+      "results": [
+        "כסא קוסמטיקאית עגול | ללא משענת - לבן",
+        "כסא עבודה (פניאומטי) #1 - לבן",
+        "כסא פדיקור + מגירות",
+        "כסא עבודה (פניאומטי) #1 - שחור",
+        "כסא עבודה | דגם נועם"
+      ],
+      "distinctVisitors": 23,
+      "largestVisitorVisitSharePct": 7.14,
+      "clickRatePct": 32.14,
+      "cartRatePct": 7.14,
+      "purchaseRatePct": 3.57
+    },
+    {
+      "query": "חיטוי",
+      "visits": 41,
+      "searches": 78,
+      "zeroVisits": 0,
+      "clickVisits": 23,
+      "cartVisits": 16,
+      "purchaseVisits": 5,
+      "results": [
+        "מיכל חיטוי פלסטיק שחור",
+        "מיכל חיטוי פלסטיק",
+        "חומר חיטוי -ברבסייד 1.89 ל'",
+        "חומר חיטוי - ברבסייד 473 מ\"ל",
+        "חומר חיטוי צ'אסטסייד קמקו 500 מ\"ל"
+      ],
+      "distinctVisitors": 21,
+      "largestVisitorVisitSharePct": 51.22,
+      "clickRatePct": 56.1,
+      "cartRatePct": 39.02,
+      "purchaseRatePct": 12.2
+    },
+    {
+      "query": "מנורת ייבוש",
+      "visits": 34,
+      "searches": 38,
+      "zeroVisits": 0,
+      "clickVisits": 20,
+      "cartVisits": 9,
+      "purchaseVisits": 4,
+      "results": [
+        "מנורת ייבוש | promax",
+        "מנורת ייבוש sun 2 המקורית",
+        "מנורת ייבוש X8 - לבנה",
+        "מנורת ייבוש X8 | שחורה",
+        "מנורת ייבוש X8 נטענת אלחוטית - שחורה"
+      ],
+      "distinctVisitors": 27,
+      "largestVisitorVisitSharePct": 8.82,
+      "clickRatePct": 58.82,
+      "cartRatePct": 26.47,
+      "purchaseRatePct": 11.76
+    },
+    {
+      "query": "לופה",
+      "visits": 25,
+      "searches": 27,
+      "zeroVisits": 0,
+      "clickVisits": 12,
+      "cartVisits": 2,
+      "purchaseVisits": 0,
+      "results": [
+        "מנורת לופה לד | 3d כולל דימר",
+        "מנורת לופה LED פי 3 - שחורה",
+        "מנורה לופה לד ללא דימר 5 אינטצ’ | לבן",
+        "מנורת לופה לד | 3d",
+        "מנורת לופה לד | 5d"
+      ],
+      "distinctVisitors": 18,
+      "largestVisitorVisitSharePct": 12,
+      "clickRatePct": 48,
+      "cartRatePct": 8,
+      "purchaseRatePct": 0
+    },
+    {
+      "query": "staleks",
+      "visits": 26,
+      "searches": 28,
+      "zeroVisits": 0,
+      "clickVisits": 9,
+      "cartVisits": 4,
+      "purchaseVisits": 0,
+      "results": [
+        "ערכת מניקור ולק ג'ל מהודרת",
+        "צבתית 8 מ\"מ | דגם NE-10-8 | סטאלקס קלאסיק STALEKS CLASSIC",
+        "דוחף עור | דגם 30/3 | staleks pro EXPERT",
+        "צבתית 10 מ\"מ | דגם NE-10-11 | סטאלקס קלאסיק STALEKS CLASSIC",
+        "צבתית 7 מ\"מ | דגם NE-11-7 | סטאלקס סמארט STALEKS SMART"
+      ],
+      "distinctVisitors": 19,
+      "largestVisitorVisitSharePct": 19.23,
+      "clickRatePct": 34.62,
+      "cartRatePct": 15.38,
+      "purchaseRatePct": 0
+    },
+    {
+      "query": "gixer",
+      "visits": 25,
+      "searches": 28,
+      "zeroVisits": 0,
+      "clickVisits": 6,
+      "cartVisits": 3,
+      "purchaseVisits": 2,
+      "results": [
+        "fixer gel - tres jolie (סופט קליר)",
+        "fixer gel - tres jolie (ניוד)",
+        "fixer gel - tres jolie (אייס פינק)",
+        "fixer gel - tres jolie (קרם)",
+        "fixer gel - tres jolie (פאני באני)"
+      ],
+      "distinctVisitors": 24,
+      "largestVisitorVisitSharePct": 8,
+      "clickRatePct": 24,
+      "cartRatePct": 12,
+      "purchaseRatePct": 8
+    },
+    {
+      "query": "פדיקור",
+      "visits": 43,
+      "searches": 56,
+      "zeroVisits": 0,
+      "clickVisits": 28,
+      "cartVisits": 22,
+      "purchaseVisits": 4,
+      "results": [
+        "ערכת פדיקור אקספרס מקצועית",
+        "גליל פדיקור ביוטיקס",
+        "כסא פדיקור + מגירות",
+        "שרפרף פדיקור",
+        "ערכת פדיקור מהודרת"
+      ],
+      "distinctVisitors": 39,
+      "largestVisitorVisitSharePct": 4.65,
+      "clickRatePct": 65.12,
+      "cartRatePct": 51.16,
+      "purchaseRatePct": 9.3
+    },
+    {
+      "query": "שואב אבק",
+      "visits": 26,
+      "searches": 30,
+      "zeroVisits": 0,
+      "clickVisits": 13,
+      "cartVisits": 5,
+      "purchaseVisits": 1,
+      "results": [
+        "שואב אבק לציפורניים | DustPro",
+        "שואב אבק קוסמטי למניקור ופדיקור",
+        "משייף משולב שואב אבק 40000 סל\"ד Saeyang Cyclone-VAC | מרתון",
+        "שואב אבק למניקור שולחני MARATHON LEVENT",
+        "שואב אבק בלאק הול Black Hole | גלו GELLO"
+      ],
+      "distinctVisitors": 24,
+      "largestVisitorVisitSharePct": 7.69,
+      "clickRatePct": 50,
+      "cartRatePct": 19.23,
+      "purchaseRatePct": 3.85
+    },
+    {
+      "query": "super french",
+      "visits": 24,
+      "searches": 24,
+      "zeroVisits": 0,
+      "clickVisits": 9,
+      "cartVisits": 3,
+      "purchaseVisits": 0,
+      "results": [
+        "super french 1 tres jolie - לבן (סופר פרנץ')",
+        "super french 2 tres jolie - שחור (סופר פרנץ')",
+        "super french 3 tres jolie - כסף (סופר פרנץ')",
+        "super french 9 tres jolie - זהב (סופר פרנץ')",
+        "super french 4 tres jolie - ורוד (סופר פרנץ')"
+      ],
+      "distinctVisitors": 24,
+      "largestVisitorVisitSharePct": 4.17,
+      "clickRatePct": 37.5,
+      "cartRatePct": 12.5,
+      "purchaseRatePct": 0
+    },
+    {
+      "query": "עגלת",
+      "visits": 21,
+      "searches": 26,
+      "zeroVisits": 0,
+      "clickVisits": 9,
+      "cartVisits": 0,
+      "purchaseVisits": 0,
+      "results": [
+        "עגלת קוסמטיקה #5",
+        "עגלת קוסמטיקה בצורת z",
+        "עגלת קוסמטיקה דגם לורן",
+        "עגלת קוסמטיקה דגם שירז",
+        "עגלת קוסמטיקה דגם סופיה"
+      ],
+      "distinctVisitors": 15,
+      "largestVisitorVisitSharePct": 19.05,
+      "clickRatePct": 42.86,
+      "cartRatePct": 0,
+      "purchaseRatePct": 0
+    },
+    {
+      "query": "stalexs",
+      "visits": 28,
+      "searches": 32,
+      "zeroVisits": 0,
+      "clickVisits": 12,
+      "cartVisits": 8,
+      "purchaseVisits": 0,
+      "results": [
+        "ערכת מניקור ולק ג'ל מהודרת",
+        "מספרי מניקור | דגם 23/1 | staleks pro EXCLUSIV",
+        "צבתית 8 מ\"מ | דגם NE-10-8 | סטאלקס קלאסיק STALEKS CLASSIC",
+        "דוחף עור | דגם 30/3 | staleks pro EXPERT",
+        "צבתית 10 מ\"מ | דגם NE-10-11 | סטאלקס קלאסיק STALEKS CLASSIC"
+      ],
+      "distinctVisitors": 28,
+      "largestVisitorVisitSharePct": 3.57,
+      "clickRatePct": 42.86,
+      "cartRatePct": 28.57,
+      "purchaseRatePct": 0
+    },
+    {
+      "query": "פינצטה",
+      "visits": 26,
+      "searches": 35,
+      "zeroVisits": 0,
+      "clickVisits": 9,
+      "cartVisits": 6,
+      "purchaseVisits": 4,
+      "results": [
+        "פינצטה לגבות beauty&care 10/2",
+        "פינצטה לגבות classic 13/3",
+        "פינצטה לגבות classic 12/3",
+        "פינצטה לגבות classic 10/3",
+        "פינצטה לגבות 4/expert 65"
+      ],
+      "distinctVisitors": 19,
+      "largestVisitorVisitSharePct": 23.08,
+      "clickRatePct": 34.62,
+      "cartRatePct": 23.08,
+      "purchaseRatePct": 15.38
+    }
+  ],
+  "highZeroQueries": [
+    {
+      "query": "טופ שחור",
+      "visits": 3,
+      "searches": 3,
+      "zeroVisits": 1,
+      "clickVisits": 0,
+      "cartVisits": 1,
+      "purchaseVisits": 1,
+      "results": [
+        "קופסת טיפסים ג'ל לבניית ציפורניים (שפיץ)",
+        "קופסת טיפסים ג'ל לבניית ציפורניים (שקד)",
+        "קופסת טיפסים ג'ל לבניית ציפורניים (מרובע)",
+        "טיפס ג'ל New revolution - בלרינה M",
+        "טיפס ג'ל New revolution - עגול M"
+      ],
+      "distinctVisitors": 3,
+      "largestVisitorVisitSharePct": 33.33,
+      "clickRatePct": 0,
+      "cartRatePct": 33.33,
+      "purchaseRatePct": 33.33
+    }
+  ],
+  "queryCoverage": {
+    "visits": 3687,
+    "zeroVisits": 2
+  },
+  "topProducts": [
+    {
+      "productId": "196465",
+      "name": "tres jolie - hard base (בייס גומי שקוף -בסיס גמיש)",
+      "orders": 102,
+      "units": 367,
+      "lineRevenue": 14977,
+      "currentPrice": 57,
+      "available": true,
+      "category": [
+        "הארד בייס",
+        "בייסים וטופים"
+      ]
+    },
+    {
+      "productId": "197305",
+      "name": "build up 1 tres jolie(בילד אפ)",
+      "orders": 99,
+      "units": 103,
+      "lineRevenue": 942,
+      "currentPrice": 99,
+      "available": true,
+      "category": [
+        "בילד אפ",
+        "ג'ל בנייה"
+      ]
+    },
+    {
+      "productId": "198031",
+      "name": "super french 1 tres jolie - לבן (סופר פרנץ')",
+      "orders": 86,
+      "units": 122,
+      "lineRevenue": 4948.34,
+      "currentPrice": 49,
+      "available": true,
+      "category": [
+        "לק ג'ל"
+      ]
+    },
+    {
+      "productId": "197569",
+      "name": "מספרי מניקור | דגם 23/1 | staleks pro EXCLUSIV",
+      "orders": 74,
+      "units": 166,
+      "lineRevenue": 11299.2,
+      "currentPrice": 109,
+      "available": true,
+      "category": [
+        "מספריים"
+      ]
+    },
+    {
+      "productId": "198470",
+      "name": "shiny top tres jolie | שייני טופ (טופ ללא נטרול)",
+      "orders": 69,
+      "units": 315,
+      "lineRevenue": 13132.8,
+      "currentPrice": 57,
+      "available": true,
+      "category": [
+        "בייסים וטופים"
+      ]
+    },
+    {
+      "productId": "195909",
+      "name": "Magic spray by tres jolie - ספריי מג'יק",
+      "orders": 61,
+      "units": 154,
+      "lineRevenue": 8272.7,
+      "currentPrice": 69,
+      "available": true,
+      "category": [
+        "קוסמטיקה מקצועית",
+        "קרמים ושמנים"
+      ]
+    },
+    {
+      "productId": "199035",
+      "name": "אלכוהול 96% - 1 ליטר",
+      "orders": 43,
+      "units": 64,
+      "lineRevenue": 2380.2,
+      "currentPrice": 38,
+      "available": true,
+      "category": [
+        "אלכוהול ואצטון"
+      ]
+    },
+    {
+      "productId": "236412",
+      "name": "Build up pro 28 (בילד אפ פרו)",
+      "orders": 42,
+      "units": 46,
+      "lineRevenue": 2336.5,
+      "currentPrice": 69,
+      "available": true,
+      "category": [
+        "ג'ל בנייה",
+        "הארד בייס"
+      ]
+    },
+    {
+      "productId": "221362",
+      "name": "4 י\"ח נייר מניקור 30*40 - עלמה",
+      "orders": 42,
+      "units": 54,
+      "lineRevenue": 5390,
+      "currentPrice": 100,
+      "available": true,
+      "category": [
+        "ניירות ופדים"
+      ]
+    },
+    {
+      "productId": "217767",
+      "name": "Build up pro 20(בילד אפ פרו)",
+      "orders": 41,
+      "units": 47,
+      "lineRevenue": 2370.1,
+      "currentPrice": 69,
+      "available": true,
+      "category": [
+        "בילד אפ",
+        "ג'ל בנייה",
+        "הארד בייס"
+      ]
+    },
+    {
+      "productId": "217755",
+      "name": "Build up pro ((בילד אפ פרו-שקוף)",
+      "orders": 38,
+      "units": 88,
+      "lineRevenue": 4442,
+      "currentPrice": 69,
+      "available": true,
+      "category": [
+        "ג'ל בנייה",
+        "הארד בייס"
+      ]
+    },
+    {
+      "productId": "197694",
+      "name": "פוליג'ל Tres jolie (60 ml)- גוון שקוף",
+      "orders": 28,
+      "units": 33,
+      "lineRevenue": 3525.1,
+      "currentPrice": 119,
+      "available": true,
+      "category": [
+        "פוליג'ל"
+      ]
+    },
+    {
+      "productId": "217770",
+      "name": "Build up pro 55(בילד אפ פרו)",
+      "orders": 27,
+      "units": 30,
+      "lineRevenue": 1598,
+      "currentPrice": 69,
+      "available": true,
+      "category": [
+        "ג'ל בנייה",
+        "הארד בייס",
+        "בייסים וטופים"
+      ]
+    },
+    {
+      "productId": "196627",
+      "name": "מנורת שולחן LED דקורטיבית - לבנה",
+      "orders": 27,
+      "units": 29,
+      "lineRevenue": 7080.5,
+      "currentPrice": 245,
+      "available": true,
+      "category": [
+        "מנורות ייבוש"
+      ]
+    },
+    {
+      "productId": "217764",
+      "name": "Build up pro 12(בילד אפ פרו)",
+      "orders": 27,
+      "units": 29,
+      "lineRevenue": 1482.5,
+      "currentPrice": 69,
+      "available": true,
+      "category": [
+        "ג'ל בנייה",
+        "הארד בייס"
+      ]
+    },
+    {
+      "productId": "196125",
+      "name": "מכונת שיוף Strong 207b המקורית יבואן רשמי (משלוח חינם)",
+      "orders": 27,
+      "units": 28,
+      "lineRevenue": 20433,
+      "currentPrice": 735,
+      "available": true,
+      "category": [
+        "מכונות שיוף"
+      ]
+    },
+    {
+      "productId": "242092",
+      "name": "Build up pro 35 (בילד אפ פרו)",
+      "orders": 27,
+      "units": 27,
+      "lineRevenue": 1377.2,
+      "currentPrice": 69,
+      "available": true,
+      "category": [
+        "לק ג'ל",
+        "ג'ל בנייה",
+        "בילד אפ",
+        "הארד בייס"
+      ]
+    },
+    {
+      "productId": "196293",
+      "name": "מפריד אצבעות",
+      "orders": 26,
+      "units": 56,
+      "lineRevenue": 1167,
+      "currentPrice": 25,
+      "available": true,
+      "category": []
+    },
+    {
+      "productId": "221364",
+      "name": "3 י\"ח נייר פדיקור 40*60 - עלמה",
+      "orders": 25,
+      "units": 30,
+      "lineRevenue": 4023,
+      "currentPrice": 135,
+      "available": true,
+      "category": [
+        "ניירות ופדים"
+      ]
+    },
+    {
+      "productId": "198529",
+      "name": "נייר מניקור 30*40 - עלמה",
+      "orders": 24,
+      "units": 59,
+      "lineRevenue": 1448.5,
+      "currentPrice": 28.9,
+      "available": true,
+      "category": [
+        "ניירות ופדים"
+      ]
+    },
+    {
+      "productId": "197759",
+      "name": "hard base 60 מ\"ל (בייס גומי-בסיס גמיש)",
+      "orders": 24,
+      "units": 35,
+      "lineRevenue": 3632.1,
+      "currentPrice": 149,
+      "available": true,
+      "category": [
+        "בייסים וטופים",
+        "הארד בייס"
+      ]
+    },
+    {
+      "productId": "217763",
+      "name": "Build up pro 7(בילד אפ פרו)",
+      "orders": 22,
+      "units": 25,
+      "lineRevenue": 1337.3,
+      "currentPrice": 69,
+      "available": true,
+      "category": [
+        "לק ג'ל",
+        "ג'ל בנייה",
+        "הארד בייס"
+      ]
+    },
+    {
+      "productId": "198328",
+      "name": "גליל מיטה לבן (עלמה)",
+      "orders": 22,
+      "units": 36,
+      "lineRevenue": 1487.4,
+      "currentPrice": 44,
+      "available": true,
+      "category": [
+        "מצעים וגלילים חד פעמיים"
+      ]
+    },
+    {
+      "productId": "240800",
+      "name": "Build up pro b6 (בילד אפ פרו)",
+      "orders": 21,
+      "units": 21,
+      "lineRevenue": 1151,
+      "currentPrice": 69,
+      "available": true,
+      "category": [
+        "בילד אפ"
+      ]
+    },
+    {
+      "productId": "236410",
+      "name": "Build up pro 60 (בילד אפ פרו)",
+      "orders": 21,
+      "units": 22,
+      "lineRevenue": 1092.8,
+      "currentPrice": 69,
+      "available": true,
+      "category": [
+        "ג'ל בנייה",
+        "הארד בייס",
+        "בייסים וטופים"
+      ]
+    },
+    {
+      "productId": "199036",
+      "name": "אציטון - 1 ליטר",
+      "orders": 20,
+      "units": 26,
+      "lineRevenue": 743.1,
+      "currentPrice": 29,
+      "available": true,
+      "category": [
+        "אלכוהול ואצטון"
+      ]
+    },
+    {
+      "productId": "196460",
+      "name": "tres jolie- no sticky top (טופ ללא נטרול)",
+      "orders": 20,
+      "units": 55,
+      "lineRevenue": 2329.8,
+      "currentPrice": 57,
+      "available": true,
+      "category": [
+        "בייסים וטופים"
+      ]
+    },
+    {
+      "productId": "196291",
+      "name": "ראש להסרת לק ג'ל (ירוק) | פרזה",
+      "orders": 20,
+      "units": 39,
+      "lineRevenue": 2002,
+      "currentPrice": 65,
+      "available": true,
+      "category": [
+        "ראשי שיוף",
+        "ראשי הסרה"
+      ]
+    },
+    {
+      "productId": "217761",
+      "name": "Build up pro 4(בילד אפ פרו)",
+      "orders": 19,
+      "units": 19,
+      "lineRevenue": 970,
+      "currentPrice": 69,
+      "available": true,
+      "category": [
+        "לק ג'ל",
+        "ג'ל בנייה",
+        "בייסים וטופים",
+        "הארד בייס"
+      ]
+    },
+    {
+      "productId": "195678",
+      "name": "פצירה חד פעמית חצי ירח-100/180 tres jolie",
+      "orders": 18,
+      "units": 510,
+      "lineRevenue": 1302,
+      "currentPrice": 5,
+      "available": true,
+      "category": [
+        "פצירות"
+      ]
+    },
+    {
+      "productId": "244750",
+      "name": "Build up pro 2 (בילד אפ פרו)",
+      "orders": 18,
+      "units": 18,
+      "lineRevenue": 868.9,
+      "currentPrice": 69,
+      "available": true,
+      "category": [
+        "ג'ל בנייה",
+        "הארד בייס",
+        "בייסים וטופים"
+      ]
+    },
+    {
+      "productId": "242085",
+      "name": "Build up pro 19 (בילד אפ פרו)",
+      "orders": 18,
+      "units": 18,
+      "lineRevenue": 881,
+      "currentPrice": 69,
+      "available": true,
+      "category": [
+        "ג'ל בנייה",
+        "הארד בייס"
+      ]
+    },
+    {
+      "productId": "196630",
+      "name": "מנורת ייבוש sun 2 המקורית",
+      "orders": 17,
+      "units": 18,
+      "lineRevenue": 2533,
+      "currentPrice": 149,
+      "available": true,
+      "category": [
+        "מנורות ייבוש"
+      ]
+    },
+    {
+      "productId": "197355",
+      "name": "ראש להבה גדולה(אדום) 23 מ\"מ",
+      "orders": 17,
+      "units": 64,
+      "lineRevenue": 727,
+      "currentPrice": 12,
+      "available": true,
+      "category": [
+        "ראשי שיוף",
+        "ראשי יהלום"
+      ]
+    },
+    {
+      "productId": "195754",
+      "name": "ראש להסרת לק ג'ל (סגול) | פרזה",
+      "orders": 16,
+      "units": 36,
+      "lineRevenue": 1745,
+      "currentPrice": 65,
+      "available": true,
+      "category": [
+        "ראשי הסרה"
+      ]
+    },
+    {
+      "productId": "217768",
+      "name": "Build up pro 32(בילד אפ פרו)",
+      "orders": 16,
+      "units": 19,
+      "lineRevenue": 977,
+      "currentPrice": 69,
+      "available": true,
+      "category": [
+        "ג'ל בנייה",
+        "הארד בייס"
+      ]
+    },
+    {
+      "productId": "217756",
+      "name": "Build up pro 3(בילד אפ פרו)",
+      "orders": 16,
+      "units": 16,
+      "lineRevenue": 798,
+      "currentPrice": 69,
+      "available": true,
+      "category": [
+        "ג'ל בנייה",
+        "הארד בייס"
+      ]
+    },
+    {
+      "productId": "196126",
+      "name": "לק ג'ל צבע בורדו 291 - tres jolie",
+      "orders": 16,
+      "units": 17,
+      "lineRevenue": 740.6,
+      "currentPrice": 49,
+      "available": true,
+      "category": [
+        "לק ג'ל",
+        "בייסים וטופים",
+        "קוסמטיקה מקצועית"
+      ]
+    },
+    {
+      "productId": "221397",
+      "name": "10 י\"ח Premium Base (בייס אקסטרא סמיך)",
+      "orders": 16,
+      "units": 17,
+      "lineRevenue": 5163.3,
+      "currentPrice": 399,
+      "available": true,
+      "category": [
+        "בייסים וטופים",
+        "לק ג'ל",
+        "הארד בייס"
+      ]
+    },
+    {
+      "productId": "196321",
+      "name": "סדין למיטה גומי לבן (עלמה)",
+      "orders": 15,
+      "units": 19,
+      "lineRevenue": 998,
+      "currentPrice": 57,
+      "available": true,
+      "category": [
+        "מצעים וגלילים חד פעמיים"
+      ]
+    },
+    {
+      "productId": "224059",
+      "name": "מגיק ספריי קאלוס – אמור 100 מ\"ל",
+      "orders": 14,
+      "units": 15,
+      "lineRevenue": 1189,
+      "currentPrice": 81,
+      "available": true,
+      "category": [
+        "קרמים ושמנים"
+      ]
+    },
+    {
+      "productId": "223050",
+      "name": "10 י\"ח ראש להבה שמנה (אדום) 23 מ\"מ",
+      "orders": 14,
+      "units": 14,
+      "lineRevenue": 1173,
+      "currentPrice": 85,
+      "available": true,
+      "category": [
+        "ראשי שיוף",
+        "ראשי יהלום"
+      ]
+    },
+    {
+      "productId": "219676",
+      "name": "10 י\"ח - להבה גדולה 23 מ\"מ",
+      "orders": 14,
+      "units": 19,
+      "lineRevenue": 1606.5,
+      "currentPrice": 85,
+      "available": true,
+      "category": [
+        "ראשי שיוף",
+        "ראשי קרבייד"
+      ]
+    },
+    {
+      "productId": "196363",
+      "name": "צבתית 7 מ\"מ | דגם NE-30-7 | סטאלקס סמארט STALEKS SMART",
+      "orders": 14,
+      "units": 21,
+      "lineRevenue": 1141,
+      "currentPrice": 65,
+      "available": true,
+      "category": [
+        "צבתות"
+      ]
+    },
+    {
+      "productId": "217748",
+      "name": "fixer gel - tres jolie (קרם)",
+      "orders": 14,
+      "units": 16,
+      "lineRevenue": 1330.64,
+      "currentPrice": 149,
+      "available": true,
+      "category": [
+        "ג'ל בנייה"
+      ]
+    },
+    {
+      "productId": "195892",
+      "name": "מיטת טיפולים לקוסמטיקה | רגליים איכותיות",
+      "orders": 14,
+      "units": 14,
+      "lineRevenue": 12586,
+      "currentPrice": 899,
+      "available": true,
+      "category": [
+        "מיטות טיפולים"
+      ]
+    },
+    {
+      "productId": "199297",
+      "name": "tres jolie 828 (Bellagio collection)",
+      "orders": 14,
+      "units": 14,
+      "lineRevenue": 640.8,
+      "currentPrice": 49,
+      "available": true,
+      "category": [
+        "לק ג'ל",
+        "בייסים וטופים"
+      ]
+    },
+    {
+      "productId": "196277",
+      "name": "לק ג'ל 290 - tres jolie",
+      "orders": 14,
+      "units": 15,
+      "lineRevenue": 689.9,
+      "currentPrice": 49,
+      "available": true,
+      "category": [
+        "לק ג'ל",
+        "בייסים וטופים"
+      ]
+    },
+    {
+      "productId": "223463",
+      "name": "מנורת שולחן עגולה - לבנה",
+      "orders": 13,
+      "units": 23,
+      "lineRevenue": 1717.5,
+      "currentPrice": 75,
+      "available": true,
+      "category": []
+    },
+    {
+      "productId": "243874",
+      "name": "מנורת ייבוש | promax",
+      "orders": 13,
+      "units": 14,
+      "lineRevenue": 4886,
+      "currentPrice": 349,
+      "available": true,
+      "category": [
+        "מנורות ייבוש"
+      ]
+    }
+  ],
+  "topPairs": [
+    {
+      "a": {
+        "id": "196465",
+        "name": "tres jolie - hard base (בייס גומי שקוף -בסיס גמיש)",
+        "currentPrice": 57,
+        "available": true,
+        "orders": 102
+      },
+      "b": {
+        "id": "198470",
+        "name": "shiny top tres jolie | שייני טופ (טופ ללא נטרול)",
+        "currentPrice": 57,
+        "available": true,
+        "orders": 69
+      },
+      "ordersTogether": 46,
+      "shareOfA": 45.1,
+      "shareOfB": 66.67,
+      "lift": 5.91
+    },
+    {
+      "a": {
+        "id": "196465",
+        "name": "tres jolie - hard base (בייס גומי שקוף -בסיס גמיש)",
+        "currentPrice": 57,
+        "available": true,
+        "orders": 102
+      },
+      "b": {
+        "id": "197305",
+        "name": "build up 1 tres jolie(בילד אפ)",
+        "currentPrice": 99,
+        "available": true,
+        "orders": 99
+      },
+      "ordersTogether": 19,
+      "shareOfA": 18.63,
+      "shareOfB": 19.19,
+      "lift": 1.7
+    },
+    {
+      "a": {
+        "id": "217767",
+        "name": "Build up pro 20(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 41
+      },
+      "b": {
+        "id": "236412",
+        "name": "Build up pro 28 (בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 42
+      },
+      "ordersTogether": 17,
+      "shareOfA": 41.46,
+      "shareOfB": 40.48,
+      "lift": 8.92
+    },
+    {
+      "a": {
+        "id": "217764",
+        "name": "Build up pro 12(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 27
+      },
+      "b": {
+        "id": "236412",
+        "name": "Build up pro 28 (בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 42
+      },
+      "ordersTogether": 16,
+      "shareOfA": 59.26,
+      "shareOfB": 38.1,
+      "lift": 12.75
+    },
+    {
+      "a": {
+        "id": "195909",
+        "name": "Magic spray by tres jolie - ספריי מג'יק",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 61
+      },
+      "b": {
+        "id": "197305",
+        "name": "build up 1 tres jolie(בילד אפ)",
+        "currentPrice": 99,
+        "available": true,
+        "orders": 99
+      },
+      "ordersTogether": 15,
+      "shareOfA": 24.59,
+      "shareOfB": 15.15,
+      "lift": 2.25
+    },
+    {
+      "a": {
+        "id": "217767",
+        "name": "Build up pro 20(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 41
+      },
+      "b": {
+        "id": "242092",
+        "name": "Build up pro 35 (בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 27
+      },
+      "ordersTogether": 15,
+      "shareOfA": 36.59,
+      "shareOfB": 55.56,
+      "lift": 12.25
+    },
+    {
+      "a": {
+        "id": "197305",
+        "name": "build up 1 tres jolie(בילד אפ)",
+        "currentPrice": 99,
+        "available": true,
+        "orders": 99
+      },
+      "b": {
+        "id": "236412",
+        "name": "Build up pro 28 (בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 42
+      },
+      "ordersTogether": 14,
+      "shareOfA": 14.14,
+      "shareOfB": 33.33,
+      "lift": 3.04
+    },
+    {
+      "a": {
+        "id": "197305",
+        "name": "build up 1 tres jolie(בילד אפ)",
+        "currentPrice": 99,
+        "available": true,
+        "orders": 99
+      },
+      "b": {
+        "id": "198031",
+        "name": "super french 1 tres jolie - לבן (סופר פרנץ')",
+        "currentPrice": 49,
+        "available": true,
+        "orders": 86
+      },
+      "ordersTogether": 14,
+      "shareOfA": 14.14,
+      "shareOfB": 16.28,
+      "lift": 1.49
+    },
+    {
+      "a": {
+        "id": "195909",
+        "name": "Magic spray by tres jolie - ספריי מג'יק",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 61
+      },
+      "b": {
+        "id": "198031",
+        "name": "super french 1 tres jolie - לבן (סופר פרנץ')",
+        "currentPrice": 49,
+        "available": true,
+        "orders": 86
+      },
+      "ordersTogether": 14,
+      "shareOfA": 22.95,
+      "shareOfB": 16.28,
+      "lift": 2.41
+    },
+    {
+      "a": {
+        "id": "217770",
+        "name": "Build up pro 55(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 27
+      },
+      "b": {
+        "id": "236412",
+        "name": "Build up pro 28 (בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 42
+      },
+      "ordersTogether": 13,
+      "shareOfA": 48.15,
+      "shareOfB": 30.95,
+      "lift": 10.36
+    },
+    {
+      "a": {
+        "id": "236412",
+        "name": "Build up pro 28 (בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 42
+      },
+      "b": {
+        "id": "242092",
+        "name": "Build up pro 35 (בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 27
+      },
+      "ordersTogether": 13,
+      "shareOfA": 30.95,
+      "shareOfB": 48.15,
+      "lift": 10.36
+    },
+    {
+      "a": {
+        "id": "217761",
+        "name": "Build up pro 4(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 19
+      },
+      "b": {
+        "id": "236412",
+        "name": "Build up pro 28 (בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 42
+      },
+      "ordersTogether": 12,
+      "shareOfA": 63.16,
+      "shareOfB": 28.57,
+      "lift": 13.59
+    },
+    {
+      "a": {
+        "id": "217763",
+        "name": "Build up pro 7(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 22
+      },
+      "b": {
+        "id": "217767",
+        "name": "Build up pro 20(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 41
+      },
+      "ordersTogether": 12,
+      "shareOfA": 54.55,
+      "shareOfB": 29.27,
+      "lift": 12.03
+    },
+    {
+      "a": {
+        "id": "217767",
+        "name": "Build up pro 20(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 41
+      },
+      "b": {
+        "id": "240800",
+        "name": "Build up pro b6 (בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 21
+      },
+      "ordersTogether": 12,
+      "shareOfA": 29.27,
+      "shareOfB": 57.14,
+      "lift": 12.6
+    },
+    {
+      "a": {
+        "id": "217764",
+        "name": "Build up pro 12(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 27
+      },
+      "b": {
+        "id": "217767",
+        "name": "Build up pro 20(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 41
+      },
+      "ordersTogether": 12,
+      "shareOfA": 44.44,
+      "shareOfB": 29.27,
+      "lift": 9.8
+    },
+    {
+      "a": {
+        "id": "195909",
+        "name": "Magic spray by tres jolie - ספריי מג'יק",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 61
+      },
+      "b": {
+        "id": "196465",
+        "name": "tres jolie - hard base (בייס גומי שקוף -בסיס גמיש)",
+        "currentPrice": 57,
+        "available": true,
+        "orders": 102
+      },
+      "ordersTogether": 12,
+      "shareOfA": 19.67,
+      "shareOfB": 11.76,
+      "lift": 1.74
+    },
+    {
+      "a": {
+        "id": "217755",
+        "name": "Build up pro ((בילד אפ פרו-שקוף)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 38
+      },
+      "b": {
+        "id": "236412",
+        "name": "Build up pro 28 (בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 42
+      },
+      "ordersTogether": 12,
+      "shareOfA": 31.58,
+      "shareOfB": 28.57,
+      "lift": 6.8
+    },
+    {
+      "a": {
+        "id": "197759",
+        "name": "hard base 60 מ\"ל (בייס גומי-בסיס גמיש)",
+        "currentPrice": 149,
+        "available": true,
+        "orders": 24
+      },
+      "b": {
+        "id": "198818",
+        "name": "shiny top tres jolie - שייני טופ (טופ ללא נטרול)-בקבוק מילוי 60 מ\"ל",
+        "currentPrice": 149,
+        "available": true,
+        "orders": 12
+      },
+      "ordersTogether": 12,
+      "shareOfA": 50,
+      "shareOfB": 100,
+      "lift": 37.67
+    },
+    {
+      "a": {
+        "id": "197694",
+        "name": "פוליג'ל Tres jolie (60 ml)- גוון שקוף",
+        "currentPrice": 119,
+        "available": true,
+        "orders": 28
+      },
+      "b": {
+        "id": "198031",
+        "name": "super french 1 tres jolie - לבן (סופר פרנץ')",
+        "currentPrice": 49,
+        "available": true,
+        "orders": 86
+      },
+      "ordersTogether": 12,
+      "shareOfA": 42.86,
+      "shareOfB": 13.95,
+      "lift": 4.5
+    },
+    {
+      "a": {
+        "id": "197305",
+        "name": "build up 1 tres jolie(בילד אפ)",
+        "currentPrice": 99,
+        "available": true,
+        "orders": 99
+      },
+      "b": {
+        "id": "198470",
+        "name": "shiny top tres jolie | שייני טופ (טופ ללא נטרול)",
+        "currentPrice": 57,
+        "available": true,
+        "orders": 69
+      },
+      "ordersTogether": 11,
+      "shareOfA": 11.11,
+      "shareOfB": 15.94,
+      "lift": 1.46
+    },
+    {
+      "a": {
+        "id": "217755",
+        "name": "Build up pro ((בילד אפ פרו-שקוף)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 38
+      },
+      "b": {
+        "id": "217764",
+        "name": "Build up pro 12(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 27
+      },
+      "ordersTogether": 11,
+      "shareOfA": 28.95,
+      "shareOfB": 40.74,
+      "lift": 9.69
+    },
+    {
+      "a": {
+        "id": "198031",
+        "name": "super french 1 tres jolie - לבן (סופר פרנץ')",
+        "currentPrice": 49,
+        "available": true,
+        "orders": 86
+      },
+      "b": {
+        "id": "198032",
+        "name": "super french 2 tres jolie - שחור (סופר פרנץ')",
+        "currentPrice": 49,
+        "available": true,
+        "orders": 12
+      },
+      "ordersTogether": 11,
+      "shareOfA": 12.79,
+      "shareOfB": 91.67,
+      "lift": 9.64
+    },
+    {
+      "a": {
+        "id": "198031",
+        "name": "super french 1 tres jolie - לבן (סופר פרנץ')",
+        "currentPrice": 49,
+        "available": true,
+        "orders": 86
+      },
+      "b": {
+        "id": "198246",
+        "name": "super french 4 tres jolie - ורוד (סופר פרנץ')",
+        "currentPrice": 49,
+        "available": false,
+        "orders": 13
+      },
+      "ordersTogether": 11,
+      "shareOfA": 12.79,
+      "shareOfB": 84.62,
+      "lift": 8.89
+    },
+    {
+      "a": {
+        "id": "197305",
+        "name": "build up 1 tres jolie(בילד אפ)",
+        "currentPrice": 99,
+        "available": true,
+        "orders": 99
+      },
+      "b": {
+        "id": "217764",
+        "name": "Build up pro 12(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 27
+      },
+      "ordersTogether": 11,
+      "shareOfA": 11.11,
+      "shareOfB": 40.74,
+      "lift": 3.72
+    },
+    {
+      "a": {
+        "id": "197305",
+        "name": "build up 1 tres jolie(בילד אפ)",
+        "currentPrice": 99,
+        "available": true,
+        "orders": 99
+      },
+      "b": {
+        "id": "217770",
+        "name": "Build up pro 55(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 27
+      },
+      "ordersTogether": 11,
+      "shareOfA": 11.11,
+      "shareOfB": 40.74,
+      "lift": 3.72
+    },
+    {
+      "a": {
+        "id": "217761",
+        "name": "Build up pro 4(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 19
+      },
+      "b": {
+        "id": "217764",
+        "name": "Build up pro 12(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 27
+      },
+      "ordersTogether": 11,
+      "shareOfA": 57.89,
+      "shareOfB": 40.74,
+      "lift": 19.38
+    },
+    {
+      "a": {
+        "id": "195909",
+        "name": "Magic spray by tres jolie - ספריי מג'יק",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 61
+      },
+      "b": {
+        "id": "221362",
+        "name": "4 י\"ח נייר מניקור 30*40 - עלמה",
+        "currentPrice": 100,
+        "available": true,
+        "orders": 42
+      },
+      "ordersTogether": 11,
+      "shareOfA": 18.03,
+      "shareOfB": 26.19,
+      "lift": 3.88
+    },
+    {
+      "a": {
+        "id": "196465",
+        "name": "tres jolie - hard base (בייס גומי שקוף -בסיס גמיש)",
+        "currentPrice": 57,
+        "available": true,
+        "orders": 102
+      },
+      "b": {
+        "id": "217767",
+        "name": "Build up pro 20(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 41
+      },
+      "ordersTogether": 11,
+      "shareOfA": 10.78,
+      "shareOfB": 26.83,
+      "lift": 2.38
+    },
+    {
+      "a": {
+        "id": "217770",
+        "name": "Build up pro 55(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 27
+      },
+      "b": {
+        "id": "242092",
+        "name": "Build up pro 35 (בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 27
+      },
+      "ordersTogether": 11,
+      "shareOfA": 40.74,
+      "shareOfB": 40.74,
+      "lift": 13.64
+    },
+    {
+      "a": {
+        "id": "197305",
+        "name": "build up 1 tres jolie(בילד אפ)",
+        "currentPrice": 99,
+        "available": true,
+        "orders": 99
+      },
+      "b": {
+        "id": "217767",
+        "name": "Build up pro 20(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 41
+      },
+      "ordersTogether": 10,
+      "shareOfA": 10.1,
+      "shareOfB": 24.39,
+      "lift": 2.23
+    },
+    {
+      "a": {
+        "id": "217767",
+        "name": "Build up pro 20(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 41
+      },
+      "b": {
+        "id": "217770",
+        "name": "Build up pro 55(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 27
+      },
+      "ordersTogether": 10,
+      "shareOfA": 24.39,
+      "shareOfB": 37.04,
+      "lift": 8.17
+    },
+    {
+      "a": {
+        "id": "217764",
+        "name": "Build up pro 12(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 27
+      },
+      "b": {
+        "id": "217770",
+        "name": "Build up pro 55(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 27
+      },
+      "ordersTogether": 10,
+      "shareOfA": 37.04,
+      "shareOfB": 37.04,
+      "lift": 12.4
+    },
+    {
+      "a": {
+        "id": "196465",
+        "name": "tres jolie - hard base (בייס גומי שקוף -בסיס גמיש)",
+        "currentPrice": 57,
+        "available": true,
+        "orders": 102
+      },
+      "b": {
+        "id": "198031",
+        "name": "super french 1 tres jolie - לבן (סופר פרנץ')",
+        "currentPrice": 49,
+        "available": true,
+        "orders": 86
+      },
+      "ordersTogether": 10,
+      "shareOfA": 9.8,
+      "shareOfB": 11.63,
+      "lift": 1.03
+    },
+    {
+      "a": {
+        "id": "195909",
+        "name": "Magic spray by tres jolie - ספריי מג'יק",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 61
+      },
+      "b": {
+        "id": "197569",
+        "name": "מספרי מניקור | דגם 23/1 | staleks pro EXCLUSIV",
+        "currentPrice": 109,
+        "available": true,
+        "orders": 74
+      },
+      "ordersTogether": 10,
+      "shareOfA": 16.39,
+      "shareOfB": 13.51,
+      "lift": 2
+    },
+    {
+      "a": {
+        "id": "236410",
+        "name": "Build up pro 60 (בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 21
+      },
+      "b": {
+        "id": "236412",
+        "name": "Build up pro 28 (בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 42
+      },
+      "ordersTogether": 10,
+      "shareOfA": 47.62,
+      "shareOfB": 23.81,
+      "lift": 10.25
+    },
+    {
+      "a": {
+        "id": "198031",
+        "name": "super french 1 tres jolie - לבן (סופר פרנץ')",
+        "currentPrice": 49,
+        "available": true,
+        "orders": 86
+      },
+      "b": {
+        "id": "198470",
+        "name": "shiny top tres jolie | שייני טופ (טופ ללא נטרול)",
+        "currentPrice": 57,
+        "available": true,
+        "orders": 69
+      },
+      "ordersTogether": 10,
+      "shareOfA": 11.63,
+      "shareOfB": 14.49,
+      "lift": 1.52
+    },
+    {
+      "a": {
+        "id": "236410",
+        "name": "Build up pro 60 (בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 21
+      },
+      "b": {
+        "id": "242092",
+        "name": "Build up pro 35 (בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 27
+      },
+      "ordersTogether": 10,
+      "shareOfA": 47.62,
+      "shareOfB": 37.04,
+      "lift": 15.94
+    },
+    {
+      "a": {
+        "id": "217767",
+        "name": "Build up pro 20(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 41
+      },
+      "b": {
+        "id": "242085",
+        "name": "Build up pro 19 (בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 18
+      },
+      "ordersTogether": 10,
+      "shareOfA": 24.39,
+      "shareOfB": 55.56,
+      "lift": 12.25
+    },
+    {
+      "a": {
+        "id": "198031",
+        "name": "super french 1 tres jolie - לבן (סופר פרנץ')",
+        "currentPrice": 49,
+        "available": true,
+        "orders": 86
+      },
+      "b": {
+        "id": "236412",
+        "name": "Build up pro 28 (בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 42
+      },
+      "ordersTogether": 9,
+      "shareOfA": 10.47,
+      "shareOfB": 21.43,
+      "lift": 2.25
+    },
+    {
+      "a": {
+        "id": "196465",
+        "name": "tres jolie - hard base (בייס גומי שקוף -בסיס גמיש)",
+        "currentPrice": 57,
+        "available": true,
+        "orders": 102
+      },
+      "b": {
+        "id": "197694",
+        "name": "פוליג'ל Tres jolie (60 ml)- גוון שקוף",
+        "currentPrice": 119,
+        "available": true,
+        "orders": 28
+      },
+      "ordersTogether": 9,
+      "shareOfA": 8.82,
+      "shareOfB": 32.14,
+      "lift": 2.85
+    },
+    {
+      "a": {
+        "id": "197305",
+        "name": "build up 1 tres jolie(בילד אפ)",
+        "currentPrice": 99,
+        "available": true,
+        "orders": 99
+      },
+      "b": {
+        "id": "197569",
+        "name": "מספרי מניקור | דגם 23/1 | staleks pro EXCLUSIV",
+        "currentPrice": 109,
+        "available": true,
+        "orders": 74
+      },
+      "ordersTogether": 9,
+      "shareOfA": 9.09,
+      "shareOfB": 12.16,
+      "lift": 1.11
+    },
+    {
+      "a": {
+        "id": "196460",
+        "name": "tres jolie- no sticky top (טופ ללא נטרול)",
+        "currentPrice": 57,
+        "available": true,
+        "orders": 20
+      },
+      "b": {
+        "id": "196465",
+        "name": "tres jolie - hard base (בייס גומי שקוף -בסיס גמיש)",
+        "currentPrice": 57,
+        "available": true,
+        "orders": 102
+      },
+      "ordersTogether": 9,
+      "shareOfA": 45,
+      "shareOfB": 8.82,
+      "lift": 3.99
+    },
+    {
+      "a": {
+        "id": "217767",
+        "name": "Build up pro 20(בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 41
+      },
+      "b": {
+        "id": "236410",
+        "name": "Build up pro 60 (בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 21
+      },
+      "ordersTogether": 9,
+      "shareOfA": 21.95,
+      "shareOfB": 42.86,
+      "lift": 9.45
+    },
+    {
+      "a": {
+        "id": "196465",
+        "name": "tres jolie - hard base (בייס גומי שקוף -בסיס גמיש)",
+        "currentPrice": 57,
+        "available": true,
+        "orders": 102
+      },
+      "b": {
+        "id": "236412",
+        "name": "Build up pro 28 (בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 42
+      },
+      "ordersTogether": 9,
+      "shareOfA": 8.82,
+      "shareOfB": 21.43,
+      "lift": 1.9
+    },
+    {
+      "a": {
+        "id": "197305",
+        "name": "build up 1 tres jolie(בילד אפ)",
+        "currentPrice": 99,
+        "available": true,
+        "orders": 99
+      },
+      "b": {
+        "id": "236410",
+        "name": "Build up pro 60 (בילד אפ פרו)",
+        "currentPrice": 69,
+        "available": true,
+        "orders": 21
+      },
+      "ordersTogether": 9,
+      "shareOfA": 9.09,
+      "shareOfB": 42.86,
+      "lift": 3.91
+    }
+  ],
+  "lowCartProducts": [
+    {
+      "productId": "197569",
+      "name": "מספרי מניקור | דגם 23/1 | staleks pro EXCLUSIV",
+      "price": 109,
+      "available": true,
+      "clickVisits": 59,
+      "cartVisits": 222,
+      "clickThenCartVisits": 38,
+      "cartThenPurchaseVisits": 36,
+      "clickToCartPct": 64.41,
+      "cartToPurchasePct": 16.22
+    },
+    {
+      "productId": "196627",
+      "name": "מנורת שולחן LED דקורטיבית - לבנה",
+      "price": 245,
+      "available": true,
+      "clickVisits": 34,
+      "cartVisits": 74,
+      "clickThenCartVisits": 14,
+      "cartThenPurchaseVisits": 16,
+      "clickToCartPct": 41.18,
+      "cartToPurchasePct": 21.62
+    },
+    {
+      "productId": "243874",
+      "name": "מנורת ייבוש | promax",
+      "price": 349,
+      "available": true,
+      "clickVisits": 23,
+      "cartVisits": 37,
+      "clickThenCartVisits": 5,
+      "cartThenPurchaseVisits": 8,
+      "clickToCartPct": 21.74,
+      "cartToPurchasePct": 21.62
+    },
+    {
+      "productId": "198681",
+      "name": "מכונת שיוף מרתון אסקורט x",
+      "price": 879,
+      "available": true,
+      "clickVisits": 27,
+      "cartVisits": 28,
+      "clickThenCartVisits": 10,
+      "cartThenPurchaseVisits": 7,
+      "clickToCartPct": 37.04,
+      "cartToPurchasePct": 25
+    },
+    {
+      "productId": "211021",
+      "name": "שואב אבק רצפתי \"סמארט\" - למניקור ופדיקור (210w)",
+      "price": 2899,
+      "available": true,
+      "clickVisits": 22,
+      "cartVisits": 13,
+      "clickThenCartVisits": 5,
+      "cartThenPurchaseVisits": 3,
+      "clickToCartPct": 22.73,
+      "cartToPurchasePct": 23.08
+    },
+    {
+      "productId": "208369",
+      "name": "כרית משענת יד למניקור - לבן",
+      "price": 135,
+      "available": true,
+      "clickVisits": 24,
+      "cartVisits": 28,
+      "clickThenCartVisits": 7,
+      "cartThenPurchaseVisits": 5,
+      "clickToCartPct": 29.17,
+      "cartToPurchasePct": 17.86
+    },
+    {
+      "productId": "198592",
+      "name": "hard base 13 (בייס גומי בצבעים)",
+      "price": 49,
+      "available": true,
+      "clickVisits": 21,
+      "cartVisits": 7,
+      "clickThenCartVisits": 5,
+      "cartThenPurchaseVisits": 2,
+      "clickToCartPct": 23.81,
+      "cartToPurchasePct": 28.57
+    },
+    {
+      "productId": "232513",
+      "name": "שואב אבק לציפורניים | DustPro",
+      "price": 478,
+      "available": true,
+      "clickVisits": 18,
+      "cartVisits": 18,
+      "clickThenCartVisits": 2,
+      "cartThenPurchaseVisits": 1,
+      "clickToCartPct": 11.11,
+      "cartToPurchasePct": 5.56
+    },
+    {
+      "productId": "231814",
+      "name": "כרית משענת יד (כולל מעמד לנייד) | לבן",
+      "price": 135,
+      "available": true,
+      "clickVisits": 19,
+      "cartVisits": 54,
+      "clickThenCartVisits": 5,
+      "cartThenPurchaseVisits": 6,
+      "clickToCartPct": 26.32,
+      "cartToPurchasePct": 11.11
+    },
+    {
+      "productId": "195892",
+      "name": "מיטת טיפולים לקוסמטיקה | רגליים איכותיות",
+      "price": 899,
+      "available": true,
+      "clickVisits": 21,
+      "cartVisits": 66,
+      "clickThenCartVisits": 7,
+      "cartThenPurchaseVisits": 9,
+      "clickToCartPct": 33.33,
+      "cartToPurchasePct": 13.64
+    },
+    {
+      "productId": "199300",
+      "name": "tres jolie 825 (Bellagio collection)",
+      "price": 49,
+      "available": false,
+      "clickVisits": 13,
+      "cartVisits": 0,
+      "clickThenCartVisits": 0,
+      "cartThenPurchaseVisits": 0,
+      "clickToCartPct": 0,
+      "cartToPurchasePct": null
+    },
+    {
+      "productId": "199475",
+      "name": "מכונת שיוף strong 207b הדגם הישן (יבואן רשמי משלוח חינם)",
+      "price": 785,
+      "available": true,
+      "clickVisits": 14,
+      "cartVisits": 16,
+      "clickThenCartVisits": 2,
+      "cartThenPurchaseVisits": 5,
+      "clickToCartPct": 14.29,
+      "cartToPurchasePct": 31.25
+    },
+    {
+      "productId": "226824",
+      "name": "שואב אבק SHEMAX | DUO PRO",
+      "price": 4200,
+      "available": true,
+      "clickVisits": 13,
+      "cartVisits": 9,
+      "clickThenCartVisits": 1,
+      "cartThenPurchaseVisits": 2,
+      "clickToCartPct": 7.69,
+      "cartToPurchasePct": 22.22
+    },
+    {
+      "productId": "196125",
+      "name": "מכונת שיוף Strong 207b המקורית יבואן רשמי (משלוח חינם)",
+      "price": 735,
+      "available": true,
+      "clickVisits": 22,
+      "cartVisits": 53,
+      "clickThenCartVisits": 10,
+      "cartThenPurchaseVisits": 17,
+      "clickToCartPct": 45.45,
+      "cartToPurchasePct": 32.08
+    },
+    {
+      "productId": "199009",
+      "name": "Build up 4 (בילד אפ בצבעים)",
+      "price": 75,
+      "available": true,
+      "clickVisits": 14,
+      "cartVisits": 16,
+      "clickThenCartVisits": 2,
+      "cartThenPurchaseVisits": 3,
+      "clickToCartPct": 14.29,
+      "cartToPurchasePct": 18.75
+    },
+    {
+      "productId": "196630",
+      "name": "מנורת ייבוש sun 2 המקורית",
+      "price": 149,
+      "available": true,
+      "clickVisits": 28,
+      "cartVisits": 43,
+      "clickThenCartVisits": 17,
+      "cartThenPurchaseVisits": 6,
+      "clickToCartPct": 60.71,
+      "cartToPurchasePct": 13.95
+    },
+    {
+      "productId": "198031",
+      "name": "super french 1 tres jolie - לבן (סופר פרנץ')",
+      "price": 49,
+      "available": true,
+      "clickVisits": 43,
+      "cartVisits": 195,
+      "clickThenCartVisits": 32,
+      "cartThenPurchaseVisits": 50,
+      "clickToCartPct": 74.42,
+      "cartToPurchasePct": 25.64
+    },
+    {
+      "productId": "217672",
+      "name": "fixer gel no.1 – tres jolie (soft clear) |(סופט קליר)",
+      "price": 149,
+      "available": true,
+      "clickVisits": 13,
+      "cartVisits": 16,
+      "clickThenCartVisits": 2,
+      "cartThenPurchaseVisits": 4,
+      "clickToCartPct": 15.38,
+      "cartToPurchasePct": 25
+    },
+    {
+      "productId": "196463",
+      "name": "tres jolie - primer | פריימר לא חומצי",
+      "price": 49,
+      "available": true,
+      "clickVisits": 20,
+      "cartVisits": 27,
+      "clickThenCartVisits": 9,
+      "cartThenPurchaseVisits": 5,
+      "clickToCartPct": 45,
+      "cartToPurchasePct": 18.52
+    },
+    {
+      "productId": "199353",
+      "name": "sparkling top 8 - tres jolie(טופ נצנצים)",
+      "price": 45,
+      "available": true,
+      "clickVisits": 11,
+      "cartVisits": 0,
+      "clickThenCartVisits": 0,
+      "cartThenPurchaseVisits": 0,
+      "clickToCartPct": 0,
+      "cartToPurchasePct": null
+    },
+    {
+      "productId": "196126",
+      "name": "לק ג'ל צבע בורדו 291 - tres jolie",
+      "price": 49,
+      "available": true,
+      "clickVisits": 24,
+      "cartVisits": 39,
+      "clickThenCartVisits": 14,
+      "cartThenPurchaseVisits": 7,
+      "clickToCartPct": 58.33,
+      "cartToPurchasePct": 17.95
+    },
+    {
+      "productId": "195795",
+      "name": "שואב אבק קוסמטי למניקור ופדיקור",
+      "price": 3799,
+      "available": true,
+      "clickVisits": 11,
+      "cartVisits": 1,
+      "clickThenCartVisits": 1,
+      "cartThenPurchaseVisits": 1,
+      "clickToCartPct": 9.09,
+      "cartToPurchasePct": 100
+    },
+    {
+      "productId": "199397",
+      "name": "שואב SHEMAX דגם PRO עם שתי מנועי שאיבה, עוצמתי ידידותי לתפעול",
+      "price": 1800,
+      "available": true,
+      "clickVisits": 12,
+      "cartVisits": 6,
+      "clickThenCartVisits": 2,
+      "cartThenPurchaseVisits": 1,
+      "clickToCartPct": 16.67,
+      "cartToPurchasePct": 16.67
+    },
+    {
+      "productId": "198247",
+      "name": "לק ג'ל בצבע ניוד - super french 7 tres jolie - ניוד (סופר פרנץ')",
+      "price": 49,
+      "available": true,
+      "clickVisits": 12,
+      "cartVisits": 12,
+      "clickThenCartVisits": 2,
+      "cartThenPurchaseVisits": 1,
+      "clickToCartPct": 16.67,
+      "cartToPurchasePct": 8.33
+    },
+    {
+      "productId": "199350",
+      "name": "sparkling top 5 - tres jolie(טופ נצנצים)",
+      "price": 45,
+      "available": true,
+      "clickVisits": 12,
+      "cartVisits": 2,
+      "clickThenCartVisits": 2,
+      "cartThenPurchaseVisits": 0,
+      "clickToCartPct": 16.67,
+      "cartToPurchasePct": 0
+    }
+  ],
+  "cartLeaks": [
+    {
+      "productId": "197569",
+      "name": "מספרי מניקור | דגם 23/1 | staleks pro EXCLUSIV",
+      "price": 109,
+      "available": true,
+      "clickVisits": 59,
+      "cartVisits": 222,
+      "clickThenCartVisits": 38,
+      "cartThenPurchaseVisits": 36,
+      "clickToCartPct": 64.41,
+      "cartToPurchasePct": 16.22
+    },
+    {
+      "productId": "198031",
+      "name": "super french 1 tres jolie - לבן (סופר פרנץ')",
+      "price": 49,
+      "available": true,
+      "clickVisits": 43,
+      "cartVisits": 195,
+      "clickThenCartVisits": 32,
+      "cartThenPurchaseVisits": 50,
+      "clickToCartPct": 74.42,
+      "cartToPurchasePct": 25.64
+    },
+    {
+      "productId": "195909",
+      "name": "Magic spray by tres jolie - ספריי מג'יק",
+      "price": 69,
+      "available": true,
+      "clickVisits": 38,
+      "cartVisits": 176,
+      "clickThenCartVisits": 29,
+      "cartThenPurchaseVisits": 34,
+      "clickToCartPct": 76.32,
+      "cartToPurchasePct": 19.32
+    },
+    {
+      "productId": "196465",
+      "name": "tres jolie - hard base (בייס גומי שקוף -בסיס גמיש)",
+      "price": 57,
+      "available": true,
+      "clickVisits": 17,
+      "cartVisits": 191,
+      "clickThenCartVisits": 9,
+      "cartThenPurchaseVisits": 50,
+      "clickToCartPct": 52.94,
+      "cartToPurchasePct": 26.18
+    },
+    {
+      "productId": "197305",
+      "name": "build up 1 tres jolie(בילד אפ)",
+      "price": 99,
+      "available": true,
+      "clickVisits": 7,
+      "cartVisits": 184,
+      "clickThenCartVisits": 4,
+      "cartThenPurchaseVisits": 65,
+      "clickToCartPct": 57.14,
+      "cartToPurchasePct": 35.33
+    },
+    {
+      "productId": "236412",
+      "name": "Build up pro 28 (בילד אפ פרו)",
+      "price": 69,
+      "available": true,
+      "clickVisits": 24,
+      "cartVisits": 123,
+      "clickThenCartVisits": 17,
+      "cartThenPurchaseVisits": 27,
+      "clickToCartPct": 70.83,
+      "cartToPurchasePct": 21.95
+    },
+    {
+      "productId": "217755",
+      "name": "Build up pro ((בילד אפ פרו-שקוף)",
+      "price": 69,
+      "available": true,
+      "clickVisits": 15,
+      "cartVisits": 113,
+      "clickThenCartVisits": 12,
+      "cartThenPurchaseVisits": 20,
+      "clickToCartPct": 80,
+      "cartToPurchasePct": 17.7
+    },
+    {
+      "productId": "217767",
+      "name": "Build up pro 20(בילד אפ פרו)",
+      "price": 69,
+      "available": true,
+      "clickVisits": 13,
+      "cartVisits": 115,
+      "clickThenCartVisits": 10,
+      "cartThenPurchaseVisits": 23,
+      "clickToCartPct": 76.92,
+      "cartToPurchasePct": 20
+    },
+    {
+      "productId": "221362",
+      "name": "4 י\"ח נייר מניקור 30*40 - עלמה",
+      "price": 100,
+      "available": true,
+      "clickVisits": 16,
+      "cartVisits": 102,
+      "clickThenCartVisits": 10,
+      "cartThenPurchaseVisits": 19,
+      "clickToCartPct": 62.5,
+      "cartToPurchasePct": 18.63
+    },
+    {
+      "productId": "198470",
+      "name": "shiny top tres jolie | שייני טופ (טופ ללא נטרול)",
+      "price": 57,
+      "available": true,
+      "clickVisits": 29,
+      "cartVisits": 109,
+      "clickThenCartVisits": 27,
+      "cartThenPurchaseVisits": 29,
+      "clickToCartPct": 93.1,
+      "cartToPurchasePct": 26.61
+    },
+    {
+      "productId": "196627",
+      "name": "מנורת שולחן LED דקורטיבית - לבנה",
+      "price": 245,
+      "available": true,
+      "clickVisits": 34,
+      "cartVisits": 74,
+      "clickThenCartVisits": 14,
+      "cartThenPurchaseVisits": 16,
+      "clickToCartPct": 41.18,
+      "cartToPurchasePct": 21.62
+    },
+    {
+      "productId": "195892",
+      "name": "מיטת טיפולים לקוסמטיקה | רגליים איכותיות",
+      "price": 899,
+      "available": true,
+      "clickVisits": 21,
+      "cartVisits": 66,
+      "clickThenCartVisits": 7,
+      "cartThenPurchaseVisits": 9,
+      "clickToCartPct": 33.33,
+      "cartToPurchasePct": 13.64
+    },
+    {
+      "productId": "217764",
+      "name": "Build up pro 12(בילד אפ פרו)",
+      "price": 69,
+      "available": true,
+      "clickVisits": 7,
+      "cartVisits": 70,
+      "clickThenCartVisits": 5,
+      "cartThenPurchaseVisits": 17,
+      "clickToCartPct": 71.43,
+      "cartToPurchasePct": 24.29
+    },
+    {
+      "productId": "197694",
+      "name": "פוליג'ל Tres jolie (60 ml)- גוון שקוף",
+      "price": 119,
+      "available": true,
+      "clickVisits": 24,
+      "cartVisits": 69,
+      "clickThenCartVisits": 17,
+      "cartThenPurchaseVisits": 16,
+      "clickToCartPct": 70.83,
+      "cartToPurchasePct": 23.19
+    },
+    {
+      "productId": "196291",
+      "name": "ראש להסרת לק ג'ל (ירוק) | פרזה",
+      "price": 65,
+      "available": true,
+      "clickVisits": 15,
+      "cartVisits": 64,
+      "clickThenCartVisits": 10,
+      "cartThenPurchaseVisits": 13,
+      "clickToCartPct": 66.67,
+      "cartToPurchasePct": 20.31
+    },
+    {
+      "productId": "236410",
+      "name": "Build up pro 60 (בילד אפ פרו)",
+      "price": 69,
+      "available": true,
+      "clickVisits": 19,
+      "cartVisits": 58,
+      "clickThenCartVisits": 15,
+      "cartThenPurchaseVisits": 8,
+      "clickToCartPct": 78.95,
+      "cartToPurchasePct": 13.79
+    },
+    {
+      "productId": "217770",
+      "name": "Build up pro 55(בילד אפ פרו)",
+      "price": 69,
+      "available": true,
+      "clickVisits": 9,
+      "cartVisits": 64,
+      "clickThenCartVisits": 6,
+      "cartThenPurchaseVisits": 15,
+      "clickToCartPct": 66.67,
+      "cartToPurchasePct": 23.44
+    },
+    {
+      "productId": "231814",
+      "name": "כרית משענת יד (כולל מעמד לנייד) | לבן",
+      "price": 135,
+      "available": true,
+      "clickVisits": 19,
+      "cartVisits": 54,
+      "clickThenCartVisits": 5,
+      "cartThenPurchaseVisits": 6,
+      "clickToCartPct": 26.32,
+      "cartToPurchasePct": 11.11
+    },
+    {
+      "productId": "240800",
+      "name": "Build up pro b6 (בילד אפ פרו)",
+      "price": 69,
+      "available": true,
+      "clickVisits": 7,
+      "cartVisits": 52,
+      "clickThenCartVisits": 3,
+      "cartThenPurchaseVisits": 6,
+      "clickToCartPct": 42.86,
+      "cartToPurchasePct": 11.54
+    },
+    {
+      "productId": "221364",
+      "name": "3 י\"ח נייר פדיקור 40*60 - עלמה",
+      "price": 135,
+      "available": true,
+      "clickVisits": 14,
+      "cartVisits": 57,
+      "clickThenCartVisits": 12,
+      "cartThenPurchaseVisits": 12,
+      "clickToCartPct": 85.71,
+      "cartToPurchasePct": 21.05
+    },
+    {
+      "productId": "217763",
+      "name": "Build up pro 7(בילד אפ פרו)",
+      "price": 69,
+      "available": true,
+      "clickVisits": 9,
+      "cartVisits": 52,
+      "clickThenCartVisits": 7,
+      "cartThenPurchaseVisits": 9,
+      "clickToCartPct": 77.78,
+      "cartToPurchasePct": 17.31
+    },
+    {
+      "productId": "219676",
+      "name": "10 י\"ח - להבה גדולה 23 מ\"מ",
+      "price": 85,
+      "available": true,
+      "clickVisits": 2,
+      "cartVisits": 50,
+      "clickThenCartVisits": 2,
+      "cartThenPurchaseVisits": 8,
+      "clickToCartPct": 100,
+      "cartToPurchasePct": 16
+    },
+    {
+      "productId": "217761",
+      "name": "Build up pro 4(בילד אפ פרו)",
+      "price": 69,
+      "available": true,
+      "clickVisits": 12,
+      "cartVisits": 51,
+      "clickThenCartVisits": 10,
+      "cartThenPurchaseVisits": 10,
+      "clickToCartPct": 83.33,
+      "cartToPurchasePct": 19.61
+    },
+    {
+      "productId": "199035",
+      "name": "אלכוהול 96% - 1 ליטר",
+      "price": 38,
+      "available": true,
+      "clickVisits": 47,
+      "cartVisits": 59,
+      "clickThenCartVisits": 40,
+      "cartThenPurchaseVisits": 18,
+      "clickToCartPct": 85.11,
+      "cartToPurchasePct": 30.51
+    },
+    {
+      "productId": "242092",
+      "name": "Build up pro 35 (בילד אפ פרו)",
+      "price": 69,
+      "available": true,
+      "clickVisits": 14,
+      "cartVisits": 52,
+      "clickThenCartVisits": 12,
+      "cartThenPurchaseVisits": 13,
+      "clickToCartPct": 85.71,
+      "cartToPurchasePct": 25
+    }
+  ],
+  "families": [
+    {
+      "family": "אחר",
+      "orders": 802,
+      "grossILS": 456261.39,
+      "aov": 568.9,
+      "median": 417,
+      "p25": 265,
+      "p75": 625,
+      "p90": 1084.9,
+      "averageUnits": 8.33,
+      "medianUnits": 5,
+      "averageDistinctProducts": 4.96,
+      "missingVisitor": 95,
+      "buckets": [
+        {
+          "from": 0,
+          "to": 100,
+          "orders": 30
+        },
+        {
+          "from": 100,
+          "to": 200,
+          "orders": 101
+        },
+        {
+          "from": 200,
+          "to": 300,
+          "orders": 120
+        },
+        {
+          "from": 300,
+          "to": 350,
+          "orders": 50
+        },
+        {
+          "from": 350,
+          "to": 399,
+          "orders": 35
+        },
+        {
+          "from": 399,
+          "to": 450,
+          "orders": 121
+        },
+        {
+          "from": 450,
+          "to": 600,
+          "orders": 130
+        },
+        {
+          "from": 600,
+          "to": 1000,
+          "orders": 119
+        },
+        {
+          "from": 1000,
+          "to": 2000,
+          "orders": 74
+        },
+        {
+          "from": 2000,
+          "to": null,
+          "orders": 22
+        }
+      ],
+      "singleUnitOrders": 145,
+      "oneDistinctProductOrders": 183
+    },
+    {
+      "family": "בילד אפ",
+      "orders": 191,
+      "grossILS": 125023.7,
+      "aov": 654.57,
+      "median": 520,
+      "p25": 411.9,
+      "p75": 745,
+      "p90": 1111,
+      "averageUnits": 11.7,
+      "medianUnits": 9,
+      "averageDistinctProducts": 8.38,
+      "missingVisitor": 17,
+      "buckets": [
+        {
+          "from": 0,
+          "to": 100,
+          "orders": 2
+        },
+        {
+          "from": 100,
+          "to": 200,
+          "orders": 4
+        },
+        {
+          "from": 200,
+          "to": 300,
+          "orders": 16
+        },
+        {
+          "from": 300,
+          "to": 350,
+          "orders": 5
+        },
+        {
+          "from": 350,
+          "to": 399,
+          "orders": 7
+        },
+        {
+          "from": 399,
+          "to": 450,
+          "orders": 34
+        },
+        {
+          "from": 450,
+          "to": 600,
+          "orders": 48
+        },
+        {
+          "from": 600,
+          "to": 1000,
+          "orders": 49
+        },
+        {
+          "from": 1000,
+          "to": 2000,
+          "orders": 22
+        },
+        {
+          "from": 2000,
+          "to": null,
+          "orders": 4
+        }
+      ],
+      "singleUnitOrders": 3,
+      "oneDistinctProductOrders": 3
+    },
+    {
+      "family": "לקים ובייסיק",
+      "orders": 178,
+      "grossILS": 125922.09,
+      "aov": 707.43,
+      "median": 518,
+      "p25": 405,
+      "p75": 814,
+      "p90": 1279,
+      "averageUnits": 15.62,
+      "medianUnits": 11,
+      "averageDistinctProducts": 8.79,
+      "missingVisitor": 29,
+      "buckets": [
+        {
+          "from": 0,
+          "to": 100,
+          "orders": 1
+        },
+        {
+          "from": 100,
+          "to": 200,
+          "orders": 4
+        },
+        {
+          "from": 200,
+          "to": 300,
+          "orders": 17
+        },
+        {
+          "from": 300,
+          "to": 350,
+          "orders": 8
+        },
+        {
+          "from": 350,
+          "to": 399,
+          "orders": 7
+        },
+        {
+          "from": 399,
+          "to": 450,
+          "orders": 34
+        },
+        {
+          "from": 450,
+          "to": 600,
+          "orders": 32
+        },
+        {
+          "from": 600,
+          "to": 1000,
+          "orders": 42
+        },
+        {
+          "from": 1000,
+          "to": 2000,
+          "orders": 26
+        },
+        {
+          "from": 2000,
+          "to": null,
+          "orders": 7
+        }
+      ],
+      "singleUnitOrders": 0,
+      "oneDistinctProductOrders": 0
+    },
+    {
+      "family": "הארד בייס",
+      "orders": 172,
+      "grossILS": 126999.44,
+      "aov": 738.37,
+      "median": 541,
+      "p25": 399,
+      "p75": 847,
+      "p90": 1266,
+      "averageUnits": 14.34,
+      "medianUnits": 11,
+      "averageDistinctProducts": 7.85,
+      "missingVisitor": 34,
+      "buckets": [
+        {
+          "from": 0,
+          "to": 100,
+          "orders": 0
+        },
+        {
+          "from": 100,
+          "to": 200,
+          "orders": 8
+        },
+        {
+          "from": 200,
+          "to": 300,
+          "orders": 18
+        },
+        {
+          "from": 300,
+          "to": 350,
+          "orders": 6
+        },
+        {
+          "from": 350,
+          "to": 399,
+          "orders": 7
+        },
+        {
+          "from": 399,
+          "to": 450,
+          "orders": 26
+        },
+        {
+          "from": 450,
+          "to": 600,
+          "orders": 29
+        },
+        {
+          "from": 600,
+          "to": 1000,
+          "orders": 46
+        },
+        {
+          "from": 1000,
+          "to": 2000,
+          "orders": 26
+        },
+        {
+          "from": 2000,
+          "to": null,
+          "orders": 6
+        }
+      ],
+      "singleUnitOrders": 4,
+      "oneDistinctProductOrders": 8
+    },
+    {
+      "family": "ראשי שיוף",
+      "orders": 128,
+      "grossILS": 91646.04,
+      "aov": 715.98,
+      "median": 529,
+      "p25": 402.9,
+      "p75": 814,
+      "p90": 1134,
+      "averageUnits": 16.02,
+      "medianUnits": 10,
+      "averageDistinctProducts": 7.73,
+      "missingVisitor": 21,
+      "buckets": [
+        {
+          "from": 0,
+          "to": 100,
+          "orders": 0
+        },
+        {
+          "from": 100,
+          "to": 200,
+          "orders": 8
+        },
+        {
+          "from": 200,
+          "to": 300,
+          "orders": 8
+        },
+        {
+          "from": 300,
+          "to": 350,
+          "orders": 10
+        },
+        {
+          "from": 350,
+          "to": 399,
+          "orders": 3
+        },
+        {
+          "from": 399,
+          "to": 450,
+          "orders": 22
+        },
+        {
+          "from": 450,
+          "to": 600,
+          "orders": 22
+        },
+        {
+          "from": 600,
+          "to": 1000,
+          "orders": 35
+        },
+        {
+          "from": 1000,
+          "to": 2000,
+          "orders": 16
+        },
+        {
+          "from": 2000,
+          "to": null,
+          "orders": 4
+        }
+      ],
+      "singleUnitOrders": 0,
+      "oneDistinctProductOrders": 0
+    },
+    {
+      "family": "מתכלים",
+      "orders": 106,
+      "grossILS": 78826.1,
+      "aov": 743.64,
+      "median": 459,
+      "p25": 323,
+      "p75": 837,
+      "p90": 1394.5,
+      "averageUnits": 13.59,
+      "medianUnits": 7,
+      "averageDistinctProducts": 7.1,
+      "missingVisitor": 12,
+      "buckets": [
+        {
+          "from": 0,
+          "to": 100,
+          "orders": 0
+        },
+        {
+          "from": 100,
+          "to": 200,
+          "orders": 8
+        },
+        {
+          "from": 200,
+          "to": 300,
+          "orders": 12
+        },
+        {
+          "from": 300,
+          "to": 350,
+          "orders": 8
+        },
+        {
+          "from": 350,
+          "to": 399,
+          "orders": 4
+        },
+        {
+          "from": 399,
+          "to": 450,
+          "orders": 18
+        },
+        {
+          "from": 450,
+          "to": 600,
+          "orders": 14
+        },
+        {
+          "from": 600,
+          "to": 1000,
+          "orders": 19
+        },
+        {
+          "from": 1000,
+          "to": 2000,
+          "orders": 18
+        },
+        {
+          "from": 2000,
+          "to": null,
+          "orders": 5
+        }
+      ],
+      "singleUnitOrders": 4,
+      "oneDistinctProductOrders": 5
+    },
+    {
+      "family": "שייני טופ",
+      "orders": 87,
+      "grossILS": 73868.7,
+      "aov": 849.07,
+      "median": 651.5,
+      "p25": 400,
+      "p75": 960.8,
+      "p90": 1427,
+      "averageUnits": 17.89,
+      "medianUnits": 12,
+      "averageDistinctProducts": 8.3,
+      "missingVisitor": 25,
+      "buckets": [
+        {
+          "from": 0,
+          "to": 100,
+          "orders": 0
+        },
+        {
+          "from": 100,
+          "to": 200,
+          "orders": 2
+        },
+        {
+          "from": 200,
+          "to": 300,
+          "orders": 9
+        },
+        {
+          "from": 300,
+          "to": 350,
+          "orders": 3
+        },
+        {
+          "from": 350,
+          "to": 399,
+          "orders": 3
+        },
+        {
+          "from": 399,
+          "to": 450,
+          "orders": 14
+        },
+        {
+          "from": 450,
+          "to": 600,
+          "orders": 10
+        },
+        {
+          "from": 600,
+          "to": 1000,
+          "orders": 25
+        },
+        {
+          "from": 1000,
+          "to": 2000,
+          "orders": 15
+        },
+        {
+          "from": 2000,
+          "to": null,
+          "orders": 6
+        }
+      ],
+      "singleUnitOrders": 1,
+      "oneDistinctProductOrders": 2
+    },
+    {
+      "family": "מכונות שיוף",
+      "orders": 58,
+      "grossILS": 65133.4,
+      "aov": 1122.99,
+      "median": 939,
+      "p25": 785,
+      "p75": 1237,
+      "p90": 1650,
+      "averageUnits": 4.66,
+      "medianUnits": 2,
+      "averageDistinctProducts": 3.41,
+      "missingVisitor": 6,
+      "buckets": [
+        {
+          "from": 0,
+          "to": 100,
+          "orders": 0
+        },
+        {
+          "from": 100,
+          "to": 200,
+          "orders": 0
+        },
+        {
+          "from": 200,
+          "to": 300,
+          "orders": 0
+        },
+        {
+          "from": 300,
+          "to": 350,
+          "orders": 0
+        },
+        {
+          "from": 350,
+          "to": 399,
+          "orders": 0
+        },
+        {
+          "from": 399,
+          "to": 450,
+          "orders": 2
+        },
+        {
+          "from": 450,
+          "to": 600,
+          "orders": 1
+        },
+        {
+          "from": 600,
+          "to": 1000,
+          "orders": 27
+        },
+        {
+          "from": 1000,
+          "to": 2000,
+          "orders": 24
+        },
+        {
+          "from": 2000,
+          "to": null,
+          "orders": 4
+        }
+      ],
+      "singleUnitOrders": 20,
+      "oneDistinctProductOrders": 20
+    },
+    {
+      "family": "מנורות ייבוש",
+      "orders": 54,
+      "grossILS": 56611.2,
+      "aov": 1048.36,
+      "median": 681,
+      "p25": 443,
+      "p75": 1135,
+      "p90": 1463,
+      "averageUnits": 10.22,
+      "medianUnits": 5,
+      "averageDistinctProducts": 5.09,
+      "missingVisitor": 8,
+      "buckets": [
+        {
+          "from": 0,
+          "to": 100,
+          "orders": 0
+        },
+        {
+          "from": 100,
+          "to": 200,
+          "orders": 0
+        },
+        {
+          "from": 200,
+          "to": 300,
+          "orders": 2
+        },
+        {
+          "from": 300,
+          "to": 350,
+          "orders": 0
+        },
+        {
+          "from": 350,
+          "to": 399,
+          "orders": 3
+        },
+        {
+          "from": 399,
+          "to": 450,
+          "orders": 10
+        },
+        {
+          "from": 450,
+          "to": 600,
+          "orders": 9
+        },
+        {
+          "from": 600,
+          "to": 1000,
+          "orders": 9
+        },
+        {
+          "from": 1000,
+          "to": 2000,
+          "orders": 16
+        },
+        {
+          "from": 2000,
+          "to": null,
+          "orders": 5
+        }
+      ],
+      "singleUnitOrders": 6,
+      "oneDistinctProductOrders": 8
+    }
+  ],
+  "threshold": {
+    "grossOrdersUnder399": 375,
+    "grossOrders300to399": 95,
+    "grossGapTo399": 5243.95,
+    "grossMedianGap": 64
+  },
+  "affordableComplements": [
+    {
+      "productId": "196465",
+      "name": "tres jolie - hard base (בייס גומי שקוף -בסיס גמיש)",
+      "orders": 102,
+      "units": 367,
+      "lineRevenue": 14977,
+      "currentPrice": 57,
+      "available": true,
+      "category": [
+        "הארד בייס",
+        "בייסים וטופים"
+      ],
+      "ordersUnder399": 25
+    },
+    {
+      "productId": "198031",
+      "name": "super french 1 tres jolie - לבן (סופר פרנץ')",
+      "orders": 86,
+      "units": 122,
+      "lineRevenue": 4948.34,
+      "currentPrice": 49,
+      "available": true,
+      "category": [
+        "לק ג'ל"
+      ],
+      "ordersUnder399": 20
+    },
+    {
+      "productId": "198470",
+      "name": "shiny top tres jolie | שייני טופ (טופ ללא נטרול)",
+      "orders": 69,
+      "units": 315,
+      "lineRevenue": 13132.8,
+      "currentPrice": 57,
+      "available": true,
+      "category": [
+        "בייסים וטופים"
+      ],
+      "ordersUnder399": 16
+    },
+    {
+      "productId": "199035",
+      "name": "אלכוהול 96% - 1 ליטר",
+      "orders": 43,
+      "units": 64,
+      "lineRevenue": 2380.2,
+      "currentPrice": 38,
+      "available": true,
+      "category": [
+        "אלכוהול ואצטון"
+      ],
+      "ordersUnder399": 8
+    },
+    {
+      "productId": "196293",
+      "name": "מפריד אצבעות",
+      "orders": 26,
+      "units": 56,
+      "lineRevenue": 1167,
+      "currentPrice": 25,
+      "available": true,
+      "category": [],
+      "ordersUnder399": 7
+    },
+    {
+      "productId": "198529",
+      "name": "נייר מניקור 30*40 - עלמה",
+      "orders": 24,
+      "units": 59,
+      "lineRevenue": 1448.5,
+      "currentPrice": 28.9,
+      "available": true,
+      "category": [
+        "ניירות ופדים"
+      ],
+      "ordersUnder399": 7
+    },
+    {
+      "productId": "198328",
+      "name": "גליל מיטה לבן (עלמה)",
+      "orders": 22,
+      "units": 36,
+      "lineRevenue": 1487.4,
+      "currentPrice": 44,
+      "available": true,
+      "category": [
+        "מצעים וגלילים חד פעמיים"
+      ],
+      "ordersUnder399": 4
+    },
+    {
+      "productId": "199036",
+      "name": "אציטון - 1 ליטר",
+      "orders": 20,
+      "units": 26,
+      "lineRevenue": 743.1,
+      "currentPrice": 29,
+      "available": true,
+      "category": [
+        "אלכוהול ואצטון"
+      ],
+      "ordersUnder399": 5
+    },
+    {
+      "productId": "196460",
+      "name": "tres jolie- no sticky top (טופ ללא נטרול)",
+      "orders": 20,
+      "units": 55,
+      "lineRevenue": 2329.8,
+      "currentPrice": 57,
+      "available": true,
+      "category": [
+        "בייסים וטופים"
+      ],
+      "ordersUnder399": 8
+    },
+    {
+      "productId": "195678",
+      "name": "פצירה חד פעמית חצי ירח-100/180 tres jolie",
+      "orders": 18,
+      "units": 510,
+      "lineRevenue": 1302,
+      "currentPrice": 5,
+      "available": true,
+      "category": [
+        "פצירות"
+      ],
+      "ordersUnder399": 5
+    },
+    {
+      "productId": "197355",
+      "name": "ראש להבה גדולה(אדום) 23 מ\"מ",
+      "orders": 17,
+      "units": 64,
+      "lineRevenue": 727,
+      "currentPrice": 12,
+      "available": true,
+      "category": [
+        "ראשי שיוף",
+        "ראשי יהלום"
+      ],
+      "ordersUnder399": 3
+    },
+    {
+      "productId": "196126",
+      "name": "לק ג'ל צבע בורדו 291 - tres jolie",
+      "orders": 16,
+      "units": 17,
+      "lineRevenue": 740.6,
+      "currentPrice": 49,
+      "available": true,
+      "category": [
+        "לק ג'ל",
+        "בייסים וטופים",
+        "קוסמטיקה מקצועית"
+      ],
+      "ordersUnder399": 2
+    },
+    {
+      "productId": "196321",
+      "name": "סדין למיטה גומי לבן (עלמה)",
+      "orders": 15,
+      "units": 19,
+      "lineRevenue": 998,
+      "currentPrice": 57,
+      "available": true,
+      "category": [
+        "מצעים וגלילים חד פעמיים"
+      ],
+      "ordersUnder399": 3
+    },
+    {
+      "productId": "199297",
+      "name": "tres jolie 828 (Bellagio collection)",
+      "orders": 14,
+      "units": 14,
+      "lineRevenue": 640.8,
+      "currentPrice": 49,
+      "available": true,
+      "category": [
+        "לק ג'ל",
+        "בייסים וטופים"
+      ],
+      "ordersUnder399": 3
+    },
+    {
+      "productId": "196277",
+      "name": "לק ג'ל 290 - tres jolie",
+      "orders": 14,
+      "units": 15,
+      "lineRevenue": 689.9,
+      "currentPrice": 49,
+      "available": true,
+      "category": [
+        "לק ג'ל",
+        "בייסים וטופים"
+      ],
+      "ordersUnder399": 4
+    },
+    {
+      "productId": "196069",
+      "name": "לק ג'ל 408– tres jolie",
+      "orders": 13,
+      "units": 19,
+      "lineRevenue": 829,
+      "currentPrice": 49,
+      "available": true,
+      "category": [
+        "לק ג'ל",
+        "בייסים וטופים"
+      ],
+      "ordersUnder399": 4
+    },
+    {
+      "productId": "196409",
+      "name": "לק ג'ל חום שוקולד 285 - tres jolie",
+      "orders": 13,
+      "units": 13,
+      "lineRevenue": 610,
+      "currentPrice": 49,
+      "available": true,
+      "category": [
+        "לק ג'ל",
+        "בייסים וטופים"
+      ],
+      "ordersUnder399": 2
+    },
+    {
+      "productId": "198618",
+      "name": "hard base 7 (בייס גומי בצבעים)",
+      "orders": 12,
+      "units": 23,
+      "lineRevenue": 541.1,
+      "currentPrice": 49,
+      "available": true,
+      "category": [
+        "הארד בייס",
+        "בייסים וטופים"
+      ],
+      "ordersUnder399": 3
+    },
+    {
+      "productId": "198032",
+      "name": "super french 2 tres jolie - שחור (סופר פרנץ')",
+      "orders": 12,
+      "units": 12,
+      "lineRevenue": 342.63,
+      "currentPrice": 49,
+      "available": true,
+      "category": [
+        "לק ג'ל",
+        "בייסים וטופים"
+      ],
+      "ordersUnder399": 2
+    },
+    {
+      "productId": "199173",
+      "name": "soft base - tres jolie (בייס לא סמיך)",
+      "orders": 12,
+      "units": 13,
+      "lineRevenue": 665.7,
+      "currentPrice": 57,
+      "available": true,
+      "category": [
+        "בייסים וטופים",
+        "הארד בייס"
+      ],
+      "ordersUnder399": 2
+    },
+    {
+      "productId": "196109",
+      "name": "basic 2(בייסיק בצבעים)",
+      "orders": 12,
+      "units": 18,
+      "lineRevenue": 678,
+      "currentPrice": 49,
+      "available": true,
+      "category": [
+        "לק ג'ל",
+        "בייסים וטופים",
+        "הארד בייס"
+      ],
+      "ordersUnder399": 0
+    },
+    {
+      "productId": "196554",
+      "name": "אבקת פנינה טבעית",
+      "orders": 11,
+      "units": 13,
+      "lineRevenue": 377,
+      "currentPrice": 29,
+      "available": true,
+      "category": [
+        "קישוט ציפורניים"
+      ],
+      "ordersUnder399": 5
+    },
+    {
+      "productId": "198593",
+      "name": "hard base 5 (בייס גומי בצבעים)",
+      "orders": 11,
+      "units": 12,
+      "lineRevenue": 533.8,
+      "currentPrice": 49,
+      "available": true,
+      "category": [
+        "הארד בייס",
+        "בייסים וטופים",
+        "לק ג'ל"
+      ],
+      "ordersUnder399": 3
+    },
+    {
+      "productId": "199038",
+      "name": "מקלות לנזילות - 100 יחידות",
+      "orders": 11,
+      "units": 26,
+      "lineRevenue": 179.5,
+      "currentPrice": 9.5,
+      "available": true,
+      "category": [],
+      "ordersUnder399": 2
+    },
+    {
+      "productId": "219222",
+      "name": "דוחף עור עץ 100 יח",
+      "orders": 11,
+      "units": 14,
+      "lineRevenue": 203,
+      "currentPrice": 14.5,
+      "available": true,
+      "category": [
+        "דוחפי עור"
+      ],
+      "ordersUnder399": 4
+    },
+    {
+      "productId": "196559",
+      "name": "שקיות פדיקור-עלמה",
+      "orders": 11,
+      "units": 11,
+      "lineRevenue": 275,
+      "currentPrice": 25,
+      "available": true,
+      "category": [],
+      "ordersUnder399": 2
+    },
+    {
+      "productId": "195745",
+      "name": "ראש להבה שמנה (אדום) 23 מ\"מ",
+      "orders": 11,
+      "units": 40,
+      "lineRevenue": 475.6,
+      "currentPrice": 12,
+      "available": true,
+      "category": [
+        "ראשי שיוף",
+        "ראשי יהלום"
+      ],
+      "ordersUnder399": 2
+    },
+    {
+      "productId": "196463",
+      "name": "tres jolie - primer | פריימר לא חומצי",
+      "orders": 10,
+      "units": 14,
+      "lineRevenue": 561,
+      "currentPrice": 49,
+      "available": true,
+      "category": [
+        "פריימרים ומקשרים"
+      ],
+      "ordersUnder399": 2
+    },
+    {
+      "productId": "198415",
+      "name": "כפפות ניטריל tres jolie - סמול",
+      "orders": 10,
+      "units": 38,
+      "lineRevenue": 1151,
+      "currentPrice": 45,
+      "available": true,
+      "category": [
+        "כפפות"
+      ],
+      "ordersUnder399": 3
+    },
+    {
+      "productId": "197598",
+      "name": "חב' פצירות לבנות 10 יח' (חצי ירח-פס כחול)",
+      "orders": 10,
+      "units": 37,
+      "lineRevenue": 1155,
+      "currentPrice": 35,
+      "available": true,
+      "category": [
+        "פצירות"
+      ],
+      "ordersUnder399": 3
+    }
+  ],
+  "historicalZeroCounters": [
+    {
+      "query": "לק ג׳ל סגול",
+      "hits": 12,
+      "recovered_count": 12,
+      "first_seen": "2026-09-29T21:35:11.901Z",
+      "last_seen": "2026-10-05T17:48:19.747Z"
+    },
+    {
+      "query": "‏מכונת שיוף",
+      "hits": 8,
+      "recovered_count": 24,
+      "first_seen": "2026-09-09T22:19:40.104Z",
+      "last_seen": "2026-09-09T22:25:10.033Z"
+    },
+    {
+      "query": "מכונת עיקור ותנור",
+      "hits": 8,
+      "recovered_count": 5,
+      "first_seen": "2026-09-15T11:23:43.533Z",
+      "last_seen": "2026-10-17T19:26:38.292Z"
+    },
+    {
+      "query": "בילדר גל",
+      "hits": 8,
+      "recovered_count": 12,
+      "first_seen": "2026-09-20T17:55:47.942Z",
+      "last_seen": "2026-09-20T18:13:09.314Z"
+    },
+    {
+      "query": "רגלית פדיקור שחורה",
+      "hits": 6,
+      "recovered_count": null,
+      "first_seen": "2026-08-19T06:06:24.652Z",
+      "last_seen": "2026-08-19T06:54:27.055Z"
+    },
+    {
+      "query": "Opi gel",
+      "hits": 6,
+      "recovered_count": 25,
+      "first_seen": "2026-08-21T22:01:18.872Z",
+      "last_seen": "2026-08-23T05:56:19.735Z"
+    },
+    {
+      "query": "ביסים בצבע",
+      "hits": 6,
+      "recovered_count": 12,
+      "first_seen": "2026-08-29T05:30:54.765Z",
+      "last_seen": "2026-08-29T05:34:29.792Z"
+    },
+    {
+      "query": "נייל פרשר",
+      "hits": 6,
+      "recovered_count": 4,
+      "first_seen": "2026-09-06T08:48:06.776Z",
+      "last_seen": "2026-09-10T14:00:19.060Z"
+    },
+    {
+      "query": "צבעים חומים",
+      "hits": 6,
+      "recovered_count": 12,
+      "first_seen": "2026-10-21T08:57:57.442Z",
+      "last_seen": "2026-10-21T09:00:39.574Z"
+    },
+    {
+      "query": "טפסים",
+      "hits": 5,
+      "recovered_count": 22,
+      "first_seen": "2026-08-29T06:27:58.363Z",
+      "last_seen": "2026-08-29T06:30:27.811Z"
+    },
+    {
+      "query": "Hard bese",
+      "hits": 5,
+      "recovered_count": 25,
+      "first_seen": "2026-09-07T06:53:10.722Z",
+      "last_seen": "2026-09-07T06:56:39.568Z"
+    },
+    {
+      "query": "פיקסר",
+      "hits": 5,
+      "recovered_count": 12,
+      "first_seen": "2026-10-12T12:34:30.897Z",
+      "last_seen": "2026-10-12T12:41:52.942Z"
+    },
+    {
+      "query": "קצף",
+      "hits": 4,
+      "recovered_count": null,
+      "first_seen": "2026-08-12T14:26:16.434Z",
+      "last_seen": "2026-08-12T14:27:49.257Z"
+    },
+    {
+      "query": "סיבי פולימר",
+      "hits": 4,
+      "recovered_count": null,
+      "first_seen": "2026-08-12T14:36:48.397Z",
+      "last_seen": "2026-08-12T14:38:57.397Z"
+    },
+    {
+      "query": "כרית הגבהה",
+      "hits": 4,
+      "recovered_count": null,
+      "first_seen": "2026-08-18T10:40:26.729Z",
+      "last_seen": "2026-08-19T07:51:48.294Z"
+    }
+  ],
+  "scenarios": {
+    "plus30ILSperOrder": 27120,
+    "plus5PctAov": 25804.53,
+    "plus10PctAov": 51609.06
+  }
+}

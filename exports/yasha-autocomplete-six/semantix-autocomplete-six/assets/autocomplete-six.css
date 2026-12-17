@@ -1,0 +1,20 @@
+/* Six product cards in the theme's search dropdown (Matat vibes), close to the original card size.
+   The product area takes the dropdown's full width; "top pages / need help" moves below it.
+   Cards are the theme's own markup and styles: only widths and spacing change. */
+
+/* Mobile: the theme's own 2 per row, three rows. */
+body .header-search-drop .search-product-wrapper .product-row .product-col{flex:0 0 50%;max-width:50%;width:50%}
+
+@media (min-width:768px){
+  body .header-search-drop .search-suggest-inner-wrap>.ajax-search-suggest-wrap{flex:0 0 100%;max-width:100%;width:100%}
+  body .header-search-drop .search-suggest-inner-wrap>.ajax-suggest-res-wrap{flex:0 0 100%;max-width:100%;width:100%;padding-left:0;padding-right:0;margin-top:1.75rem;padding-top:1.25rem;border-top:1px solid #ececec}
+  body .header-search-drop .search-suggest-inner-wrap>.ajax-suggest-res-wrap .search-topics-inner{justify-content:flex-start;flex-wrap:nowrap}
+  body .header-search-drop .ajax-sugg-res-inner .search-topics-col{flex:0 0 15rem;max-width:15rem;padding-left:4rem}
+  /* Tablet and up: six in one row across the full dropdown (about the theme's original card width at every size). */
+  body .header-search-drop .search-product-wrapper .product-row .product-col{flex:0 0 16.666%;max-width:16.666%;width:16.666%}
+}
+
+@media (min-width:1200px){
+  body .header-search-drop .search-product-wrapper .product-row{margin:0 -.75rem}
+  body .header-search-drop .search-product-wrapper .product-row .product-col{padding:0 .75rem}
+}

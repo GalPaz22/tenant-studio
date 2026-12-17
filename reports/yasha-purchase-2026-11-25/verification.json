@@ -1,0 +1,61 @@
+{
+  "verifiedAt": "2026-11-25T10:24:28.500Z",
+  "store": "yashas-wood",
+  "generatedAt": "2026-11-25T10:18:29.000Z",
+  "currency": "ILS",
+  "periods": {
+    "7d": {
+      "window": {
+        "from": "2026-11-18T10:18:29.000Z",
+        "matureSearchesUntil": "2026-11-24T10:18:29.000Z",
+        "observedUntil": "2026-11-25T10:18:29.000Z",
+        "followUpHours": 24
+      },
+      "attributedItemValue": 5868,
+      "orders": 10,
+      "buyers": 9,
+      "matchedLines": 13,
+      "units": 14,
+      "allMatchedLinesHaveClickAndCart": true,
+      "matchedLinesWithExplicitSearchAndVisit": 13,
+      "nativeCheckedTerms": 12,
+      "nativeZeroTerms": 0,
+      "nativeZeroMatchedOrders": 0,
+      "incrementalRevenue": null,
+      "firstRecordedPaidOrder": "2026-11-18T10:23:42.000Z"
+    },
+    "cumulative": {
+      "window": {
+        "from": "2026-11-01T08:29:46.000Z",
+        "matureSearchesUntil": "2026-11-24T10:18:29.000Z",
+        "observedUntil": "2026-11-25T10:18:29.000Z",
+        "followUpHours": 24
+      },
+      "attributedItemValue": 5868,
+      "orders": 10,
+      "buyers": 9,
+      "matchedLines": 13,
+      "units": 14,
+      "allMatchedLinesHaveClickAndCart": true,
+      "matchedLinesWithExplicitSearchAndVisit": 13,
+      "nativeCheckedTerms": 12,
+      "nativeZeroTerms": 0,
+      "nativeZeroMatchedOrders": 0,
+      "incrementalRevenue": null,
+      "firstRecordedPaidOrder": "2026-11-01T08:29:46.000Z"
+    }
+  },
+  "moneyUnitTests": {
+    "passed": 7,
+    "failed": 0
+  },
+  "productionWrites": false,
+  "relevanceAudit": {
+    "verified": true,
+    "clearMissingProductValue": 38,
+    "belowFirstPageValue": 604,
+    "combinedNoFirstPageValue": 642,
+    "orders": 3,
+    "additionalRevenue": null
+  }
+}

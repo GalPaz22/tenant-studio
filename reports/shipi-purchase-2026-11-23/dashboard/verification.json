@@ -1,0 +1,52 @@
+{
+  "verified": true,
+  "transport": "local Studio dashboard transport uses read-only live Mongo aggregates; authenticated Next route and concierge read run normally",
+  "unauthenticatedStatus": 401,
+  "authenticatedStoreResolution": true,
+  "snapshotsByRange": [
+    {
+      "days": 7,
+      "store": "shipi",
+      "amount": 3480,
+      "orders": 26
+    },
+    {
+      "days": 30,
+      "store": "shipi",
+      "amount": 3480,
+      "orders": 26
+    }
+  ],
+  "existingMetricCards": 5,
+  "newMetricCards": 1,
+  "nativeComparisonCaveatVisible": true,
+  "mobile": {
+    "cardFits": true,
+    "pageWidth": 401,
+    "viewport": 390,
+    "pageWidthWithoutNewCard": 401
+  },
+  "pageErrors": [],
+  "screenshotPaths": [
+    "/Users/galpaz/Desktop/tenant-studio/reports/shipi-purchase-2026-11-23/dashboard/desktop.png",
+    "/Users/galpaz/Desktop/tenant-studio/reports/shipi-purchase-2026-11-23/dashboard/mobile.png"
+  ],
+  "unitTests": {
+    "passed": 166,
+    "failed": 0
+  },
+  "productionBuild": "passed",
+  "visualReview": {
+    "desktop": "passed",
+    "mobileCard": "passed"
+  },
+  "commit": "8cec62f6aae0e80ee5c2f464b0f236e6ed198937",
+  "pullRequest": "https://github.com/GalPaz22/semantix/pull/12",
+  "release": {
+    "merged": true,
+    "mergeCommit": "5cb2214792e0fe69e81e593a96047139635d2c66",
+    "productionDeployment": "success",
+    "url": "https://www.semantix.co.il/dashboard/client?store=shipi",
+    "publicClientBundleVerified": true
+  }
+}

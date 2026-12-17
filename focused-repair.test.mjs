@@ -18,6 +18,16 @@ test('unknown selections and forbidden full-catalog operations cannot mutate a p
  await assert.rejects(()=>focusedRepair(p,'test',null,async()=>({message:'x',operations:[{type:'classify_all'}]})));
  assert.equal(p.revisions.length,1);assert.equal(p.revisions[0].profile.scopedAliases,undefined);
 });
+test('bounded repair receives the growth policy and can report an unsupported reusable repair without editing',async()=>{
+ const p=fixture(),original=JSON.stringify(p);
+ const result=await focusedRepair(p,'מאג צריך לכלול גם כוסות קפה חדשות בעתיד',null,async prompt=>{
+  assert.match(prompt,/Always prefer reusable rules over closed product-ID lists/);
+  assert.match(prompt,/This bounded flow cannot create rank rules or tenant functions/);
+  assert.match(prompt,/return no operations and explain which reusable rule\/function is needed/);
+  return {message:'נדרשת פונקציית transformProduct בסטודיו לזיהוי כוסות קפה גם בעתיד',operations:[]};
+ });
+ assert.deepEqual(result.profile,p.revisions[0].profile);assert.equal(JSON.stringify(p),original);
+});
 test('large selections require narrowing rather than silently acting on a sample',async()=>{
  const p=fixture();p.catalog.products=Array.from({length:201},(_,i)=>({id:String(i),name:'כוס קפה',categories:['כוס']}));let step=0;
  const r=await focusedRepair(p,'test',null,async prompt=>{if(step++===0)return {tools:[{name:'products',categories:['כוס'],nameContains:''}]};assert.match(prompt,/"requiresNarrowing":true/);assert.match(prompt,/"selectionId":null/);return {message:'איזו קבוצת כוסות לתקן?',operations:[]};});assert.equal(r.profile.scopedAliases,undefined);

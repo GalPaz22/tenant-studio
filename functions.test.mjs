@@ -2,7 +2,7 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {createHookRunner,validateHook} from './core/tenant-hooks.mjs';
 import {createDraftRuntime} from './runtime.mjs';
-import {existingProject} from './existing-client.mjs';
+import {existingProject,applyLiveRows} from './existing-client.mjs';
 import {hash} from './core/hash.mjs';
 import {tools} from './core/studio-agent.mjs';
 import {buildMiniServer} from './mini-server.mjs';
@@ -24,6 +24,23 @@ test('a transformProduct function adds knowledge the catalog lacks: pasta shapes
  const r=await rt(carmella({transformProduct:{code:shapes}},{shapes:['ספגטי','ריגטוני','פוזילי']})).search({query:'פסטה',limit:20});
  const ids=r.matches.map(m=>m.id.split(':').pop());assert.ok(ids.includes('m1')&&ids.includes('m2'),JSON.stringify(ids));
  assert.ok(r.matches.every(m=>m.price!==0),'protected fields (price) stay as in the source');
+});
+test('attribute functions cover products added by sync without editing the profile or capturing IDs',async()=>{
+ const p=carmella({transformProduct:{code:shapes},rerank:{code:`function rerank(matches,query,ctx){
+  return ctx.normalize(query)==='פסטה' ? matches.filter(p=>!p.categories.includes('רטבים')).map(p=>p.id) : matches.map(p=>p.id);
+ }`}},{shapes:['ספגטי','ריגטוני','פוזילי']});
+ const profileBefore=JSON.stringify(p.revisions[0].profile);
+ const before=await rt(p).search({query:'פסטה',limit:20});assert.ok(!before.matches.some(m=>m.id==='new-pasta'));
+ const counts=applyLiveRows(p,[...rows,
+  {id:'new-pasta',name:'פוזילי חדש MANCINI',categories:['בסטה איטליה'],stockStatus:'instock'},
+  {id:'new-sauce',name:'רוטב לפסטה חדש',categories:['רטבים'],stockStatus:'instock'}]);
+ assert.equal(counts.added,2);assert.equal(JSON.stringify(p.revisions[0].profile),profileBefore);
+ const result=await rt(p).search({query:'פסטה',limit:20});
+ assert.ok(result.matches.some(m=>m.id==='new-pasta'),'a future product gains vocabulary from its own attributes');
+ assert.ok(!result.matches.some(m=>m.categories.includes('רטבים')),'the precision predicate also applies to future sauces');
+ const neighbour=await rt(p).search({query:'רוטב לפסטה',limit:20});
+ assert.ok(neighbour.matches.some(m=>m.id==='new-sauce'),'the neighbouring query still finds the sauce');
+ assert.ok(!p.revisions[0].profile.scopedAliases?.length);
 });
 test('rewriteQuery and rerank shape a search; results report the function',async()=>{
  const hooks={rewriteQuery:{code:`function rewriteQuery(q, ctx){ return ctx.data.map[ctx.normalize(q)] || q; }`},
@@ -66,4 +83,13 @@ test('the exported mini server carries the functions and their isolated worker',
  const {files}=buildMiniServer(carmella({transformProduct:{code:shapes}},{shapes:['ספגטי']}));
  assert.ok(files['tenants/carmella/engine/core/hook-worker.mjs']&&files['tenants/carmella/engine/core/tenant-hooks.mjs']);
  assert.equal(JSON.parse(files['tenants/carmella/profile.json']).hooks.transformProduct.code,shapes);
+});
+
+test('a module releases the untransformed catalog once transformProduct succeeded; the studio keeps it',async()=>{
+ const run=async releaseBase=>{const project=carmella({transformProduct:{code:shapes}},{shapes:['ספגטי','ריגטוני','פוזילי']}),products=createDraftRuntime(project,project.revisions[0]).products;
+  project.productCards=products;project.productCardsProfileHash=hash(project.revisions[0].profile);
+  const runtime=createDraftRuntime(project,project.revisions[0],{releaseBase}),before=runtime.index;await runtime.search.ready();return {project,runtime,before,total:(await runtime.search({query:'פסטה',limit:20})).matches.length};};
+ const module=await run(true),studio=await run(false);
+ assert.equal(module.project.productCards,null);assert.notEqual(module.runtime.index,module.before);assert.ok(module.runtime.products.some(p=>p.tags?.includes('פסטה')));
+ assert.ok(studio.project.productCards.length>0);assert.equal(studio.runtime.index,studio.before);assert.equal(module.total,studio.total);
 });

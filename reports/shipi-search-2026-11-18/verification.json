@@ -1,0 +1,552 @@
+{
+  "at": "2026-11-18T13:54:19.901Z",
+  "baseRevision": 27,
+  "publishedDigest": "fa2bb1bef1471b9974797ccc",
+  "sourceCategory": {
+    "id": 6779,
+    "name": "בלאק פריידי",
+    "slug": "black-friday-2026",
+    "url": "https://shipi.co.il/product-category/black-friday-2026"
+  },
+  "sourceProducts": [
+    {
+      "id": 310013,
+      "title": "מחזיק טלפון לצוואר ולמשטחים לנוחות ידיים חופשיות מחומר סיליקון גמיש Yesido C291"
+    },
+    {
+      "id": 328178,
+      "title": "מכשיר עיסוי קומפקטי נייד ועוצמתי Yesido MG01 עם 4 ראשים מתחלפים"
+    },
+    {
+      "id": 344019,
+      "title": "מעמד טלפון לרכב עם סיבוב 360 מעלות ונעילה מכנית | Yesido C247"
+    },
+    {
+      "id": 344141,
+      "title": "מיקרופון אלחוטי קומפקטי חיבור Type-C ו-Lightning עם סינון רעשים חכם Yesido KR15"
+    },
+    {
+      "id": 356082,
+      "title": "מנורת סלפי RGB עם תאורת לד איכותית | Yesido DH10"
+    },
+    {
+      "id": 357506,
+      "title": "מנורת סלפי LED ניידת עם קליפס | Yesido DH12 – עוצמה קומפקטית לצילום מושלם בכל מצב"
+    },
+    {
+      "id": 367381,
+      "title": "כרית עיסוי לגב עם חימום להמרצת הדם והקלה על שרירים תפוסים | Yesido MG15"
+    },
+    {
+      "id": 368569,
+      "title": "מטען רכב אלחוטי 15W שחור עם טעינה מהירה, קליפס חכם ותפעול ביד אחת | Yesido C197"
+    },
+    {
+      "id": 369032,
+      "title": "מטען אלחוטי 20W צבעוני לטעינת אייפון, AirPods ושעון איכותי ומעוצב | Yesido DS31"
+    },
+    {
+      "id": 404794,
+      "title": "תושבת מגנטית לצוואר לצילום מגוף ראשון | Yesido C332"
+    },
+    {
+      "id": 404944,
+      "title": "מחזיק טלפון לרכב עם טעינה אלחוטית מהירה | Yesido C307"
+    },
+    {
+      "id": 433895,
+      "title": "מטען אלחוטי מגנטי 25W עם מאוורר קירור ייחודי ומעמד לטעינה נוחה | Yesido DS40 Qi2.2"
+    },
+    {
+      "id": 434885,
+      "title": "מכשיר עיסוי צוואר שיאצו עם חימום, 3 מצבים ועיצוב ארגונומי בצבע בז' | Yesido MG16"
+    },
+    {
+      "id": 468002,
+      "title": "אקדח עיסוי מיני נייד עם 3 דרגות עוצמה, מנוע שקט ו־4 ראשי עיסוי | Yesido MG61"
+    },
+    {
+      "id": 468447,
+      "title": "גימבל טלסקופי 3 צירים, מייצב לסמארטפון עם מוט מתארך וצילום חלק ומקצועי | Yesido SF32 PRO"
+    },
+    {
+      "id": 468502,
+      "title": "מעמד מגנטי לרכב עם טעינה אלחוטית מהירה 15W שחור | Yesido C317"
+    },
+    {
+      "id": 468510,
+      "title": "מעמד מגנטי לרכב עם טעינה אלחוטית 15W שחור | Yesido C308"
+    },
+    {
+      "id": 468879,
+      "title": "מתקן צילום לצוואר לטלפון ולמצלמת אקסטרים עם סיבוב 360° שחור ואפור | Yesido C334"
+    },
+    {
+      "id": 468940,
+      "title": "כבל טעינה מהירה והעברת נתונים קומפקטי שחור Type-C ל-Type-C בהספק 60W באורך 20 ס\"מ | Yesido CA177"
+    },
+    {
+      "id": 469033,
+      "title": "עמדת טעינה אלחוטית מגנטית שחורה 8 ב-1 בהספק 65W עם שעון דיגיטלי ותאורת RGB צבעונית | Yesido DS38"
+    }
+  ],
+  "eligibleProducts": 19,
+  "checks": [
+    {
+      "query": "בלאק נובמבר",
+      "rewritten": "sxguard0collectionbf2026",
+      "total": 19,
+      "passed": true
+    },
+    {
+      "query": "בלאק פריידי",
+      "rewritten": "sxguard0collectionbf2026",
+      "total": 19,
+      "passed": true
+    },
+    {
+      "query": "מבצעים",
+      "rewritten": "sxguard0collectionbf2026",
+      "total": 19,
+      "passed": true
+    },
+    {
+      "query": "מבצע",
+      "rewritten": "sxguard0collectionbf2026",
+      "total": 19,
+      "passed": true
+    },
+    {
+      "query": "מבצעי נובמבר",
+      "rewritten": "sxguard0collectionbf2026",
+      "total": 19,
+      "passed": true
+    },
+    {
+      "query": "מבצעים נובמבר",
+      "rewritten": "sxguard0collectionbf2026",
+      "total": 19,
+      "passed": true
+    },
+    {
+      "query": "black november",
+      "rewritten": "sxguard0collectionbf2026",
+      "total": 19,
+      "passed": true
+    },
+    {
+      "query": "black friday",
+      "rewritten": "sxguard0collectionbf2026",
+      "total": 19,
+      "passed": true
+    },
+    {
+      "query": "blacknovember",
+      "rewritten": "sxguard0collectionbf2026",
+      "total": 19,
+      "passed": true
+    },
+    {
+      "query": "blackfriday",
+      "rewritten": "sxguard0collectionbf2026",
+      "total": 19,
+      "passed": true
+    },
+    {
+      "query": "בלאקפריידי",
+      "rewritten": "sxguard0collectionbf2026",
+      "total": 19,
+      "passed": true
+    },
+    {
+      "query": "בלאקנובמבר",
+      "rewritten": "sxguard0collectionbf2026",
+      "total": 19,
+      "passed": true
+    },
+    {
+      "query": "בלאק נובמבר 2026",
+      "rewritten": "sxguard0collectionbf2026",
+      "total": 19,
+      "passed": true
+    },
+    {
+      "query": "בלאק פריידי 2026",
+      "rewritten": "sxguard0collectionbf2026",
+      "total": 19,
+      "passed": true
+    },
+    {
+      "query": "black november 2026",
+      "rewritten": "sxguard0collectionbf2026",
+      "total": 19,
+      "passed": true
+    },
+    {
+      "query": "black friday 2026",
+      "rewritten": "sxguard0collectionbf2026",
+      "total": 19,
+      "passed": true
+    },
+    {
+      "query": "BLACK FRIDAY",
+      "rewritten": "sxguard0collectionbf2026",
+      "total": 19,
+      "passed": true
+    },
+    {
+      "query": "בלאק-פריידי",
+      "rewritten": "sxguard0collectionbf2026",
+      "total": 19,
+      "passed": true
+    },
+    {
+      "query": "׳בלאק נובמבר׳",
+      "rewritten": "sxguard0collectionbf2026",
+      "total": 19,
+      "passed": true
+    }
+  ],
+  "regressionQueries": 434,
+  "changed": [],
+  "recentQueries": [
+    {
+      "query": "אוזניות",
+      "searches": 24
+    },
+    {
+      "query": "מעמד לטאבלט",
+      "searches": 21
+    },
+    {
+      "query": "חצובה",
+      "searches": 18
+    },
+    {
+      "query": "תאורה",
+      "searches": 17
+    },
+    {
+      "query": "כיסוי לגלקסי s25 אולטרה",
+      "searches": 15
+    },
+    {
+      "query": "מגן מצלמה",
+      "searches": 13
+    },
+    {
+      "query": "מעמד",
+      "searches": 12
+    },
+    {
+      "query": "כיסוי אייפון 17",
+      "searches": 12
+    },
+    {
+      "query": "חצובה ",
+      "searches": 12
+    },
+    {
+      "query": "אוזניות ",
+      "searches": 11
+    },
+    {
+      "query": "מתכוונן",
+      "searches": 11
+    },
+    {
+      "query": "stanmore",
+      "searches": 11
+    },
+    {
+      "query": "כיסוי לאייפד 11 A16",
+      "searches": 10
+    },
+    {
+      "query": "כבל סמסונג",
+      "searches": 10
+    },
+    {
+      "query": "איירפודס",
+      "searches": 10
+    },
+    {
+      "query": "17 פרו ZAGG",
+      "searches": 10
+    },
+    {
+      "query": "מעמד לרכב",
+      "searches": 9
+    },
+    {
+      "query": "מיקרופון",
+      "searches": 9
+    },
+    {
+      "query": "אייפון דואו",
+      "searches": 8
+    },
+    {
+      "query": "מקל סלפי",
+      "searches": 8
+    },
+    {
+      "query": "משקפיים",
+      "searches": 8
+    },
+    {
+      "query": "מטען נייד",
+      "searches": 8
+    },
+    {
+      "query": "A56",
+      "searches": 8
+    },
+    {
+      "query": "גלקסי s26 פלוס",
+      "searches": 8
+    },
+    {
+      "query": "רינג",
+      "searches": 8
+    },
+    {
+      "query": "נרתיק ריצה ",
+      "searches": 8
+    },
+    {
+      "query": "דואו",
+      "searches": 7
+    },
+    {
+      "query": "כיסוי ל 18 פרו מקס",
+      "searches": 7
+    },
+    {
+      "query": "רינג לייט",
+      "searches": 7
+    },
+    {
+      "query": "אוזניות אלחוטיות ",
+      "searches": 7
+    },
+    {
+      "query": "כבל",
+      "searches": 7
+    },
+    {
+      "query": "Jbl",
+      "searches": 7
+    },
+    {
+      "query": "מעמד לאוטו",
+      "searches": 7
+    },
+    {
+      "query": "אוטרבוקס",
+      "searches": 7
+    },
+    {
+      "query": "מטען נייד ",
+      "searches": 6
+    },
+    {
+      "query": "מגן מסך",
+      "searches": 6
+    },
+    {
+      "query": "Symmetry Soft-Touch",
+      "searches": 6
+    },
+    {
+      "query": "גלקסי a37",
+      "searches": 6
+    },
+    {
+      "query": "מגן",
+      "searches": 6
+    },
+    {
+      "query": "Otterbox  defender אייפון 18 פרו מקס",
+      "searches": 6
+    },
+    {
+      "query": "כיסוי ארנק אייפון 15",
+      "searches": 6
+    },
+    {
+      "query": "מעמד לטלפון",
+      "searches": 6
+    },
+    {
+      "query": "מעמד ואקום",
+      "searches": 6
+    },
+    {
+      "query": "S26 ultra",
+      "searches": 6
+    },
+    {
+      "query": "גלקסי s23",
+      "searches": 6
+    },
+    {
+      "query": "כיסוי מקורי לאייפון 15 פרו מקס",
+      "searches": 6
+    },
+    {
+      "query": "אייפון 18 פרו",
+      "searches": 6
+    },
+    {
+      "query": "Otterbox",
+      "searches": 6
+    },
+    {
+      "query": "ACEFAST",
+      "searches": 6
+    },
+    {
+      "query": "310c",
+      "searches": 5
+    },
+    {
+      "query": "OtterBox אייפון 18 פרו מקס",
+      "searches": 5
+    },
+    {
+      "query": "מגן אדום יין",
+      "searches": 5
+    },
+    {
+      "query": "מגן לאייפון 17 pro",
+      "searches": 5
+    },
+    {
+      "query": "מעמד לאוטו ",
+      "searches": 5
+    },
+    {
+      "query": "כיסוי שקוף 15",
+      "searches": 5
+    },
+    {
+      "query": "מטען לרכב",
+      "searches": 5
+    },
+    {
+      "query": "Liberty 5",
+      "searches": 5
+    },
+    {
+      "query": "כיסוי לאייפון 18 פרו",
+      "searches": 5
+    },
+    {
+      "query": "רצועת אפל",
+      "searches": 5
+    },
+    {
+      "query": "מגן מסך פרטיות ",
+      "searches": 5
+    },
+    {
+      "query": "חצובה 1.8",
+      "searches": 5
+    },
+    {
+      "query": "גימבל",
+      "searches": 5
+    },
+    {
+      "query": "מיקרופון ",
+      "searches": 5
+    },
+    {
+      "query": "עט",
+      "searches": 5
+    },
+    {
+      "query": "אייפון 18 פרו מקס",
+      "searches": 5
+    },
+    {
+      "query": "כיסוי לסמסונג 26 אןלטרה",
+      "searches": 5
+    },
+    {
+      "query": "אייפון 17",
+      "searches": 5
+    },
+    {
+      "query": "כיסוי אייפון 17 פרו",
+      "searches": 5
+    },
+    {
+      "query": "אייפון 18",
+      "searches": 5
+    },
+    {
+      "query": "Duo",
+      "searches": 5
+    },
+    {
+      "query": "מתאם",
+      "searches": 5
+    },
+    {
+      "query": "מוט סלפי",
+      "searches": 5
+    },
+    {
+      "query": "AIRPODS 4",
+      "searches": 5
+    },
+    {
+      "query": "Google 10 pro",
+      "searches": 5
+    },
+    {
+      "query": "otterbox",
+      "searches": 5
+    },
+    {
+      "query": "ארפודס",
+      "searches": 5
+    },
+    {
+      "query": "כיסוי מאגסייף 15",
+      "searches": 5
+    },
+    {
+      "query": "כיסוי מקלדת",
+      "searches": 5
+    },
+    {
+      "query": "שעון חכם ",
+      "searches": 5
+    },
+    {
+      "query": "כיסוי איירפודס",
+      "searches": 4
+    }
+  ],
+  "passed": true,
+  "publication": {
+    "slug": "shipi",
+    "dbName": "shipi",
+    "kind": "head",
+    "revision": 28,
+    "digest": "d6e2b40d71b8ff5a442d4871",
+    "parts": 2,
+    "bytes": 9636858,
+    "rawBytes": 140984160,
+    "products": 16906,
+    "previous": "fa2bb1bef1471b9974797ccc",
+    "publishedAt": "2026-11-18T13:54:28.142Z",
+    "publishedBy": "tenant-studio",
+    "unchanged": false
+  },
+  "backup": "/Users/galpaz/Desktop/tenant-studio/data/backups/a6e8f510-d27c-4776-95e6-3f7c5d3db2dc.before-sale-search-r27-1795010062701.json",
+  "savedRevision": 28
+}

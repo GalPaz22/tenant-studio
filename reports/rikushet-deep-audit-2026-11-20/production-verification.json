@@ -1,0 +1,11 @@
+{
+  "at": "2026-11-20T17:12:05.676Z",
+  "status": 200,
+  "url": "https://www.semantix.co.il/dashboard/client?store=rikushet",
+  "publicBundlesRead": 14,
+  "dashboardClientBundleVerified": true,
+  "mergeCommit": "5c8028ba7761a9b1691cb961574f38fa8f2dca51",
+  "productionDeployment": "success",
+  "deploymentUrl": "https://vercel.com/galpaz22s-projects/semantix/FycB3swP9xFQMnB2GWshFsrWn2Gn",
+  "verificationScope": "Exact attribution-fix commit deployed successfully; dashboard public client bundle served. Corrected server reader verified separately against live MongoDB at a fixed cutoff; UI verified locally with actual aggregates. No authenticated production session used."
+}

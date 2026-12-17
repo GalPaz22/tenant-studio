@@ -1,0 +1,55 @@
+{
+  "asOf": "2026-11-18T12:16:44.664Z",
+  "timezone": "Asia/Jerusalem",
+  "database": "garmin",
+  "source": "concierge_conversations.transcript.comparison",
+  "firstRecordedComparison": "2026-11-16T11:15:19.919Z",
+  "lastRecordedComparison": "2026-11-18T12:14:09.326Z",
+  "total": {
+    "comparisons": 9,
+    "uniqueBrowserIds": 4,
+    "withoutBrowserId": 0
+  },
+  "viaCompareButton": {
+    "comparisons": 4,
+    "uniqueBrowserIds": 3,
+    "withoutBrowserId": 0
+  },
+  "viaChat": {
+    "comparisons": 5,
+    "uniqueBrowserIds": 2,
+    "withoutBrowserId": 0
+  },
+  "attemptsWithoutRecordedComparison": {
+    "comparisons": 0,
+    "uniqueBrowserIds": 0,
+    "withoutBrowserId": 0
+  },
+  "daily": [
+    {
+      "date": "2026-11-16",
+      "comparisons": 7,
+      "uniqueBrowserIds": 3,
+      "withoutBrowserId": 0
+    },
+    {
+      "date": "2026-11-17",
+      "comparisons": 1,
+      "uniqueBrowserIds": 1,
+      "withoutBrowserId": 0
+    },
+    {
+      "date": "2026-11-18",
+      "comparisons": 1,
+      "uniqueBrowserIds": 1,
+      "withoutBrowserId": 0
+    }
+  ],
+  "methodology": [
+    "Success requires a recorded comparison containing at least two products; tool calls alone are not counted.",
+    "Unique browser identifiers (session_id), not verified distinct people.",
+    "Button classification uses the frontend-generated message prefix השווה:.",
+    "No explicit exclusion of internal users; unmarked internal usage cannot be distinguished.",
+    "Server-recorded emitted comparisons; no client-side expansion metrics collection was available in the Garmin database."
+  ]
+}

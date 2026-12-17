@@ -41,3 +41,15 @@ test('a trademark sign glued to a name is dropped, not spelled "TM" (Enduro™ 4
  const find=q=>createIndexRetriever(p.productCards,{...p.revisions[0].profile,tenantId:p.id},p.searchIndex)(q);
  assert.deepEqual(ids(find('enduro')).sort(),['3','4']);assert.deepEqual(ids(find('enduro 4')),['4']);
 });
+test('partialWords reads an unfinished word as the catalog words it begins, most common first; off by default',async()=>{
+ const {buildSearchIndex}=await import('./core/search-index.mjs');
+ const item=(id,title)=>({id,tenantId:'t',title,description:'',categories:[],tags:[],colors:[],finishes:[],stockStatus:'instock',hidden:false,price:50,specifications:{}});
+ const products=[item('s1','טלפון סמסונג גלקסי S25'),item('s2','כיסוי סמסונג גלקסי A54'),item('w1','כיסוי ארנק לגלקסי A54'),item('t1','כיסוי לאייר טאג')];
+ const client={tenantId:'t',domain:'retail',productTypes:{},colors:{},finishes:{},tagDefinitions:{},queryAliases:{},version:'1'},index=buildSearchIndex(products,'1');
+ const on=createIndexRetriever(products,{...client,pipeline:{partialWords:true}},index),off=createIndexRetriever(products,client,index);
+ const r=on('סמסו');assert.deepEqual(ids(r).sort(),['s1','s2']);assert.equal(r.corrections[0].kind,'completion');assert.deepEqual(r.corrections[0].to,['סמסונג']);
+ assert.deepEqual(ids(on('כיסוי ארנ')),['w1']);
+ assert.notDeepEqual(ids(off('סמסו')).sort(),['s1','s2']);
+ assert.equal(resolveTerm(index,'סמסונג',{partial:true}).kind,'exact','a whole word is never completed');
+ assert.equal(resolveTerm(index,'סמ',{partial:true}).kind,'none','two letters are too short to complete');
+});

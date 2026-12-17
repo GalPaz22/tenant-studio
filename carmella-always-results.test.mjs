@@ -1,0 +1,92 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {pathToFileURL} from 'node:url';
+const {createSearchService}=await import(process.env.CARMELLA_SEARCH_ENGINE||'./core/semantic.mjs');
+const profile=enabled=>({tenantId:'shipi',productTypes:{},queryAliases:{},semanticAliases:{},scopedAliases:[],colors:{},finishes:{},tagDefinitions:{},rankingRules:[],hookData:{catalogSearchRules:{alwaysResults:enabled}}});
+const product=(id,extra={})=>({id,title:'כיסוי לאייפון 18 פרו '+id,tenantId:'shipi',description:'',categories:[],tags:['sxguard0familyiphone18'],colors:[],finishes:[],specifications:{},price:50,stockStatus:'instock',hidden:false,...extra});
+const unavailable=async()=>{throw Error('provider unavailable');};
+
+test('always-results survives an exact guard that rejects every candidate and marks alternatives truthfully',async()=>{
+ const products=[product('yes'),product('hidden',{hidden:true}),product('sold',{stockStatus:'outofstock'})];
+ const search=createSearchService(products,profile(true),unavailable,{lightweightRouter:false,expansion:'off',hooks:{has:n=>n==='rerank',rerank:async()=>[]},retrieve:()=>({status:'matched',plan:{terms:[]},matches:[products[0]],total:1})});
+ const r=await search({query:'sxguard0modeliphone99',limit:12});assert.deepEqual(r.matches.map(p=>p.id),['yes']);assert.equal(r.metadata.fullMatch,false);assert.equal(r.metadata.exactMatch,false);assert.equal(r.metadata.alwaysResults,true);assert.ok(r.matches.every(p=>p.matchQuality==='alternative'));
+});
+
+test('unknown queries and a failed model still return sellable results',async()=>{
+ const products=[product('a'),product('b')];const search=createSearchService(products,profile(true),unavailable,{lightweightRouter:false,expansion:'off',retrieve:()=>({status:'empty',plan:{terms:['xyz']},matches:[],total:0})});
+ const r=await search({query:'xyz',limit:12});assert.ok(r.matches.length);assert.equal(r.metadata.fullMatch,false);assert.equal(r.metadata.alwaysResults,true);
+});
+
+test('relaxed tenant matches are alternatives, matching family results remain direct, and pagination preserves the labels',async()=>{
+ const products=Array.from({length:4},(_,i)=>product(String(i)));const make=()=>createSearchService(products,profile(true),unavailable,{expansion:'off',lightweightRouter:false,retrieve:()=>({status:'matched',plan:{terms:[]},matches:products,total:products.length})});
+ const wrong=await make()({query:'sxguard0modeliphone99',limit:2});assert.equal(wrong.metadata.fullMatch,false);assert.ok(wrong.nextCursor);
+ const s=make(),first=await s({query:'sxguard0modeliphone99',limit:2}),next=await s({cursor:first.nextCursor,limit:2});assert.ok(next.matches.every(p=>p.matchQuality==='alternative'));assert.equal(next.metadata.fullMatch,false);
+ const exact=await make()({query:'sxguard0familyiphone18',limit:2});assert.equal(exact.metadata.fullMatch,true);assert.ok(exact.matches.every(p=>p.matchQuality!=='alternative'));
+});
+
+test('the fallback is opt-in and cannot invent results for an empty eligible catalog',async()=>{
+ const products=[product('a')];const search=createSearchService(products,profile(false),unavailable,{expansion:'off',hooks:{has:n=>n==='rerank',rerank:async()=>[]},retrieve:()=>({status:'matched',plan:{terms:[]},matches:products,total:1})});assert.equal((await search({query:'sxguard0modeliphone99'})).total,0);
+ const empty=createSearchService([product('hidden',{hidden:true})],profile(true),unavailable,{lightweightRouter:false,expansion:'off',retrieve:()=>({status:'empty',plan:{terms:[]},matches:[],total:0})});assert.equal((await empty({query:'xyz'})).total,0);
+});
+
+test('autocomplete returns source-backed alternatives without calling a model for an unknown query',async()=>{
+ const runtime=process.env.CARMELLA_SEARCH_RUNTIME?pathToFileURL(process.env.CARMELLA_SEARCH_RUNTIME).href:new URL('./runtime.mjs',import.meta.url).href;
+ const {createDraftRuntime}=await import(runtime),client={...profile(true),badgeRules:[],badgeCandidates:{},pipeline:{}};
+ const p={id:'shipi',url:'https://shipi.co.il/',platform:'woocommerce',catalog:{products:[{id:'a',name:'כיסוי לאייפון 18 פרו',status:'ACTIVE',stockStatus:'instock',categories:[],tags:[],price:50},{id:'b',name:'כבל חדש',status:'ACTIVE',stockStatus:'instock',categories:[],tags:[],price:30}]}};
+ const rt=createDraftRuntime(p,{number:1,profile:client}),r=await rt.suggest('zxqv999999');assert.ok(r.matches.length);assert.ok(r.matches.every(p=>p.matchQuality==='alternative'));
+ const relaxed=await rt.suggest('כיסוי sxguard0modeliphone99');assert.ok(relaxed.matches.length);assert.ok(relaxed.matches.every(p=>p.matchQuality==='alternative'));
+});
+
+test('lexical-first answers a guarded compound food query without calling the model',async()=>{
+ let calls=0;const products=[product('oil',{title:'שמן זית כתית חדש',tags:['sxguard0kindoil','sxguard0termolive']}),product('tuna',{title:'טונה בשמן זית',tags:['sxguard0kindtuna']})];
+ const service=createSearchService(products,profile(true),async()=>{calls++;throw Error('unneeded model');},{lexicalFirst:true,retrieve:()=>({status:'matched',matches:products.slice(0,1),total:1,plan:{terms:[]}})});const r=await service({query:'שמן זית sxguard0kindoil sxguard0termolive'});assert.ok(r.matches.length);assert.equal(r.metadata.llmUsed,false);assert.equal(calls,0);
+});
+
+test('internal identity guards preserve the merchant ranking of fresh products',async()=>{
+ const {applyRanking}=await import(process.env.CARMELLA_SEARCH_RANKING||'./core/ranking.mjs');const products=[{id:'can',title:'עגבניות קלופות',categories:['שימורים']},{id:'fresh',title:'עגבניות טריות',categories:['ירקות']}],rules=[{action:'boost',field:'categories',values:['ירקות'],terms:[],match:'direct',weight:5}];
+ assert.equal(applyRanking(products,rules,'עגבניות sxguard0kindtomato').matches[0].id,'fresh');
+});
+
+test('rewriting is applied before retrieval and final alternative labeling',async()=>{
+ let retrieved='';const products=[product('oil',{tags:['sxguard0kindoil']})],service=createSearchService(products,profile(true),unavailable,{lexicalFirst:true,retrieve:q=>{retrieved=q;return {status:'matched',matches:products,total:1,plan:{terms:[]}};},hooks:{has:n=>n==='rewriteQuery',rewriteQuery:async q=>q+' sxguard0kindmissing'}});
+ const r=await service({query:'שמן זית'});assert.ok(retrieved.includes('sxguard0kindmissing'));assert.equal(r.metadata.fullMatch,false);assert.equal(r.metadata.alwaysResults,true);assert.ok(r.matches.every(p=>p.matchQuality==='alternative'));
+});
+
+test('a sold-out namesake answers with sellable products of its own department, not popular filler',async()=>{
+ const food=(id,title,categories,extra={})=>({id,title,tenantId:'shipi',description:'',categories,tags:[],colors:[],finishes:[],specifications:{},price:10,stockStatus:'instock',hidden:false,...extra});
+ const deli=Array.from({length:60},(_,i)=>food('d'+i,'מוצר מעדנייה '+i,['מעדנייה'],{popularity:1000-i}));
+ const products=[food('fennel','בישבש שומר כבוש',['חמוצים','מעדנייה'],{hidden:true}),food('cucumber','מלפפונים בחומץ',['חמוצים','מעדנייה']),food('cabbage','כרוב כבוש',['חמוצים']),...deli];
+ const search=createSearchService(products,profile(true),unavailable,{lightweightRouter:false,expansion:'off',retrieve:()=>({status:'empty',plan:{terms:['בישבש']},matches:[],total:0})});
+ const r=await search({query:'בישבש',limit:12});
+ assert.deepEqual(r.matches.slice(0,2).map(p=>p.id).sort(),['cabbage','cucumber']);
+ assert.ok(r.matches.every(p=>p.id!=='fennel'&&p.matchQuality==='alternative'));
+ assert.match(r.matches[0].alternativeReason,/אזל/);
+});
+
+test('a sold-out namesake: its name leads its department, and the store rule for the query orders what remains',async()=>{
+ const veg=(id,title,extra={})=>({id,title,tenantId:'shipi',description:'',categories:['ירקות'],tags:[],colors:[],finishes:[],specifications:{},price:10,stockStatus:'instock',hidden:false,...extra});
+ const filler=Array.from({length:60},(_,i)=>veg('f'+i,'מוצר כללי '+i,{categories:['כללי']}));
+ const products=[veg('pakos','פקוס - מלפפון ערבי',{hidden:true}),veg('avocado','אבוקדו האס',{popularity:999}),veg('choice','מלפפון מובחר ארוז',{popularity:50}),veg('baby','מלפפון בייבי אורגני',{popularity:1}),...filler];
+ const rule={id:'rank-pakos',name:'pakos',action:'boost',field:'title',values:['מלפפון בייבי'],terms:['פקוס'],match:'any',weight:5};
+ const search=createSearchService(products,{...profile(true),rankingRules:[rule]},unavailable,{lightweightRouter:false,expansion:'off',retrieve:()=>({status:'empty',plan:{terms:['פקוס']},matches:[],total:0})});
+ const r=await search({query:'פקוס',limit:12});
+ assert.deepEqual(r.matches.slice(0,3).map(p=>p.id),['baby','choice','avocado']);
+});
+
+test('minResults fills a short list with the found products\' department first, then the closest products, all labelled',async()=>{
+ const cake=(id,extra={})=>product(id,{title:'עוגה '+id,categories:['עוגות'],tags:[],...extra});
+ const products=[cake('banana',{title:'עוגה בחושה בננה'}),cake('carrot'),cake('choc'),product('other',{title:'מחית בננה',categories:['מחיות'],tags:[]}),...Array.from({length:40},(_,i)=>product('filler'+i,{title:'מוצר '+i,categories:['כללי'],tags:[]}))];
+ const prof={...profile(true),hookData:{catalogSearchRules:{alwaysResults:true,minResults:6}}};
+ const search=createSearchService(products,prof,unavailable,{lightweightRouter:false,expansion:'off',retrieve:()=>({status:'matched',plan:{terms:['עוגת','בננה']},matches:[products[0]],total:1})});
+ const r=await search({query:'עוגת בננה',limit:12});
+ assert.equal(r.matches[0].id,'banana');assert.notEqual(r.matches[0].matchQuality,'alternative');
+ assert.deepEqual(r.matches.slice(1,3).map(p=>p.id).sort(),['carrot','choc']);
+ assert.ok(r.matches.length>=6);assert.ok(r.matches.slice(1).every(p=>p.matchQuality==='alternative'));
+ assert.equal(r.metadata.fullMatch,false);assert.equal(r.metadata.filledAlternatives,r.matches.length-1);
+});
+
+test('without minResults a short list is left as it is',async()=>{
+ const products=[product('one',{tags:[]}),...Array.from({length:10},(_,i)=>product('x'+i,{tags:[]}))];
+ const search=createSearchService(products,profile(true),unavailable,{lightweightRouter:false,expansion:'off',retrieve:()=>({status:'matched',plan:{terms:[]},matches:[products[0]],total:1})});
+ const r=await search({query:'כיסוי',limit:12});assert.deepEqual(r.matches.map(p=>p.id),['one']);assert.equal(r.metadata.filledAlternatives,undefined);
+});

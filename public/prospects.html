@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Search Leads</title>
+<style>
+:root{
+ --ink:#16261f;--text:#2c3e35;--muted:#66786c;--faint:#8fa094;--line:#e1e8df;--line-strong:#c8d5c4;
+ --bg:#f7f9f6;--panel:#fff;--brand:#0f241d;--brand-hover:#17362c;--accent:#d2e89d;--accent-ink:#173822;
+ --ok:#3d7829;--ok-bg:#eaf5e4;--mid:#8a6508;--mid-bg:#fdf8e8;--bad:#a1352a;--bad-bg:#fbeee8;--chip:#eff4ec;--sel:#f1f6ea;
+ --shadow:0 4px 14px rgba(18,36,28,.08),0 1px 3px rgba(0,0,0,.04);
+ color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --ink:#e8efe9;--text:#cfdad2;--muted:#94a699;--faint:#6f8275;--line:#26332c;--line-strong:#34463b;
+ --bg:#0f1512;--panel:#161e1a;--brand:#d2e89d;--brand-hover:#c4dd8a;--accent:#2d4a22;--accent-ink:#d2e89d;
+ --ok:#8fd07a;--ok-bg:#1c2c1a;--mid:#e0b85a;--mid-bg:#2c2614;--bad:#f0907f;--bad-bg:#2f1b17;--chip:#1d2822;--sel:#1b2620;
+ --shadow:0 4px 14px rgba(0,0,0,.4);color-scheme:dark;}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","Heebo","Assistant",sans-serif}
+a{color:inherit}
+button,select,input,textarea{font:inherit;color:inherit}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:14px 20px 10px}
+.top{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+h1{font-size:19px;margin:0;font-weight:650;letter-spacing:-.01em}
+.stats{display:flex;gap:8px;flex-wrap:wrap}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px 11px;font-size:12.5px;color:var(--muted)}
+.stat b{color:var(--ink);font-variant-numeric:tabular-nums}
+.add{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.add input{width:220px}.add-msg{font-size:12.5px;color:var(--muted)}.add-msg.err{color:var(--bad)}
+.queue{margin-inline-start:auto;display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.queue .dot{width:8px;height:8px;border-radius:50%;background:var(--ok);animation:pulse 1.2s infinite}
+@keyframes pulse{50%{opacity:.3}}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.filters input[type=search]{flex:1;min-width:180px;max-width:320px}
+input,select,textarea{background:var(--panel);border:1px solid var(--line-strong);border-radius:8px;padding:6px 10px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:0;border-color:var(--brand)}
+label.chk{display:flex;gap:6px;align-items:center;font-size:13px;color:var(--muted);cursor:pointer}
+.btn{border:1px solid var(--line-strong);background:var(--panel);border-radius:8px;padding:6px 12px;cursor:pointer;white-space:nowrap}
+.btn:hover{border-color:var(--brand)}
+.btn.primary{background:var(--brand);color:var(--bg);border-color:var(--brand)}
+.btn.primary:hover{background:var(--brand-hover)}
+.btn.small{padding:3px 9px;font-size:12.5px}
+.btn:disabled{opacity:.5;cursor:default}
+main{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+main.open{grid-template-columns:minmax(0,1fr) minmax(360px,520px)}
+.tablewrap{overflow:auto;height:calc(100vh - 118px)}
+table{width:100%;border-collapse:collapse}
+th{position:sticky;top:0;background:var(--bg);text-align:right;font-weight:600;font-size:12px;color:var(--muted);padding:8px 10px;border-bottom:1px solid var(--line-strong);white-space:nowrap;user-select:none}
+th.sort{cursor:pointer}th.sort:hover{color:var(--ink)}
+td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr.row{cursor:pointer}
+tr.row:hover td{background:var(--sel)}
+tr.row.active td{background:var(--sel);box-shadow:inset -3px 0 0 var(--brand)}
+tr.row.excluded{opacity:.45}
+.num{font-variant-numeric:tabular-nums;color:var(--muted)}
+.name b{display:block;font-weight:600;max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.name span{font-size:12px;color:var(--muted)}
+.tag{display:inline-block;background:var(--chip);border-radius:6px;padding:1px 7px;font-size:12px;color:var(--text);margin-inline-end:3px}
+.tag.vendor{background:var(--mid-bg);color:var(--mid)}
+.score{display:inline-flex;min-width:38px;justify-content:center;border-radius:7px;padding:2px 7px;font-weight:650;font-variant-numeric:tabular-nums}
+.s-good{background:var(--ok-bg);color:var(--ok)}.s-mid{background:var(--mid-bg);color:var(--mid)}.s-bad{background:var(--bad-bg);color:var(--bad)}
+.s-none{color:var(--faint);font-weight:400;font-size:12.5px}
+.lead{font-size:11.5px;background:var(--brand);color:var(--bg);border-radius:999px;padding:1px 8px;margin-inline-start:6px}
+.state{font-size:12px;color:var(--ok)}
+select.stage{padding:3px 6px;font-size:12.5px}
+.empty{padding:40px;text-align:center;color:var(--muted)}
+aside{border-inline-start:1px solid var(--line);background:var(--panel);height:calc(100vh - 118px);overflow:auto;padding:18px 20px 40px;display:none}
+main.open aside{display:block}
+aside h2{margin:0 0 2px;font-size:18px}
+aside h3{font-size:13px;color:var(--muted);font-weight:600;margin:20px 0 8px;text-transform:none}
+.meta{color:var(--muted);font-size:13px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.row-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.close{float:left;border:0;background:none;font-size:20px;cursor:pointer;color:var(--muted);line-height:1}
+.contacts a{display:inline-block;margin:0 0 6px 10px;text-decoration:none;border-bottom:1px solid var(--line-strong)}
+.fix{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+.fix b{display:block;margin-bottom:2px}
+.fix .ex{font-size:12.5px;color:var(--muted);margin-top:4px}
+.q{display:grid;grid-template-columns:16px minmax(0,1fr) auto;gap:8px;padding:7px 0;border-bottom:1px solid var(--line);font-size:13px}
+.q .mark{font-weight:700}.q .ok{color:var(--ok)}.q .no{color:var(--bad)}.q .na{color:var(--faint)}
+.q small{display:block;color:var(--muted)}
+.q .res{grid-column:2/4;color:var(--muted);font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.note{background:var(--mid-bg);color:var(--mid);border-radius:8px;padding:8px 10px;font-size:13px}
+textarea{width:100%;min-height:90px;resize:vertical}
+.saved{font-size:12px;color:var(--ok);margin-inline-start:8px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.grid2 input{min-width:0}
+.draft{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-top:10px}
+.draft .dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.draft input{width:100%;margin-bottom:6px}
+.draft textarea{min-height:0}
+.draft .row-actions{margin-top:6px}
+.len{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}.len.over{color:var(--bad);font-weight:600}
+.log{display:flex;flex-direction:column;gap:3px;font-size:13px;color:var(--text);margin-bottom:6px;align-items:flex-start}
+.due{display:inline-block;background:var(--chip);border-radius:8px;padding:3px 10px;font-size:13px;margin-bottom:8px}
+.due.now{background:var(--mid-bg);color:var(--mid);font-weight:600}
+.due-mini{display:block;font-size:11.5px;color:var(--muted);margin-top:2px}.due-mini.now{color:var(--mid);font-weight:600}
+label.fl{display:block;font-size:13px;color:var(--muted);margin-top:10px}
+label.fl input{display:block;width:100%;margin-top:3px;color:var(--ink)}
+a.btn{text-decoration:none;display:inline-block}
+@media (max-width:900px){main.open{grid-template-columns:1fr}.tablewrap{height:auto}main.open .tablewrap{display:none}aside{height:auto}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top">
+  <h1>לידים לחיפוש</h1>
+  <div class="stats" id="stats"></div>
+  <form class="add" id="addForm"><input id="addUrl" placeholder="הוסף חנות: דומיין או קישור" autocomplete="off" dir="ltr"><button class="btn" id="addBtn">הוסף ובדוק</button><span class="add-msg" id="addMsg" role="status"></span></form>
+  <div class="queue" id="queue"></div>
+ </div>
+ <div class="filters">
+  <input type="search" id="q" placeholder="חיפוש חנות, דומיין או פלטפורמה">
+  <select id="source"><option value="">כל המקורות</option><option value="traffic">לפי תנועה (Tranco)</option><option value="crawl">Common Crawl</option><option value="manual">הוספו ידנית</option></select>
+  <select id="status">
+   <option value="">כל המצבים</option><option value="none">לא נבדק</option><option value="lead">לידים</option><option value="scored">נמדד</option><option value="unmeasured">לא נמדד / חסום</option><option value="due">מעקב להיום</option>
+  </select>
+  <select id="stageFilter"><option value="">כל השלבים</option></select>
+  <select id="platform"><option value="">כל הפלטפורמות</option></select>
+  <label class="chk"><input type="checkbox" id="hideVendor"> בלי ספק חיפוש</label>
+  <label class="chk"><input type="checkbox" id="showExcluded"> הצג מוחרגים</label>
+  <button class="btn primary" id="auditNext">בדוק 20 הבאים</button>
+  <button class="btn" id="export">ייצוא CSV</button>
+  <button class="btn" id="settings">הגדרות פנייה</button>
+ </div>
+</header>
+<main id="main">
+ <div class="tablewrap"><table>
+  <thead><tr>
+   <th class="sort" data-sort="rank">דירוג תנועה</th><th>חנות</th><th>פלטפורמה</th><th class="sort" data-sort="score">ציון חיפוש</th><th>שלב</th><th></th>
+  </tr></thead>
+  <tbody id="rows"></tbody>
+ </table><div class="empty" id="empty" hidden>אין חנויות שמתאימות לסינון</div></div>
+ <aside id="panel"></aside>
+</main>
+<script src="/prospects.js"></script>
+</body>
+</html>

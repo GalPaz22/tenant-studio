@@ -1,0 +1,1912 @@
+[
+  {
+    "productId": "16126",
+    "name": "תוכנית טיפולים מתקדמת + קליניקה + סדנה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - fēnix® 8 | 47mm  AMOLED Sapphire TITANIUM",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Fenix",
+    "model": "Fenix 8",
+    "bundle": true,
+    "sizeMm": "47",
+    "display": "AMOLED",
+    "sku": "010-02904-21",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "fēnix® 8"
+    ],
+    "orders": 29
+  },
+  {
+    "productId": "7544",
+    "name": "שעון ספורט fēnix® 8 – 51mm AMOLED Sapphire TITANIUM",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Fenix",
+      "שעונים חכמים לגברים"
+    ],
+    "kind": "watch",
+    "family": "Fenix",
+    "model": "Fenix 8",
+    "bundle": false,
+    "sizeMm": "51",
+    "display": "AMOLED",
+    "sku": "010-02905-11H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "fēnix® 8"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "47329",
+    "name": "Venu® 4 | 41mm - Bone",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Venu",
+      "שעונים חכמים לגברים"
+    ],
+    "kind": "watch",
+    "family": "Venu",
+    "model": "Venu 4",
+    "bundle": false,
+    "sizeMm": "41",
+    "display": null,
+    "sku": "010-03013-00H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Venu 4"
+    ],
+    "orders": 2
+  },
+  {
+    "productId": "13957",
+    "name": "תוכנית טיפולים בסיסית של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Forerunner 165 Music | 43mm",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 165 music",
+    "bundle": true,
+    "sizeMm": "43",
+    "display": null,
+    "sku": "010-02863-30",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Forerunner® 165"
+    ],
+    "orders": 16
+  },
+  {
+    "productId": "5436",
+    "name": "Forerunner® 55 | 42mm",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Forerunner",
+      "שעוני ריצה",
+      "שעונים חכמים לנשים"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 55",
+    "bundle": false,
+    "sizeMm": "42",
+    "display": null,
+    "sku": "010-02562-12H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Forerunner® 55"
+    ],
+    "orders": 2
+  },
+  {
+    "productId": "18118",
+    "name": "Instinct® 3 Amoled | 50mm Black with Charcoal Band",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Instinct",
+      "שעונים בתקן צבאי",
+      "שעונים חכמים",
+      "שעונים חכמים לגברים"
+    ],
+    "kind": "watch",
+    "family": "Instinct",
+    "model": "Instinct 3 amoled",
+    "bundle": false,
+    "sizeMm": "50",
+    "display": "AMOLED",
+    "sku": "010-03020-00H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Instinct® 3"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "5312",
+    "name": "Forerunner® 265 | 46mm",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Forerunner",
+      "שעוני טריאתלון",
+      "שעוני ריצה"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 265",
+    "bundle": false,
+    "sizeMm": "46",
+    "display": null,
+    "sku": "010-02810-10H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Forerunner® 265"
+    ],
+    "orders": 5
+  },
+  {
+    "productId": "27146",
+    "name": "שעון ספורט - vívoactive® 6 זהב עם רצועת סיליקון שנהב",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Vivoactive",
+      "שעונים חכמים",
+      "שעונים חכמים לנשים"
+    ],
+    "kind": "watch",
+    "family": "Vivoactive",
+    "model": "Vivoactive 6",
+    "bundle": false,
+    "sizeMm": null,
+    "display": null,
+    "sku": "010-02985-01H",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "92760",
+    "name": "fēnix® 9 Pro inReach | 51mm Titanium with Autumn Orange/Spark Orange Silicone band",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Fenix",
+      "שעונים חכמים"
+    ],
+    "kind": "watch",
+    "family": "Fenix",
+    "model": "Fenix 9 pro",
+    "bundle": false,
+    "sizeMm": "51",
+    "display": null,
+    "sku": "010-04337-01H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "fēnix® 9"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "82119",
+    "name": "Varia™ RearVue 820",
+    "catalogMatched": true,
+    "categories": [
+      "Varia™",
+      "חדש",
+      "ציוד טריאתלון"
+    ],
+    "kind": "other-device",
+    "model": null,
+    "bundle": false,
+    "catalogModel": [],
+    "orders": 2
+  },
+  {
+    "productId": "56924",
+    "name": "תוכנית טיפולים מורחבת של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - fēnix® 8 Pro | 47 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Fenix",
+    "model": "Fenix 8 pro",
+    "bundle": true,
+    "sizeMm": "47",
+    "display": "AMOLED",
+    "sku": "010-03198-01",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "fēnix® 8"
+    ],
+    "orders": 16
+  },
+  {
+    "productId": "16123",
+    "name": "תוכנית טיפולים מתקדמת + קליניקה + סדנה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - fēnix® 8 | 47mm Solar",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Fenix",
+    "model": "Fenix 8",
+    "bundle": true,
+    "sizeMm": "47",
+    "display": "Solar",
+    "sku": "010-02906-11",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "fēnix® 8"
+    ],
+    "orders": 6
+  },
+  {
+    "productId": "81038",
+    "name": "Forerunner®170 Music - אדום/כתום",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Forerunner",
+      "חדש",
+      "שעוני ריצה",
+      "שעונים חכמים"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 170 music",
+    "bundle": false,
+    "sizeMm": null,
+    "display": null,
+    "sku": "010-03920-13H",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "49009",
+    "name": "Venu® 4 (45mm) - Slate + Black",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Venu",
+      "שעונים חכמים לגברים"
+    ],
+    "kind": "watch",
+    "family": "Venu",
+    "model": "Venu 4",
+    "bundle": false,
+    "sizeMm": "45",
+    "display": null,
+    "sku": "010-03014-00H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Venu 4"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "30123",
+    "name": "Instinct® 3 Tactical Edition Solar | 45mm Black",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Instinct",
+      "שעונים בתקן צבאי",
+      "שעונים חכמים לגברים"
+    ],
+    "kind": "watch",
+    "family": "Instinct",
+    "model": "Instinct 3 tactical",
+    "bundle": false,
+    "sizeMm": "45",
+    "display": "Solar",
+    "sku": "010-02934-50H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Instinct® 3"
+    ],
+    "orders": 5
+  },
+  {
+    "productId": "81059",
+    "name": "Forerunner®170 Music - שחור/צהוב",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Forerunner",
+      "חדש",
+      "שעוני ריצה",
+      "שעונים חכמים"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 170 music",
+    "bundle": false,
+    "sizeMm": null,
+    "display": null,
+    "sku": "010-03920-10H",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 3
+  },
+  {
+    "productId": "30719",
+    "name": "תוכנית טיפולים בסיסית + קליניקה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Instinct® 3 Solar | 50mm Black",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Instinct",
+    "model": "Instinct 3 solar",
+    "bundle": true,
+    "sizeMm": "50",
+    "display": "Solar",
+    "sku": "010-02935-00",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Instinct® 3"
+    ],
+    "orders": 4
+  },
+  {
+    "productId": "63982",
+    "name": "תוכנית טיפולים בסיסית + קליניקה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Venu® 4 (45mm) - שחור",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Venu",
+    "model": "Venu 4",
+    "bundle": true,
+    "sizeMm": "45",
+    "display": null,
+    "sku": "010-03014-00",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Venu 4"
+    ],
+    "orders": 10
+  },
+  {
+    "productId": "32670",
+    "name": "תוכנית טיפולים בסיסית של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - vívoactive® 6 זהב עם רצועת סיליקון שנהב",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Vivoactive",
+    "model": "Vivoactive 6",
+    "bundle": true,
+    "sizeMm": null,
+    "display": null,
+    "sku": "010-02985-01",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 9
+  },
+  {
+    "productId": "30935",
+    "name": "Forerunner® 570 - Whitestone/Cloud Blue| 42mm",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Forerunner",
+      "ציוד טריאתלון",
+      "שעוני טריאתלון",
+      "שעוני ריצה",
+      "שעונים חכמים"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 570",
+    "bundle": false,
+    "sizeMm": "42",
+    "display": null,
+    "sku": "010-02970-01H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "FORERUNNER® 570"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "5553",
+    "name": "Forerunner 165 Music | 43mm",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Forerunner",
+      "שעוני ריצה",
+      "שעונים חכמים"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 165 music",
+    "bundle": false,
+    "sizeMm": "43",
+    "display": null,
+    "sku": "010-02863-30H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Forerunner® 165"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "28069",
+    "name": "INDEX™ BPM מד לחץ דם חכם",
+    "catalogMatched": true,
+    "categories": [
+      "מד לחץ דם",
+      "מוצרי בריאות חכמים - ™INDEX",
+      "מותגים"
+    ],
+    "kind": "other-device",
+    "model": null,
+    "bundle": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "2954",
+    "name": "טריינר רולר - Antares",
+    "catalogMatched": true,
+    "categories": [
+      "Tacx",
+      "Tacx - טריינרים"
+    ],
+    "kind": "other-device",
+    "model": null,
+    "bundle": false,
+    "catalogModel": [
+      "Antares"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "88886",
+    "name": "צמיד בריאות Cirqa™, צבע: שחור, מידה: L-XL",
+    "catalogMatched": true,
+    "categories": [
+      "צמידי בריאות– ™CIRQA"
+    ],
+    "kind": "other-device",
+    "model": null,
+    "bundle": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "34144",
+    "name": "Venu®  X1  Moss Green",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Venu",
+      "שעוני ריצה",
+      "שעונים חכמים"
+    ],
+    "kind": "watch",
+    "family": "Venu",
+    "model": "Venu X1",
+    "bundle": false,
+    "sizeMm": null,
+    "display": null,
+    "sku": "010-02980-03H",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 2
+  },
+  {
+    "productId": "31044",
+    "name": "Forerunner® 970 – Black/Amp Yellow| 47mm",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Forerunner",
+      "ציוד טריאתלון",
+      "שעוני טריאתלון",
+      "שעוני ריצה",
+      "שעונים חכמים"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 970",
+    "bundle": false,
+    "sizeMm": "47",
+    "display": null,
+    "sku": "010-02969-10H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "FORERUNNER® 970"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "56925",
+    "name": "תוכנית טיפולים מורחבת של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - fēnix® 8 Pro – 51 mm, AMOLED Sapphire",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Fenix",
+    "model": "Fenix 8 pro",
+    "bundle": true,
+    "sizeMm": "51",
+    "display": "AMOLED",
+    "sku": "010-03199-01",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "fēnix® 8"
+    ],
+    "orders": 4
+  },
+  {
+    "productId": "37001",
+    "name": "תוכנית טיפולים מלאה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - tactix® 8 | 51mm AMOLED",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Tactix",
+    "model": "Tactix 8",
+    "bundle": true,
+    "sizeMm": "51",
+    "display": "AMOLED",
+    "sku": "010-03406-01",
+    "catalogModelConflict": true,
+    "catalogModel": [
+      "tactix® 7"
+    ],
+    "orders": 4
+  },
+  {
+    "productId": "92273",
+    "name": "fēnix® 9 Pro | 47mm Carbon Gray DLC Titanium with Black/Pebble Gray Silicone Band",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Fenix",
+      "שעונים חכמים"
+    ],
+    "kind": "watch",
+    "family": "Fenix",
+    "model": "Fenix 9 pro",
+    "bundle": false,
+    "sizeMm": "47",
+    "display": null,
+    "sku": "010-04336-16H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "fēnix® 9"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "5672",
+    "name": "שעון ספורט fēnix® 7X Pro – Sapphire Solar Edition | 51mm",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Fenix",
+      "שעונים חכמים לגברים"
+    ],
+    "kind": "watch",
+    "family": "Fenix",
+    "model": "Fenix 7x pro",
+    "bundle": false,
+    "sizeMm": "51",
+    "display": "Solar",
+    "sku": "010-02778-11H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "fēnix® 7X Pro"
+    ],
+    "orders": 2
+  },
+  {
+    "productId": "18128",
+    "name": "Instinct® 3 Amoled | 45mm Black Bezel with Black Band",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Instinct",
+      "שעונים בתקן צבאי",
+      "שעונים חכמים לגברים"
+    ],
+    "kind": "watch",
+    "family": "Instinct",
+    "model": "Instinct 3 amoled",
+    "bundle": false,
+    "sizeMm": "45",
+    "display": "AMOLED",
+    "sku": "010-02936-00H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Instinct® 3"
+    ],
+    "orders": 2
+  },
+  {
+    "productId": "53059",
+    "name": "רצועת דופק HRM-200™ M-XL",
+    "catalogMatched": true,
+    "categories": [
+      "רצועות דופק גרמין"
+    ],
+    "kind": "accessory",
+    "model": null,
+    "bundle": false,
+    "catalogModel": [],
+    "orders": 3
+  },
+  {
+    "productId": "32667",
+    "name": "תוכנית טיפולים מתקדמת של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Forerunner® 970 | 47mm",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 970",
+    "bundle": true,
+    "sizeMm": "47",
+    "display": null,
+    "sku": "010-02969-12",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 4
+  },
+  {
+    "productId": "5419",
+    "name": "Forerunner® 965 | 47mm",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Forerunner",
+      "שעוני טריאתלון",
+      "שעוני ריצה",
+      "שעונים חכמים"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 965",
+    "bundle": false,
+    "sizeMm": "47",
+    "display": null,
+    "sku": "010-02809-11H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Forerunner® 965"
+    ],
+    "orders": 2
+  },
+  {
+    "productId": "32665",
+    "name": "תוכנית טיפולים מתקדמת של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Forerunner® 970 | 47mm",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 970",
+    "bundle": true,
+    "sizeMm": "47",
+    "display": null,
+    "sku": "010-02969-10",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 26
+  },
+  {
+    "productId": "5614",
+    "name": "Venu® 3S | 41mm Soft Gold and Ivory",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Venu",
+      "שעונים חכמים לגברים",
+      "שעונים חכמים לנשים"
+    ],
+    "kind": "watch",
+    "family": "Venu",
+    "model": "Venu 3s",
+    "bundle": false,
+    "sizeMm": "41",
+    "display": null,
+    "sku": "010-02785-04H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Venu® 3S"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "32421",
+    "name": "רצועת דופק HRM-600™ M-XL",
+    "catalogMatched": true,
+    "categories": [
+      "חדש",
+      "ציוד טריאתלון",
+      "רצועות דופק גרמין"
+    ],
+    "kind": "accessory",
+    "model": null,
+    "bundle": false,
+    "catalogModel": [],
+    "orders": 4
+  },
+  {
+    "productId": "37106",
+    "name": "תוכנית טיפולים מתקדמת של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - VENU X1 BLACK",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Venu",
+    "model": "Venu X1",
+    "bundle": true,
+    "sizeMm": null,
+    "display": null,
+    "sku": "010-02980-02",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 3
+  },
+  {
+    "productId": "5554",
+    "name": "Forerunner 165 Music | 43mm",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Forerunner",
+      "שעוני ריצה",
+      "שעונים חכמים"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 165 music",
+    "bundle": false,
+    "sizeMm": "43",
+    "display": null,
+    "sku": "010-02863-31H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Forerunner® 165"
+    ],
+    "orders": 2
+  },
+  {
+    "productId": "5381",
+    "name": "רצועה QuickFit® 22 Watch Bands",
+    "catalogMatched": true,
+    "categories": [
+      "רצועות לשעון גרמין"
+    ],
+    "kind": "accessory",
+    "model": null,
+    "bundle": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "38432",
+    "name": "תוכנית טיפולים בסיסית + קליניקה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Instinct® 3 Amoled | 45mm",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Instinct",
+    "model": "Instinct 3 amoled",
+    "bundle": true,
+    "sizeMm": "45",
+    "display": "AMOLED",
+    "sku": "010-02936-00",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Instinct® 3"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "5571",
+    "name": "שעון ספורט - vívoactive® 5",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Vivoactive",
+      "שעונים חכמים לנשים"
+    ],
+    "kind": "watch",
+    "family": "Vivoactive",
+    "model": "Vivoactive 5",
+    "bundle": false,
+    "sizeMm": null,
+    "display": null,
+    "sku": "010-02862-11H",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 3
+  },
+  {
+    "productId": "7571",
+    "name": "שעון ספורט fēnix® 8 – 47mm Sapphire Solar TITANIUM",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Fenix",
+      "שעונים חכמים לגברים"
+    ],
+    "kind": "watch",
+    "family": "Fenix",
+    "model": "Fenix 8",
+    "bundle": false,
+    "sizeMm": "47",
+    "display": "Solar",
+    "sku": "010-02906-11H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "fēnix® 8"
+    ],
+    "orders": 2
+  },
+  {
+    "productId": "32662",
+    "name": "תוכנית טיפולים בסיסית + קליניקה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Forerunner® 570 | 42mm",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 570",
+    "bundle": true,
+    "sizeMm": "42",
+    "display": null,
+    "sku": "010-02970-01",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 2
+  },
+  {
+    "productId": "5406",
+    "name": "מטען לשעוני GARMIN",
+    "catalogMatched": true,
+    "categories": [
+      "אביזרים לשעוני GARMIN",
+      "מטענים לשעוני GARMIN"
+    ],
+    "kind": "accessory",
+    "model": null,
+    "bundle": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "30121",
+    "name": "Instinct® 3 Tactical Edition Solar | 50mm Black with Charcoal",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Instinct",
+      "שעונים בתקן צבאי",
+      "שעונים חכמים לגברים"
+    ],
+    "kind": "watch",
+    "family": "Instinct",
+    "model": "Instinct 3 tactical",
+    "bundle": false,
+    "sizeMm": "50",
+    "display": "Solar",
+    "sku": "010-02935-50H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Instinct® 3"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "5558",
+    "name": "INDEX™ S2, White Scale",
+    "catalogMatched": true,
+    "categories": [
+      "מוצרי בריאות חכמים - ™INDEX",
+      "משקל חכם גרמין"
+    ],
+    "kind": "other-device",
+    "model": null,
+    "bundle": false,
+    "catalogModel": [
+      "Index S2"
+    ],
+    "orders": 2
+  },
+  {
+    "productId": "32329",
+    "name": "באנדל לטריינר Tacx NEO 2T הכולל MOTION PLATES, רצועת דופק, מנוי 6 חודשים לאפליקציית Tacx ובנוסף 2 בקבוקים ו-2 מגבות",
+    "catalogMatched": true,
+    "categories": [
+      "Tacx",
+      "Tacx - אביזרים"
+    ],
+    "kind": "other-device",
+    "model": null,
+    "bundle": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "85458",
+    "name": "Forerunner® 970 – French Gray/Indigo| 47mm",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Forerunner",
+      "ציוד טריאתלון",
+      "שעוני טריאתלון",
+      "שעוני ריצה",
+      "שעונים חכמים"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 970",
+    "bundle": false,
+    "sizeMm": "47",
+    "display": null,
+    "sku": "010-02969-12H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "FORERUNNER® 970"
+    ],
+    "orders": 3
+  },
+  {
+    "productId": "57091",
+    "name": "מחשבון רכיבה - Edge® 850",
+    "catalogMatched": true,
+    "categories": [
+      "חדש",
+      "מחשבון אופניים",
+      "ציוד טריאתלון"
+    ],
+    "kind": "other-device",
+    "model": null,
+    "bundle": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "27130",
+    "name": "שעון ספורט - vívoactive® 6 ורוד",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Vivoactive",
+      "שעונים חכמים",
+      "שעונים חכמים לנשים"
+    ],
+    "kind": "watch",
+    "family": "Vivoactive",
+    "model": "Vivoactive 6",
+    "bundle": false,
+    "sizeMm": null,
+    "display": null,
+    "sku": "010-02985-03H",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "5417",
+    "name": "Forerunner® 265S | 42mm",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Forerunner",
+      "שעוני טריאתלון",
+      "שעוני ריצה"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 265s",
+    "bundle": false,
+    "sizeMm": "42",
+    "display": null,
+    "sku": "010-02810-14H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Forerunner® 265S"
+    ],
+    "orders": 2
+  },
+  {
+    "productId": "5363",
+    "name": "מטען לשעוני GARMIN עם חיבור Type-C",
+    "catalogMatched": true,
+    "categories": [
+      "אביזרים לשעוני GARMIN",
+      "מטענים לשעוני GARMIN"
+    ],
+    "kind": "accessory",
+    "model": null,
+    "bundle": false,
+    "catalogModel": [],
+    "orders": 2
+  },
+  {
+    "productId": "5611",
+    "name": "שעון ספורט חכם - Venu® 3 | 45mm",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Venu",
+      "שעונים חכמים לגברים"
+    ],
+    "kind": "watch",
+    "family": "Venu",
+    "model": "Venu 3",
+    "bundle": false,
+    "sizeMm": "45",
+    "display": null,
+    "sku": "010-02784-01H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Venu® 3"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "13802",
+    "name": "Lily 2 Active - צבע זהב שנהב",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Lily",
+      "מותגים",
+      "שעונים חכמים"
+    ],
+    "kind": "watch",
+    "family": "Lily",
+    "model": "Lily 2 active",
+    "bundle": false,
+    "sizeMm": null,
+    "display": null,
+    "sku": "010-02891-00H",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 4
+  },
+  {
+    "productId": "13956",
+    "name": "תוכנית טיפולים בסיסית של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Forerunner 165 Music | 43mm",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 165 music",
+    "bundle": true,
+    "sizeMm": "43",
+    "display": null,
+    "sku": "010-02863-31",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Forerunner® 165"
+    ],
+    "orders": 4
+  },
+  {
+    "productId": "7489",
+    "name": "שעון ספורט fēnix® 8 – 47mm AMOLED Sapphire TITANIUM",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Fenix",
+      "שעונים חכמים לגברים"
+    ],
+    "kind": "watch",
+    "family": "Fenix",
+    "model": "Fenix 8",
+    "bundle": false,
+    "sizeMm": "47",
+    "display": "AMOLED",
+    "sku": "010-02904-40H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "fēnix® 8"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "80969",
+    "name": "Forerunner®70 - לבן פנינה",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Forerunner",
+      "חדש",
+      "שעוני ריצה",
+      "שעונים חכמים"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 70",
+    "bundle": false,
+    "sizeMm": null,
+    "display": null,
+    "sku": "010-04307-01H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "FORERUNNER® 70"
+    ],
+    "orders": 2
+  },
+  {
+    "productId": "81287",
+    "name": "תוכנית טיפולים מלאה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Fenix",
+    "model": "Fenix 8 pro",
+    "bundle": true,
+    "sizeMm": "51",
+    "display": "AMOLED",
+    "sku": "010-03199-40",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "fēnix® 8"
+    ],
+    "orders": 7
+  },
+  {
+    "productId": "30724",
+    "name": "תוכנית טיפולים בסיסית + קליניקה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Instinct® 3 Tactical Edition Solar  45mm",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Instinct",
+    "model": "Instinct 3 tactical",
+    "bundle": true,
+    "sizeMm": "45",
+    "display": "Solar",
+    "sku": "010-02934-50",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Instinct® 3"
+    ],
+    "orders": 4
+  },
+  {
+    "productId": "32661",
+    "name": "תוכנית טיפולים בסיסית + קליניקה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Forerunner® 570 Black| 42mm",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 570",
+    "bundle": true,
+    "sizeMm": "42",
+    "display": null,
+    "sku": "010-02970-00",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 8
+  },
+  {
+    "productId": "5421",
+    "name": "Forerunner® 965 | 47mm",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Forerunner",
+      "שעוני טריאתלון",
+      "שעוני ריצה",
+      "שעונים חכמים"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 965",
+    "bundle": false,
+    "sizeMm": "47",
+    "display": null,
+    "sku": "010-02809-10H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Forerunner® 965"
+    ],
+    "orders": 2
+  },
+  {
+    "productId": "32668",
+    "name": "תוכנית טיפולים בסיסית של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - vívoactive® 6 שחור",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Vivoactive",
+    "model": "Vivoactive 6",
+    "bundle": true,
+    "sizeMm": null,
+    "display": null,
+    "sku": "010-02985-00",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 11
+  },
+  {
+    "productId": "69893",
+    "name": "תוכנית טיפולים בסיסית + קליניקה של חברת NeuroBrave הכוללת סנסור חכם מסובסד - Venu® 4 (41mm) - Bone",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Venu",
+    "model": "Venu 4",
+    "bundle": true,
+    "sizeMm": "41",
+    "display": null,
+    "sku": "010-03013-00",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Venu 4"
+    ],
+    "orders": 6
+  },
+  {
+    "productId": "42708",
+    "name": "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Fenix",
+      "שעונים חכמים",
+      "שעונים חכמים לגברים"
+    ],
+    "kind": "watch",
+    "family": "Fenix",
+    "model": "Fenix 8 pro",
+    "bundle": false,
+    "sizeMm": "51",
+    "display": "AMOLED",
+    "sku": "010-03199-01H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "fēnix® 8"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "88822",
+    "name": "צמיד בריאות Cirqa™, צבע: אפור, מידה: S-M",
+    "catalogMatched": true,
+    "categories": [
+      "צמידי בריאות– ™CIRQA"
+    ],
+    "kind": "other-device",
+    "model": null,
+    "bundle": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "50459",
+    "name": "Venu® 4 (45mm) - Brown Leather",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Venu",
+      "שעונים חכמים לגברים"
+    ],
+    "kind": "watch",
+    "family": "Venu",
+    "model": "Venu 4",
+    "bundle": false,
+    "sizeMm": "45",
+    "display": null,
+    "sku": "010-03014-03H",
+    "catalogModelConflict": true,
+    "catalogModel": [
+      "Venu® 3"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "30939",
+    "name": "Forerunner® 570 - Imperial Purple/Indigo| 47mm",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Forerunner",
+      "ציוד טריאתלון",
+      "שעוני טריאתלון",
+      "שעוני ריצה",
+      "שעונים חכמים"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 570",
+    "bundle": false,
+    "sizeMm": "47",
+    "display": null,
+    "sku": "010-02971-02H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "FORERUNNER® 570"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "49039",
+    "name": "Venu® 4 (41mm) - Periwinkle",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Venu",
+      "שעונים חכמים לגברים"
+    ],
+    "kind": "watch",
+    "family": "Venu",
+    "model": "Venu 4",
+    "bundle": false,
+    "sizeMm": "41",
+    "display": null,
+    "sku": "010-03013-01H",
+    "catalogModelConflict": true,
+    "catalogModel": [
+      "Venu® 3"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "69360",
+    "name": "Venu®  X1 French Gray",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Venu",
+      "שעוני ריצה",
+      "שעונים חכמים"
+    ],
+    "kind": "watch",
+    "family": "Venu",
+    "model": "Venu X1",
+    "bundle": false,
+    "sizeMm": null,
+    "display": null,
+    "sku": "010-02980-09H",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "5313",
+    "name": "Forerunner® 265 | 46mm",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Forerunner",
+      "שעוני טריאתלון",
+      "שעוני ריצה"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 265",
+    "bundle": false,
+    "sizeMm": "46",
+    "display": null,
+    "sku": "010-02810-11H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Forerunner® 265"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "5613",
+    "name": "Venu® 3S | 41mm Soft Gold and French Gray",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Venu",
+      "שעונים חכמים לגברים",
+      "שעונים חכמים לנשים"
+    ],
+    "kind": "watch",
+    "family": "Venu",
+    "model": "Venu 3s",
+    "bundle": false,
+    "sizeMm": "41",
+    "display": null,
+    "sku": "010-02785-02H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Venu® 3S"
+    ],
+    "orders": 3
+  },
+  {
+    "productId": "56931",
+    "name": "תוכנית טיפולים בסיסית + קליניקה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Venu® 4 (41mm) - Black",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Venu",
+    "model": "Venu 4",
+    "bundle": true,
+    "sizeMm": "41",
+    "display": null,
+    "sku": "010-03013-02",
+    "catalogModelConflict": true,
+    "catalogModel": [
+      "Venu® 3"
+    ],
+    "orders": 4
+  },
+  {
+    "productId": "16129",
+    "name": "תוכנית טיפולים מתקדמת + קליניקה + סדנה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - fēnix® 8 | 43mm AMOLED",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Fenix",
+    "model": "Fenix 8",
+    "bundle": true,
+    "sizeMm": "43",
+    "display": "AMOLED",
+    "sku": "010-02903-21",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "fēnix® 8"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "5572",
+    "name": "שעון ספורט - vívoactive® 5",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Vivoactive",
+      "שעונים חכמים",
+      "שעונים חכמים לנשים"
+    ],
+    "kind": "watch",
+    "family": "Vivoactive",
+    "model": "Vivoactive 5",
+    "bundle": false,
+    "sizeMm": null,
+    "display": null,
+    "sku": "010-02862-12H",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "13953",
+    "name": "תוכנית טיפולים בסיסית של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Forerunner 165 Music | 43mm",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 165 music",
+    "bundle": true,
+    "sizeMm": "43",
+    "display": null,
+    "sku": "010-02863-32",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Forerunner® 165"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "69877",
+    "name": "תוכנית טיפולים מורחבת של חברת NeuroBrave  הכוללת סנסור חכם מסובסד - fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Titanium",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Fenix",
+    "model": "Fenix 8 pro",
+    "bundle": true,
+    "sizeMm": "47",
+    "display": "AMOLED",
+    "sku": "010-03198-11",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "fēnix® 8"
+    ],
+    "orders": 5
+  },
+  {
+    "productId": "37108",
+    "name": "תוכנית טיפולים מתקדמת של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - VENU X1 Moss Green",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Venu",
+    "model": "Venu X1",
+    "bundle": true,
+    "sizeMm": null,
+    "display": null,
+    "sku": "010-02980-03",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "48993",
+    "name": "תוכנית טיפולים בסיסית + קליניקה של חברת NeuroBrave הכוללת סנסור חכם מסובסד - Venu® 4 (45mm) - Silver + Gray",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Venu",
+    "model": "Venu 4",
+    "bundle": true,
+    "sizeMm": "45",
+    "display": null,
+    "sku": "010-03014-01",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Venu 4"
+    ],
+    "orders": 4
+  },
+  {
+    "productId": "99053",
+    "name": "תוכנית טיפולים בסיסית של חברת NeuroBrave, הכוללת סנסור חכם ללא מסך מסובסד - Cirqa™ Black (S-M)",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "other-device",
+    "model": null,
+    "bundle": true,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "92298",
+    "name": "fēnix® 9 Pro | 51mm Carbon Gray DLC Titanium with Black/Pebble Gray Silicone Band",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Fenix",
+      "שעונים חכמים"
+    ],
+    "kind": "watch",
+    "family": "Fenix",
+    "model": "Fenix 9 pro",
+    "bundle": false,
+    "sizeMm": "51",
+    "display": null,
+    "sku": "010-04337-16H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "fēnix® 9"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "32666",
+    "name": "תוכנית טיפולים מתקדמת של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Forerunner® 970 | 47mm",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 970",
+    "bundle": true,
+    "sizeMm": "47",
+    "display": null,
+    "sku": "010-02969-11",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "13624",
+    "name": "שירות איסוף והחזרה מבית הלקוח - שעוני GARMIN",
+    "catalogMatched": true,
+    "categories": [
+      "אביזרים לשעוני GARMIN"
+    ],
+    "kind": "service",
+    "model": null,
+    "bundle": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "69896",
+    "name": "תוכנית טיפולים מורחבת של חברת NeuroBrave הכוללת סנסור חכם מסובסד - fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Titanium",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Fenix",
+    "model": "Fenix 8 pro",
+    "bundle": true,
+    "sizeMm": "51",
+    "display": "AMOLED",
+    "sku": "010-03199-11",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "fēnix® 8"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "79489",
+    "name": "QuickFit® 26 Watch Bands Black/Pebble Gray Silicone",
+    "catalogMatched": true,
+    "categories": [
+      "Quickfit 26",
+      "רצועות לשעון גרמין"
+    ],
+    "kind": "accessory",
+    "model": null,
+    "bundle": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "34401",
+    "name": "תוכנית טיפולים מתקדמת + קליניקה + סדנה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Enduro™ 3",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Enduro",
+    "model": "Enduro 3",
+    "bundle": true,
+    "sizeMm": null,
+    "display": null,
+    "sku": "010-02751-01",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "35892",
+    "name": "Forerunner® 570 - Raspberry w/ Bone Mango Band| 42mm",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Forerunner",
+      "שעוני טריאתלון",
+      "שעוני ריצה",
+      "שעונים חכמים"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 570",
+    "bundle": false,
+    "sizeMm": "42",
+    "display": null,
+    "sku": "010-02970-02H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "FORERUNNER® 570"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "16130",
+    "name": "תוכנית טיפולים מתקדמת + קליניקה + סדנה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - fēnix® 8 | 43mm AMOLED",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Fenix",
+    "model": "Fenix 8",
+    "bundle": true,
+    "sizeMm": "43",
+    "display": "AMOLED",
+    "sku": "010-02903-11",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "fēnix® 8"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "5698",
+    "name": "Instinct® 2X Solar",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Instinct",
+      "שעונים בתקן צבאי",
+      "שעונים חכמים לגברים"
+    ],
+    "kind": "watch",
+    "family": "Instinct",
+    "model": "Instinct 2x solar",
+    "bundle": false,
+    "sizeMm": null,
+    "display": "Solar",
+    "sku": "010-02805-00H",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Instinct® 2X"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "14014",
+    "name": "תוכנית טיפולים בסיסית + קליניקה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Venu® 3 | 45mm",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Venu",
+    "model": "Venu 3",
+    "bundle": true,
+    "sizeMm": "45",
+    "display": null,
+    "sku": "010-02784-01",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "Venu® 3"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "16127",
+    "name": "תוכנית טיפולים מתקדמת + קליניקה + סדנה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - fēnix® 8 | 47mm AMOLED",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Fenix",
+    "model": "Fenix 8",
+    "bundle": true,
+    "sizeMm": "47",
+    "display": "AMOLED",
+    "sku": "010-02904-11",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "fēnix® 8"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "32664",
+    "name": "תוכנית טיפולים בסיסית + קליניקה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Forerunner® 570 | 47mm",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 570",
+    "bundle": true,
+    "sizeMm": "47",
+    "display": null,
+    "sku": "010-02971-02",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "56934",
+    "name": "תוכנית טיפולים בסיסית + קליניקה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Venu® 4 (41mm) - Periwinkle",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Venu",
+    "model": "Venu 4",
+    "bundle": true,
+    "sizeMm": "41",
+    "display": null,
+    "sku": "010-03013-01",
+    "catalogModelConflict": true,
+    "catalogModel": [
+      "Venu® 3"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "5570",
+    "name": "שעון ספורט - vívoactive® 5",
+    "catalogMatched": true,
+    "categories": [
+      "GARMIN Vivoactive",
+      "שעונים חכמים לנשים"
+    ],
+    "kind": "watch",
+    "family": "Vivoactive",
+    "model": "Vivoactive 5",
+    "bundle": false,
+    "sizeMm": null,
+    "display": null,
+    "sku": "010-02862-10H",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "95861",
+    "name": "תוכנית טיפולים בסיסית של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Forerunner®70 – שחור",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Forerunner",
+    "model": "Forerunner 70",
+    "bundle": true,
+    "sizeMm": null,
+    "display": null,
+    "sku": "010-04307-00",
+    "catalogModelConflict": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "5389",
+    "name": "רצועה QuickFit® 22 Watch Bands",
+    "catalogMatched": true,
+    "categories": [
+      "רצועות לשעון גרמין"
+    ],
+    "kind": "accessory",
+    "model": null,
+    "bundle": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "5380",
+    "name": "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Moss/Graphite",
+    "catalogMatched": true,
+    "categories": [
+      "רצועות לשעון גרמין"
+    ],
+    "kind": "accessory",
+    "model": null,
+    "bundle": false,
+    "catalogModel": [],
+    "orders": 1
+  },
+  {
+    "productId": "16120",
+    "name": "תוכנית טיפולים מורחבת של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - fēnix® 8 | 51mm AMOLED",
+    "catalogMatched": true,
+    "categories": [
+      "Neurobrave"
+    ],
+    "kind": "watch",
+    "family": "Fenix",
+    "model": "Fenix 8",
+    "bundle": true,
+    "sizeMm": "51",
+    "display": "AMOLED",
+    "sku": "010-02905-21",
+    "catalogModelConflict": false,
+    "catalogModel": [
+      "fēnix® 8"
+    ],
+    "orders": 1
+  },
+  {
+    "productId": "5376",
+    "name": "רצועה Quick Release Bands (20 mm)",
+    "catalogMatched": true,
+    "categories": [
+      "רצועות לשעון גרמין"
+    ],
+    "kind": "accessory",
+    "model": null,
+    "bundle": false,
+    "catalogModel": [],
+    "orders": 1
+  }
+]

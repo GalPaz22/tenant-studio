@@ -1,0 +1,159 @@
+{
+  "at": "2026-11-01T09:25:47.244Z",
+  "publishedRevision": 20,
+  "digest": "31e56bab77321f9b03f958ec",
+  "engineCommits": [
+    "19109aba9f297e157e594490d7520596b00fb62f",
+    "ff3a9b3e14c2242219cccce56e34dd50276678f6"
+  ],
+  "deployment": "https://dashboard.render.com/web/srv-cvbd74lumphs73anihrg/deploys/dep-dbjgarmtlv9c73d53stg",
+  "policy": {
+    "alwaysResults": true,
+    "genericGeneration": "entire series, regular first",
+    "exactVariant": "exact first; alternatives when unavailable",
+    "sourceBasedRules": true
+  },
+  "validation": {
+    "unitTests": 15,
+    "passed": 15,
+    "indexQueries": 394,
+    "fullQueries": 93,
+    "emptyFullQueries": 0,
+    "alternativeQueries": 8,
+    "autocompleteQueries": 8,
+    "approved": [
+      "מעמד לטאבלט",
+      "כבל סמסונג"
+    ],
+    "unrelatedRegressions": [
+      {
+        "query": "כבל סמסונג",
+        "lost": 0
+      },
+      {
+        "query": "מעמד לטאבלט",
+        "lost": 0
+      },
+      {
+        "query": "רינג תאורה",
+        "lost": 0
+      },
+      {
+        "query": "מקל סלפי",
+        "lost": 0
+      },
+      {
+        "query": "רמקול jbl",
+        "lost": 0
+      }
+    ]
+  },
+  "notes": [
+    "The broader existing local semantic suite had three failures on clients without the opt-in. Two fast failures reproduce with the new block removed (baseline-tests.tap); the concurrency test also failed outside the opted-in path. The deployed engine integration tests pass.",
+    "The initial cold load returned one HTML error before the engine deployment. The tested commit is live on both instances; all final live checks passed. Cold catalog loads still took 32–36 seconds."
+  ],
+  "engineDeployment": {
+    "commit": "ff3a9b3e14c2242219cccce56e34dd50276678f6",
+    "instances": "2 of 2",
+    "status": "Live",
+    "health": {
+      "revision": "ff3a9b3e14c2242219cccce56e34dd50276678f6",
+      "features": {
+        "querySearchLayouts": true,
+        "weeklyReviewV1": true,
+        "experimentPublication": true
+      },
+      "status": "healthy",
+      "timestamp": "2026-11-01T09:26:38.408Z",
+      "uptime": 40.549081331,
+      "services": {
+        "redis": {
+          "connected": true,
+          "client": true,
+          "ping": true,
+          "status": "healthy"
+        },
+        "mongodb": {
+          "connected": true,
+          "status": "healthy"
+        },
+        "aiModels": {
+          "circuitBreakerOpen": false,
+          "failures": 0,
+          "lastFailureTime": null,
+          "status": "operational"
+        }
+      }
+    }
+  },
+  "completedAt": "2026-11-01T09:29:29.893Z",
+  "live": {
+    "passed": true,
+    "searches": 13,
+    "autocomplete": 7,
+    "legacy": 2,
+    "iphone18": {
+      "query": "כיסוי אייפון 18",
+      "tenant": "shipi@20",
+      "status": 200,
+      "total": 138,
+      "returned": 12,
+      "ms": 32318,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 20
+      },
+      "top": [
+        {
+          "id": "379588",
+          "title": "מגן שקוף לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "models": [
+            "iphone17promax",
+            "iphone18promax"
+          ]
+        },
+        {
+          "id": "379553",
+          "title": "מגן שקוף לאייפון 17 פרו / אייפון 18 פרו OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "models": [
+            "iphone17pro",
+            "iphone18pro"
+          ]
+        },
+        {
+          "id": "379623",
+          "title": "מגן שקוף נצנצים לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "models": [
+            "iphone17promax",
+            "iphone18promax"
+          ]
+        },
+        {
+          "id": "379583",
+          "title": "מגן שקוף נצנצים לאייפון 17 פרו / אייפון 18 פרו OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "models": [
+            "iphone17pro",
+            "iphone18pro"
+          ]
+        }
+      ]
+    },
+    "warm": {
+      "query": "כיסוי אייפון 18",
+      "ms": 335,
+      "total": 138,
+      "returned": 12,
+      "tenant": "shipi@20"
+    }
+  }
+}

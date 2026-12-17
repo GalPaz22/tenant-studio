@@ -1,6 +1,8 @@
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import {patchTakeoverEngine} from './takeover-engine.mjs';
+import {buildRefinementCatalog} from './results-refinements.mjs';
+import {collectionDiscoveryConfig} from './storefront-discovery.mjs';
 import {apiBase as defaultApiBase} from './takeover-control.mjs';
 
 // The full search takeover as a Shopify Theme App Extension (an app embed in <head>). Unlike the CDN loader, the export
@@ -128,7 +130,7 @@ register(({analytics, browser, settings}) => {
 `;
 
 export function buildShopifyTakeover(project,{apiBase,apiKey='',engine,now=new Date()}={}){
- const config=project.takeover?.siteConfig;
+ const config=project.takeover?.siteConfig?structuredClone(project.takeover.siteConfig):null;
  if(!config)throw Error('יש להריץ קודם זיהוי של החלפת החיפוש');
  if(config.platform!=='shopify')throw Error('הייצוא הזה מיועד לחנות Shopify');
  if(typeof engine!=='string'||!engine.includes('SemantixSettings'))throw Error('קוד המנוע לא נטען');
@@ -136,11 +138,16 @@ export function buildShopifyTakeover(project,{apiBase,apiKey='',engine,now=new D
  const base=httpsOrigin(apiBase||defaultApiBase());
  apiKey=String(apiKey||'').trim();
  if(apiKey&&!/^[A-Za-z0-9_-]{8,128}$/.test(apiKey))throw Error('מפתח אתר לא תקין');
+ const foxhome=new URL(project.url).hostname.replace(/^www\./,'')==='foxhome.co.il';
+ if(foxhome)config.autocomplete={...config.autocomplete,productsOnly:true,suggestions:0};
+ const refinements=foxhome && config.replace?.refinements?.enabled!==false;
+ if(refinements)config.replace={...config.replace,refinements:{...config.replace?.refinements,enabled:true},discovery:config.replace?.discovery?.enabled===false?config.replace.discovery:collectionDiscoveryConfig(project)};
+ const refinementCatalog=refinements?JSON.stringify(buildRefinementCatalog(project)):null;
  const json=inline(config);
  // The configuration sits inside {% raw %} (the card template's {{tokens}} are not Liquid).
  if(/\{%-?\s*endraw/.test(json))throw Error('התצורה מכילה תגית Liquid שאי אפשר להטמיע');
  const host=new URL(project.url).hostname,slug=shopSlug(project.url);
- const version=createHash('sha256').update(json).update(engine).update(base).digest('hex').slice(0,12);
+ const version=createHash('sha256').update(json).update(engine).update(base).update(refinementCatalog||'').digest('hex').slice(0,12);
  const schema={name:'Semantix Search',target:'head',settings:[
   {type:'paragraph',content:'Replaces the store search (suggestions and the results page) with Semantix. Configured in Semantix Studio.'},
   {type:'text',id:'api_key',label:'Site key',info:apiKey?'Leave empty to use the key this extension was exported with.':'Paste the Semantix site key of this store.'},
@@ -157,7 +164,7 @@ export function buildShopifyTakeover(project,{apiBase,apiKey='',engine,now=new D
 -%}
 {%- if sx_key != blank -%}
 <script>
-window.SemantixSettings={apiBase:{{ sx_api | json }},apiKey:{{ sx_key | json }},engineSrc:{{ '${ASSET}' | asset_url | json }},version:${inline(version)},endpoints:${inline(ENDPOINTS)},
+window.SemantixSettings={apiBase:{{ sx_api | json }},apiKey:{{ sx_key | json }},engineSrc:{{ '${ASSET}' | asset_url | json }},${refinements?"refinementSrc:{{ 'semantix-refinements.json' | asset_url | json }},":''}version:${inline(version)},endpoints:${inline(ENDPOINTS)},
 siteConfig:{% raw %}${json}{% endraw %}};
 ${BOOT}
 </script>
@@ -194,7 +201,7 @@ ${JSON.stringify(schema,null,2)}
 המנוע מדווח חיפושים, קליקים והוספות לסל. רכישות מדווחות על ידי ה־Web Pixel שבתיקיית extensions/semantix-pixel (בצ׳קאאוט של Shopify קוד התבנית לא רץ): תחילת צ׳קאאוט והזמנה שהושלמה, עם מזהה הגולש, החיפוש האחרון וקבוצת ה־A/B. הפיקסל מופעל לכל חנות מהסטודיו אחרי ההתקנה, ודורש npm install בתיקיית האפליקציה לפני הפריסה (הסטודיו מריץ אותו).
 
 ## מה משתנה באתר
-${f.autocomplete?`- אוטוקומפליט: הרכיב המקורי מוסתר (${(config.autocomplete?.hide||[]).join(', ')||'—'}) והמאזינים שלו לשדה החיפוש לא מופעלים. ההצעות של Semantix נפתחות ${config.autocomplete?.mount?'בתוך '+config.autocomplete.mount+', מתחת לשדה':'בפאנל מתחת לשדה'}.\n`:''}${f.fullReplace?`- דף החיפוש (${r.searchPath||'/search'}): ${r.scope==='main'?`כל מה שבתוך ${r.root} (בין ההאדר לפוטר) מוחלף בכותרת ובתוצאות של Semantix, בכרטיסי המוצר המקוריים של התבנית. עובד גם כשלחיפוש המקורי אין תוצאות.`:'כרטיסי התוצאות המקוריים מוחלפים בתוצאות של Semantix.'}\n`:''}- אם שרת החיפוש לא עונה, הדף המקורי של החנות מוצג כרגיל.
+${f.autocomplete?`- אוטוקומפליט: הרכיב המקורי מוסתר (${(config.autocomplete?.hide||[]).join(', ')||'—'}) והמאזינים שלו לשדה החיפוש לא מופעלים. ההצעות של Semantix נפתחות ${config.autocomplete?.mount?'בתוך '+config.autocomplete.mount+', מתחת לשדה':'בפאנל מתחת לשדה'}.\n`:''}${f.fullReplace?`- דף החיפוש (${r.searchPath||'/search'}): ${r.scope==='main'?`כל מה שבתוך ${r.root} (בין ההאדר לפוטר) מוחלף בכותרת ובתוצאות של Semantix, בכרטיסי המוצר המקוריים של התבנית. עובד גם כשלחיפוש המקורי אין תוצאות.`:'כרטיסי התוצאות המקוריים מוחלפים בתוצאות של Semantix.'}\n`:''}${refinements?'- מתחת לכותרת התוצאות מוצגת שורת חיפוש. שליחת שורת החיפוש מציגה מיד חיווי טעינה וכפתור ״מחפש…״. חיפוש חדש מבטל בקשה קודמת, ושגיאה או פסק זמן משאירים אפשרות לניסיון חוזר. לחיצה על כפתורי המיקוד מסננת מקומית מתוך תוצאות החיפוש המקורי, בלי חיפוש חדש ובלי שינוי בשאילתה או בכתובת. אפשר לשלב תגיות ולחזור לכל התוצאות. עמודי ההמשך של אותו חיפוש נאספים ברקע באמצעות הסמן המקורי. חיפוש ללא תוצאות או תקלה משאיר את שורת החיפוש זמינה, עם אפשרות לניסיון חוזר.':'- אם שרת החיפוש לא עונה, הדף המקורי של החנות מוצג כרגיל.'}
 
 ## שליטה מרחוק (בלי ייצוא מחדש)
 התצורה שבהרחבה היא הבסיס. מעליה מונחת תצורת החנות משרת החיפוש (POST /site-config, credentials.siteConfig של המשתמש), שנשמרת בדפדפן ל־5 דקות. כך אפשר מהסטודיו: לכבות את Semantix, לחלק את הגולשים בין Semantix לחיפוש המקורי (A/B, לפי אחוז), או לתקן סלקטור ותבנית כרטיס — והשינוי מגיע לאתר תוך עד 5 דקות. רק מנוע חדש דורש ייצוא ופריסה מחדש.
@@ -209,6 +216,7 @@ ${f.autocomplete?`- אוטוקומפליט: הרכיב המקורי מוסתר (
   [dir+'shopify.extension.toml']:'name = "Semantix Search"\ntype = "theme"\n',
   [dir+'blocks/semantix-search.liquid']:block,
   [dir+'assets/'+ASSET]:engine,
+  ...(refinements?{[dir+'assets/semantix-refinements.json']:refinementCatalog}:{}),
   // Shopify CLI reads the extension's locales folder on every deploy.
   [dir+'locales/en.default.json']:'{}\n',
   [PIXEL_DIR+'shopify.extension.toml']:PIXEL_TOML,

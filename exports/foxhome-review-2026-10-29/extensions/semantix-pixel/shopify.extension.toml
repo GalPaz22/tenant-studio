@@ -1,0 +1,29 @@
+name = "Semantix measurement"
+type = "web_pixel_extension"
+runtime_context = "strict"
+uid = "e22d970e-2404-9588-0853-a16a02e793fb0927093f"
+
+[customer_privacy]
+analytics = true
+marketing = false
+preferences = false
+sale_of_data = "disabled"
+
+[settings]
+type = "object"
+
+[settings.fields.apiBase]
+name = "Search server"
+description = "Semantix search server address"
+type = "single_line_text_field"
+validations = [
+  { name = "min", value = "1" }
+]
+
+[settings.fields.apiKey]
+name = "Site key"
+description = "Semantix site key of this store"
+type = "single_line_text_field"
+validations = [
+  { name = "min", value = "1" }
+]

@@ -1,0 +1,201 @@
+{
+ "siteId": "",
+ "platform": "magento",
+ "enabled": true,
+ "domains": [],
+ "queryParams": [
+  "q"
+ ],
+ "removeSelectors": [],
+ "selectors": {
+  "resultsGrid": [
+   "ul.products"
+  ],
+  "productCard": [
+   "li.product-item"
+  ],
+  "noResults": [
+   "div.notice"
+  ],
+  "pageTitle": [],
+  "resultsRoot": [],
+  "searchInput": "#header-search-input",
+  "productPage": "",
+  "productId": "",
+  "productName": "",
+  "zero": {
+   "enabled": true,
+   "host": [],
+   "gridTag": "ul",
+   "gridClass": "product-grid semantix-zero-grid",
+   "columns": {
+    "desktop": 5,
+    "tablet": 2,
+    "mobile": 2
+   },
+   "insert": {
+    "mode": "append",
+    "target": []
+   },
+   "style": {
+    "gapPx": 16,
+    "marginTopPx": 16,
+    "cardWidth": "100%"
+   }
+  }
+ },
+ "nativeCard": {
+  "cloneFromSelector": "li.product-item",
+  "templateHtml": null,
+  "cardTemplate": "<li id=\"product_category_{{offerId}}\"\n    product_type=\"simple\"\n    data-id=\"{{offerId}}\"\n    data-productid=\"{{offerId}}\"\n    data-simpleid=\"{{offerId}}\"\n    data-mode=\"digital\"\n    data-listview=\"ראשי\"\n    class=\"product-item is_book digital-item semantix-product-card\"\n    data-semantix-custom=\"1\"\n    data-semantix-ai=\"1\"\n    data-semantix-injected=\"1\"\n    data-semantix-pid=\"{{id}}\"\n    data-semantix-name=\"{{name}}\"\n    data-stock-status=\"{{stockStatus}}\"\n    data-on-sale=\"{{onSale}}\"\n    style=\"opacity: 1; transition: opacity 260ms;\">\n\n  <style>\n    /* Five products per row */\n    .products-grid .product-items:has(> li.semantix-product-card),\n    .products.list.items.product-items:has(> li.semantix-product-card) {\n      display: grid !important;\n      grid-template-columns: repeat(5, minmax(0, 1fr)) !important;\n      align-items: start !important;\n      column-gap: 12px !important;\n      row-gap: 36px !important;\n    }\n\n    .products-grid .product-items:has(> li.semantix-product-card)\n    > li.product-item,\n    .products.list.items.product-items:has(> li.semantix-product-card)\n    > li.product-item {\n      display: block !important;\n      width: 100% !important;\n      min-width: 0 !important;\n      max-width: 100% !important;\n      margin: 0 !important;\n      padding-inline: 6px !important;\n      box-sizing: border-box !important;\n    }\n\n    /* Four products on medium screens */\n    @media (max-width: 1200px) {\n      .products-grid .product-items:has(> li.semantix-product-card),\n      .products.list.items.product-items:has(> li.semantix-product-card) {\n        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;\n      }\n    }\n\n    /* Three products on tablets */\n    @media (max-width: 900px) {\n      .products-grid .product-items:has(> li.semantix-product-card),\n      .products.list.items.product-items:has(> li.semantix-product-card) {\n        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;\n        column-gap: 14px !important;\n      }\n    }\n\n    /* Two products on mobile */\n    @media (max-width: 600px) {\n      .products-grid .product-items:has(> li.semantix-product-card),\n      .products.list.items.product-items:has(> li.semantix-product-card) {\n        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;\n        column-gap: 10px !important;\n        row-gap: 28px !important;\n      }\n\n      .products-grid .product-items:has(> li.semantix-product-card)\n      > li.product-item,\n      .products.list.items.product-items:has(> li.semantix-product-card)\n      > li.product-item {\n        padding-inline: 3px !important;\n      }\n    }\n\n    /* Product card */\n    li.semantix-product-card {\n      width: 100% !important;\n      min-width: 0 !important;\n      max-width: 100% !important;\n      margin: 0 !important;\n      box-sizing: border-box !important;\n      overflow: visible !important;\n    }\n\n    li.semantix-product-card,\n    li.semantix-product-card * {\n      box-sizing: border-box;\n    }\n\n    li.semantix-product-card .product-wrapper {\n      width: 100% !important;\n      min-width: 0 !important;\n      max-width: 100% !important;\n    }\n\n    /*\n      Native image frame.\n      The cover occupies 90% of the frame to avoid cropping.\n    */\n    li.semantix-product-card .product-image-wrapper {\n      position: relative !important;\n      display: block !important;\n      width: 100% !important;\n      height: 0 !important;\n      padding-bottom: 145% !important;\n      overflow: hidden !important;\n    }\n\n    li.semantix-product-card img.product-image-photo {\n      position: absolute !important;\n      top: 50% !important;\n      left: 50% !important;\n      right: auto !important;\n      bottom: auto !important;\n\n      width: 90% !important;\n      height: 90% !important;\n      min-width: 0 !important;\n      max-width: 90% !important;\n      min-height: 0 !important;\n      max-height: 90% !important;\n\n      margin: 0 !important;\n      padding: 0 !important;\n\n      object-fit: contain !important;\n      object-position: center center !important;\n\n      transform: translate(-50%, -50%) !important;\n    }\n\n    /* Remove the grey image frame */\n    li.semantix-product-card .image-wrapper,\n    li.semantix-product-card .image,\n    li.semantix-product-card .product-item-photo-shop,\n    li.semantix-product-card .product-item-photo-shop > a,\n    li.semantix-product-card .product-item-image,\n    li.semantix-product-card .product-image-container,\n    li.semantix-product-card .product-image-wrapper {\n      background: #fff !important;\n      background-color: #fff !important;\n      border: 0 !important;\n      outline: 0 !important;\n      box-shadow: none !important;\n    }\n\n    li.semantix-product-card .product-image-wrapper::before,\n    li.semantix-product-card .product-image-wrapper::after {\n      background: #fff !important;\n      background-color: #fff !important;\n      border: 0 !important;\n      outline: 0 !important;\n      box-shadow: none !important;\n    }\n\n    /* Product information */\n    li.semantix-product-card .info-wrapper,\n    li.semantix-product-card .steimatzky-price {\n      width: 100% !important;\n      min-width: 0 !important;\n      max-width: 100% !important;\n    }\n\n    li.semantix-product-card .product-name a {\n      overflow-wrap: anywhere;\n    }\n\n    /* Author */\n    .semantix-author:has(.product-parse:empty) {\n      display: none !important;\n    }\n\n    /* Hide formats when neither is enabled */\n    .semantix-formats:not(\n      :has(.semantix-format[data-enabled=\"true\"])\n    ) {\n      display: none !important;\n    }\n\n    /* Formats container */\n    .semantix-formats:has(\n      .semantix-format[data-enabled=\"true\"]\n    ) {\n      display: flex !important;\n      width: 100% !important;\n      min-width: 0 !important;\n      max-width: 100% !important;\n      align-items: stretch;\n      justify-content: center;\n      box-sizing: border-box;\n      font-size: 100%;\n    }\n\n    /* Disabled format */\n    .semantix-format {\n      display: none !important;\n    }\n\n    /* Enabled format */\n    .semantix-format[data-enabled=\"true\"] {\n      display: block !important;\n      flex: 1 1 50%;\n      width: 50%;\n      min-width: 0;\n      box-sizing: border-box;\n      text-align: center;\n    }\n\n    /* Only printed */\n    .semantix-formats:has(\n      > .regular_book[data-enabled=\"true\"]\n    ):not(\n      :has(> .digital_book[data-enabled=\"true\"])\n    ) > .regular_book[data-enabled=\"true\"] {\n      flex: 0 0 100%;\n      width: 100%;\n      margin-inline: auto;\n      border: 0 !important;\n    }\n\n    /* Only digital */\n    .semantix-formats:has(\n      > .digital_book[data-enabled=\"true\"]\n    ):not(\n      :has(> .regular_book[data-enabled=\"true\"])\n    ) > .digital_book[data-enabled=\"true\"] {\n      flex: 0 0 100%;\n      width: 100%;\n      margin-inline: auto;\n      border: 0 !important;\n    }\n\n    /* Both formats */\n    .semantix-formats:has(\n      > .regular_book[data-enabled=\"true\"]\n    ):has(\n      > .digital_book[data-enabled=\"true\"]\n    ) > .regular_book[data-enabled=\"true\"],\n    .semantix-formats:has(\n      > .regular_book[data-enabled=\"true\"]\n    ):has(\n      > .digital_book[data-enabled=\"true\"]\n    ) > .digital_book[data-enabled=\"true\"] {\n      flex: 0 0 50%;\n      width: 50%;\n    }\n\n    /* Divider when both formats exist */\n    .semantix-formats:has(\n      > .regular_book[data-enabled=\"true\"]\n    ):has(\n      > .digital_book[data-enabled=\"true\"]\n    ) > .digital_book[data-enabled=\"true\"] {\n      border-inline-start: 1px solid #d8d8d8;\n    }\n\n    /* Center format content */\n    .semantix-format .title,\n    .semantix-format .content,\n    .semantix-format .price,\n    .semantix-format .price-box {\n      text-align: center;\n    }\n\n    /* Club price */\n    .semantix-club-price {\n      display: none !important;\n    }\n\n    .semantix-club-price[data-enabled=\"true\"] {\n      display: block !important;\n    }\n\n    /* Hide fallback price when a format exists */\n    .semantix-formats:has(\n      .semantix-format[data-enabled=\"true\"]\n    ) ~ .semantix-product-prices {\n      display: none !important;\n    }\n\n    /* Sale label */\n    .semantix-sale-label {\n      display: none !important;\n    }\n\n    .product-item[data-on-sale=\"true\"] .semantix-sale-label {\n      display: block !important;\n    }\n\n    /* Standard and sale fallback prices */\n    .semantix-sale-price {\n      display: none !important;\n    }\n\n    .product-item[data-on-sale=\"true\"] .semantix-standard-price {\n      display: none !important;\n    }\n\n    .product-item[data-on-sale=\"true\"] .semantix-sale-price {\n      display: block !important;\n    }\n\n    /* Stock status */\n    .semantix-outofstock {\n      display: none !important;\n    }\n\n    .product-item[data-stock-status=\"outofstock\"]\n    .semantix-outofstock,\n    .product-item[data-stock-status=\"out of stock\"]\n    .semantix-outofstock {\n      display: block !important;\n    }\n  </style>\n\n  <span class=\"product_category_scrollto\"\n        id=\"product_digital_{{offerId}}_pos\">\n  </span>\n\n  <div class=\"product details product-item-details_{{offerId}}\">\n    <div class=\"product-wrapper\">\n\n      <div dir=\"ltr\"\n           lang=\"en\"\n           class=\"product-digital-is_book product-is_book\">\n        1\n      </div>\n\n      <!-- Product image -->\n      <div class=\"image-wrapper\">\n\n        <div class=\"image\">\n          <div class=\"product-item-photo-shop\">\n\n            <a href=\"{{url}}\"\n               rel=\"nofollow\"\n               class=\"action product_link\"\n               tabindex=\"0\">\n\n              <span class=\"product-item-image product-image-container\">\n                <span class=\"product-image-wrapper\">\n\n                  <img class=\"product-image-photo\"\n                       src=\"{{image}}\"\n                       alt=\"{{name}}\">\n\n                </span>\n              </span>\n\n            </a>\n\n          </div>\n        </div>\n\n        <!-- Stock status -->\n        <div class=\"outofstock semantix-outofstock\">\n          <a href=\"{{url}}\"\n             class=\"action product_link\"\n             tabindex=\"-1\"\n             title=\"{{name}}\">\n\n            <div dir=\"rtl\"\n                 class=\"product-digital-stampa_outofstock product_stampa_outofstock\"\n                 product_outofstock=\"true\">\n              חסר זמנית\n            </div>\n\n          </a>\n        </div>\n\n        <div class=\"product-item-ratings\"></div>\n\n\n      </div>\n\n      <!-- Product information -->\n      <div class=\"info-wrapper\">\n\n\n        <div class=\"stampa\"></div>\n\n        <!-- Product name -->\n        <div class=\"name\">\n          <div dir=\"rtl\"\n               lang=\"he\"\n               class=\"product-digital-name product-name\">\n\n            <a href=\"{{url}}\"\n               class=\"action product_link\"\n               title=\"{{name}}\">\n              {{name}}\n            </a>\n\n          </div>\n        </div>\n\n        <div class=\"steimatzky-price\">\n\n          <!-- Author -->\n          <div class=\"author semantix-author\">\n            <div class=\"product-page-parse product-parse\">\n              {{author}}\n            </div>\n          </div>\n\n          <!-- Printed and digital formats -->\n          <div class=\"options_book rentable kindle semantix-formats\"\n               data-pid=\"{{id}}\">\n\n            <!-- Printed -->\n            <div class=\"regular_book semantix-format\"\n                 data-enabled=\"{{specialLabel.printed.enabled}}\"\n                 tabindex=\"0\">\n\n              <div class=\"title\">\n                מודפס\n              </div>\n\n              <div class=\"stampa-sale\"></div>\n\n              <div class=\"sale-comment\">\n                <div dir=\"ltr\"\n                     lang=\"en\"\n                     class=\"product-digital-sale_comment product-sale_comment empty\"\n                     style=\"display: none;\">\n                </div>\n              </div>\n\n              <div class=\"content\">\n                <div class=\"price\">\n\n                  <div class=\"price-box price-final_price\"\n                       data-role=\"priceBox\">\n\n                    <span class=\"normal-price\">\n                      <span class=\"price-container price-final_price tax\">\n\n                        <span class=\"price-label\">\n                          מחיר מוצר\n                        </span>\n\n                        <span class=\"price-wrapper\"\n                              data-price-amount=\"{{specialLabel.printed.value}}\"\n                              data-price-type=\"finalPrice\">\n\n                          <span class=\"price\">\n                            {{specialLabel.printed.value}}\n                          </span>\n\n                        </span>\n                      </span>\n                    </span>\n\n                  </div>\n\n                  <!-- Printed club price -->\n                  <div class=\"product-category-tier_price_5\n                              product-tier_price\n                              product-tier_price_5\n                              semantix-club-price\"\n                       data-enabled=\"{{specialLabel.printed.club.enabled}}\">\n\n                    <a href=\"{{url}}\"\n                       class=\"action product_link\"\n                       title=\"{{name}}\">\n\n                      <span class=\"label\">\n                        <span>מועדון:</span>\n                      </span>\n\n                      <span class=\"price\">\n                        <span>\n                          {{specialLabel.printed.club.value}}\n                        </span>\n                      </span>\n\n                    </a>\n                  </div>\n\n                </div>\n              </div>\n            </div>\n\n            <!-- Digital -->\n            <div class=\"digital_book semantix-format\"\n                 data-enabled=\"{{specialLabel.digital.enabled}}\"\n                 tabindex=\"0\">\n\n              <div class=\"title\">\n                דיגיטלי\n              </div>\n\n              <div class=\"stampa-sale\"></div>\n\n              <div class=\"sale-comment\">\n                <div dir=\"ltr\"\n                     lang=\"en\"\n                     class=\"product-digital-sale_comment product-sale_comment empty\"\n                     style=\"display: none;\">\n                </div>\n              </div>\n\n              <div class=\"content\">\n                <div class=\"price\">\n\n                  <div class=\"price-box price-final_price\"\n                       data-role=\"priceBox\">\n\n                    <span class=\"normal-price\">\n                      <span class=\"price-container price-final_price tax\">\n\n                        <span class=\"price-label\">\n                          מחיר מוצר\n                        </span>\n\n                        <span class=\"price-wrapper\"\n                              data-price-amount=\"{{specialLabel.digital.value}}\"\n                              data-price-type=\"finalPrice\">\n\n                          <span class=\"price\">\n                            {{specialLabel.digital.value}}\n                          </span>\n\n                        </span>\n                      </span>\n                    </span>\n\n                  </div>\n\n                  <!-- Digital club price -->\n                  <div class=\"product-category-tier_price_5\n                              product-tier_price\n                              product-tier_price_5\n                              semantix-club-price\"\n                       data-enabled=\"{{specialLabel.digital.club.enabled}}\">\n\n                    <a href=\"{{url}}\"\n                       class=\"action product_link\"\n                       title=\"{{name}}\">\n\n                      <span class=\"label\">\n                        <span>מועדון:</span>\n                      </span>\n\n                      <span class=\"price\">\n                        <span>\n                          {{specialLabel.digital.club.value}}\n                        </span>\n                      </span>\n\n                    </a>\n                  </div>\n\n                </div>\n              </div>\n            </div>\n\n          </div>\n\n          <!-- Fallback prices -->\n          <div class=\"semantix-product-prices\">\n\n            <!-- Standard price -->\n            <div class=\"price semantix-standard-price\"\n                 tabindex=\"0\">\n\n              <div class=\"price-box price-final_price\"\n                   data-role=\"priceBox\">\n\n                <span class=\"normal-price\">\n                  <span class=\"price-container price-final_price tax\">\n\n                    <span class=\"price-label\">\n                      מחיר מוצר\n                    </span>\n\n                    <span class=\"price-wrapper\"\n                          data-price-amount=\"{{price}}\"\n                          data-price-type=\"finalPrice\">\n\n                      <span class=\"price\">\n                        {{price}}&nbsp;₪\n                      </span>\n\n                    </span>\n                  </span>\n                </span>\n\n              </div>\n            </div>\n\n            <!-- Sale price -->\n            <div class=\"price semantix-sale-price\"\n                 tabindex=\"0\">\n\n              <div class=\"price-box has_special_price price-final_price\"\n                   data-role=\"priceBox\">\n\n                <span class=\"normal-price\">\n                  <span class=\"price-container price-final_price tax\">\n\n                    <span class=\"price-label\">\n                      מחיר מוצר\n                    </span>\n\n                    <span class=\"price-wrapper\"\n                          data-price-amount=\"{{salePrice}}\"\n                          data-price-type=\"finalPrice\">\n\n                      <span class=\"price\">\n                        {{salePrice}}&nbsp;₪\n                      </span>\n\n                    </span>\n                  </span>\n                </span>\n\n                <span class=\"old-price sly-old-price\">\n                  <span class=\"price-container price-final_price tax\">\n\n                    <span class=\"price-label\">\n                      מחיר רגיל\n                    </span>\n\n                    <span class=\"price-wrapper\"\n                          data-price-amount=\"{{price}}\"\n                          data-price-type=\"oldPrice\">\n\n                      <span class=\"price\">\n                        {{price}}&nbsp;₪\n                      </span>\n\n                    </span>\n                  </span>\n                </span>\n\n              </div>\n            </div>\n\n          </div>\n        </div>\n\n        <div class=\"additional\">\n          <div dir=\"ltr\"\n               lang=\"en\"\n               class=\"product-digital-additional_status product-additional_status empty\"\n               style=\"display: none;\">\n          </div>\n        </div>\n\n      </div>\n    </div>\n  </div>\n</li>",
+  "useCustomTemplate": true,
+  "map": {
+   "titleSelector": "",
+   "priceSelector": "",
+   "imageSelector": "",
+   "linkSelector": ""
+  },
+  "cleanupSelectors": [],
+  "disableAddToCart": true,
+  "disablePostFix": false
+ },
+ "behavior": {
+  "injectPosition": "prepend",
+  "injectCount": 6,
+  "fadeMs": 260,
+  "loaderMinMs": 450,
+  "waitForDomMs": 8000,
+  "loader": true
+ },
+ "consent": {
+  "enabled": false,
+  "storageKey": "semantix_consent_v3",
+  "logoUrl": "https://semantix-ai.com/powered.png",
+  "title": "🍪 חיפוש מותאם אישית",
+  "text": "מאשרים ל־Semantix לשמור סשן לשיפור התוצאות? (בלי אישור עדיין תראה תוצאות חכמות, פשוט בלי session)",
+  "acceptText": "כן, אשר",
+  "declineText": "לא, תודה",
+  "zIndex": 1000000
+ },
+ "clickTracking": {
+  "enabled": true,
+  "trackNativeClicks": true,
+  "addToCartSelector": "#product-addtocart-button, .tocart",
+  "universalMode": true,
+  "universalLinkSelector": "a.product_link",
+  "forceNavDelay": true,
+  "forceNavDelayMs": 80,
+  "queueKey": "semantix_click_q_v1",
+  "queueMax": 25,
+  "cartInterceptor": {
+   "enabled": true,
+   "urlPatterns": [
+    "/checkout/cart/add"
+   ],
+   "checkoutPatterns": [
+    "/checkout/",
+    "/onepage/"
+   ],
+   "productIdField": "product",
+   "quantityField": "qty"
+  }
+ },
+ "placeholderRotate": {
+  "enabled": true,
+  "placeholders": [],
+  "intervalMs": 2400,
+  "fadeMs": 220,
+  "startDelayMs": 600,
+  "pauseOnFocus": true,
+  "onlyIfEmpty": true,
+  "textColor": "#6b7280"
+ },
+ "features": {
+  "rerankBoost": false,
+  "injectIntoGrid": false,
+  "zeroReplace": true,
+  "disabled": false,
+  "shadowMode": false,
+  "fullReplace": true,
+  "autocomplete": true
+ },
+ "abTests": {},
+ "sessionModes": {},
+ "texts": {
+  "loader": ""
+ },
+ "branding": {
+  "logoUrl": "https://semantix-ai.com/powered.png",
+  "loadingText": "Semantix AI מחפש עבורך...",
+  "logoSize": 120,
+  "showLogo": false
+ },
+ "skeleton": {
+  "loadingText": "Loading AI recommendations..."
+ },
+ "autocompleteFooter": {
+  "enabled": false,
+  "text": "מופעל על ידי Semantix AI ✨",
+  "selector": ".autocomplete-dropdown",
+  "fontSize": "13px"
+ },
+ "aiBadge": {
+  "enabled": false,
+  "text": "AI",
+  "position": "top-right",
+  "backgroundColor": "rgba(139, 92, 246, 0.1)",
+  "textColor": "#8b5cf6",
+  "borderColor": "#8b5cf6",
+  "borderWidth": "1px",
+  "borderStyle": "solid",
+  "borderRadius": "8px",
+  "fontSize": "11px",
+  "fontWeight": "600",
+  "padding": "3px 8px",
+  "boxShadow": "0 4px 12px rgba(139, 92, 246, 0.25)",
+  "zIndex": 10
+ },
+ "debug": {
+  "enabled": true
+ },
+ "zero": {
+  "replaceNoResultsText": "מחפש תוצאות חכמות...",
+  "replaceNoResultsSelector": "",
+  "columns": {
+   "desktop": 5
+  }
+ },
+ "replace": {
+  "searchPath": "^/catalogsearch/result",
+  "hide": [
+   "#categoriesTree",
+   "div.layered-navigation",
+   "div.load_prev_wrapper",
+   "div.load_next_wrapper"
+  ],
+  "limit": 24,
+  "autoLoadMore": true,
+  "loadingMoreText": "טוען עוד…"
+ },
+ "autocomplete": {
+  "input": "#header-search-input",
+  "hide": [
+   "#search_autocomplete",
+   "div.search_autocomplete",
+   "div.search_autocomplete_wrap"
+  ],
+  "minChars": 2,
+  "display": "grid",
+  "gridLimit": 10,
+  "debounceMs": 250,
+  "root": "#maincontent",
+  "gridTag": "ul",
+  "gridClass": "products list items product-items",
+  "gridWrapClass": "products wrapper grid products-grid",
+  "title": "תוצאות חיפוש עבור: '{q}'",
+  "titleClass": "page-title"
+ },
+ "addToCart": {
+  "mode": "off"
+ }
+}

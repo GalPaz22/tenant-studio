@@ -1,0 +1,115 @@
+.flickity-enabled {
+    position: relative;
+}
+.flickity-enabled:focus {
+    outline: 0;
+}
+.flickity-viewport {
+    overflow: hidden;
+    position: relative;
+    height: 100%;
+}
+.flickity-slider {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+.flickity-enabled.is-draggable {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+.flickity-enabled.is-draggable .flickity-viewport {
+    cursor: move;
+    cursor: grab;
+}
+.flickity-enabled.is-draggable .flickity-viewport.is-pointer-down {
+    cursor: grabbing;
+}
+.flickity-button {
+    position: absolute;
+    background: none;
+    outline: none;
+    border: none;
+    color: rgb(var(--color-background));
+    padding: 0;
+    z-index: 6;
+    outline: none;
+}
+.flickity-button:focus {
+    outline: none;
+}
+.flickity-button:hover {
+    color: rgb(var(--color-foreground));
+    cursor: pointer;
+}
+.flickity-button:active {
+    opacity: 0.6;
+}
+.flickity-button:disabled {
+    opacity: 0.3;
+    cursor: auto;
+    pointer-events: none;
+}
+.flickity-button-icon {
+    fill: currentColor;
+}
+.flickity-prev-next-button {
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+        -ms-transform: translateY(-50%);
+            transform: translateY(-50%);
+}
+.flickity-prev-next-button.previous {
+    left: 10px;
+}
+.flickity-prev-next-button.next {
+    right: 10px;
+}
+.flickity-rtl .flickity-prev-next-button.previous {
+    left: auto;
+    right: 10px;
+}
+.flickity-rtl .flickity-prev-next-button.next {
+    right: auto;
+    left: 10px;
+}
+.flickity-prev-next-button .flickity-button-icon {
+    display: block;
+    height: 1rem;
+    width: auto;
+    margin: 0 auto;
+}
+.flickity-page-dots {
+    position: absolute;
+    width: 100%;
+    bottom: 0.8rem;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-align: center;
+    line-height: 1;
+    z-index: 5;
+}
+@media screen and (min-width: 750px) {
+    .flickity-page-dots {
+        bottom: 1.5rem;
+    }
+}
+.flickity-rtl .flickity-page-dots {
+    direction: rtl;
+}
+.flickity-page-dots .dot {
+    display: inline-block;
+    width: 1rem;
+    height: 1rem;
+    margin: 0 0.6rem;
+    background: none;
+    border: 1px solid rgb(var(--color-background));
+    border-radius: 50%;
+    cursor: pointer;
+}
+.flickity-page-dots .dot.is-selected {
+    background: rgb(var(--color-background));
+}

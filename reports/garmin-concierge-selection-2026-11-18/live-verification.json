@@ -1,0 +1,181 @@
+{
+  "at": "2026-11-18T09:48:03.570Z",
+  "revision": "bdffa49fced835efc2d554255cb9bfe25654869e38fd772d2e0925ee2ee826c2",
+  "probes": [
+    {
+      "message": "את כל דגמי טעינה סולארית",
+      "status": 200,
+      "reply": "הנה מבחר דגמי הגארמין עם טעינה סולארית הזמינים כרגע בחנות, מסדרות Instinct, Fenix, Enduro ו-Tactix. אפשר לצמצם את החיפוש לפי סדרה או תקציב אם תרצה.",
+      "products": [
+        {
+          "product_id": "5698",
+          "name": "Instinct® 2X Solar",
+          "price": 1399,
+          "in_stock": true,
+          "url": "https://www.garmin.co.il/product/instinct-2x-solar/",
+          "image": "https://www.garmin.co.il/wp-content/uploads/2024/07/Instinct-2X-Solar-.jpg"
+        },
+        {
+          "product_id": "5636",
+          "name": "שעון ספורט חכם - Instinct® 2X Solar - Tactical Edition",
+          "price": 1599,
+          "in_stock": true,
+          "url": "https://www.garmin.co.il/product/instinct-2x-solar-tactical-edition/",
+          "image": "https://www.garmin.co.il/wp-content/uploads/2024/07/Instinct-2X-Solar-tactical-2.jpg"
+        },
+        {
+          "product_id": "22794",
+          "name": "שעון ספורט חכם tactix® 8 – Solar  | 51mm",
+          "price": 6299,
+          "in_stock": true,
+          "url": "https://www.garmin.co.il/product/9d-tactix-8-solar-51mm/",
+          "image": "https://www.garmin.co.il/wp-content/uploads/2025/03/51-mm-Solar_clean.jpg"
+        },
+        {
+          "product_id": "30123",
+          "name": "Instinct® 3 Tactical Edition Solar | 45mm Black",
+          "price": 1699,
+          "in_stock": true,
+          "url": "https://www.garmin.co.il/product/instinct-3-tactical-solar-45mm-black/",
+          "image": "https://www.garmin.co.il/wp-content/uploads/2025/05/instinct3_45mm_tactical_Solar_black7.jpg"
+        },
+        {
+          "product_id": "5672",
+          "name": "שעון ספורט fēnix® 7X Pro – Sapphire Solar Edition | 51mm",
+          "price": 3249,
+          "in_stock": true,
+          "url": "https://www.garmin.co.il/product/fenix-7s-pro-sapphire-solar-edition-2/",
+          "image": "https://www.garmin.co.il/wp-content/uploads/2024/07/fenix7XPro_HR_2000.27.png"
+        },
+        {
+          "product_id": "8367",
+          "name": "Enduro™ 3",
+          "price": 3599,
+          "in_stock": true,
+          "url": "https://www.garmin.co.il/product/010-02751-01h/",
+          "image": "https://www.garmin.co.il/wp-content/uploads/2024/09/010-02751-01H-1.png"
+        },
+        {
+          "product_id": "17943",
+          "name": "Instinct® 3 Solar | 50mm Black with Charcoal Band",
+          "price": 1699,
+          "in_stock": true,
+          "url": "https://www.garmin.co.il/product/instinct-3-solar-50mm_black_charcoal/",
+          "image": "https://www.garmin.co.il/wp-content/uploads/2025/01/010-02935-00H.png"
+        },
+        {
+          "product_id": "30121",
+          "name": "Instinct® 3 Tactical Edition Solar | 50mm Black with Charcoal",
+          "price": 1899,
+          "in_stock": true,
+          "url": "https://www.garmin.co.il/product/instinct-3-tactical-edition-solar-50mm-black-with-charcoal/",
+          "image": "https://www.garmin.co.il/wp-content/uploads/2025/05/instinct3_50mm_tactical_Solar2.jpg"
+        },
+        {
+          "product_id": "7571",
+          "name": "שעון ספורט fēnix® 8 – 47mm Sapphire Solar TITANIUM",
+          "price": 3899,
+          "in_stock": true,
+          "url": "https://www.garmin.co.il/product/fenix-8-47mm-sapphire-solar-titanium/",
+          "image": "https://www.garmin.co.il/wp-content/uploads/2024/08/010-02906-11H-4.jpg"
+        },
+        {
+          "product_id": "7594",
+          "name": "שעון ספורט fēnix® 8 – 51mm Sapphire Solar TITANIUM",
+          "price": 4299,
+          "in_stock": true,
+          "url": "https://www.garmin.co.il/product/fenix-8-51mm-sapphire-solar-titanium-2/",
+          "image": "https://www.garmin.co.il/wp-content/uploads/2024/08/010-02907-11H-1.png"
+        }
+      ]
+    },
+    {
+      "message": "תראה לי את כל השעונים עם טעינה סולארית",
+      "status": 200,
+      "reply": "הנה מבחר שעוני הגארמין המשלבים טעינה סולארית להארכת חיי הסוללה:",
+      "products": [
+        {
+          "product_id": "5698",
+          "name": "Instinct® 2X Solar",
+          "price": 1399,
+          "in_stock": true,
+          "url": "https://www.garmin.co.il/product/instinct-2x-solar/",
+          "image": "https://www.garmin.co.il/wp-content/uploads/2024/07/Instinct-2X-Solar-.jpg"
+        },
+        {
+          "product_id": "5636",
+          "name": "שעון ספורט חכם - Instinct® 2X Solar - Tactical Edition",
+          "price": 1599,
+          "in_stock": true,
+          "url": "https://www.garmin.co.il/product/instinct-2x-solar-tactical-edition/",
+          "image": "https://www.garmin.co.il/wp-content/uploads/2024/07/Instinct-2X-Solar-tactical-2.jpg"
+        },
+        {
+          "product_id": "22794",
+          "name": "שעון ספורט חכם tactix® 8 – Solar  | 51mm",
+          "price": 6299,
+          "in_stock": true,
+          "url": "https://www.garmin.co.il/product/9d-tactix-8-solar-51mm/",
+          "image": "https://www.garmin.co.il/wp-content/uploads/2025/03/51-mm-Solar_clean.jpg"
+        },
+        {
+          "product_id": "30123",
+          "name": "Instinct® 3 Tactical Edition Solar | 45mm Black",
+          "price": 1699,
+          "in_stock": true,
+          "url": "https://www.garmin.co.il/product/instinct-3-tactical-solar-45mm-black/",
+          "image": "https://www.garmin.co.il/wp-content/uploads/2025/05/instinct3_45mm_tactical_Solar_black7.jpg"
+        },
+        {
+          "product_id": "5672",
+          "name": "שעון ספורט fēnix® 7X Pro – Sapphire Solar Edition | 51mm",
+          "price": 3249,
+          "in_stock": true,
+          "url": "https://www.garmin.co.il/product/fenix-7s-pro-sapphire-solar-edition-2/",
+          "image": "https://www.garmin.co.il/wp-content/uploads/2024/07/fenix7XPro_HR_2000.27.png"
+        },
+        {
+          "product_id": "8367",
+          "name": "Enduro™ 3",
+          "price": 3599,
+          "in_stock": true,
+          "url": "https://www.garmin.co.il/product/010-02751-01h/",
+          "image": "https://www.garmin.co.il/wp-content/uploads/2024/09/010-02751-01H-1.png"
+        },
+        {
+          "product_id": "17943",
+          "name": "Instinct® 3 Solar | 50mm Black with Charcoal Band",
+          "price": 1699,
+          "in_stock": true,
+          "url": "https://www.garmin.co.il/product/instinct-3-solar-50mm_black_charcoal/",
+          "image": "https://www.garmin.co.il/wp-content/uploads/2025/01/010-02935-00H.png"
+        },
+        {
+          "product_id": "30121",
+          "name": "Instinct® 3 Tactical Edition Solar | 50mm Black with Charcoal",
+          "price": 1899,
+          "in_stock": true,
+          "url": "https://www.garmin.co.il/product/instinct-3-tactical-edition-solar-50mm-black-with-charcoal/",
+          "image": "https://www.garmin.co.il/wp-content/uploads/2025/05/instinct3_50mm_tactical_Solar2.jpg"
+        },
+        {
+          "product_id": "7571",
+          "name": "שעון ספורט fēnix® 8 – 47mm Sapphire Solar TITANIUM",
+          "price": 3899,
+          "in_stock": true,
+          "url": "https://www.garmin.co.il/product/fenix-8-47mm-sapphire-solar-titanium/",
+          "image": "https://www.garmin.co.il/wp-content/uploads/2024/08/010-02906-11H-4.jpg"
+        },
+        {
+          "product_id": "7594",
+          "name": "שעון ספורט fēnix® 8 – 51mm Sapphire Solar TITANIUM",
+          "price": 4299,
+          "in_stock": true,
+          "url": "https://www.garmin.co.il/product/fenix-8-51mm-sapphire-solar-titanium-2/",
+          "image": "https://www.garmin.co.il/wp-content/uploads/2024/08/010-02907-11H-1.png"
+        }
+      ]
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,282 @@
+{
+  "version": "rikushet-current-native-zero-purchases-v1",
+  "observedUntil": "2026-11-23T12:09:38.272Z",
+  "window": {
+    "observedUntil": "2026-11-23T12:09:38.272Z",
+    "matureCutoff": "2026-11-22T12:09:38.272Z",
+    "from": "2026-11-16T10:33:29.831Z"
+  },
+  "totalSemantix": {
+    "orders": 17,
+    "matchedOrderLines": 23,
+    "reportedItemValueILS": 4572.22
+  },
+  "currentNativeZero": {
+    "orders": 5,
+    "matchedOrderLines": 7,
+    "reportedItemValueILS": 1332.08,
+    "queryCount": 6,
+    "results": {
+      "orders": 2,
+      "matchedOrderLines": 2,
+      "reportedItemValueILS": 536.55
+    },
+    "typed": {
+      "orders": 3,
+      "matchedOrderLines": 5,
+      "reportedItemValueILS": 795.53
+    },
+    "terms": [
+      {
+        "query": "הוקה",
+        "orders": 1,
+        "matchedOrderLines": 1,
+        "reportedItemValueILS": 539.93,
+        "lanes": [
+          "typed"
+        ],
+        "products": [
+          "נעלי ריצה | Challenger 8 | גברים"
+        ],
+        "skus": [
+          "ta10004_001"
+        ],
+        "orderDatesIsrael": [
+          "2026-11-19"
+        ],
+        "hasSavedDeliveredSkuEvidence": false,
+        "native": {
+          "query": "הוקה",
+          "checkedAt": "2026-11-23T12:11:34.262Z",
+          "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%94%D7%95%D7%A7%D7%94",
+          "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%94%D7%95%D7%A7%D7%94",
+          "status": 200,
+          "title": "תוצאות חיפוש עבור: 'הוקה' | Rikushet",
+          "cards": 0,
+          "messages": [
+            "לא נמצאו תוצאות לחיפוש שלך :("
+          ],
+          "nativeZero": true,
+          "valid": true,
+          "products": []
+        }
+      },
+      {
+        "query": "g sh",
+        "orders": 1,
+        "matchedOrderLines": 1,
+        "reportedItemValueILS": 388.12,
+        "lanes": [
+          "results"
+        ],
+        "products": [
+          "שעון יד | ג’י-שוק | G-7900-1"
+        ],
+        "skus": [
+          "20205300904"
+        ],
+        "orderDatesIsrael": [
+          "2026-11-16"
+        ],
+        "hasSavedDeliveredSkuEvidence": false,
+        "native": {
+          "query": "g sh",
+          "checkedAt": "2026-11-23T12:11:32.425Z",
+          "url": "https://www.rikushet.co.il/catalogsearch/result/?q=g+sh",
+          "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=g+sh",
+          "status": 200,
+          "title": "תוצאות חיפוש עבור: 'g sh' | Rikushet",
+          "cards": 0,
+          "messages": [
+            "לא נמצאו תוצאות לחיפוש שלך :("
+          ],
+          "nativeZero": true,
+          "valid": true,
+          "products": []
+        }
+      },
+      {
+        "query": "תחתונים",
+        "orders": 1,
+        "matchedOrderLines": 2,
+        "reportedItemValueILS": 185.4,
+        "lanes": [
+          "typed"
+        ],
+        "products": [
+          "תחתון בוקסר ארוך | PRO | מנדף זיעה"
+        ],
+        "skus": [
+          "1803205_001"
+        ],
+        "orderDatesIsrael": [
+          "2026-11-19"
+        ],
+        "hasSavedDeliveredSkuEvidence": false,
+        "native": {
+          "query": "תחתונים",
+          "checkedAt": "2026-11-23T12:11:34.387Z",
+          "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%AA%D7%97%D7%AA%D7%95%D7%A0%D7%99%D7%9D",
+          "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%AA%D7%97%D7%AA%D7%95%D7%A0%D7%99%D7%9D",
+          "status": 200,
+          "title": "תוצאות חיפוש עבור: 'תחתונים' | Rikushet",
+          "cards": 0,
+          "messages": [
+            "לא נמצאו תוצאות לחיפוש שלך :("
+          ],
+          "nativeZero": true,
+          "valid": true,
+          "products": []
+        }
+      },
+      {
+        "query": "כפפות נורא פייס",
+        "orders": 1,
+        "matchedOrderLines": 1,
+        "reportedItemValueILS": 148.43,
+        "lanes": [
+          "results"
+        ],
+        "products": [
+          "כפפות טאץ׳ | Etip™ Recycled | יוניסקס"
+        ],
+        "skus": [
+          "vf10449_013"
+        ],
+        "orderDatesIsrael": [
+          "2026-11-17"
+        ],
+        "hasSavedDeliveredSkuEvidence": true,
+        "native": {
+          "query": "כפפות נורא פייס",
+          "checkedAt": "2026-11-23T12:11:32.673Z",
+          "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%9B%D7%A4%D7%A4%D7%95%D7%AA+%D7%A0%D7%95%D7%A8%D7%90+%D7%A4%D7%99%D7%99%D7%A1",
+          "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%9B%D7%A4%D7%A4%D7%95%D7%AA+%D7%A0%D7%95%D7%A8%D7%90+%D7%A4%D7%99%D7%99%D7%A1",
+          "status": 200,
+          "title": "תוצאות חיפוש עבור: 'כפפות נורא פייס' | Rikushet",
+          "cards": 0,
+          "messages": [
+            "לא נמצאו תוצאות לחיפוש שלך :("
+          ],
+          "nativeZero": true,
+          "valid": true,
+          "products": []
+        }
+      },
+      {
+        "query": "בננה",
+        "orders": 1,
+        "matchedOrderLines": 1,
+        "reportedItemValueILS": 43.27,
+        "lanes": [
+          "typed"
+        ],
+        "products": [
+          "ממ”ח מאונך - בננה תבור או M16"
+        ],
+        "skus": [
+          "18715700179"
+        ],
+        "orderDatesIsrael": [
+          "2026-11-16"
+        ],
+        "hasSavedDeliveredSkuEvidence": false,
+        "native": {
+          "query": "בננה",
+          "checkedAt": "2026-11-23T12:11:32.445Z",
+          "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%91%D7%A0%D7%A0%D7%94",
+          "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%91%D7%A0%D7%A0%D7%94",
+          "status": 200,
+          "title": "תוצאות חיפוש עבור: 'בננה' | Rikushet",
+          "cards": 0,
+          "messages": [
+            "לא נמצאו תוצאות לחיפוש שלך :("
+          ],
+          "nativeZero": true,
+          "valid": true,
+          "products": []
+        }
+      },
+      {
+        "query": "שק כביסנ",
+        "orders": 1,
+        "matchedOrderLines": 1,
+        "reportedItemValueILS": 26.93,
+        "lanes": [
+          "typed"
+        ],
+        "products": [
+          "שק כביסה"
+        ],
+        "skus": [
+          "18701800001"
+        ],
+        "orderDatesIsrael": [
+          "2026-11-19"
+        ],
+        "hasSavedDeliveredSkuEvidence": false,
+        "native": {
+          "query": "שק כביסנ",
+          "checkedAt": "2026-11-23T12:11:34.405Z",
+          "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%A9%D7%A7+%D7%9B%D7%91%D7%99%D7%A1%D7%A0",
+          "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%A9%D7%A7+%D7%9B%D7%91%D7%99%D7%A1%D7%A0",
+          "status": 200,
+          "title": "תוצאות חיפוש עבור: 'שק כביסנ' | Rikushet",
+          "cards": 0,
+          "messages": [
+            "לא נמצאו תוצאות לחיפוש שלך :("
+          ],
+          "nativeZero": true,
+          "valid": true,
+          "products": []
+        }
+      }
+    ]
+  },
+  "separatelyUnclassifiedRedirects": [
+    {
+      "query": "גרביים",
+      "finalUrl": "https://www.rikushet.co.il/%D7%97%D7%99%D7%99%D7%9C%D7%99%D7%9D/%D7%97%D7%99%D7%99%D7%9C/%D7%92%D7%A8%D7%91%D7%99%D7%99%D7%9D",
+      "cards": 0,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "reportedItemValueILS": 51
+    },
+    {
+      "query": "טבע נאות",
+      "finalUrl": "https://www.rikushet.co.il/%D7%9E%D7%95%D7%AA%D7%92%D7%99%D7%9D/%D7%98%D7%91%D7%A2-%D7%A0%D7%90%D7%95%D7%AA",
+      "cards": 24,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "reportedItemValueILS": 328.93
+    },
+    {
+      "query": "כובע",
+      "finalUrl": "https://www.rikushet.co.il/%D7%94%D7%9C%D7%91%D7%A9%D7%94/%D7%94%D7%9C%D7%91%D7%A9%D7%94-%D7%AA%D7%97%D7%AA%D7%95%D7%A0%D7%94/%D7%9B%D7%95%D7%91%D7%A2%D7%99%D7%9D-%D7%A6%D7%A2%D7%99%D7%A4%D7%99%D7%9D-%D7%95%D7%9B%D7%A4%D7%A4%D7%95%D7%AA",
+      "cards": 0,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "reportedItemValueILS": 21.29
+    }
+  ],
+  "nativeArmPurchasesOnCurrentZeroQueries": [
+    {
+      "query": "כירת גז",
+      "product": "כירת גז ניידת",
+      "value": 81.2
+    }
+  ],
+  "incrementalRevenue": null,
+  "method": "Exact product-SKU evidence: recorded Semantix click -> same browser, visit, search and experiment arm -> matching completed order item within 24 hours. Item values are proportionally capped to order total. Only contexts with 24-hour follow-up. Original Magento HTML replay on 23 November 2026; only explicit zero-search messages with no product cards qualify. Native category redirects kept separate.",
+  "limitations": [
+    "Current native zero is not an immutable snapshot of native results at purchase time or evidence the purchase would not otherwise have happened.",
+    "No native zero flag in historical native query records and no zero-search collection found.",
+    "Reported merchandise values are not payment-ledger-verified net revenue; no unrelated basket items or shipping credited.",
+    "Typed selections were not submitted full searches; original full-query replay is an alternative route comparison.",
+    "g sh has a tracked Semantix click and matching order SKU but no preserved historical delivered-product list.",
+    "Native arm itself has a purchase for כירת גז despite its current zero-results state; it is excluded from Semantix recovery."
+  ]
+}

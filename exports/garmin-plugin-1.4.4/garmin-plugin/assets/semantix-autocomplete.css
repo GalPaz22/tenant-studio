@@ -1,0 +1,251 @@
+/* Semantix Autocomplete dropdown.
+   Width / max-height / offset are set inline from the admin settings;
+   everything else is styling you can override in your theme. */
+
+.semantix-ac-dropdown {
+	position: absolute !important;
+	z-index: 100000 !important;
+	top: 100% !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	box-sizing: border-box !important;
+	font-family: inherit;
+	
+	/* Reset positioning & handle alignment relative to search bar container */
+	left: 0 !important;
+	right: auto !important;
+	bottom: auto !important;
+	transform: none !important;
+	max-width: calc(100vw - 20px) !important;
+	min-width: 320px !important;
+	height: auto !important;
+	
+	/* Replicating the outer container: the visible styling is on .semantix-ac-results-holder */
+	background: transparent !important;
+	border: none !important;
+	box-shadow: none !important;
+}
+
+/* Align right in RTL */
+[dir="rtl"] .semantix-ac-dropdown {
+	right: 0 !important;
+	left: auto !important;
+}
+
+/* Outer holder matches standard Jet AJAX search dropdown look */
+.semantix-ac-results-holder {
+	background: #fff;
+	border: 1px solid #e2e8f0;
+	border-radius: 8px;
+	box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+	overflow: hidden;
+	box-sizing: border-box;
+}
+
+/* Header row styling */
+.semantix-ac-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 12px 16px;
+	border-bottom: 1px solid #f1f5f9;
+	cursor: default;
+	box-sizing: border-box;
+}
+
+.semantix-ac-q {
+	font-weight: 700;
+	font-size: 15px;
+	color: #0f172a;
+}
+
+.semantix-ac-h {
+	font-size: 12px;
+	color: #64748b;
+	font-weight: 500;
+}
+
+/* Results list */
+.semantix-ac-results-list {
+	overflow-y: auto;
+	overflow-x: hidden;
+	box-sizing: border-box;
+	-webkit-overflow-scrolling: touch;
+}
+
+/* Custom premium scrollbars for the results list */
+.semantix-ac-results-list::-webkit-scrollbar {
+	width: 6px;
+}
+
+.semantix-ac-results-list::-webkit-scrollbar-track {
+	background: transparent;
+}
+
+.semantix-ac-results-list::-webkit-scrollbar-thumb {
+	background: #cbd5e1;
+	border-radius: 3px;
+}
+
+.semantix-ac-results-list::-webkit-scrollbar-thumb:hover {
+	background: #94a3b8;
+}
+
+/* Force vertical column stack layout and prevent horizontal theme slider style override */
+.semantix-ac-results-list-inner {
+	display: flex !important;
+	flex-direction: column !important;
+	transform: none !important;
+	width: auto !important;
+	height: auto !important;
+}
+
+/* Individual suggestion items */
+.semantix-ac-item.jet-ajax-search__results-item {
+	box-sizing: border-box !important;
+	border-bottom: 1px solid #f1f5f9 !important;
+	transition: background-color 0.15s ease !important;
+}
+
+.semantix-ac-item.jet-ajax-search__results-item:last-child {
+	border-bottom: none !important;
+}
+
+.semantix-ac-item.jet-ajax-search__results-item:hover,
+.semantix-ac-item.jet-ajax-search__results-item.is-active {
+	background-color: #f8fafc !important;
+}
+
+/* Link wrapper inside item */
+.semantix-ac-item-link.jet-ajax-search__item-link {
+	display: flex !important;
+	align-items: center !important;
+	gap: 16px !important;
+	padding: 12px 16px !important;
+	text-decoration: none !important;
+	color: #0f172a !important;
+	box-sizing: border-box !important;
+	direction: inherit !important;
+	width: 100% !important;
+}
+
+/* Thumbnail image wrapper */
+.semantix-ac-img-wrapper.jet-ajax-search__item-thumbnail {
+	width: 56px !important;
+	height: 56px !important;
+	flex: 0 0 56px !important;
+	display: flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	overflow: hidden !important;
+	border-radius: 6px !important;
+	background: #f8fafc !important;
+	padding: 2px !important;
+	box-sizing: border-box !important;
+	border: 1px solid #e2e8f0 !important;
+}
+
+.semantix-ac-img.jet-ajax-search__item-thumbnail-img {
+	max-width: 100% !important;
+	max-height: 100% !important;
+	object-fit: contain !important;
+	display: block !important;
+	width: auto !important;
+	height: auto !important;
+}
+
+/* Content block (title + price stacked) */
+.semantix-ac-text.jet-ajax-search__item-content-wrapper {
+	flex: 1 1 auto !important;
+	display: flex !important;
+	flex-direction: column !important;
+	justify-content: center !important;
+	gap: 4px !important;
+	min-width: 0 !important;
+	text-align: inherit !important;
+}
+
+.semantix-ac-title.jet-ajax-search__item-title {
+	font-weight: 700 !important;
+	font-size: 14px !important;
+	color: #1e293b !important;
+	line-height: 1.4 !important;
+	overflow: hidden !important;
+	text-overflow: ellipsis !important;
+	display: -webkit-box !important;
+	-webkit-line-clamp: 2 !important;
+	-webkit-box-orient: vertical !important;
+	white-space: normal !important;
+}
+
+/* Price element styling */
+.semantix-ac-price.jet-ajax-search__item-price {
+	font-weight: 700 !important;
+	font-size: 13px !important;
+	color: #64748b !important;
+	white-space: nowrap !important;
+	margin-top: 2px !important;
+}
+
+.semantix-ac-price.jet-ajax-search__item-price .woocommerce-Price-amount {
+	font-weight: 700 !important;
+	color: #0f172a !important;
+}
+
+.semantix-ac-price.jet-ajax-search__item-price .woocommerce-Price-currencySymbol {
+	margin-inline-end: 2px !important;
+}
+
+/* Sale items: a small version of the product cards' corner "מבצע" badge on the
+   thumbnail, and the sale price in bold next to the regular price struck through. */
+.semantix-ac-img-wrapper.jet-ajax-search__item-thumbnail {
+	position: relative !important;
+}
+
+.semantix-ac-sale-badge {
+	position: absolute !important;
+	top: 3px !important;
+	right: 0 !important;
+	z-index: 1 !important;
+	display: inline-flex !important;
+	align-items: center !important;
+	height: 14px !important;
+	padding: 0 3px 0 8px !important;
+	background: #86cdf2 !important;
+	color: #000 !important;
+	font-size: 9px !important;
+	font-weight: 700 !important;
+	line-height: 1 !important;
+	white-space: nowrap !important;
+	-webkit-clip-path: polygon( 0 0, 100% 0, 100% 100%, 5px 100% ) !important;
+	clip-path: polygon( 0 0, 100% 0, 100% 100%, 5px 100% ) !important;
+}
+
+.semantix-ac-price.jet-ajax-search__item-price ins {
+	text-decoration: none !important;
+	background: none !important;
+}
+
+.semantix-ac-price.jet-ajax-search__item-price del {
+	text-decoration: line-through !important;
+	margin-inline-end: 6px !important;
+}
+
+.semantix-ac-price.jet-ajax-search__item-price del .woocommerce-Price-amount,
+.semantix-ac-price.jet-ajax-search__item-price del .woocommerce-Price-currencySymbol {
+	color: #b2b2b2 !important;
+	font-weight: 400 !important;
+}
+
+/* ---- Rotating search placeholder (semantix-placeholder.js) ----
+   The example search fades out, changes, and fades back in. */
+input.semantix-ph::placeholder,
+textarea.semantix-ph::placeholder { opacity: 1; transition: opacity .35s ease; }
+input.semantix-ph::-webkit-input-placeholder { opacity: 1; transition: opacity .35s ease; }
+input.semantix-ph.semantix-ph-out::placeholder,
+textarea.semantix-ph.semantix-ph-out::placeholder { opacity: 0; }
+input.semantix-ph.semantix-ph-out::-webkit-input-placeholder { opacity: 0; }
+
+@media ( prefers-reduced-motion: reduce ) {
+	input.semantix-ph::placeholder, textarea.semantix-ph::placeholder { transition: none; }
+}

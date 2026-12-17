@@ -4,7 +4,7 @@ import {randomUUID} from 'node:crypto';
 // full project files (they can exceed 100MB). The meta records the project file's mtime and is rebuilt when stale.
 export function metaOf(p){
  return {id:p.id,url:p.url,platform:p.platform,name:p.name,status:p.status,revision:p.revisions?.length||0,products:p.productCards?.length||0,existing:!!p.existingClient,updatedAt:p.updatedAt,
-  username:p.existingClient?.username||null,dbName:p.existingClient?.dbName||null,tagging:!!p.tagging,sync:p.sync||null,feed:p.shopifyFeed||null,pixel:p.shopifyPixel?.settingsHash||null,pendingSyncEvents:p.pendingSyncEvents?.length||0,latestBuildId:p.latestBuildId||null,buildRunId:p.buildRunId||null,crawler:p.crawler||null,siteCrawl:p.siteCrawl||null,scraper:p.scraper||null,siteCrawlPages:p.siteCrawl?.pages||0,concierge:p.concierge?.enabled===true,labels:p.labelScanAuto?{every:p.labelScanAuto.everyHours,at:p.labelScan?.scannedAt||null}:null};
+  username:p.existingClient?.username||null,dbName:p.existingClient?.dbName||null,tagging:!!p.tagging,sync:p.sync||null,feed:p.shopifyFeed||null,pixel:p.shopifyPixel?.settingsHash||null,pendingSyncEvents:p.pendingSyncEvents?.length||0,latestBuildId:p.latestBuildId||null,nativeCards:p.nativeCards||null,buildRunId:p.buildRunId||null,crawler:p.crawler||null,siteCrawl:p.siteCrawl||null,scraper:p.scraper||null,siteCrawlPages:p.siteCrawl?.pages||0,concierge:p.concierge?.enabled===true,labels:p.labelScanAuto?{every:p.labelScanAuto.everyHours,at:p.labelScan?.scannedAt||null}:null};
 }
 const LIST_FIELDS=['id','url','platform','name','status','revision','products','existing','updatedAt'];
 // Parsing a large project costs about three times its file size in heap (a 400MB file takes ~1.2GB), so overlapping

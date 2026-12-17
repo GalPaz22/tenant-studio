@@ -1,0 +1,77 @@
+[
+  {
+    "title": "רינג לייט תאורה עוצמתי 29 ס\"מ הנפתח עד גובה של 1.68 מטר | שיפי ישראל",
+    "requestedUrl": "https://shipi.co.il/product/%d7%a8%d7%99%d7%a0%d7%92-%d7%9c%d7%99%d7%99%d7%98-%d7%aa%d7%90%d7%95%d7%a8%d7%94-%d7%a2%d7%95%d7%a6%d7%9e%d7%aa%d7%99-29-%d7%a1%d7%9e",
+    "status": 200,
+    "finalUrl": "https://shipi.co.il/product/%d7%a8%d7%99%d7%a0%d7%92-%d7%9c%d7%99%d7%99%d7%98-%d7%aa%d7%90%d7%95%d7%a8%d7%94-%d7%a2%d7%95%d7%a6%d7%9e%d7%aa%d7%99-29-%d7%a1%d7%9e",
+    "canonical": "https://shipi.co.il/product/רינג-לייט-תאורה-עוצמתי-29-סמ",
+    "products": [],
+    "cartButton": 0
+  },
+  {
+    "title": "כיסוי לאייפון 14 מקורי חום אדמדם עור תומך MagSafe",
+    "requestedUrl": "https://shipi.co.il/product/%d7%9b%d7%99%d7%a1%d7%95%d7%99-%d7%9c%d7%90%d7%99%d7%99%d7%a4%d7%95%d7%9f-14-%d7%9e%d7%a7%d7%95%d7%a8%d7%99-%d7%97%d7%95%d7%9d",
+    "status": 200,
+    "finalUrl": "https://shipi.co.il/product/%d7%9b%d7%99%d7%a1%d7%95%d7%99-%d7%9c%d7%90%d7%99%d7%99%d7%a4%d7%95%d7%9f-14-%d7%9e%d7%a7%d7%95%d7%a8%d7%99-%d7%97%d7%95%d7%9d__trashed",
+    "canonical": "https://shipi.co.il/product/כיסוי-לאייפון-14-מקורי-חום__trashed",
+    "products": [
+      {
+        "name": "כיסוי לאייפון 14 מקורי חום אדמדם עור תומך MagSafe",
+        "offers": [
+          {
+            "@type": "Offer",
+            "price": "99.0000",
+            "priceValidUntil": "2027-12-31",
+            "priceSpecification": {
+              "price": "99.0000",
+              "priceCurrency": "ILS",
+              "valueAddedTaxIncluded": "false"
+            },
+            "priceCurrency": "ILS",
+            "availability": "http://schema.org/InStock",
+            "url": "https://shipi.co.il/product/%d7%9b%d7%99%d7%a1%d7%95%d7%99-%d7%9c%d7%90%d7%99%d7%99%d7%a4%d7%95%d7%9f-14-%d7%9e%d7%a7%d7%95%d7%a8%d7%99-%d7%97%d7%95%d7%9d__trashed",
+            "seller": {
+              "@type": "Organization",
+              "name": "שיפי רשת חנויות סלולר וטכנולוגיה",
+              "url": "https://shipi.co.il"
+            }
+          }
+        ]
+      }
+    ],
+    "cartButton": 1
+  },
+  {
+    "title": "כיסוי לאייפון 17 פרו מקס אפור תומך MagSafe לשימוש יומיומי | ZAGG Santa Cruz Snap",
+    "requestedUrl": "https://shipi.co.il/product/%d7%9b%d7%99%d7%a1%d7%95%d7%99-%d7%9c%d7%90%d7%99%d7%99%d7%a4%d7%95%d7%9f-17-%d7%a4%d7%a8%d7%95-%d7%9e%d7%a7%d7%a1-%d7%90%d7%a4%d7%95%d7%a8",
+    "status": 200,
+    "finalUrl": "https://shipi.co.il/product/%d7%9b%d7%99%d7%a1%d7%95%d7%99-%d7%9c%d7%90%d7%99%d7%99%d7%a4%d7%95%d7%9f-17-%d7%a4%d7%a8%d7%95-%d7%9e%d7%a7%d7%a1-%d7%98%d7%99%d7%98%d7%a0%d7%99%d7%95%d7%9d",
+    "canonical": "https://shipi.co.il/product/כיסוי-לאייפון-17-פרו-מקס-טיטניום",
+    "products": [
+      {
+        "name": "כיסוי לאייפון 17 פרו מקס טיטניום תומך MagSafe לשימוש יומיומי | ZAGG Santa Cruz Snap",
+        "offers": [
+          {
+            "@type": "Offer",
+            "price": "149.0000",
+            "priceValidUntil": "2027-12-31",
+            "priceSpecification": {
+              "price": "149.0000",
+              "priceCurrency": "ILS",
+              "valueAddedTaxIncluded": "false"
+            },
+            "priceCurrency": "ILS",
+            "availability": "http://schema.org/InStock",
+            "url": "https://shipi.co.il/product/%d7%9b%d7%99%d7%a1%d7%95%d7%99-%d7%9c%d7%90%d7%99%d7%99%d7%a4%d7%95%d7%9f-17-%d7%a4%d7%a8%d7%95-%d7%9e%d7%a7%d7%a1-%d7%98%d7%99%d7%98%d7%a0%d7%99%d7%95%d7%9d",
+            "seller": {
+              "@type": "Organization",
+              "name": "שיפי רשת חנויות סלולר וטכנולוגיה",
+              "url": "https://shipi.co.il"
+            }
+          }
+        ]
+      }
+    ],
+    "cartButton": 1
+  }
+]

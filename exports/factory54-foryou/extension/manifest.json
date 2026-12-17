@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Factory54 For You (demo)",
+  "version": "0.1.0",
+  "description": "Demo: personal For you page for factory54.co.il, learned from this browser only.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://factory54.co.il/*",
+        "https://www.factory54.co.il/*"
+      ],
+      "js": [
+        "foryou.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}

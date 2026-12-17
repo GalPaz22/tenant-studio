@@ -1,0 +1,22 @@
+{
+  "platform": "woocommerce",
+  "slug": "shipi",
+  "store": "shipi.co.il",
+  "version": "4443cca3dfc9",
+  "delivery": "wordpress-plugin",
+  "status": "generated-not-installed",
+  "apiBase": "https://api.semantix-ai.com",
+  "siteKey": "included",
+  "analyticsProductIdPrefix": "",
+  "features": {
+    "autocomplete": false,
+    "resultsPage": "main",
+    "addToCart": "engine",
+    "clicks": true,
+    "serverCarts": true,
+    "serverPurchases": true,
+    "sessionIdleMinutes": 30
+  },
+  "engineBytes": 267819,
+  "exportedAt": "2026-10-26T10:42:19.301Z"
+}

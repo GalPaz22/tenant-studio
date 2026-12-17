@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "query": "דרגות",
+      "status": 200,
+      "tenant": "rikushet@9",
+      "returned": 0,
+      "strict": true,
+      "phase": "no-related-products"
+    },
+    {
+      "query": "שקיות חימום",
+      "status": 200,
+      "tenant": "rikushet@9",
+      "returned": 0,
+      "strict": true,
+      "phase": "no-related-products"
+    },
+    {
+      "query": "לדרמן",
+      "status": 200,
+      "tenant": "rikushet@9",
+      "returned": 8,
+      "strict": true,
+      "phase": "deep-llm"
+    }
+  ]
+}

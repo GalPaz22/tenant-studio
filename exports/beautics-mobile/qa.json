@@ -1,0 +1,34 @@
+[
+  {
+    "columns": "274px",
+    "inputFont": "16px",
+    "overflow": false,
+    "sendSize": 44,
+    "threadScrollable": true,
+    "width": 320
+  },
+  {
+    "columns": "163px 163px",
+    "inputFont": "16px",
+    "overflow": false,
+    "sendSize": 44,
+    "threadScrollable": true,
+    "width": 390
+  },
+  {
+    "columns": "183px 183px",
+    "inputFont": "16px",
+    "overflow": false,
+    "sendSize": 44,
+    "threadScrollable": true,
+    "width": 430
+  },
+  {
+    "columns": "218.523px 218.523px 218.523px 218.523px",
+    "inputFont": "15px",
+    "overflow": false,
+    "sendSize": 44,
+    "threadScrollable": true,
+    "width": 1024
+  }
+]

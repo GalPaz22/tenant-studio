@@ -1,0 +1,11 @@
+import 'dotenv/config';import {MongoClient,ObjectId} from 'mongodb';import {writeFile} from 'node:fs/promises';
+const c=new MongoClient(process.env.MONGODB_URI,{serverSelectionTimeoutMS:12000});await c.connect();const db=c.db('woo-beautics-shop-co-il');
+const one=(await db.collection('queries').find({}).sort({_id:-1}).limit(1).toArray())[0];
+console.log(JSON.stringify(Object.fromEntries(Object.entries(one).filter(([k])=>!/deliveredProducts|deliveredIds/.test(k)))).slice(0,1500));
+const since=ObjectId.createFromTime(Math.floor(Date.now()/1000)-10*86400);
+const rows=await db.collection('queries').find({_id:{$gte:since}}).project({query:1,timestamp:1,deliveredProducts:1,searchRoute:1,searchStatus:1,zero_results:1,session_id:1,search_engine:1,engine:1,route:1}).toArray();
+console.log('rows',rows.length);
+await writeFile('/private/tmp/claude-501/s/451140443105/scratchpad/bt-queries.json',JSON.stringify(rows));
+const clicks=await db.collection('product_clicks').find({_id:{$gte:since}}).project({search_query:1,product_name:1,session_id:1}).toArray();
+await writeFile('/private/tmp/claude-501/s/451140443105/scratchpad/bt-clicks.json',JSON.stringify(clicks));console.log('clicks',clicks.length);
+await c.close();

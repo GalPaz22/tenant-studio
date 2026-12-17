@@ -1,0 +1,17 @@
+{
+  "verified": true,
+  "sourceReportReconciled": true,
+  "amount": 642,
+  "orders": 3,
+  "breakdown": {
+    "missingProduct": 38,
+    "belowFirstPage": 604
+  },
+  "allThreeRankingsReconciled": true,
+  "window": {
+    "from": "2026-11-18T10:18:29.000Z",
+    "cohortThrough": "2026-11-24T10:18:29.000Z",
+    "observedUntil": "2026-11-25T10:18:29.000Z",
+    "followUpHours": 24
+  }
+}

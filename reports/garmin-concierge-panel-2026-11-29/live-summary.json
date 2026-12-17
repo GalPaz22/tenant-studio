@@ -1,0 +1,104 @@
+[
+  {
+    "days": 7,
+    "status": "ok",
+    "dbName": "garmin",
+    "window": {
+      "from": "2026-11-22T16:51:59.525Z",
+      "to": "2026-11-29T16:51:59.525Z"
+    },
+    "inactivityMinutes": 30,
+    "visits": 586,
+    "engagedVisits": 100,
+    "recommendationVisits": 568,
+    "clickVisits": 266,
+    "cartVisits": 27,
+    "purchaseVisits": 6,
+    "clickRate": 0.4539249146757679,
+    "cartRate": 0.04607508532423208,
+    "purchaseRate": 0.010238907849829351,
+    "recommended": {
+      "clickVisits": 175,
+      "cartVisits": 15,
+      "purchaseVisits": 3,
+      "clickRate": 0.2986348122866894,
+      "cartRate": 0.025597269624573378,
+      "purchaseRate": 0.005119453924914676
+    },
+    "coverage": {
+      "conversations": 699,
+      "identifiedConversations": 699,
+      "conversationsWithProducts": 674,
+      "orders": 621,
+      "identifiedOrders": 594
+    }
+  },
+  {
+    "days": 30,
+    "status": "ok",
+    "dbName": "garmin",
+    "window": {
+      "from": "2026-10-30T16:51:59.525Z",
+      "to": "2026-11-29T16:51:59.525Z"
+    },
+    "inactivityMinutes": 30,
+    "visits": 2131,
+    "engagedVisits": 286,
+    "recommendationVisits": 2068,
+    "clickVisits": 1011,
+    "cartVisits": 85,
+    "purchaseVisits": 17,
+    "clickRate": 0.47442515251055845,
+    "cartRate": 0.03988737681839512,
+    "purchaseRate": 0.007977475363679024,
+    "recommended": {
+      "clickVisits": 557,
+      "cartVisits": 40,
+      "purchaseVisits": 8,
+      "clickRate": 0.2613796339746598,
+      "cartRate": 0.018770530267480056,
+      "purchaseRate": 0.003754106053496011
+    },
+    "coverage": {
+      "conversations": 2619,
+      "identifiedConversations": 2611,
+      "conversationsWithProducts": 2531,
+      "orders": 2651,
+      "identifiedOrders": 1934
+    }
+  },
+  {
+    "days": 90,
+    "status": "ok",
+    "dbName": "garmin",
+    "window": {
+      "from": "2026-08-31T16:51:59.525Z",
+      "to": "2026-11-29T16:51:59.525Z"
+    },
+    "inactivityMinutes": 30,
+    "visits": 2136,
+    "engagedVisits": 291,
+    "recommendationVisits": 2073,
+    "clickVisits": 1015,
+    "cartVisits": 85,
+    "purchaseVisits": 17,
+    "clickRate": 0.475187265917603,
+    "cartRate": 0.039794007490636704,
+    "purchaseRate": 0.007958801498127341,
+    "recommended": {
+      "clickVisits": 560,
+      "cartVisits": 40,
+      "purchaseVisits": 8,
+      "clickRate": 0.26217228464419473,
+      "cartRate": 0.018726591760299626,
+      "purchaseRate": 0.003745318352059925
+    },
+    "coverage": {
+      "conversations": 2635,
+      "identifiedConversations": 2627,
+      "conversationsWithProducts": 2544,
+      "orders": 5295,
+      "identifiedOrders": 3464
+    }
+  }
+]

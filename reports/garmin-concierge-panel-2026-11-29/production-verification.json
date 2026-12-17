@@ -1,0 +1,16 @@
+{
+  "at": "2026-11-29T16:56:12.818Z",
+  "url": "https://www.semantix.co.il/dashboard/client?store=garmin",
+  "status": 200,
+  "publicBundlesRead": 14,
+  "garminConciergePanelVerified": true,
+  "authenticatedDashboardVerified": false,
+  "mergeCommit": "bbe35087f16d2b64fa6c7623c9da4cde5d5c8798",
+  "tests": 182,
+  "liveRangesVerified": [
+    7,
+    30,
+    90
+  ],
+  "previewRouteRemoved": true
+}

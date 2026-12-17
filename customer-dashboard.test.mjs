@@ -33,6 +33,24 @@ test('Studio dashboard authenticates independently, scopes object identities and
     assert.equal((await read('/projects?tenant=a')).status, 404);
   } finally { close(); await new Promise(resolve => server.close(resolve)); if (before === undefined) delete process.env.STUDIO_CUSTOMER_API_TOKEN; else process.env.STUDIO_CUSTOMER_API_TOKEN = before; }
 });
+test('catalog sync API queues background work using the authenticated store, ignoring foreign browser identities',async()=>{
+  const before=process.env.STUDIO_CUSTOMER_API_TOKEN;process.env.STUDIO_CUSTOMER_API_TOKEN='sync-fixture';
+  const calls=[],app=express();app.use(express.json());
+  const catalogSync={start(){},stop(){},async status(dbName){calls.push(['status',dbName]);return {status:'idle'};},async configure(dbName,input){calls.push(['configure',dbName,input.enabled]);return {enabled:input.enabled};},async queue(dbName){calls.push(['queue',dbName]);return {status:'queued'};},async tick(){calls.push(['tick']);}};
+  const close=await installCustomerDashboard(app,{operations:{},catalogSync,resolveStore:async name=>name==='own'?{dbName:'own'}:null});
+  const server=app.listen(0,'127.0.0.1');await new Promise(r=>server.once('listening',r));
+  const base=`http://127.0.0.1:${server.address().port}/api/customer-dashboard/dashboard/catalog-sync`;
+  const request=(suffix='',method='GET',body)=>fetch(base+suffix+'?dbName=own',{method,headers:{'X-Studio-Customer-Token':'sync-fixture','content-type':'application/json'},...(body?{body:JSON.stringify(body)}:{})});
+  try{
+    assert.equal((await request()).status,200);
+    assert.equal((await request('','PUT',{enabled:true,dbName:'foreign'})).status,200);
+    const queued=await request('/run','POST',{dbName:'foreign',projectId:'foreign'});assert.equal(queued.status,202);assert.equal((await queued.json()).status,'queued');
+    await new Promise(r=>setImmediate(r));
+    assert.deepEqual(calls,[['status','own'],['configure','own',true],['queue','own'],['tick']]);
+    assert.equal((await fetch(base+'?dbName=own')).status,401);
+  }finally{close();await new Promise(r=>server.close(r));if(before===undefined)delete process.env.STUDIO_CUSTOMER_API_TOKEN;else process.env.STUDIO_CUSTOMER_API_TOKEN=before;}
+});
+
 test('in-process transport runs the actual customer operations and preserves streaming and approval errors', async () => {
   const seen = [];
   const invoke = studioOperationTransport({

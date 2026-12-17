@@ -1,0 +1,20 @@
+TAP version 13
+# Subtest: Shipi can rerank a broad collection with megabytes of source attributes
+ok 1 - Shipi can rerank a broad collection with megabytes of source attributes
+  ---
+  duration_ms: 62.400958
+  ...
+# Subtest: Shipi still stops runaway functions for small and large requests
+ok 2 - Shipi still stops runaway functions for small and large requests
+  ---
+  duration_ms: 401.261583
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 565.821375

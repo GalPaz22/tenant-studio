@@ -42,6 +42,13 @@ export async function saveConciergeSettings(client, dbName, body, actor) {
     return { ...await readConciergeSettings(client, dbName), saved: true, message: 'ההוראות נשמרו. מנוע החיפוש המעודכן קורא אותן בכל הודעה חדשה בקונסיירז׳.' };
 }
 const humanText = (value) => typeof value === 'string' ? value : '';
+// The store's own customer for this conversation's session (an order or a signed-in account), when known.
+const customerOf = (row) => {
+    const c = row.customer && typeof row.customer === 'object' ? row.customer : null;
+    if (!c || (!humanText(c.email) && !humanText(c.phone)))
+        return null;
+    return { email: humanText(c.email) || null, firstName: humanText(c.first_name) || null, phone: humanText(c.phone) || null, source: c.source === 'order' ? 'order' : 'account' };
+};
 export function conversationDetail(row) {
     const transcript = Array.isArray(row.transcript) ? row.transcript.filter((turn) => turn && typeof turn === 'object').map((turn) => ({
         at: turn.at || null, finishedAt: turn.finished_at || null, opening: turn.opening === true, query: humanText(turn.query),
@@ -51,7 +58,7 @@ export function conversationDetail(row) {
     })) : [];
     // Older readable messages are supported; model tool calls and raw session identifiers stay internal.
     const legacy = !transcript.length && Array.isArray(row.messages) ? row.messages.filter((m) => m && ['user', 'assistant'].includes(m.role) && (typeof m.text === 'string' || typeof m.content === 'string')).map((m) => ({ role: m.role, text: m.text || m.content || '' })) : [];
-    return { id: row.conversation_id, query: humanText(row.query), reason: humanText(row.reason), createdAt: row.created_at || null, updatedAt: row.updated_at || row.created_at || null,
+    return { id: row.conversation_id, query: humanText(row.query), reason: humanText(row.reason), customer: customerOf(row), createdAt: row.created_at || null, updatedAt: row.updated_at || row.created_at || null,
         turns: typeof row.turns === 'number' ? row.turns : transcript.length, hasTranscript: !!(transcript.length || legacy.length), transcript, legacy };
 }
 export function conversationFilters(input, now = Date.now()) {
@@ -63,7 +70,7 @@ export function conversationFilters(input, now = Date.now()) {
         clauses.push({ $or: [{ updated_at: { $gte: new Date(now - Number(days) * 86400000) } }, { updated_at: { $exists: false }, created_at: { $gte: new Date(now - Number(days) * 86400000) } }] });
     if (query) {
         const rx = new RegExp(query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i');
-        clauses.push({ $or: [{ query: rx }, { 'transcript.message': rx }, { 'transcript.reply': rx }, { 'messages.text': rx }, { 'messages.content': rx }] });
+        clauses.push({ $or: [{ query: rx }, { 'transcript.message': rx }, { 'transcript.reply': rx }, { 'messages.text': rx }, { 'messages.content': rx }, { 'customer.email': rx }, { 'customer.phone': rx }, { 'customer.first_name': rx }] });
     }
     const hasTranscript = { $or: [{ 'transcript.0': { $exists: true } }, { messages: { $elemMatch: { role: { $in: ['user', 'assistant'] }, $or: [{ text: { $type: 'string' } }, { content: { $type: 'string' } }] } } }] };
     if (content === 'transcript')

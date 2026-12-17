@@ -77,6 +77,13 @@ test('history exposes complete human text and cards but never session keys, cost
     assert.equal(conversationDetail({ conversation_id: 'old', turns: 5, query: 'חיפוש' }).hasTranscript, false);
     assert.deepEqual(conversationDetail({ messages: [{ role: 'tool', content: 'hidden' }, { role: 'assistant', content: 'תשובה ישנה' }] }).legacy, [{ role: 'assistant', text: 'תשובה ישנה' }]);
 });
+test('history shows the store customer of a conversation and finds it by email or phone', () => {
+    const row = { conversation_id: 'c', session_id: 'sess-1', customer: { email: 'dana@example.com', first_name: 'דנה', phone: '0501234567', source: 'order', linked_at: new Date() } };
+    assert.deepEqual(conversationDetail(row).customer, { email: 'dana@example.com', firstName: 'דנה', phone: '0501234567', source: 'order' });
+    assert.equal(conversationDetail({ conversation_id: 'd', customer: { first_name: 'רק שם' } }).customer, null);
+    const ors = conversationFilters({ days: 'all', query: '050123' }).filter.$and[0].$or;
+    assert.ok(ors.some((clause) => clause['customer.phone']?.test('0501234567')));
+});
 test('history filters use literal search, bounded pagination and distinguish metadata from transcripts', () => {
     const parsed = conversationFilters({ days: 'all', query: '.*', content: 'transcript', page: '2' });
     const pattern = parsed.filter.$and[0].$or[0].query;

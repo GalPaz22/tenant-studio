@@ -1,0 +1,147 @@
+{
+  "at": "2026-11-29T17:12:04.270Z",
+  "counts": {
+    "queries": 29047,
+    "product_clicks": 184893,
+    "cart": 57223,
+    "checkout_events": 25987,
+    "concierge_conversations": 2642
+  },
+  "ranges": [
+    {
+      "days": 7,
+      "conversations": 700,
+      "cohorts": {
+        "sameVisit": {
+          "orders": 6,
+          "recommendedOrders": 3,
+          "totals": {
+            "ILS": 7510
+          },
+          "recommendedOrderTotals": {
+            "ILS": 3880
+          },
+          "missingAmountOrCurrency": 0,
+          "conflictingAmounts": 0,
+          "conflicts": []
+        },
+        "within24h": {
+          "orders": 9,
+          "recommendedOrders": 5,
+          "totals": {
+            "ILS": 11550
+          },
+          "recommendedOrderTotals": {
+            "ILS": 6530
+          },
+          "missingAmountOrCurrency": 0,
+          "conflictingAmounts": 0,
+          "conflicts": []
+        },
+        "within7d": {
+          "orders": 12,
+          "recommendedOrders": 5,
+          "totals": {
+            "ILS": 18711
+          },
+          "recommendedOrderTotals": {
+            "ILS": 6530
+          },
+          "missingAmountOrCurrency": 0,
+          "conflictingAmounts": 0,
+          "conflicts": []
+        }
+      }
+    },
+    {
+      "days": 30,
+      "conversations": 2613,
+      "cohorts": {
+        "sameVisit": {
+          "orders": 17,
+          "recommendedOrders": 8,
+          "totals": {
+            "ILS": 28444
+          },
+          "recommendedOrderTotals": {
+            "ILS": 12258
+          },
+          "missingAmountOrCurrency": 0,
+          "conflictingAmounts": 0,
+          "conflicts": []
+        },
+        "within24h": {
+          "orders": 29,
+          "recommendedOrders": 11,
+          "totals": {
+            "ILS": 50712
+          },
+          "recommendedOrderTotals": {
+            "ILS": 17568
+          },
+          "missingAmountOrCurrency": 0,
+          "conflictingAmounts": 0,
+          "conflicts": []
+        },
+        "within7d": {
+          "orders": 38,
+          "recommendedOrders": 12,
+          "totals": {
+            "ILS": 77676
+          },
+          "recommendedOrderTotals": {
+            "ILS": 19567
+          },
+          "missingAmountOrCurrency": 0,
+          "conflictingAmounts": 0,
+          "conflicts": []
+        }
+      }
+    },
+    {
+      "days": 90,
+      "conversations": 2629,
+      "cohorts": {
+        "sameVisit": {
+          "orders": 17,
+          "recommendedOrders": 8,
+          "totals": {
+            "ILS": 28444
+          },
+          "recommendedOrderTotals": {
+            "ILS": 12258
+          },
+          "missingAmountOrCurrency": 0,
+          "conflictingAmounts": 0,
+          "conflicts": []
+        },
+        "within24h": {
+          "orders": 29,
+          "recommendedOrders": 11,
+          "totals": {
+            "ILS": 50712
+          },
+          "recommendedOrderTotals": {
+            "ILS": 17568
+          },
+          "missingAmountOrCurrency": 0,
+          "conflictingAmounts": 0,
+          "conflicts": []
+        },
+        "within7d": {
+          "orders": 38,
+          "recommendedOrders": 12,
+          "totals": {
+            "ILS": 77676
+          },
+          "recommendedOrderTotals": {
+            "ILS": 19567
+          },
+          "missingAmountOrCurrency": 0,
+          "conflictingAmounts": 0,
+          "conflicts": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,4050 @@
+{
+  "generatedAt": "2026-10-24T14:22:19.929Z",
+  "timezone": "Asia/Jerusalem",
+  "methodology": {
+    "attribution": "Exact product ID + same persistent browser ID + commerce timestamp after the recorded recommendation, within 24h. This is an association, not proof that the click originated on the concierge card.",
+    "origin": "Concierge product cards use the general /product-click handler with source=ai_search. No conversation_id is stored by that handler. No historical feedback events exist.",
+    "followup": "Recent conversations have less than 24h followup. No rate is inferred from incomplete followup.",
+    "deduplication": "Orders deduplicated by order_id before matching. Same order can appear in multiple conversation rows when windows overlap; row totals must not be summed as distinct orders.",
+    "productTime": "Product recommendation timestamp is transcript finished_at, falling back to turn at and then conversation creation.",
+    "privacy": "Conversation labels are report-local; browser, order and real conversation IDs omitted."
+  },
+  "summary": {
+    "transcriptConversations": 48,
+    "conversationsWithRecordedProducts": 39,
+    "matureProductConversations24h": 33,
+    "uniqueRecommendedProducts": 112,
+    "conversationsWithRecommendedProductClick24h": 3,
+    "conversationsWithRecommendedProductCart24h": 1,
+    "conversationsWithRecommendedProductPurchase24h": 0,
+    "conversationsWithAnyPurchase24h": 9,
+    "distinctOrdersAfterConversations24h": 6,
+    "purchasesWithLineItems": 9
+  },
+  "products": [
+    {
+      "productId": "198733",
+      "name": "מנורת שולחן moonlight - חצי ירח",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 1,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "196107",
+      "name": "basic 4 (בייסיק בצבעים)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 1,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "198103",
+      "name": "ידית קהה להסרת ג'ל קאלוס (tres jolie)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 1,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "198198",
+      "name": "ראבר בייס קודי 15 מ\"ל",
+      "recommendedConversations": 3,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "196465",
+      "name": "tres jolie - hard base (בייס גומי שקוף -בסיס גמיש)",
+      "recommendedConversations": 3,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "244750",
+      "name": "Build up pro 2 (בילד אפ פרו)",
+      "recommendedConversations": 2,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "210631",
+      "name": "tres jolie - hard base (בייס גומי-בסיס גמיש בצנצנת) 50 מ\"ל",
+      "recommendedConversations": 2,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "196630",
+      "name": "מנורת ייבוש sun 2 המקורית",
+      "recommendedConversations": 2,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "198212",
+      "name": "מנורת ייבוש X8 | שחורה",
+      "recommendedConversations": 2,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "235552",
+      "name": "גליל נייר לניגוב ידיים | 2.5 ק״ג",
+      "recommendedConversations": 2,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "196609",
+      "name": "צבע גבות Berrywell -קרם",
+      "recommendedConversations": 2,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "198211",
+      "name": "מנורת ייבוש X8 - לבנה",
+      "recommendedConversations": 2,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "196125",
+      "name": "מכונת שיוף Strong 207b המקורית יבואן רשמי (משלוח חינם)",
+      "recommendedConversations": 2,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "196570",
+      "name": "מכונת שיוף JD700",
+      "recommendedConversations": 2,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "195808",
+      "name": "BUBBLE BATH | OPI",
+      "recommendedConversations": 2,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "237869",
+      "name": "BUBBLE BUNNY | OPI",
+      "recommendedConversations": 2,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "197186",
+      "name": "סט מניקור למתחילות",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "197289",
+      "name": "סט מניקור גרמני",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "196172",
+      "name": "סט מניקור 4 ראשים",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "211290",
+      "name": "מנורת עבודה שולחנית - ירח",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "239578",
+      "name": "מנורת ירח שולחנית מתכווננת | לבן",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "239579",
+      "name": "מנורת ירח שולחנית מתכווננת | שחור",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "220448",
+      "name": "TipsBox – טיפסים סיליקון לבנייה הפוכה",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "199027",
+      "name": "טיפסים הפוכים 07 TRES JOLIE (טיפסים סיליקון)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "231488",
+      "name": "טיפס סנדויץ' | מספר 1 (בלרינה מקומר)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "230618",
+      "name": "טיפס סנדויץ' | מספר 2 | שקד רוסי",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "212500",
+      "name": "gel builder - TRE'S JOLIE (ג'ל בנייה)-שקוף",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "212502",
+      "name": "gel builder - TRE'S JOLIE (ג'ל בנייה)-פאני באני",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "217672",
+      "name": "fixer gel no.1 – tres jolie (soft clear) |(סופט קליר)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "210901",
+      "name": "gel builder – TRE’S JOLIE (ג’ל בנייה) -קאבר הארד",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "231754",
+      "name": "ג'ל בנייה פייבר | שקוף | tres jolie",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "217746",
+      "name": "fixer gel no.5 – tres jolie (nude) |(ניוד)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "227507",
+      "name": "fiber base-tres jolie (בייס פייבר)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "196108",
+      "name": "basic 3 (בייסיק בצבעים)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "196105",
+      "name": "basic 7 (בייסיק בצבעים)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "196111",
+      "name": "colors of basic tres jolie 1",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "198328",
+      "name": "גליל מיטה לבן (עלמה)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "196346",
+      "name": "רצועות שעווה",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "197635",
+      "name": "רצועות שעווה שחורה- 250 יח' (פראנס ביוטי)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "196907",
+      "name": "שעוות רול און ורודה - דפילב",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "213852",
+      "name": "מכונת שיוף מיקרונקס - BL-F(D)N800(מותאמת לפדיקור)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "197648",
+      "name": "מכונת שיוף נינג'ה לילה מילאנו (NINJA)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "198215",
+      "name": "b-2 nail prep nail creativity מנטרל שומן",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "196464",
+      "name": "tres jolie - nail fresh (נייל פרש)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "197445",
+      "name": "אקולייזר בונד 15 מ\"ל | טופ נייל",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "237713",
+      "name": "מנורת לופה לד | 5d",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "222447",
+      "name": "רגלית פדיקור רחבה | לבן",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "217761",
+      "name": "Build up pro 4(בילד אפ פרו)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "217768",
+      "name": "Build up pro 32(בילד אפ פרו)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "242094",
+      "name": "Build up pro b1 (בילד אפ פרו)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "243546",
+      "name": "Build up pro b4 (בילד אפ פרו)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "243603",
+      "name": "Build up pro b5 (בילד אפ פרו)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "231189",
+      "name": "ראש להסרת לק ג'ל מבנייה (31160) כחול | kristal",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "195742",
+      "name": "ראש להחלקת הבייס (כחול) (31240) kristal",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "198060",
+      "name": "ראש חללית (כחול) tres jolie 31235 kristal",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "198416",
+      "name": "כפפות ניטריל tres jolie - מדיום",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "198415",
+      "name": "כפפות ניטריל tres jolie - סמול",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "198185",
+      "name": "כפפות ניטריל שחורות liss - מידה m",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "198876",
+      "name": "מכחול דק 5 מ\"מ - tres jolie",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "198877",
+      "name": "מכחול דק 7 מ\"מ - tres jolie",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "198879",
+      "name": "מכחול דק 13 מ\"מ - tres jolie",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "196329",
+      "name": "שלישיית מכחולי ציור",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 1,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "197127",
+      "name": "ראש להבה שמנה (כחול)-23 מ\"מ",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "197126",
+      "name": "ראש כדור x (כחול)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "198233",
+      "name": "ראש כדור (אדום) 35 מ\"מ",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "197202",
+      "name": "ראש גומי לכובעי פדיקור קטן 10",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "197694",
+      "name": "פוליג'ל Tres jolie (60 ml)- גוון שקוף",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "196269",
+      "name": "nail cure- נוזל טיפולי לציפורן 15 מ\"ל",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "197296",
+      "name": "מחזק ציפורן טופ נייל",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "195769",
+      "name": "גליל פדיקור ביוטיקס",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "197156",
+      "name": "נייר מניקור ללא סיבים ביוטיקס (מקופל)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "196321",
+      "name": "סדין למיטה גומי לבן (עלמה)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "197105",
+      "name": "גליל ג'מבו 3 ק\"ג",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "231201",
+      "name": "נייר פדיקור 50*50 - ביוטיקס",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "242105",
+      "name": "Build up pro b13 (בילד אפ פרו)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "210674",
+      "name": "Build up 34 (בילד אפ בצבעים)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "196943",
+      "name": "ג'ל פילינג  Gel Peeling | קארט",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "228651",
+      "name": "ג’ל פילינג Gel Peeling | קארט - 500 מ\"ל",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "204948",
+      "name": "קרם רגליים (חמאה טיפולית) ליובש וסדקים 100 מ\"ל -  tres jolie",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "195701",
+      "name": "ראש מנדרל",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "211482",
+      "name": "ראש מנדרל slim",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "195747",
+      "name": "ראש גפרור אקסלוסיב ירוק",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "197930",
+      "name": "ראש גפרור מיני מחודד (כחול)-12מ\"מ",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "224059",
+      "name": "מגיק ספריי קאלוס – אמור 100 מ\"ל",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "195670",
+      "name": "מסיר עור קשה (קאלוס) 1 ליטר | קלירנס",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "197841",
+      "name": "ראש להבה שמנה (אדום) 21 מ\"מ",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "199102",
+      "name": "ראש להבה מעוגל (אדום) 23 מ\"מ",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "195744",
+      "name": "ראש להבה (אדום) 16 מ\"מ",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "216050",
+      "name": "ראש טיפה מעוגל (אדום) 18 מ\"מ",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "195762",
+      "name": "ראש טיפה ( אדום )-16 מ\"מ",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "225579",
+      "name": "ראש טיפה ( כחול )-18 מ\"מ",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "199035",
+      "name": "אלכוהול 96% - 1 ליטר",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "197091",
+      "name": "בקבוק ספריי לאלכוהול",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "198951",
+      "name": "basic 58 (בייסיק בצבעים)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "196126",
+      "name": "לק ג'ל צבע בורדו 291 - tres jolie",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "243874",
+      "name": "מנורת ייבוש | promax",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "231635",
+      "name": "מנורת ייבוש | SHEMAX PRO",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "198470",
+      "name": "shiny top tres jolie | שייני טופ (טופ ללא נטרול)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "199056",
+      "name": "Rubber Top (טופ סמיך ללא נטרול)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "196392",
+      "name": "tres jolie - top matte(טופ מאט)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "199053",
+      "name": "mirror top (טופ לאבקות קישוטים)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "229265",
+      "name": "שעוות יורובלונד גרגירים בוקי 800 גרם -כחול",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "196334",
+      "name": "CIREPIL- שעווה מתקלפת (בוקי) (800 גרם)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "198295",
+      "name": "דיסקית לפדיקור/מניקור 25 מ\"מ - טרה ג'ולי",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "218854",
+      "name": "דיסקית לפדיקור/מניקור 15 מ\"מ טרה ג'ולי",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "212151",
+      "name": "ראש ניקוי לפדיקור",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "233406",
+      "name": "כיסא מניקור פרו | לבן",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "233409",
+      "name": "כיסא מניקור פרו ללא משענת | שחור",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "233410",
+      "name": "כסא פדיקור נמוך | לבן",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "226283",
+      "name": "כסא דגם אליה (לבן)",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "197190",
+      "name": "ערכת גבות eyebrow kit",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    },
+    {
+      "productId": "197726",
+      "name": "מספרי גבות Expert 90-2 סטאלקס",
+      "recommendedConversations": 1,
+      "clickedConversations24h": 0,
+      "cartedConversations24h": 0,
+      "purchasedConversations24h": 0
+    }
+  ],
+  "conversations": [
+    {
+      "label": "C01",
+      "createdAt": "2026-10-19T09:59:47.424Z",
+      "firstRecommendationAt": "2026-10-19T09:59:47.423Z",
+      "reason": "out_of_stock",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "197186",
+          "name": "סט מניקור למתחילות",
+          "shownAt": "2026-10-19T09:59:47.423Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "197289",
+          "name": "סט מניקור גרמני",
+          "shownAt": "2026-10-19T09:59:47.423Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "196172",
+          "name": "סט מניקור 4 ראשים",
+          "shownAt": "2026-10-19T09:59:47.423Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C02",
+      "createdAt": "2026-10-19T10:01:44.148Z",
+      "firstRecommendationAt": "2026-10-19T10:01:44.148Z",
+      "reason": "out_of_stock",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "198198",
+          "name": "ראבר בייס קודי 15 מ\"ל",
+          "shownAt": "2026-10-19T10:01:44.148Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "244750",
+          "name": "Build up pro 2 (בילד אפ פרו)",
+          "shownAt": "2026-10-19T10:01:44.148Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C03",
+      "createdAt": "2026-10-19T10:02:23.834Z",
+      "firstRecommendationAt": "2026-10-19T10:02:23.833Z",
+      "reason": "out_of_stock",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "198733",
+          "name": "מנורת שולחן moonlight - חצי ירח",
+          "shownAt": "2026-10-19T10:02:23.833Z",
+          "clickCount24h": 1,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 1,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [
+            "2026-10-19T10:02:49.006Z"
+          ],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": [
+            "ai_search"
+          ]
+        },
+        {
+          "productId": "211290",
+          "name": "מנורת עבודה שולחנית - ירח",
+          "shownAt": "2026-10-19T10:02:23.833Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "239578",
+          "name": "מנורת ירח שולחנית מתכווננת | לבן",
+          "shownAt": "2026-10-19T10:02:23.833Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "239579",
+          "name": "מנורת ירח שולחנית מתכווננת | שחור",
+          "shownAt": "2026-10-19T10:02:23.833Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C04",
+      "createdAt": "2026-10-19T11:17:36.268Z",
+      "firstRecommendationAt": "2026-10-19T11:17:36.267Z",
+      "reason": "out_of_stock",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "220448",
+          "name": "TipsBox – טיפסים סיליקון לבנייה הפוכה",
+          "shownAt": "2026-10-19T11:17:36.267Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "199027",
+          "name": "טיפסים הפוכים 07 TRES JOLIE (טיפסים סיליקון)",
+          "shownAt": "2026-10-19T11:17:36.267Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "231488",
+          "name": "טיפס סנדויץ' | מספר 1 (בלרינה מקומר)",
+          "shownAt": "2026-10-19T11:17:36.267Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "230618",
+          "name": "טיפס סנדויץ' | מספר 2 | שקד רוסי",
+          "shownAt": "2026-10-19T11:17:36.267Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C05",
+      "createdAt": "2026-10-19T13:28:29.400Z",
+      "firstRecommendationAt": "2026-10-19T13:28:29.399Z",
+      "reason": "non_literal",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "212500",
+          "name": "gel builder - TRE'S JOLIE (ג'ל בנייה)-שקוף",
+          "shownAt": "2026-10-19T13:28:29.399Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "212502",
+          "name": "gel builder - TRE'S JOLIE (ג'ל בנייה)-פאני באני",
+          "shownAt": "2026-10-19T13:28:29.399Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "217672",
+          "name": "fixer gel no.1 – tres jolie (soft clear) |(סופט קליר)",
+          "shownAt": "2026-10-19T13:28:29.399Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "210901",
+          "name": "gel builder – TRE’S JOLIE (ג’ל בנייה) -קאבר הארד",
+          "shownAt": "2026-10-19T13:28:55.475Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "231754",
+          "name": "ג'ל בנייה פייבר | שקוף | tres jolie",
+          "shownAt": "2026-10-19T13:28:55.475Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "217746",
+          "name": "fixer gel no.5 – tres jolie (nude) |(ניוד)",
+          "shownAt": "2026-10-19T13:28:55.475Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C06",
+      "createdAt": "2026-10-19T15:31:06.484Z",
+      "firstRecommendationAt": "2026-10-19T15:31:06.483Z",
+      "reason": "non_literal",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "198198",
+          "name": "ראבר בייס קודי 15 מ\"ל",
+          "shownAt": "2026-10-19T15:31:06.483Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "196465",
+          "name": "tres jolie - hard base (בייס גומי שקוף -בסיס גמיש)",
+          "shownAt": "2026-10-19T15:31:06.483Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "210631",
+          "name": "tres jolie - hard base (בייס גומי-בסיס גמיש בצנצנת) 50 מ\"ל",
+          "shownAt": "2026-10-19T15:31:06.483Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "227507",
+          "name": "fiber base-tres jolie (בייס פייבר)",
+          "shownAt": "2026-10-19T15:31:06.483Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C07",
+      "createdAt": "2026-10-20T11:58:31.624Z",
+      "firstRecommendationAt": "2026-10-20T11:58:31.624Z",
+      "reason": "out_of_stock",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "196107",
+          "name": "basic 4 (בייסיק בצבעים)",
+          "shownAt": "2026-10-20T11:58:31.624Z",
+          "clickCount24h": 1,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 1,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [
+            "2026-10-20T11:59:52.112Z"
+          ],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": [
+            "ai_search"
+          ]
+        },
+        {
+          "productId": "196108",
+          "name": "basic 3 (בייסיק בצבעים)",
+          "shownAt": "2026-10-20T11:58:31.624Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "196105",
+          "name": "basic 7 (בייסיק בצבעים)",
+          "shownAt": "2026-10-20T11:58:31.624Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "196111",
+          "name": "colors of basic tres jolie 1",
+          "shownAt": "2026-10-20T11:58:31.624Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C08",
+      "createdAt": "2026-10-20T14:47:49.153Z",
+      "firstRecommendationAt": "2026-10-20T14:47:49.152Z",
+      "reason": "non_literal",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "198328",
+          "name": "גליל מיטה לבן (עלמה)",
+          "shownAt": "2026-10-20T14:47:49.152Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "196346",
+          "name": "רצועות שעווה",
+          "shownAt": "2026-10-20T14:47:49.152Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "197635",
+          "name": "רצועות שעווה שחורה- 250 יח' (פראנס ביוטי)",
+          "shownAt": "2026-10-20T14:47:49.152Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "196907",
+          "name": "שעוות רול און ורודה - דפילב",
+          "shownAt": "2026-10-20T14:47:49.152Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": true,
+        "purchase": true
+      },
+      "purchases24h": [
+        {
+          "orderLabel": "O05",
+          "at": "2026-10-20T15:07:38.000Z",
+          "sameVisit": true,
+          "orderGross": 731.5,
+          "currency": "ILS",
+          "items": [
+            {
+              "productId": "219278",
+              "name": "3 יחידות - שעווה מתקלפת בוקי 800 גרם Escential rose CIREPIL",
+              "quantity": 2,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "196906",
+              "name": "שעוות רול און טבעית - דפילב",
+              "quantity": 5,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "196293",
+              "name": "מפריד אצבעות",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "243803",
+              "name": "גליל מיטה ורוד כהה | 3 יח’ | עלמה",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "C09",
+      "createdAt": "2026-10-20T15:21:24.579Z",
+      "firstRecommendationAt": "2026-10-20T15:21:24.579Z",
+      "reason": "out_of_stock",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "213852",
+          "name": "מכונת שיוף מיקרונקס - BL-F(D)N800(מותאמת לפדיקור)",
+          "shownAt": "2026-10-20T15:21:24.579Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "197648",
+          "name": "מכונת שיוף נינג'ה לילה מילאנו (NINJA)",
+          "shownAt": "2026-10-20T15:21:24.579Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C10",
+      "createdAt": "2026-10-20T16:34:13.820Z",
+      "firstRecommendationAt": "2026-10-20T16:34:13.819Z",
+      "reason": "out_of_stock",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "198215",
+          "name": "b-2 nail prep nail creativity מנטרל שומן",
+          "shownAt": "2026-10-20T16:34:13.819Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "196464",
+          "name": "tres jolie - nail fresh (נייל פרש)",
+          "shownAt": "2026-10-20T16:34:13.819Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "197445",
+          "name": "אקולייזר בונד 15 מ\"ל | טופ נייל",
+          "shownAt": "2026-10-20T16:34:13.819Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": true,
+        "cart": false,
+        "purchase": true
+      },
+      "purchases24h": [
+        {
+          "orderLabel": "O06",
+          "at": "2026-10-20T16:44:37.000Z",
+          "sameVisit": true,
+          "orderGross": 718.9,
+          "currency": "ILS",
+          "items": [
+            {
+              "productId": "197759",
+              "name": "hard base 60 מ\"ל (בייס גומי-בסיס גמיש)",
+              "quantity": 2,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "198818",
+              "name": "shiny top tres jolie - שייני טופ (טופ ללא נטרול)-בקבוק מילוי 60 מ\"ל",
+              "quantity": 2,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "240800",
+              "name": "Build up pro b6 (בילד אפ פרו)",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "236412",
+              "name": "Build up pro 28 (בילד אפ פרו)",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "217770",
+              "name": "Build up pro 55(בילד אפ פרו)",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "242102",
+              "name": "Build up pro b11 (בילד אפ פרו)",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "242092",
+              "name": "Build up pro 35 (בילד אפ פרו)",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "204949",
+              "name": "טלק טיפולי בכפות הרגליים",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "198326",
+              "name": "דוחף עור טבעת | דגם 51/1 | staleks pro EXPERT",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "C11",
+      "createdAt": "2026-10-20T19:18:06.198Z",
+      "firstRecommendationAt": "2026-10-20T19:18:06.197Z",
+      "reason": "non_literal",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "196630",
+          "name": "מנורת ייבוש sun 2 המקורית",
+          "shownAt": "2026-10-20T19:18:06.197Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "198212",
+          "name": "מנורת ייבוש X8 | שחורה",
+          "shownAt": "2026-10-20T19:18:06.197Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "237713",
+          "name": "מנורת לופה לד | 5d",
+          "shownAt": "2026-10-20T19:18:06.197Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "purchases24h": [
+        {
+          "orderLabel": "O09",
+          "at": "2026-10-20T20:25:20.000Z",
+          "sameVisit": false,
+          "orderGross": 690,
+          "currency": "ILS",
+          "items": [
+            {
+              "productId": "199299",
+              "name": "tres jolie 826 (Bellagio collection)",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "196277",
+              "name": "לק ג'ל 290 - tres jolie",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "196409",
+              "name": "לק ג'ל חום שוקולד 285 - tres jolie",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "196132",
+              "name": "לק ג'ל 294 - tres jolie",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "196098",
+              "name": "לק ג'ל 292 - tres jolie",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "212500",
+              "name": "gel builder - TRE'S JOLIE (ג'ל בנייה)-שקוף",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "197694",
+              "name": "פוליג'ל Tres jolie (60 ml)- גוון שקוף",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "221362",
+              "name": "4 י\"ח נייר מניקור 30*40 - עלמה",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "195979",
+              "name": "לק ג'ל 332- tres jolie(צבע שחור)",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "198031",
+              "name": "super french 1 tres jolie - לבן (סופר פרנץ')",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "215621",
+              "name": "tres jolie 860 (tokyo collection)",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "C12",
+      "createdAt": "2026-10-20T22:35:43.981Z",
+      "firstRecommendationAt": "2026-10-20T22:35:43.980Z",
+      "reason": "out_of_stock",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "222447",
+          "name": "רגלית פדיקור רחבה | לבן",
+          "shownAt": "2026-10-20T22:35:43.980Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C13",
+      "createdAt": "2026-10-21T05:47:15.525Z",
+      "firstRecommendationAt": "2026-10-21T05:47:15.524Z",
+      "reason": "out_of_stock",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "244750",
+          "name": "Build up pro 2 (בילד אפ פרו)",
+          "shownAt": "2026-10-21T05:47:15.524Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "217761",
+          "name": "Build up pro 4(בילד אפ פרו)",
+          "shownAt": "2026-10-21T05:47:15.524Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "217768",
+          "name": "Build up pro 32(בילד אפ פרו)",
+          "shownAt": "2026-10-21T05:47:15.524Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C14",
+      "createdAt": "2026-10-21T05:47:44.122Z",
+      "firstRecommendationAt": "2026-10-21T05:47:44.122Z",
+      "reason": "out_of_stock",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "242094",
+          "name": "Build up pro b1 (בילד אפ פרו)",
+          "shownAt": "2026-10-21T05:47:44.122Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "243546",
+          "name": "Build up pro b4 (בילד אפ פרו)",
+          "shownAt": "2026-10-21T05:47:44.122Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "243603",
+          "name": "Build up pro b5 (בילד אפ פרו)",
+          "shownAt": "2026-10-21T05:47:44.122Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C15",
+      "createdAt": "2026-10-21T11:06:55.641Z",
+      "firstRecommendationAt": "2026-10-21T11:06:55.639Z",
+      "reason": "out_of_stock",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "231189",
+          "name": "ראש להסרת לק ג'ל מבנייה (31160) כחול | kristal",
+          "shownAt": "2026-10-21T11:06:55.639Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "195742",
+          "name": "ראש להחלקת הבייס (כחול) (31240) kristal",
+          "shownAt": "2026-10-21T11:06:55.639Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "198060",
+          "name": "ראש חללית (כחול) tres jolie 31235 kristal",
+          "shownAt": "2026-10-21T11:06:55.639Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C16",
+      "createdAt": "2026-10-21T12:05:02.315Z",
+      "firstRecommendationAt": "2026-10-21T12:05:02.314Z",
+      "reason": "non_literal",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "198416",
+          "name": "כפפות ניטריל tres jolie - מדיום",
+          "shownAt": "2026-10-21T12:05:02.314Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "198415",
+          "name": "כפפות ניטריל tres jolie - סמול",
+          "shownAt": "2026-10-21T12:05:02.314Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "198185",
+          "name": "כפפות ניטריל שחורות liss - מידה m",
+          "shownAt": "2026-10-21T12:05:02.314Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C17",
+      "createdAt": "2026-10-21T12:18:09.407Z",
+      "firstRecommendationAt": "2026-10-21T12:18:09.407Z",
+      "reason": "non_literal",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "198876",
+          "name": "מכחול דק 5 מ\"מ - tres jolie",
+          "shownAt": "2026-10-21T12:18:09.407Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "198877",
+          "name": "מכחול דק 7 מ\"מ - tres jolie",
+          "shownAt": "2026-10-21T12:18:09.407Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "198879",
+          "name": "מכחול דק 13 מ\"מ - tres jolie",
+          "shownAt": "2026-10-21T12:18:09.407Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "196329",
+          "name": "שלישיית מכחולי ציור",
+          "shownAt": "2026-10-21T12:18:09.407Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 1,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 1,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [
+            "2026-10-21T12:18:18.000Z"
+          ],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C18",
+      "createdAt": "2026-10-21T13:44:03.285Z",
+      "firstRecommendationAt": "2026-10-21T13:44:03.284Z",
+      "reason": "non_literal",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "197127",
+          "name": "ראש להבה שמנה (כחול)-23 מ\"מ",
+          "shownAt": "2026-10-21T13:44:03.284Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "197126",
+          "name": "ראש כדור x (כחול)",
+          "shownAt": "2026-10-21T13:44:03.284Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "198233",
+          "name": "ראש כדור (אדום) 35 מ\"מ",
+          "shownAt": "2026-10-21T13:44:03.284Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "197202",
+          "name": "ראש גומי לכובעי פדיקור קטן 10",
+          "shownAt": "2026-10-21T13:44:03.284Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": true,
+        "purchase": false
+      },
+      "purchases24h": [
+        {
+          "orderLabel": "O11",
+          "at": "2026-10-22T12:46:05.000Z",
+          "sameVisit": false,
+          "orderGross": 586,
+          "currency": "ILS",
+          "items": [
+            {
+              "productId": "195754",
+              "name": "ראש להסרת לק ג'ל (סגול) | פרזה",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "198642",
+              "name": "ראש תירס קרבייט - אדום (21236) kristal",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "198734",
+              "name": "ראש חבית להסרת לק ג'ל תוצרת רוסיה 41550 (ירוק) kristal",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "197940",
+              "name": "ראש חצאית (אדום) 23 מ\"מ",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "197939",
+              "name": "ראש חצאית (ירוק) 18 מ\"מ",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "197129",
+              "name": "ראש טורנדו (כחול)-21 מ\"מ",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "198470",
+              "name": "shiny top tres jolie | שייני טופ (טופ ללא נטרול)",
+              "quantity": 2,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "197270",
+              "name": "צבתית 7 מ\"מ | דגם NS-10-7 | סטאלקס סמארט STALEKS SMART",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "198561",
+              "name": "קופסת טיפסים ג'ל לבניית ציפורניים (עגול)",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "199038",
+              "name": "מקלות לנזילות - 100 יחידות",
+              "quantity": 2,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "199054",
+              "name": "Glowing Top - טופ לאלרגיות",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "C19",
+      "createdAt": "2026-10-21T16:15:32.115Z",
+      "firstRecommendationAt": "2026-10-21T16:15:32.114Z",
+      "reason": "out_of_stock",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "197694",
+          "name": "פוליג'ל Tres jolie (60 ml)- גוון שקוף",
+          "shownAt": "2026-10-21T16:15:32.114Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "196269",
+          "name": "nail cure- נוזל טיפולי לציפורן 15 מ\"ל",
+          "shownAt": "2026-10-21T16:15:32.114Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "197296",
+          "name": "מחזק ציפורן טופ נייל",
+          "shownAt": "2026-10-21T16:15:32.114Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C20",
+      "createdAt": "2026-10-22T05:49:47.388Z",
+      "firstRecommendationAt": "2026-10-22T05:49:47.388Z",
+      "reason": "non_literal",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "235552",
+          "name": "גליל נייר לניגוב ידיים | 2.5 ק״ג",
+          "shownAt": "2026-10-22T05:49:47.388Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "195769",
+          "name": "גליל פדיקור ביוטיקס",
+          "shownAt": "2026-10-22T05:49:47.388Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "197156",
+          "name": "נייר מניקור ללא סיבים ביוטיקס (מקופל)",
+          "shownAt": "2026-10-22T05:49:47.388Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "196321",
+          "name": "סדין למיטה גומי לבן (עלמה)",
+          "shownAt": "2026-10-22T05:49:47.388Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C21",
+      "createdAt": "2026-10-22T06:05:32.093Z",
+      "firstRecommendationAt": "2026-10-22T06:05:32.092Z",
+      "reason": "non_literal",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "197105",
+          "name": "גליל ג'מבו 3 ק\"ג",
+          "shownAt": "2026-10-22T06:05:32.092Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "231201",
+          "name": "נייר פדיקור 50*50 - ביוטיקס",
+          "shownAt": "2026-10-22T06:05:32.092Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "235552",
+          "name": "גליל נייר לניגוב ידיים | 2.5 ק״ג",
+          "shownAt": "2026-10-22T06:05:32.092Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C22",
+      "createdAt": "2026-10-22T09:59:26.404Z",
+      "firstRecommendationAt": "2026-10-22T09:59:26.403Z",
+      "reason": "non_literal",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "242105",
+          "name": "Build up pro b13 (בילד אפ פרו)",
+          "shownAt": "2026-10-22T09:59:26.403Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "210674",
+          "name": "Build up 34 (בילד אפ בצבעים)",
+          "shownAt": "2026-10-22T09:59:26.403Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "196465",
+          "name": "tres jolie - hard base (בייס גומי שקוף -בסיס גמיש)",
+          "shownAt": "2026-10-22T09:59:26.403Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C23",
+      "createdAt": "2026-10-22T16:55:14.618Z",
+      "firstRecommendationAt": "2026-10-22T16:55:14.617Z",
+      "reason": "out_of_stock",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "196943",
+          "name": "ג'ל פילינג  Gel Peeling | קארט",
+          "shownAt": "2026-10-22T16:55:14.617Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "228651",
+          "name": "ג’ל פילינג Gel Peeling | קארט - 500 מ\"ל",
+          "shownAt": "2026-10-22T16:55:14.617Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "204948",
+          "name": "קרם רגליים (חמאה טיפולית) ליובש וסדקים 100 מ\"ל -  tres jolie",
+          "shownAt": "2026-10-22T16:55:14.617Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": true,
+        "cart": true,
+        "purchase": false
+      },
+      "purchases24h": [
+        {
+          "orderLabel": "O13",
+          "at": "2026-10-23T09:31:27.000Z",
+          "sameVisit": false,
+          "orderGross": 460.8,
+          "currency": "ILS",
+          "items": [
+            {
+              "productId": "195763",
+              "name": "ראש להבה גדולה ( כחול) 25 מ\"מ",
+              "quantity": 6,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "195670",
+              "name": "מסיר עור קשה (קאלוס) 1 ליטר | קלירנס",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "196630",
+              "name": "מנורת ייבוש sun 2 המקורית",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "C24",
+      "createdAt": "2026-10-22T18:20:50.703Z",
+      "firstRecommendationAt": "2026-10-22T18:20:50.701Z",
+      "reason": "non_literal",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "195701",
+          "name": "ראש מנדרל",
+          "shownAt": "2026-10-22T18:20:50.701Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "211482",
+          "name": "ראש מנדרל slim",
+          "shownAt": "2026-10-22T18:20:50.701Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "195747",
+          "name": "ראש גפרור אקסלוסיב ירוק",
+          "shownAt": "2026-10-22T18:20:50.701Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "197930",
+          "name": "ראש גפרור מיני מחודד (כחול)-12מ\"מ",
+          "shownAt": "2026-10-22T18:20:50.701Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C25",
+      "createdAt": "2026-10-23T06:10:54.927Z",
+      "firstRecommendationAt": "2026-10-23T06:10:54.924Z",
+      "reason": "non_literal",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "198103",
+          "name": "ידית קהה להסרת ג'ל קאלוס (tres jolie)",
+          "shownAt": "2026-10-23T06:10:54.924Z",
+          "clickCount24h": 2,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 2,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [
+            "2026-10-23T06:11:06.631Z",
+            "2026-10-23T06:11:08.271Z"
+          ],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": [
+            "ai_search"
+          ]
+        },
+        {
+          "productId": "224059",
+          "name": "מגיק ספריי קאלוס – אמור 100 מ\"ל",
+          "shownAt": "2026-10-23T06:10:54.924Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "195670",
+          "name": "מסיר עור קשה (קאלוס) 1 ליטר | קלירנס",
+          "shownAt": "2026-10-23T06:10:54.924Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": true,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C26",
+      "createdAt": "2026-10-23T08:17:37.634Z",
+      "firstRecommendationAt": "2026-10-23T08:17:37.634Z",
+      "reason": "out_of_stock",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "197841",
+          "name": "ראש להבה שמנה (אדום) 21 מ\"מ",
+          "shownAt": "2026-10-23T08:17:37.634Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "199102",
+          "name": "ראש להבה מעוגל (אדום) 23 מ\"מ",
+          "shownAt": "2026-10-23T08:17:37.634Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "195744",
+          "name": "ראש להבה (אדום) 16 מ\"מ",
+          "shownAt": "2026-10-23T08:17:37.634Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": true,
+        "cart": true,
+        "purchase": true
+      },
+      "purchases24h": [
+        {
+          "orderLabel": "O12",
+          "at": "2026-10-23T08:48:57.000Z",
+          "sameVisit": true,
+          "orderGross": 1106.5,
+          "currency": "ILS",
+          "items": [
+            {
+              "productId": "196125",
+              "name": "מכונת שיוף Strong 207b המקורית יבואן רשמי (משלוח חינם)",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "196630",
+              "name": "מנורת ייבוש sun 2 המקורית",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "197657",
+              "name": "באפר ורוד 100\\180 - tres jolie",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "199121",
+              "name": "פצירה עץ פרפר 932 ישרה 100/180 (אפורה)",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "195810",
+              "name": "דוחף עור | דגם 30/3 | staleks pro EXPERT",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "196356",
+              "name": "צבתית 7 מ\"מ | דגם NE-11-7 | סטאלקס סמארט STALEKS SMART",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "208418",
+              "name": "פדים ללא סיבים לבן (מארז 600 יח’)",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "231202",
+              "name": "נייר מניקור 30*40 - ביוטיקס",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "199038",
+              "name": "מקלות לנזילות - 100 יחידות",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "198185",
+              "name": "כפפות ניטריל שחורות liss - מידה m",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "195672",
+              "name": "מברשת אבק (מטאטא) קטנה",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "C27",
+      "createdAt": "2026-10-23T08:19:45.348Z",
+      "firstRecommendationAt": "2026-10-23T08:19:45.348Z",
+      "reason": "out_of_stock",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "216050",
+          "name": "ראש טיפה מעוגל (אדום) 18 מ\"מ",
+          "shownAt": "2026-10-23T08:19:45.348Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "195762",
+          "name": "ראש טיפה ( אדום )-16 מ\"מ",
+          "shownAt": "2026-10-23T08:19:45.348Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "225579",
+          "name": "ראש טיפה ( כחול )-18 מ\"מ",
+          "shownAt": "2026-10-23T08:19:45.348Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": true,
+        "cart": true,
+        "purchase": true
+      },
+      "purchases24h": [
+        {
+          "orderLabel": "O12",
+          "at": "2026-10-23T08:48:57.000Z",
+          "sameVisit": true,
+          "orderGross": 1106.5,
+          "currency": "ILS",
+          "items": [
+            {
+              "productId": "196125",
+              "name": "מכונת שיוף Strong 207b המקורית יבואן רשמי (משלוח חינם)",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "196630",
+              "name": "מנורת ייבוש sun 2 המקורית",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "197657",
+              "name": "באפר ורוד 100\\180 - tres jolie",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "199121",
+              "name": "פצירה עץ פרפר 932 ישרה 100/180 (אפורה)",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "195810",
+              "name": "דוחף עור | דגם 30/3 | staleks pro EXPERT",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "196356",
+              "name": "צבתית 7 מ\"מ | דגם NE-11-7 | סטאלקס סמארט STALEKS SMART",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "208418",
+              "name": "פדים ללא סיבים לבן (מארז 600 יח’)",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "231202",
+              "name": "נייר מניקור 30*40 - ביוטיקס",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "199038",
+              "name": "מקלות לנזילות - 100 יחידות",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "198185",
+              "name": "כפפות ניטריל שחורות liss - מידה m",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "195672",
+              "name": "מברשת אבק (מטאטא) קטנה",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "C28",
+      "createdAt": "2026-10-23T08:36:22.296Z",
+      "firstRecommendationAt": "2026-10-23T08:36:22.295Z",
+      "reason": "non_literal",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "198198",
+          "name": "ראבר בייס קודי 15 מ\"ל",
+          "shownAt": "2026-10-23T08:36:22.295Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "196465",
+          "name": "tres jolie - hard base (בייס גומי שקוף -בסיס גמיש)",
+          "shownAt": "2026-10-23T08:36:22.295Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "210631",
+          "name": "tres jolie - hard base (בייס גומי-בסיס גמיש בצנצנת) 50 מ\"ל",
+          "shownAt": "2026-10-23T08:36:22.295Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": true,
+        "cart": true,
+        "purchase": true
+      },
+      "purchases24h": [
+        {
+          "orderLabel": "O12",
+          "at": "2026-10-23T08:48:57.000Z",
+          "sameVisit": true,
+          "orderGross": 1106.5,
+          "currency": "ILS",
+          "items": [
+            {
+              "productId": "196125",
+              "name": "מכונת שיוף Strong 207b המקורית יבואן רשמי (משלוח חינם)",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "196630",
+              "name": "מנורת ייבוש sun 2 המקורית",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "197657",
+              "name": "באפר ורוד 100\\180 - tres jolie",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "199121",
+              "name": "פצירה עץ פרפר 932 ישרה 100/180 (אפורה)",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "195810",
+              "name": "דוחף עור | דגם 30/3 | staleks pro EXPERT",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "196356",
+              "name": "צבתית 7 מ\"מ | דגם NE-11-7 | סטאלקס סמארט STALEKS SMART",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "208418",
+              "name": "פדים ללא סיבים לבן (מארז 600 יח’)",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "231202",
+              "name": "נייר מניקור 30*40 - ביוטיקס",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "199038",
+              "name": "מקלות לנזילות - 100 יחידות",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "198185",
+              "name": "כפפות ניטריל שחורות liss - מידה m",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "195672",
+              "name": "מברשת אבק (מטאטא) קטנה",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "C29",
+      "createdAt": "2026-10-23T08:36:38.337Z",
+      "firstRecommendationAt": "2026-10-23T08:36:38.336Z",
+      "reason": "out_of_stock",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "199035",
+          "name": "אלכוהול 96% - 1 ליטר",
+          "shownAt": "2026-10-23T08:36:38.336Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "197091",
+          "name": "בקבוק ספריי לאלכוהול",
+          "shownAt": "2026-10-23T08:36:38.336Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": true,
+        "cart": true,
+        "purchase": true
+      },
+      "purchases24h": [
+        {
+          "orderLabel": "O12",
+          "at": "2026-10-23T08:48:57.000Z",
+          "sameVisit": true,
+          "orderGross": 1106.5,
+          "currency": "ILS",
+          "items": [
+            {
+              "productId": "196125",
+              "name": "מכונת שיוף Strong 207b המקורית יבואן רשמי (משלוח חינם)",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "196630",
+              "name": "מנורת ייבוש sun 2 המקורית",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "197657",
+              "name": "באפר ורוד 100\\180 - tres jolie",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "199121",
+              "name": "פצירה עץ פרפר 932 ישרה 100/180 (אפורה)",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "195810",
+              "name": "דוחף עור | דגם 30/3 | staleks pro EXPERT",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "196356",
+              "name": "צבתית 7 מ\"מ | דגם NE-11-7 | סטאלקס סמארט STALEKS SMART",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "208418",
+              "name": "פדים ללא סיבים לבן (מארז 600 יח’)",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "231202",
+              "name": "נייר מניקור 30*40 - ביוטיקס",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "199038",
+              "name": "מקלות לנזילות - 100 יחידות",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "198185",
+              "name": "כפפות ניטריל שחורות liss - מידה m",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            },
+            {
+              "productId": "195672",
+              "name": "מברשת אבק (מטאטא) קטנה",
+              "quantity": 1,
+              "recommendedBeforePurchase": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "C30",
+      "createdAt": "2026-10-23T09:01:09.041Z",
+      "firstRecommendationAt": "2026-10-23T09:01:09.041Z",
+      "reason": "non_literal",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "198951",
+          "name": "basic 58 (בייסיק בצבעים)",
+          "shownAt": "2026-10-23T09:01:09.041Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "196126",
+          "name": "לק ג'ל צבע בורדו 291 - tres jolie",
+          "shownAt": "2026-10-23T09:01:09.041Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "196609",
+          "name": "צבע גבות Berrywell -קרם",
+          "shownAt": "2026-10-23T09:01:09.041Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C31",
+      "createdAt": "2026-10-23T09:14:39.620Z",
+      "firstRecommendationAt": "2026-10-23T09:14:39.620Z",
+      "reason": "out_of_stock",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "198211",
+          "name": "מנורת ייבוש X8 - לבנה",
+          "shownAt": "2026-10-23T09:14:39.620Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "243874",
+          "name": "מנורת ייבוש | promax",
+          "shownAt": "2026-10-23T09:14:39.620Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "231635",
+          "name": "מנורת ייבוש | SHEMAX PRO",
+          "shownAt": "2026-10-23T09:14:39.620Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C32",
+      "createdAt": "2026-10-23T09:15:02.788Z",
+      "firstRecommendationAt": "2026-10-23T09:15:02.788Z",
+      "reason": "non_literal",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "196125",
+          "name": "מכונת שיוף Strong 207b המקורית יבואן רשמי (משלוח חינם)",
+          "shownAt": "2026-10-23T09:15:02.788Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "196570",
+          "name": "מכונת שיוף JD700",
+          "shownAt": "2026-10-23T09:15:02.788Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "198211",
+          "name": "מנורת ייבוש X8 - לבנה",
+          "shownAt": "2026-10-23T09:15:02.788Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "196630",
+          "name": "מנורת ייבוש sun 2 המקורית",
+          "shownAt": "2026-10-23T09:15:02.788Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C33",
+      "createdAt": "2026-10-23T09:16:05.197Z",
+      "firstRecommendationAt": "2026-10-23T09:16:05.197Z",
+      "reason": "non_literal",
+      "mature24h": true,
+      "availableFollowupHours": 24,
+      "products": [
+        {
+          "productId": "196125",
+          "name": "מכונת שיוף Strong 207b המקורית יבואן רשמי (משלוח חינם)",
+          "shownAt": "2026-10-23T09:16:05.197Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "198212",
+          "name": "מנורת ייבוש X8 | שחורה",
+          "shownAt": "2026-10-23T09:16:05.197Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "196570",
+          "name": "מכונת שיוף JD700",
+          "shownAt": "2026-10-23T09:16:05.197Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C34",
+      "createdAt": "2026-10-24T06:48:55.716Z",
+      "firstRecommendationAt": "2026-10-24T06:48:55.714Z",
+      "reason": "non_literal",
+      "mature24h": false,
+      "availableFollowupHours": 7.56,
+      "products": [
+        {
+          "productId": "198470",
+          "name": "shiny top tres jolie | שייני טופ (טופ ללא נטרול)",
+          "shownAt": "2026-10-24T06:48:55.714Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "199056",
+          "name": "Rubber Top (טופ סמיך ללא נטרול)",
+          "shownAt": "2026-10-24T06:48:55.714Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "196392",
+          "name": "tres jolie - top matte(טופ מאט)",
+          "shownAt": "2026-10-24T06:48:55.714Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "199053",
+          "name": "mirror top (טופ לאבקות קישוטים)",
+          "shownAt": "2026-10-24T06:48:55.714Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C35",
+      "createdAt": "2026-10-24T06:49:08.559Z",
+      "firstRecommendationAt": "2026-10-24T06:49:08.559Z",
+      "reason": "out_of_stock",
+      "mature24h": false,
+      "availableFollowupHours": 7.55,
+      "products": [
+        {
+          "productId": "195808",
+          "name": "BUBBLE BATH | OPI",
+          "shownAt": "2026-10-24T06:49:08.559Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "237869",
+          "name": "BUBBLE BUNNY | OPI",
+          "shownAt": "2026-10-24T06:49:08.559Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "229265",
+          "name": "שעוות יורובלונד גרגירים בוקי 800 גרם -כחול",
+          "shownAt": "2026-10-24T06:49:08.559Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "196334",
+          "name": "CIREPIL- שעווה מתקלפת (בוקי) (800 גרם)",
+          "shownAt": "2026-10-24T06:49:08.559Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C36",
+      "createdAt": "2026-10-24T06:49:09.094Z",
+      "firstRecommendationAt": "2026-10-24T06:49:09.094Z",
+      "reason": "out_of_stock",
+      "mature24h": false,
+      "availableFollowupHours": 7.55,
+      "products": [
+        {
+          "productId": "195808",
+          "name": "BUBBLE BATH | OPI",
+          "shownAt": "2026-10-24T06:49:09.094Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "237869",
+          "name": "BUBBLE BUNNY | OPI",
+          "shownAt": "2026-10-24T06:49:09.094Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C37",
+      "createdAt": "2026-10-24T09:41:08.818Z",
+      "firstRecommendationAt": "2026-10-24T09:41:08.818Z",
+      "reason": "non_literal",
+      "mature24h": false,
+      "availableFollowupHours": 4.69,
+      "products": [
+        {
+          "productId": "198295",
+          "name": "דיסקית לפדיקור/מניקור 25 מ\"מ - טרה ג'ולי",
+          "shownAt": "2026-10-24T09:41:08.818Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "218854",
+          "name": "דיסקית לפדיקור/מניקור 15 מ\"מ טרה ג'ולי",
+          "shownAt": "2026-10-24T09:41:08.818Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "212151",
+          "name": "ראש ניקוי לפדיקור",
+          "shownAt": "2026-10-24T09:41:08.818Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C38",
+      "createdAt": "2026-10-24T10:37:33.963Z",
+      "firstRecommendationAt": "2026-10-24T10:37:33.962Z",
+      "reason": "out_of_stock",
+      "mature24h": false,
+      "availableFollowupHours": 3.75,
+      "products": [
+        {
+          "productId": "233406",
+          "name": "כיסא מניקור פרו | לבן",
+          "shownAt": "2026-10-24T10:37:33.962Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "233409",
+          "name": "כיסא מניקור פרו ללא משענת | שחור",
+          "shownAt": "2026-10-24T10:37:33.962Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "233410",
+          "name": "כסא פדיקור נמוך | לבן",
+          "shownAt": "2026-10-24T10:37:33.962Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "226283",
+          "name": "כסא דגם אליה (לבן)",
+          "shownAt": "2026-10-24T10:37:33.962Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    },
+    {
+      "label": "C39",
+      "createdAt": "2026-10-24T13:13:23.427Z",
+      "firstRecommendationAt": "2026-10-24T13:13:23.427Z",
+      "reason": "non_literal",
+      "mature24h": false,
+      "availableFollowupHours": 1.15,
+      "products": [
+        {
+          "productId": "197190",
+          "name": "ערכת גבות eyebrow kit",
+          "shownAt": "2026-10-24T13:13:23.427Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "197726",
+          "name": "מספרי גבות Expert 90-2 סטאלקס",
+          "shownAt": "2026-10-24T13:13:23.427Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        },
+        {
+          "productId": "196609",
+          "name": "צבע גבות Berrywell -קרם",
+          "shownAt": "2026-10-24T13:13:42.341Z",
+          "clickCount24h": 0,
+          "successfulCartCount24h": 0,
+          "purchasedOrders24h": 0,
+          "sameVisitClickCount": 0,
+          "sameVisitCartCount": 0,
+          "sameVisitPurchasedOrders": 0,
+          "clickedAt": [],
+          "cartedAt": [],
+          "alreadyInCartBeforeRecommendation24h": false,
+          "clickSources": []
+        }
+      ],
+      "sameVisitAnyProduct": {
+        "click": false,
+        "cart": false,
+        "purchase": false
+      },
+      "purchases24h": []
+    }
+  ]
+}

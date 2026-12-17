@@ -1,0 +1,58 @@
+{
+  "complete": false,
+  "source": "public-listing-cards",
+  "count": 123,
+  "sources": [
+    {
+      "url": "https://www.toyland.co.il/",
+      "label": "מוצרים נבחרים בדף הבית",
+      "addedProducts": 55,
+      "observedAt": "2026-12-05T14:39:08.111Z",
+      "contentHash": "a230dca0708697d3d977c6890f578f613fae5f82aea7b7801163617104d36056"
+    },
+    {
+      "url": "https://www.toyland.co.il/19132-%D7%9B%D7%A1%D7%90%D7%95%D7%AA-%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA-%D7%93%D7%95-%D7%9B%D7%99%D7%95%D7%95%D7%A0%D7%99%D7%99%D7%9D",
+      "label": "כסאות בטיחות",
+      "addedProducts": 12,
+      "observedAt": "2026-12-05T14:39:08.143Z",
+      "contentHash": "7233fad45f2fa7da3de7f6c2da9f244d6ba2905d211acd6338e9f2bca3d975a1"
+    },
+    {
+      "url": "https://www.toyland.co.il/19142-%D7%98%D7%99%D7%95%D7%9C%D7%95%D7%9F-%D7%9C%D7%AA%D7%99%D7%A0%D7%95%D7%A7",
+      "label": "טיולון לתינוק",
+      "addedProducts": 12,
+      "observedAt": "2026-12-05T14:39:08.175Z",
+      "contentHash": "485cefc8c8f0d4522b167828792edc09f2f3d1704857ffdc4f79800cc5084751"
+    },
+    {
+      "url": "https://www.toyland.co.il/24783-%D7%9E%D7%98%D7%91%D7%97-%D7%9C%D7%99%D7%9C%D7%93%D7%99%D7%9D",
+      "label": "מטבח לילדים",
+      "addedProducts": 10,
+      "observedAt": "2026-12-05T14:39:08.207Z",
+      "contentHash": "8420d79623a4a4e831eb0cc68bc6e8f23df4b73402f9b2a7f303458095421f01"
+    },
+    {
+      "url": "https://www.toyland.co.il/19099-%D7%90%D7%95%D7%A4%D7%A0%D7%99%D7%99%D7%9D",
+      "label": "אופניים",
+      "addedProducts": 12,
+      "observedAt": "2026-12-05T14:39:08.241Z",
+      "contentHash": "9407e1e870fa90aa9779140c900083748949f18a93099ded9b7a43ce4e30227e"
+    },
+    {
+      "url": "https://www.toyland.co.il/19065-%D7%A6%D7%A2%D7%A6%D7%95%D7%A2%D7%99-%D7%94%D7%AA%D7%A4%D7%AA%D7%97%D7%95%D7%AA",
+      "label": "צעצועי התפתחות",
+      "addedProducts": 10,
+      "observedAt": "2026-12-05T14:39:08.270Z",
+      "contentHash": "ea4e6362814d445bb6f94a4f476930bfb382ff8d48ca49e7d30a6959f38e4ab3"
+    },
+    {
+      "url": "https://www.toyland.co.il/408887-%D7%91%D7%95%D7%91%D7%95%D7%AA-%D7%91%D7%AA%D7%99-%D7%91%D7%95%D7%91%D7%95%D7%AA-%D7%95%D7%90%D7%91%D7%99%D7%96%D7%A8%D7%99%D7%9D",
+      "label": "בובות, בתי בובות ואביזרים",
+      "addedProducts": 12,
+      "observedAt": "2026-12-05T14:39:08.302Z",
+      "contentHash": "e20077163757fe20eba05bb0cec58cfe28615b8f1980a98230e6beaf74fea698"
+    }
+  ],
+  "inventoryVerified": false,
+  "scopeNote": "מדגם להדגמה, לא קטלוג מלא"
+}

@@ -1,0 +1,223 @@
+{
+  "days": 14,
+  "terms": {
+    "rev33": 20,
+    "rev42": 207
+  },
+  "totalSearches": 68956,
+  "orders": 7395,
+  "provenOrders": 2302,
+  "rev33": {
+    "semantix": {
+      "searches": 71,
+      "visitors": 50,
+      "pctWithResults": 97,
+      "clickers": 11,
+      "adders": 2,
+      "provenOrderItems": 2,
+      "provenRevenue": 205.32
+    },
+    "native": {
+      "searches": 336,
+      "visitors": 219,
+      "pctWithResults": 92,
+      "clickers": 12,
+      "adders": 2,
+      "provenOrderItems": 0,
+      "provenRevenue": 0
+    }
+  },
+  "rev42": {
+    "semantix": {
+      "searches": 172,
+      "visitors": 137,
+      "pctWithResults": 92,
+      "clickers": 44,
+      "adders": 13,
+      "provenOrderItems": 2,
+      "provenRevenue": 123.6
+    },
+    "native": {
+      "searches": 860,
+      "visitors": 644,
+      "pctWithResults": 92,
+      "clickers": 73,
+      "adders": 24,
+      "provenOrderItems": 5,
+      "provenRevenue": 234.7
+    }
+  },
+  "topTerms": {
+    "rev33": [
+      {
+        "t": "אליאס",
+        "v": 140
+      },
+      {
+        "t": "שם קוד",
+        "v": 27
+      },
+      {
+        "t": "דיקסיט",
+        "v": 22
+      },
+      {
+        "t": "jujutsu kaisen",
+        "v": 18
+      },
+      {
+        "t": "מר הפקרה",
+        "v": 15
+      },
+      {
+        "t": "attack on titan",
+        "v": 11
+      },
+      {
+        "t": "ספרים ברוסית",
+        "v": 9
+      },
+      {
+        "t": "משחק אליאס",
+        "v": 9
+      },
+      {
+        "t": "blue lock",
+        "v": 8
+      },
+      {
+        "t": "dixit",
+        "v": 8
+      },
+      {
+        "t": "אליאס משחק",
+        "v": 7
+      },
+      {
+        "t": "onyx storm",
+        "v": 7
+      },
+      {
+        "t": "ספלנדור",
+        "v": 7
+      },
+      {
+        "t": "death note",
+        "v": 6
+      },
+      {
+        "t": "berserk",
+        "v": 6
+      }
+    ],
+    "rev42": [
+      {
+        "t": "קטאן",
+        "v": 65
+      },
+      {
+        "t": "רמיקוב",
+        "v": 50
+      },
+      {
+        "t": "פסיכולוגיה של כסף",
+        "v": 46
+      },
+      {
+        "t": "sunrise on the reaping",
+        "v": 21
+      },
+      {
+        "t": "משחקי הירושה",
+        "v": 21
+      },
+      {
+        "t": "stephen king",
+        "v": 19
+      },
+      {
+        "t": "once upon a broken heart",
+        "v": 19
+      },
+      {
+        "t": "טולקין",
+        "v": 17
+      },
+      {
+        "t": "sarah j mass",
+        "v": 16
+      },
+      {
+        "t": "lord of the rings",
+        "v": 16
+      },
+      {
+        "t": "אנימה",
+        "v": 15
+      },
+      {
+        "t": "רובין הוב",
+        "v": 14
+      },
+      {
+        "t": "העכביש העסוק",
+        "v": 14
+      },
+      {
+        "t": "the naturals",
+        "v": 12
+      },
+      {
+        "t": "caraval",
+        "v": 11
+      }
+    ]
+  },
+  "sampleOrders": [
+    {
+      "term": "אליאס",
+      "name": "תפוס תמיקרופון",
+      "value": 106.41
+    },
+    {
+      "term": "אליאס",
+      "name": "טאבו משחק קופסה",
+      "value": 98.91
+    },
+    {
+      "term": "רוחניות",
+      "name": "הספירות",
+      "value": 64.8
+    },
+    {
+      "term": "bell jar",
+      "name": "פעמון הזכוכית / סילביה פלאת",
+      "value": 58.8
+    },
+    {
+      "term": "איזודורה מון",
+      "name": "איזדורה מון 7 מגלה את קסמי החרף",
+      "value": 6.67
+    },
+    {
+      "term": "פסיכולוגיה של כסף",
+      "name": "הפסיכולוגיה של הכסף",
+      "value": 50
+    },
+    {
+      "term": "שלמה ארצי",
+      "name": "שלמה ארצי שירים+",
+      "value": 69.12
+    },
+    {
+      "term": "ההיפותזה של האהבה",
+      "name": "ההיפותזה של האהבה",
+      "value": 25
+    },
+    {
+      "term": "רמיקוב",
+      "name": "רמיקוב סלקט ONE",
+      "value": 83.91
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+import 'dotenv/config';
+import {readFileSync} from 'node:fs';
+import {MongoClient} from 'mongodb';
+const p=JSON.parse(readFileSync('data/2b3f29d3-1caf-4193-a527-d7da17bbae85.json','utf8'));
+const pid=new Set(p.catalog.products.map(x=>String(x.id)));const cid=new Set((p.productCards||[]).map(x=>String(x.id)));
+const crawl=JSON.parse(readFileSync('/private/tmp/claude-501/s/489205505379/scratchpad/crawl.json','utf8'));
+const c=await new MongoClient(process.env.MONGODB_URI).connect();
+const col=c.db('manoVino').collection('products');
+const rows=await col.find({hidden:{$ne:true},notInStore:{$ne:true}},{projection:{id:1,name:1,updatedAt:1,stockStatus:1,embedding:{$size:{$ifNull:['$embedding',[]]}}}}).toArray();
+const notInProj=rows.filter(r=>!pid.has(String(r.id)));
+console.log('shown db',rows.length,'project catalog',pid.size,'cards',cid.size,'shown db not in project',notInProj.length);
+console.log(notInProj.slice(0,20).map(r=>[r.id,r.name,r.stockStatus,r.embedding]));
+const siteNotInCards=crawl.found.filter(([id])=>!cid.has(id));
+console.log('site listed not in cards',siteNotInCards.length,siteNotInCards.slice(0,20));
+const hp=p.catalog.products.filter(x=>x.hidden);console.log('project hidden',hp.length);
+await c.close();

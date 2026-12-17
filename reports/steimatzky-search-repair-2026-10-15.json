@@ -1,0 +1,234 @@
+{
+ "tenant": "steimatzky",
+ "projectId": "319319f4-d92b-442c-a3c5-20e27c8e2060",
+ "engineRevision": 29,
+ "generatedAt": "2026-10-15",
+ "window": {
+  "from": "2026-09-26",
+  "to": "2026-10-13",
+  "baselineSearchToCart": 0.157
+ },
+ "systemic": [
+  {
+   "id": "S1",
+   "title": "תיקון כתיב מופעל על מילה באנגלית תקינה",
+   "evidence": "east of eden → phase=spelling, eden תוקן ל-even/den/aden; חזרו 5 מוצרים לא קשורים (1914, MY PROMISED LAND, SHANGHAI)",
+   "expected": "לא לתקן מילה שקיימת במילון/באינדקס; כשאין התאמה — מחבר או ז'אנר קרוב, לא רעש"
+  },
+  {
+   "id": "S2",
+   "title": "שם ספר באנגלית לא מגיע למהדורה העברית",
+   "evidence": "the love hypothesis → תוצאה אחת לא קשורה (IRRESISTIBLE URGE…, אזל) למרות ש'ההיפותזה של האהבה' במלאי",
+   "expected": "תרגום כותר: שם מקור באנגלית ↔ שם המהדורה העברית, לפני שלב ה-LLM"
+  },
+  {
+   "id": "S3",
+   "title": "כשהספר לא בקטלוג אין חלופה של אותו מחבר",
+   "evidence": "verity (קולין הובר), east of eden / קדמת עדן (סטיינבק) — מחזירים התאמת אותיות (סקיוריטי) או רעש",
+   "expected": "לזהות את המחבר של הכותר המבוקש ולהציג ספרים שלו שבמלאי"
+  },
+  {
+   "id": "S4",
+   "title": "llm-rejected-all עדיין מחזיר מוצרים לא קשורים",
+   "evidence": "דם רע: אחרי ההתאמה המדויקת מופיעים ג'ק טיילור 3 וקיפאון עמוק; קדמת עדן: ופתאום בוקר (אזל)",
+   "expected": "כשה-LLM דחה הכול — להחזיר רק התאמות מדויקות/סדרה, לא מועמדים שנדחו"
+  },
+  {
+   "id": "S5",
+   "title": "התאמת מילה בתיאור גוברת על כותר",
+   "evidence": "one piece → CREATIVE PACKAGING ONE-PIECE ראשון; חולית → מפת שבילים (חולית=דיונה בתיאור) לפני ספרי חולית",
+   "expected": "התאמה בכותר/סדרה לפני התאמה בתיאור"
+  }
+ ],
+ "examples": [
+  {
+   "query": "the love hypothesis",
+   "priority": 1,
+   "searches": 81,
+   "conversion": 0.025,
+   "systemic": [
+    "S2"
+   ],
+   "includeIds": [
+    "online:iw:IL:011374705"
+   ],
+   "excludeIds": [
+    "online:iw:IL:021680051"
+   ]
+  },
+  {
+   "query": "verity",
+   "priority": 1,
+   "searches": 59,
+   "conversion": 0.017,
+   "systemic": [
+    "S3",
+    "S5"
+   ],
+   "nativeZeroResults": true,
+   "note": "Verity קיים בקטלוג בעברית: תעתוע (קולין הובר). החוק הישן הפנה לספרי קובינגטון סקיוריטי",
+   "includeIds": [
+    "online:iw:IL:011375357"
+   ],
+   "excludeIds": [
+    "online:iw:IL:012020087",
+    "online:iw:IL:012020050",
+    "online:iw:IL:012020077",
+    "online:iw:IL:012020068",
+    "online:iw:IL:011140831"
+   ]
+  },
+  {
+   "query": "east of eden",
+   "priority": 1,
+   "searches": 56,
+   "conversion": 0.036,
+   "systemic": [
+    "S1",
+    "S3"
+   ],
+   "note": "הספר לא בקטלוג; חלופה: סטיינבק שבמלאי",
+   "includeIds": [
+    "online:iw:IL:011193363"
+   ],
+   "excludeIds": [
+    "online:iw:IL:011414417",
+    "online:iw:IL:013372706",
+    "online:iw:IL:020070990",
+    "online:iw:IL:023452160",
+    "online:iw:IL:012001199"
+   ]
+  },
+  {
+   "query": "קדמת עדן",
+   "priority": 1,
+   "searches": 93,
+   "conversion": 0,
+   "systemic": [
+    "S3",
+    "S4"
+   ],
+   "note": "השם העברי של East of Eden; לא בקטלוג",
+   "includeIds": [
+    "online:iw:IL:011193363"
+   ],
+   "excludeIds": [
+    "online:iw:IL:011563428"
+   ]
+  },
+  {
+   "query": "דם רע",
+   "priority": 2,
+   "searches": 185,
+   "conversion": 0.07,
+   "clickRate": 0.61,
+   "systemic": [
+    "S4"
+   ],
+   "note": "הקליקים הולכים להטבעיים 4 שאזל — להציע את כרכי הסדרה שבמלאי",
+   "includeIds": [
+    "online:iw:IL:011374839",
+    "online:iw:IL:011325602",
+    "online:iw:IL:011325735",
+    "online:iw:IL:011325760"
+   ],
+   "excludeIds": [
+    "online:iw:IL:015350027",
+    "online:iw:IL:012292247"
+   ]
+  },
+  {
+   "query": "one piece",
+   "priority": 3,
+   "searches": 84,
+   "conversion": 0,
+   "systemic": [
+    "S5"
+   ],
+   "includeIds": [
+    "online:iw:IL:023451968",
+    "online:iw:IL:023452445",
+    "online:iw:IL:023452444"
+   ],
+   "excludeIds": [
+    "online:iw:IL:023110013"
+   ]
+  },
+  {
+   "query": "חולית",
+   "priority": 3,
+   "searches": 43,
+   "conversion": 0.023,
+   "systemic": [
+    "S5"
+   ],
+   "includeIds": [
+    "online:iw:IL:011561899",
+    "online:iw:IL:011561108"
+   ],
+   "excludeIds": [
+    "online:iw:IL:013450056"
+   ]
+  },
+  {
+   "query": "יומן",
+   "priority": 3,
+   "searches": 92,
+   "conversion": 0.022,
+   "note": "הקליקים הולכים ליומנים לכתיבה, לא לספרים עם 'יומן' בשם",
+   "includeIds": [
+    "online:iw:IL:011170505",
+    "online:iw:IL:104810307"
+   ],
+   "excludeIds": []
+  },
+  {
+   "query": "הרלן קובן",
+   "priority": 1,
+   "searches": 156,
+   "note": "נעלם בלי להשאיר סימן (99 קליקים) — שם הסופר בקטלוג: הקרלן קובן",
+   "includeIds": [
+    "online:iw:IL:011375350",
+    "online:iw:IL:011375204"
+   ],
+   "excludeIds": []
+  }
+ ],
+ "regressionGuards": [
+  "לגו",
+  "lego",
+  "קטאן",
+  "harry potter",
+  "the hunger games",
+  "תקליטים",
+  "תקליט",
+  "manga",
+  "מנגה",
+  "קומיקס",
+  "ספר מנגן",
+  "אוזניות"
+ ],
+ "notSearchFixable": [
+  {
+   "query": "אליאס",
+   "searches": 392,
+   "note": "כנראה משחק Alias — לא בקטלוג. להעביר לסטימצקי"
+  },
+  {
+   "query": "threshing day",
+   "searches": 118,
+   "note": "לא בקטלוג. להעביר לסטימצקי כביקוש"
+  }
+ ],
+ "status": {
+  "date": "2026-10-16",
+  "studioRevision": 30,
+  "codeFixed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "notes": "S5 (תיאור מול כותר) לא טופל; דוגמאות הלמידה נבדקות רק באינדקס המילולי"
+ }
+}

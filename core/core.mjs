@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto';
 // ones after all in-stock results; "show" shows them in their natural place. Hidden products are never shown.
 export const stockPolicy=client=>['last','show'].includes(client?.pipeline?.outOfStock)?client.pipeline.outOfStock:'hide';
 // An out-of-stock product without a price is not shown under any policy: the store no longer sells it.
+// A backorder product can be bought from the store's own page (Shipi: 667 of them), so search treats it like stock.
 export const sellable=(p,client)=>!!p&&!p.hidden&&(p.stockStatus==='instock'||p.stockStatus==='onbackorder'||(stockPolicy(client)!=='hide'&&Number(p.price)>0));
 // Order for the "last" policy: out-of-stock products follow every in-stock one, keeping the order inside each group —
 // except a product whose title is exactly what the shopper typed: exact titles lead (in-stock ones first), so a short
@@ -121,7 +122,7 @@ export function processProduct(raw, client, observations = [], observedAt = null
     regularPrice: Number.isFinite(raw.regularPrice) ? raw.regularPrice : null,
     currency: raw.currency || null, stockStatus: raw.stockStatus || 'unknown',
     hidden: raw.hidden === true || !client.publishedStatuses.includes(raw.status),
-    productType: types.length === 1 ? types[0][0] : null, colors, finishes, categories, tags,
+    productType: types.length === 1 ? types[0][0] : null, colors, finishes, categories, tags, collections:list(raw.collections),
     badges, badgeCandidates, issues,
     provenance: {productType: typeSource, colors: ['categories', 'colors'], finishes: 'categories', fetchedAt: raw.fetchedAt || null},
   };
@@ -153,6 +154,12 @@ export function planQuery(query, client) {
   }
   const price = remaining.match(/עד\s+(\d+(?:\.\d+)?)\s*(?:שקל(?:ים)?|שח|₪)?/);
   if (price) { plan.maxPrice = Number(price[1]); remaining = remaining.replace(price[0], ' '); }
+  for(const rule of [...(client.taxonomyAliases||[])].sort((a,b)=>normalize(b.term).length-normalize(a.term).length)){
+    const term=normalize(rule.term);if(term&&remaining.includes(` ${term} `)){
+      (plan.taxonomy??=[]).push(rule);
+      remaining=remaining.split(` ${term} `).join(' ');
+    }
+  }
   // Tenant-defined tags (e.g. an attribute an operator asked to find/mark,
   // like "square screen") are matched by their own label plus any declared
   // alias phrasing, independent of whether that wording ever appears in a
@@ -190,13 +197,18 @@ export function planQuery(query, client) {
       for (const term of terms) if (!plan.terms.includes(normalize(term))) plan.terms.push(normalize(term));
     }
   }
-  if (plan.productType || plan.colors.length || plan.finishes.length || plan.tags.length || plan.maxPrice !== null) plan.strategy = 'filtered-lexical';
+  if (plan.taxonomy?.length || plan.productType || plan.colors.length || plan.finishes.length || plan.tags.length || plan.maxPrice !== null) plan.strategy = 'filtered-lexical';
   return plan;
 }
 
 // mode "only" narrows the phrase to exactly the linked products (e.g. "יומן" → planners, not novels titled "יומן").
 export function matchesScopedAliases(p,plan){
  return (plan.scopedAliases||[]).every(rule=>rule.productIds.includes(p.id)||rule.mode!=='only'&&` ${normalize([p.title,p.name,p.description,p.summary,...(p.categories||[]),...(p.tags||[]),...Object.values(p.specifications||{})].join(' '))} `.includes(` ${normalize(rule.term)} `));
+}
+
+// Values within one group are alternatives; different phrases in a query intersect.
+export function matchesTaxonomy(p,plan){
+ return (plan.taxonomy||[]).every(rule=>rule.values.some(value=>(p[rule.field]||[]).some(v=>normalize(v)===normalize(value))));
 }
 
 export function search(products, client, {query, cursor, limit = 12} = {}) {
@@ -215,7 +227,7 @@ export function search(products, client, {query, cursor, limit = 12} = {}) {
   const visible = products.filter(p => p.tenantId === client.tenantId && sellable(p, client));
   const exact = visible.filter(p => normalize(p.id) === normalize(query) || (p.sku && normalize(p.sku) === normalize(query)));
   let matches = exact.length ? exact : visible.filter(p =>
-    matchesScopedAliases(p,plan) && (!plan.productType || p.productType === plan.productType) && plan.colors.every(c => p.colors.includes(c)) &&
+    matchesTaxonomy(p,plan) && matchesScopedAliases(p,plan) && (!plan.productType || p.productType === plan.productType) && plan.colors.every(c => p.colors.includes(c)) &&
     plan.finishes.every(f => (p.finishes || []).includes(f)) &&
     plan.tags.every(t => (p.tags || []).includes(t)) &&
     (plan.maxPrice === null || (p.price !== null && p.price <= plan.maxPrice)) &&

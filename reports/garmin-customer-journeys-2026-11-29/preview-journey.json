@@ -1,0 +1,230 @@
+{
+  "status": "ok",
+  "id": "sample-journey",
+  "query": "מגן מסך 570",
+  "anchorAt": "2026-11-28T22:38:04.308Z",
+  "visit": {
+    "from": "2026-11-28T22:22:36.271Z",
+    "to": "2026-11-28T22:59:36.000Z",
+    "inactivityMinutes": 30
+  },
+  "device": {
+    "type": "מחשב",
+    "system": "Windows",
+    "browser": "Chrome"
+  },
+  "counts": {
+    "clicks": 1,
+    "carts": 1,
+    "purchases": 1
+  },
+  "afterConversation": {
+    "clicks": 1,
+    "carts": 0,
+    "purchases": 1
+  },
+  "paymentVerification": {
+    "status": "ok",
+    "checkedAt": "2026-11-29T17:28:44.220Z"
+  },
+  "revenue": {
+    "totals": [
+      {
+        "currency": "ILS",
+        "amount": 1960
+      }
+    ],
+    "missingOrders": 0
+  },
+  "steps": [
+    {
+      "kind": "cart",
+      "at": "2026-11-28T22:22:36.271Z",
+      "beforeConversation": true,
+      "productId": "30908",
+      "product": "Forerunner® 570 - Black| 42mm",
+      "url": "https://www.garmin.co.il/product/forerunner-570-black-42mm/?add-to-cart=30908",
+      "fromConversation": false
+    },
+    {
+      "kind": "search",
+      "at": "2026-11-28T22:37:58.672Z",
+      "beforeConversation": true,
+      "query": "מגן מסך 570"
+    },
+    {
+      "kind": "search",
+      "at": "2026-11-28T22:37:59.136Z",
+      "beforeConversation": true,
+      "query": "שעון ספורט"
+    },
+    {
+      "kind": "concierge",
+      "at": "2026-11-28T22:38:04.308Z",
+      "beforeConversation": false,
+      "query": "מגן מסך 570",
+      "selected": true
+    },
+    {
+      "kind": "recommendation",
+      "at": "2026-11-28T22:38:04.308Z",
+      "beforeConversation": false,
+      "products": [
+        {
+          "id": "30908",
+          "name": "Forerunner® 570 - Black| 42mm"
+        },
+        {
+          "id": "35892",
+          "name": "Forerunner® 570 - Raspberry w/ Bone Mango Band| 42mm"
+        }
+      ]
+    },
+    {
+      "kind": "recommendation",
+      "at": "2026-11-28T22:40:29.234Z",
+      "beforeConversation": false,
+      "products": [
+        {
+          "id": "30908",
+          "name": "Forerunner® 570 - Black| 42mm"
+        }
+      ]
+    },
+    {
+      "kind": "click",
+      "at": "2026-11-28T22:40:33.411Z",
+      "beforeConversation": false,
+      "productId": "30908",
+      "product": "Forerunner® 570 - Black| 42mm",
+      "url": "https://www.garmin.co.il/product/forerunner-570-black-42mm/",
+      "fromConversation": true
+    },
+    {
+      "kind": "search",
+      "at": "2026-11-28T22:41:35.787Z",
+      "beforeConversation": false,
+      "query": "מגן מסך גרמין"
+    },
+    {
+      "kind": "search",
+      "at": "2026-11-28T22:41:36.323Z",
+      "beforeConversation": false,
+      "query": "שעון ספורט"
+    },
+    {
+      "kind": "concierge",
+      "at": "2026-11-28T22:41:40.921Z",
+      "beforeConversation": false,
+      "query": "מגן מסך גרמין",
+      "selected": false
+    },
+    {
+      "kind": "recommendation",
+      "at": "2026-11-28T22:41:40.921Z",
+      "beforeConversation": false,
+      "products": [
+        {
+          "id": "5436",
+          "name": "Forerunner® 55 | 42mm"
+        },
+        {
+          "id": "7503",
+          "name": "שעון ספורט fēnix® 8 – 47mm AMOLED Sapphire TITANIUM"
+        },
+        {
+          "id": "57091",
+          "name": "מחשבון רכיבה - Edge® 850"
+        }
+      ]
+    },
+    {
+      "kind": "search",
+      "at": "2026-11-28T22:42:36.178Z",
+      "beforeConversation": false,
+      "query": "מגן מסך גרמין smartcase"
+    },
+    {
+      "kind": "search",
+      "at": "2026-11-28T22:42:36.630Z",
+      "beforeConversation": false,
+      "query": "שעון ספורט"
+    },
+    {
+      "kind": "concierge",
+      "at": "2026-11-28T22:42:39.799Z",
+      "beforeConversation": false,
+      "query": "מגן מסך גרמין smartcase",
+      "selected": false
+    },
+    {
+      "kind": "search",
+      "at": "2026-11-28T22:42:43.464Z",
+      "beforeConversation": false,
+      "query": "smartcase"
+    },
+    {
+      "kind": "search",
+      "at": "2026-11-28T22:42:43.727Z",
+      "beforeConversation": false,
+      "query": "שעון ספורט"
+    },
+    {
+      "kind": "concierge",
+      "at": "2026-11-28T22:42:47.815Z",
+      "beforeConversation": false,
+      "query": "smartcase",
+      "selected": false
+    },
+    {
+      "kind": "recommendation",
+      "at": "2026-11-28T22:42:47.815Z",
+      "beforeConversation": false,
+      "products": [
+        {
+          "id": "5698",
+          "name": "Instinct® 2X Solar"
+        },
+        {
+          "id": "85064",
+          "name": "Instinct® 3 Tactical Edition Amoled | 50mm Black with Black Band"
+        },
+        {
+          "id": "7544",
+          "name": "שעון ספורט fēnix® 8 – 51mm AMOLED Sapphire TITANIUM"
+        },
+        {
+          "id": "27130",
+          "name": "שעון ספורט - vívoactive® 6 ורוד"
+        }
+      ]
+    },
+    {
+      "kind": "checkout",
+      "at": "2026-11-28T22:43:15.236Z",
+      "beforeConversation": false
+    },
+    {
+      "kind": "purchase",
+      "at": "2026-11-28T22:59:36.000Z",
+      "beforeConversation": false,
+      "orderId": "הזמנה מאומתת",
+      "paymentStatus": "completed",
+      "verified": true,
+      "total": 1960,
+      "currency": "ILS",
+      "items": [
+        {
+          "productId": "30908",
+          "name": "Forerunner® 570 - Black| 42mm",
+          "quantity": 1,
+          "fromConversation": true
+        }
+      ],
+      "fromConversation": true
+    }
+  ],
+  "truncated": false,
+  "sessionReference": "DEMO-SESSION",
+  "generatedAt": "2026-11-29T17:28:44.220Z"
+}

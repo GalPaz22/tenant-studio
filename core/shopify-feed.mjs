@@ -110,7 +110,8 @@ export async function ensurePixel({shop,token,settings,apiVersion='2026-07',fetc
 }
 
 // ---------- reading the catalog ----------
-const QUERY=`query($cursor:String,$n:Int!){shop{currencyCode} products(first:$n,after:$cursor,sortKey:ID){nodes{id title handle descriptionHtml vendor productType tags status onlineStoreUrl
+import {SHOPIFY_TAXONOMY_FIELDS,shopifyTaxonomy} from './shopify-taxonomy.mjs';
+const QUERY=`query($cursor:String,$n:Int!){shop{currencyCode} products(first:$n,after:$cursor,sortKey:ID){nodes{id title handle descriptionHtml vendor productType tags status onlineStoreUrl ${SHOPIFY_TAXONOMY_FIELDS}
  images(first:8){nodes{url}} variants(first:30){nodes{id title sku price compareAtPrice barcode availableForSale} pageInfo{hasNextPage endCursor}}} pageInfo{hasNextPage endCursor}}}`;
 const MORE=`query($id:ID!,$cursor:String){product(id:$id){variants(first:100,after:$cursor){nodes{id title sku price compareAtPrice barcode availableForSale} pageInfo{hasNextPage endCursor}}}}`;
 const tail=gid=>String(gid).split('/').pop();
@@ -138,11 +139,11 @@ export async function fetchFeed({shop,token,apiVersion='2026-07',pageSize=20,fet
  };
  const rows=[];let cursor=null;
  for(;;){
-  const data=await request(QUERY,{cursor,n:pageSize});if(!data?.products?.nodes)throw Error('Shopify API לא החזיר קטלוג תקין');
+  const data=await request(QUERY,{cursor,n:Math.min(pageSize,10)});if(!data?.products?.nodes)throw Error('Shopify API לא החזיר קטלוג תקין');
   for(const p of data.products.nodes){
    const variants=[...p.variants.nodes];let page=p.variants.pageInfo;
    while(page.hasNextPage){const more=(await request(MORE,{id:p.id,cursor:page.endCursor}))?.product?.variants;if(!more)throw Error('לא הושלמו וריאציות של מוצר');variants.push(...more.nodes);page=more.pageInfo;}
-   rows.push(rowOf(p,variants,data.shop?.currencyCode||null));
+   rows.push({...rowOf(p,variants,data.shop?.currencyCode||null),...await shopifyTaxonomy(p,request)});
   }
   await onPage(rows.length);
   if(!data.products.pageInfo.hasNextPage)break;cursor=data.products.pageInfo.endCursor;
@@ -151,7 +152,7 @@ export async function fetchFeed({shop,token,apiVersion='2026-07',pageSize=20,fet
 }
 
 // ---------- laying the feed over the project ----------
-const FIELDS=['price','regularPrice','stockStatus','image','priceRange','variants','images'];
+const FIELDS=['price','regularPrice','stockStatus','image','priceRange','variants','images','categories','collections'];
 const same=(a,b)=>JSON.stringify(a??null)===JSON.stringify(b??null);
 // rows: fetchFeed's. Changes project.catalog.products, project.productCards and the indexes built on them, in place.
 export function applyFeed(project,rows,{now=new Date()}={}){
@@ -163,7 +164,7 @@ export function applyFeed(project,rows,{now=new Date()}={}){
  if(live>=20&&published<live*0.5)throw Error(`הפיד החזיר ${published} מוצרים פעילים מתוך ${live} — העדכון בוטל כדי לא להסתיר את הקטלוג`);
  const vectorsValid=!!project.vectorIndex&&project.vectorIndex.contentHash===hash(project.productCards);
  const profile={...project.revisions.at(-1).profile,tenantId:project.id,platform:project.platform,sourceUrl:project.url,version:`studio-${project.revisions.at(-1).number??project.revisions.length}`,publishedStatuses:['ACTIVE','publish']};
- const result={fetched:rows.length,updated:0,added:0,removed:0,restored:0,unchanged:0,skipped:0,at},seen=new Set();
+ const result={fetched:rows.length,updated:0,added:0,removed:0,restored:0,unchanged:0,skipped:0,at},seen=new Set();let taxonomyChanged=false;
  for(const row of rows){
   let fresh;try{fresh=normalizeRecord(row,'shopify',origin,feedUrl,at);}catch{result.skipped++;continue;}
   const id=String(fresh.id);seen.add(id);
@@ -182,7 +183,7 @@ export function applyFeed(project,rows,{now=new Date()}={}){
   const raw=raws.get(id);
   for(const k of FIELDS){
    if(fresh[k]===undefined||(k==='image'&&!fresh[k]))continue;
-   if(!same(card[k],fresh[k])){card[k]=fresh[k];fields=true;}
+   if(!same(card[k]??(k==='collections'?[]:undefined),fresh[k])){if(['categories','collections'].includes(k))taxonomyChanged=true;card[k]=fresh[k];fields=true;}
    if(raw&&!same(raw[k],fresh[k]))raw[k]=fresh[k];
   }
   if(fields||visibility)card.feedUpdatedAt=at;
@@ -192,7 +193,7 @@ export function applyFeed(project,rows,{now=new Date()}={}){
  if(result.updated||result.added||result.removed||result.restored){
   // The lexical index covers every card field; vectors are keyed by product id and do not depend on price or stock.
   project.searchIndex=buildSearchIndex(project.productCards,project.searchIndex?.version||`studio-${project.revisions.length}`);
-  if(vectorsValid)project.vectorIndex.contentHash=hash(project.productCards);
+  if(taxonomyChanged||result.added){delete project.vectorIndex;delete project.studioVectors;}else if(vectorsValid)project.vectorIndex.contentHash=hash(project.productCards);
  }
  return result;
 }

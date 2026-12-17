@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {summarizeRollout,compare,reportOptions,readRolloutReport} from './core/rollout-report.mjs';
+import {summarizeRollout,proveSearchLinks,proveOrders,compare,reportOptions,readRolloutReport,bucketOf} from './core/rollout-report.mjs';
 import {PIXEL_SOURCE,buildShopifyTakeover,buildWooTakeover} from './core/takeover-export.mjs';
 
 const T='2026-10-04T12:00:00Z',opts={from:'2026-10-01T00:00:00Z',to:'2026-10-08T00:00:00Z',days:7};
@@ -86,9 +86,46 @@ test('bots and visitors seen in both groups are out; fallback events assign nobo
 });
 test('the search id follows a search to a confirmed cart and an order',()=>{
  const r=summarizeRollout({exposures:[ex('a','semantix')],queries:[{query:'כוס',session_id:'a',search_id:'s1',timestamp:T}],
-  confirmed:[{event_type:'add_to_cart_confirmed',session_id:'a',search_id:'s1',timestamp:T},{event_type:'add_to_cart_confirmed',session_id:'a',search_id:'other',timestamp:T}],
+  confirmed:[{event_type:'add_to_cart_confirmed',session_id:'a',search_id:'s1',search_link:'results_page',timestamp:T},{event_type:'add_to_cart_confirmed',session_id:'a',search_id:'other',search_link:'results_page',timestamp:T}],
   checkouts:[{event_type:'checkout_completed',session_id:'a',search_id:'s1',order_id:'9',total_price:50,timestamp:T}]},opts);
  assert.equal(r.semantix.confirmedCarts,2);assert.equal(r.semantix.attributedCarts,1);assert.equal(r.semantix.attributedOrders,1);assert.equal(r.semantix.attributedRevenue,50);assert.equal(r.semantix.searchersWhoConfirmedCart,1);
+});
+test('a click and an add count as from the search only when the stored rows prove the whole chain',()=>{
+ const at=m=>`2026-10-04T12:${String(m).padStart(2,'0')}:00Z`,query={query:'כוס',session_id:'a',search_id:'s1',visit_id:'v1',timestamp:at(0)};
+ const click=(id,extra={})=>({event_id:id,session_id:'a',visit_id:'v1',search_id:'s1',search_link:'results_page',product_id:'7',product_url:'https://x.co/007',received_at:at(1),timestamp:at(1),...extra});
+ const add=(extra={})=>({event_type:'add_to_cart_confirmed',session_id:'a',visit_id:'v1',search_id:'s1',search_link:'clicked_result',click_id:'c1',product_id:'7',product_url:'https://x.co/007',created_at:at(2),timestamp:at(2),...extra});
+ const clicks=[click('c1'),click('c2',{search_id:'gone'}),click('c3',{search_link:'none',search_id:undefined}),click('c4',{session_id:'z',product_id:'8'})];
+ const confirmed=[add(),add({product_id:'internal-7'}),add({product_id:'9',product_url:'https://x.co/009'}),add({visit_id:'v2'}),add({click_id:'missing'}),add({click_id:'c2'}),add({created_at:at(0),timestamp:at(0)}),add({search_link:'none',click_id:undefined,search_id:undefined}),add({search_link:undefined,click_id:undefined})];
+ const {proofs}=proveSearchLinks({queries:[query],clicks,confirmed});
+ assert.deepEqual(clicks.map(r=>proofs.get(r)?.failure),[null,'search-not-logged',undefined,'search-of-another-visitor']);
+ assert.deepEqual(confirmed.map(r=>proofs.get(r)?.failure),[null,null,'click-on-another-product','click-in-another-visit','click-not-found','click-not-proven','click-after-add',undefined,undefined]);
+ const r=summarizeRollout({exposures:[ex('a','semantix')],queries:[query],clicks,confirmed},opts);
+ assert.equal(r.semantix.provenClicks,1);assert.equal(r.semantix.claimedClicks,2);assert.equal(r.semantix.attributedCarts,2);assert.equal(r.semantix.claimedCarts,7);assert.equal(r.semantix.searchVisitCartRate,1);assert.equal(r.semantix.unproven['click-in-another-visit'],1);
+});
+test('an order is proven only by a proven add of the same product, before the order',()=>{
+ const at=m=>`2026-10-04T12:${String(m).padStart(2,'0')}:00Z`,query={query:'כוס',session_id:'a',search_id:'s1',visit_id:'v1',timestamp:at(0)};
+ const clicks=[{event_id:'c1',session_id:'a',visit_id:'v1',search_id:'s1',search_link:'results_page',product_id:'online:1',product_name:'כוס',product_url:'https://x.co/digital/011',received_at:at(1)}];
+ const add=(extra={})=>({event_type:'add_to_cart_confirmed',session_id:'a',visit_id:'v1',search_id:'s1',search_link:'results_page',product_id:'55',product_url:'https://x.co/catalogsearch/result/?q=x',card_path:'/022',created_at:at(2),...extra});
+ const confirmed=[add(),add({search_link:'clicked_result',click_id:'c1',product_id:'66',product_url:'https://x.co/digital/011',card_path:undefined}),add({search_id:'gone',card_path:'/033'}),add({search_link:'none',search_id:undefined,card_path:'/044'}),add({card_path:undefined,created_at:at(3)})];
+ const order=(id,items,extra={})=>({event_type:'checkout_completed',order_id:id,session_id:'a',total_price:100,items,created_at:at(5),timestamp:at(5),...extra});
+ const item=(id,price=10,name='אחר')=>({id,name,quantity:'2.00',price:String(price)});
+ const orders=[order('1',[item('022'),item('999')]),order('2',[item('011')]),order('3',[item('600','5','כוס')]),order('4',[item('033')]),order('5',[item('044')]),order('6',[item('022')],{session_id:'z'}),order('7',[item('022')],{created_at:at(1)}),order('8',[item('undefined')])];
+ const {proofs}=proveSearchLinks({queries:[query],clicks,confirmed}),proven=proveOrders({orders,clicks,confirmed,proofs});
+ assert.deepEqual(orders.filter(o=>proven.has(o)).map(o=>o.order_id),['1','2','3']);
+ assert.equal(proven.get(orders[0]).value,20);assert.deepEqual(proven.get(orders[0]).items.map(i=>i.id),['022']);
+ const r=summarizeRollout({exposures:[ex('a','semantix')],queries:[query],clicks,confirmed,checkouts:orders.slice(0,5).map(o=>({...o,timestamp:T}))},opts);
+ assert.equal(r.semantix.orders,5);assert.equal(r.semantix.provenOrders,3);assert.equal(r.semantix.provenOrderRevenue,50);
+});
+test('a pick from the typing list proves the pick and stays out of the group rates',()=>{
+ const at=m=>`2026-10-04T12:${String(m).padStart(2,'0')}:00Z`,typed={query:'פיפ',searchMode:'typed',session_id:'a',search_id:'t1',visit_id:'v1',timestamp:at(1)};
+ const clicks=[{event_id:'c1',session_id:'a',visit_id:'v1',search_id:'t1',search_link:'typed_results',product_id:'1',product_url:'https://x.co/011',received_at:at(1),timestamp:at(1)},{event_id:'c2',session_id:'a',visit_id:'v1',search_id:'nope',search_link:'typed_results',product_id:'2',received_at:at(1),timestamp:at(1)}];
+ const confirmed=[{event_type:'add_to_cart_confirmed',session_id:'a',visit_id:'v1',search_id:'t1',search_link:'clicked_result',click_id:'c1',product_id:'1',product_url:'https://x.co/011',created_at:at(2),timestamp:at(2)}];
+ const orders=[{event_type:'checkout_completed',order_id:'9',session_id:'a',total_price:10,items:[{id:'011',quantity:'1',price:'10'}],created_at:at(3),timestamp:at(3)}];
+ const {proofs}=proveSearchLinks({queries:[typed],clicks,confirmed});
+ assert.equal(proofs.get(clicks[0]).typed,true);assert.equal(proofs.get(confirmed[0]).typed,true);assert.equal(proofs.get(confirmed[0]).proven,true);assert.equal(proofs.get(clicks[1]).failure,'search-not-logged');
+ assert.equal(proveOrders({orders,clicks,confirmed,proofs}).get(orders[0]).typed,true);
+ const r=summarizeRollout({exposures:[ex('a','semantix')],queries:[{...typed,timestamp:T}],clicks,confirmed,checkouts:orders},opts);
+ assert.equal(r.semantix.searches,0);assert.equal(r.semantix.searchers,0);assert.equal(r.semantix.provenClicks,0);assert.equal(r.semantix.typedClicks,1);assert.equal(r.semantix.typedCarts,1);assert.equal(r.semantix.typedOrders,1);assert.equal(r.semantix.provenOrders,0);assert.equal(r.semantix.unproven['search-not-logged'],1);
 });
 test('quality says when a difference cannot be attributed yet',()=>{
  const many=n=>Array.from({length:n},(_,i)=>i);
@@ -96,4 +133,23 @@ test('quality says when a difference cannot be attributed yet',()=>{
  assert.equal(r.quality.attributable,false);assert.deepEqual(r.quality.reasons,['no-verified-orders','split-mismatch']);assert.ok(r.quality.split.z<-3);
  r=summarizeRollout({exposures:[...many(100).map(i=>ex('s'+i,'semantix')),...many(900).map(i=>ex('n'+i,'native'))],checkouts:[{event_type:'checkout_completed',session_id:'s1',order_id:'1',total_price:10,timestamp:T}]},{...opts,expectedShare:0.1});
  assert.equal(r.quality.attributable,true);
+});
+test('groups by bucket: every visitor counts alike, whichever events carry a group',()=>{
+ const ids=Array.from({length:4000},(_,i)=>'vis-'+i),sx=ids.filter(s=>bucketOf(s,10)==='semantix');
+ assert.ok(sx.length>320&&sx.length<480,'about 10%');assert.equal(bucketOf('vis-1',0),'native');assert.equal(bucketOf('vis-1',100),'semantix');
+ // Fixed vectors of the engine's hashToUnit: changing the bucket here without the engine would swap visitors between groups.
+ assert.equal(bucketOf('vis-1788953630806-yd2espq7',100),'semantix');
+ const a=sx[0],b=sx[1],n=ids.find(s=>bucketOf(s,10)==='native'),m=ids.findLast(s=>bucketOf(s,10)==='native'),pin=sx[2],bot=sx[3];
+ const q=s=>({query:'כוס',session_id:s,timestamp:T});
+ const r=summarizeRollout({exposures:[ex(a,'native:fallback'),ex(n,'semantix'),{...ex(bot,'semantix'),user_agent:'Googlebot/2.1'}],queries:[q(a),q(b),q(n),q(m),q(pin),q(bot)],carts:[{event_type:'add_to_cart',session_id:b,timestamp:T}]},{...opts,assignment:{percent:10,pins:{[pin]:'semantix'}}});
+ assert.deepEqual([r.semantix.searchers,r.native.searchers,r.semantix.searchersWhoCarted],[2,2,1],'no exposure needed; pinned and bots out; the tag does not move a visitor');
+ assert.equal(r.quality.assignment,'bucket');assert.deepEqual(r.quality.delivery,{semantixVisitors:2,gotNative:1});assert.equal(r.quality.conflicts,0);
+});
+test('with a split the report starts at its last change, and buckets apply',async()=>{
+ const sx=Array.from({length:99},(_,i)=>'vis-'+i).find(s=>bucketOf(s,50)==='semantix');
+ const rows={queries:[{query:'x',session_id:sx,timestamp:T},{query:'old',session_id:sx,timestamp:'2026-09-30T00:00:00Z'}]};let match;
+ const client={db:()=>({collection:c=>({aggregate:stages=>({toArray:async()=>{match=stages[0].$match;return rows[c]||[];}})})})};
+ const r=await readRolloutReport({existingClient:{dbName:'shop'}},{days:7},{client,now:()=>Date.parse('2026-10-05T00:00:00Z'),readRollout:async()=>({percent:50,pins:{},updatedAt:'2026-10-02T00:00:00Z'})});
+ assert.equal(r.from,'2026-10-02T00:00:00.000Z');assert.deepEqual(r.quality.reasons.includes('split-changed-in-window'),false);
+ assert.equal(r.semantix.searches,1,'a search before the change is out');assert.equal(r.quality.split.expectedShare,0.5);assert.ok(match);
 });

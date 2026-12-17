@@ -1,0 +1,37 @@
+{
+  "at": "2026-11-01T08:55:32.283Z",
+  "revision": 18,
+  "method": "Raw future products without categories or productType; processed with the exported production engine and published tenant rules.",
+  "checks": [
+    {
+      "query": "כיסוי אייפון 22 פרו",
+      "inferredType": "כיסויים",
+      "passed": true
+    },
+    {
+      "query": "כיסוי גלקסי S29 FE",
+      "inferredType": "כיסויים",
+      "passed": true
+    },
+    {
+      "query": "ארנק אייפון 22",
+      "inferredType": "כיסויים",
+      "passed": true
+    },
+    {
+      "query": "כיסוי מקלדת לאייפד A19",
+      "inferredType": "כיסויים",
+      "passed": true
+    },
+    {
+      "query": "כבל 5 מטר",
+      "inferredType": "כבלים",
+      "passed": true
+    },
+    {
+      "query": "כיסוי אייפון 22 כתום",
+      "inferredType": "כיסויים",
+      "passed": true
+    }
+  ]
+}

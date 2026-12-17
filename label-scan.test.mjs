@@ -43,3 +43,33 @@ test('a theme that repeats its last page ends the scan; config is validated',asy
  assert.equal(pageUrls(p)(3),'https://shop.example/shop/page/3');
  assert.throws(()=>labelScanConfig({labelScanConfig:{pagePattern:'{listing}?page'}}),/נתיב העמודים/);
 });
+test('product-page labels (Matat badge) are scanned, survive a listing-only change, and drop when the page loses them',async()=>{
+ const listing={'https://shop.example/shop':card(11,'/product/a',['2 ב100 ש"ח'])};
+ const pdp={'https://shop.example/product/a':'<span class="matat_sale_badge">מבצע</span>','https://shop.example/product/b':'<span class="matat_sale_badge">299 ש"ח - קוד קופון BLACK26</span>'};
+ const fetchSource=async url=>{if(listing[url])return listing[url];if(pdp[url])return pdp[url];throw Error('Source HTTP 404');};
+ const p={...project(),labelScanConfig:{productLabelSelector:'.matat_sale_badge'}};
+ const scan=await scanStoreLabels(p,{fetchSource});applyLabelScan(p,scan);
+ assert.deepEqual(p.pageLabels,{woo_product_12:['299 ש"ח - קוד קופון BLACK26']},'the generic sale pill is not a label');
+ assert.deepEqual(p.productCards[1].badges.map(b=>b.text),['299 ש"ח - קוד קופון BLACK26','מבצע']);
+ assert.equal(p.labelScan.pageLabels,undefined,'the summary stays small');
+ // the listing changes, the product page still carries the badge
+ listing['https://shop.example/shop']=card(11,'/product/a',[]);
+ applyLabelScan(p,await scanStoreLabels(p,{fetchSource}));
+ assert.deepEqual(p.productCards[1].badges.map(b=>b.text),['299 ש"ח - קוד קופון BLACK26','מבצע']);
+ // the page loses it
+ delete pdp['https://shop.example/product/b'];
+ const s2=applyLabelScan(p,await scanStoreLabels(p,{fetchSource}));
+ assert.deepEqual(p.pageLabels,{});assert.equal(s2.changes.removed,1);
+ assert.ok(!p.productCards[1].badges.some(b=>b.source==='label-scan'));
+});
+test('a firewall block (403) stops the scan at once and keeps the labels we hold',async()=>{
+ const many=Array.from({length:40},(_,i)=>({id:'woo_product_'+(100+i),url:'https://shop.example/product/p'+i}));
+ const p={...project(),catalog:{products:many},labelScanConfig:{productLabelSelector:'.matat'}};
+ let listing=0,productPages=0;
+ const fetchSource=async url=>{if(/\/product\//.test(url)){productPages++;throw Error('Source HTTP 403');}listing++;if(url.endsWith('/shop'))return card(100,'/product/p0',['x']);throw Error('Source HTTP 403');};
+ const scan=await scanStoreLabels(p,{fetchSource});
+ assert.equal(scan.complete,false);assert.equal(scan.pageLabels,null,'blocked product pages keep the old page labels');
+ assert.ok(listing<=3,`listing stopped after the block (${listing} fetches)`);
+ assert.ok(productPages<=labelScanConfig(p).pageConcurrency,`product pages stopped after the block (${productPages} fetches)`);
+ assert.deepEqual([labelScanConfig(p).pageConcurrency,labelScanConfig(p).pageDelayMs],[2,600]);
+});

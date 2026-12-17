@@ -1,0 +1,886 @@
+{
+  "at": "2026-11-19T10:32:23.575Z",
+  "revision": 9,
+  "checks": [
+    {
+      "query": "תרמי",
+      "total": 24,
+      "ms": 3290,
+      "tenant": "rikushet@9",
+      "status": "matched",
+      "phase": "deep-llm",
+      "metadata": {
+        "mode": "llm",
+        "llmUsed": true,
+        "llmCalls": 2,
+        "elapsedMs": 2946,
+        "usage": [
+          {
+            "inputTokens": 2060,
+            "outputTokens": 100
+          },
+          {
+            "inputTokens": 7401,
+            "outputTokens": 671
+          }
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "intent": "חיפוש מוצרים תרמיים",
+        "requirements": [
+          "מוצר תרמי"
+        ],
+        "retrievalTerms": [
+          "תרמי"
+        ],
+        "candidateCount": 40,
+        "candidatesTruncated": true,
+        "rejectedSelections": 0,
+        "exactMatch": true,
+        "verifiedCount": 10,
+        "filledCount": 0,
+        "indexKind": "local-inverted",
+        "exactCount": 38,
+        "expandedCount": 0,
+        "expansionUnavailable": false,
+        "phase": "deep-llm",
+        "storeContext": {
+          "tenant": "5abfb35b-d727-4424-a8b1-ad3dc1940a59",
+          "platform": "magento",
+          "domain": "rikushet.co.il",
+          "schemaVersion": "studio-9"
+        },
+        "functions": [
+          "rerank"
+        ],
+        "strictAlternatives": true,
+        "cached": false,
+        "searchEngine": "semantix-rikushet",
+        "revision": 9
+      },
+      "top": [
+        {
+          "id": "4774600_001",
+          "title": "מכנס תרמי | EASY WARM | יוניסקס"
+        },
+        {
+          "id": "A1509P_001",
+          "title": "מכנס תרמי ספורטיבי | מנדף זיעה"
+        },
+        {
+          "id": "DS03_001",
+          "title": "מכנס תרמי | OLIMPUS"
+        },
+        {
+          "id": "KG20712_001",
+          "title": "מכנס תרמי | X-WARM"
+        },
+        {
+          "id": "NM10007_001",
+          "title": "מכנס תרמי גברים | SEAMLESS BASE LAYER"
+        },
+        {
+          "id": "NM10330_001",
+          "title": "מעיל קווילט תרמי גברים | Desert Snow"
+        },
+        {
+          "id": "NM10460_001",
+          "title": "מכנס תרמי | יונסיקס | SILVER IONS"
+        },
+        {
+          "id": "NM13_001",
+          "title": "מכנס תרמי גברים | ACTION PYRENEES"
+        },
+        {
+          "id": "NM14_001",
+          "title": "מכנס תרמי PYRENEES | נשים"
+        },
+        {
+          "id": "NM1699_001",
+          "title": "מכנס תרמי גברים | DS PRO"
+        },
+        {
+          "id": "OT10016_055",
+          "title": "בקבוק תרמי | Otentik Flow"
+        },
+        {
+          "id": "VL10062_040",
+          "title": "בקבוק שתייה תרמי | 946 מ״ל | פיה רחבה"
+        }
+      ]
+    },
+    {
+      "query": "טרמי",
+      "total": 26,
+      "ms": 275,
+      "tenant": "rikushet@9",
+      "status": "matched",
+      "phase": "spelling",
+      "metadata": {
+        "mode": "spelling",
+        "phase": "spelling",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "correction": {
+          "from": "טרמי",
+          "to": "תרמי",
+          "source": "tenant-alias"
+        },
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "strictAlternatives": true,
+        "cached": false,
+        "searchEngine": "semantix-rikushet",
+        "revision": 9
+      },
+      "top": [
+        {
+          "id": "4774600_001",
+          "title": "מכנס תרמי | EASY WARM | יוניסקס"
+        },
+        {
+          "id": "A1509P_001",
+          "title": "מכנס תרמי ספורטיבי | מנדף זיעה"
+        },
+        {
+          "id": "DS03_001",
+          "title": "מכנס תרמי | OLIMPUS"
+        },
+        {
+          "id": "KG20712_001",
+          "title": "מכנס תרמי | X-WARM"
+        },
+        {
+          "id": "NM10007_001",
+          "title": "מכנס תרמי גברים | SEAMLESS BASE LAYER"
+        },
+        {
+          "id": "NM10330_001",
+          "title": "מעיל קווילט תרמי גברים | Desert Snow"
+        },
+        {
+          "id": "NM10460_001",
+          "title": "מכנס תרמי | יונסיקס | SILVER IONS"
+        },
+        {
+          "id": "NM13_001",
+          "title": "מכנס תרמי גברים | ACTION PYRENEES"
+        },
+        {
+          "id": "NM14_001",
+          "title": "מכנס תרמי PYRENEES | נשים"
+        },
+        {
+          "id": "NM1699_001",
+          "title": "מכנס תרמי גברים | DS PRO"
+        },
+        {
+          "id": "OT10016_055",
+          "title": "בקבוק תרמי | Otentik Flow"
+        },
+        {
+          "id": "VL10062_040",
+          "title": "בקבוק שתייה תרמי | 946 מ״ל | פיה רחבה"
+        }
+      ]
+    },
+    {
+      "query": "חולצה תרמית",
+      "total": 15,
+      "ms": 3805,
+      "tenant": "rikushet@9",
+      "status": "matched",
+      "phase": "deep-llm",
+      "metadata": {
+        "mode": "llm",
+        "llmUsed": true,
+        "llmCalls": 2,
+        "elapsedMs": 3609,
+        "usage": [
+          {
+            "inputTokens": 2091,
+            "outputTokens": 108
+          },
+          {
+            "inputTokens": 7554,
+            "outputTokens": 808
+          }
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "intent": "חיפוש חולצה תרמית",
+        "requirements": [
+          "חולצה תרמית"
+        ],
+        "retrievalTerms": [
+          "חולצה",
+          "תרמית"
+        ],
+        "candidateCount": 40,
+        "candidatesTruncated": true,
+        "rejectedSelections": 0,
+        "exactMatch": true,
+        "verifiedCount": 12,
+        "filledCount": 0,
+        "indexKind": "local-inverted",
+        "exactCount": 36,
+        "expandedCount": 0,
+        "expansionUnavailable": false,
+        "phase": "deep-llm",
+        "storeContext": {
+          "tenant": "5abfb35b-d727-4424-a8b1-ad3dc1940a59",
+          "platform": "magento",
+          "domain": "rikushet.co.il",
+          "schemaVersion": "studio-9"
+        },
+        "functions": [
+          "rerank"
+        ],
+        "strictAlternatives": true,
+        "cached": false,
+        "searchEngine": "semantix-rikushet",
+        "revision": 9
+      },
+      "top": [
+        {
+          "id": "KG15200_041",
+          "title": "חולצה תרמית"
+        },
+        {
+          "id": "1774700_001",
+          "title": "חולצה תרמית | EASY WARM | יוניסקס"
+        },
+        {
+          "id": "DS02_001",
+          "title": "חולצה תרמית Olympus | יוניסקס"
+        },
+        {
+          "id": "ds023_041",
+          "title": "חולצה תרמית יוניסקס | Snowy Olympus"
+        },
+        {
+          "id": "DS10004_001",
+          "title": "חולצה תרמית | Lapland | יוניסקס"
+        },
+        {
+          "id": "JW1808682_013",
+          "title": "חולצה תרמית | Sky Thermal"
+        },
+        {
+          "id": "NM10006_001",
+          "title": "חולצה תרמית | DESERT SNOW PRO"
+        },
+        {
+          "id": "NM10404_041",
+          "title": "חולצה תרמית יוניסקס | חימום ונוחות מושלמת לכל תנאי מזג האוויר"
+        },
+        {
+          "id": "NM10461_001",
+          "title": "חולצה תרמית | יונסיקס | SILVER IONS"
+        },
+        {
+          "id": "NM11_001",
+          "title": "חולצה תרמית גברים | ACTION"
+        },
+        {
+          "id": "NM12_001",
+          "title": "חולצה תרמית נשים | ACTION"
+        },
+        {
+          "id": "NM1701_001",
+          "title": "חולצה תרמית נשים | DS PRO"
+        }
+      ]
+    },
+    {
+      "query": "מכנס תרמי",
+      "total": 10,
+      "ms": 3207,
+      "tenant": "rikushet@9",
+      "status": "matched",
+      "phase": "deep-llm",
+      "metadata": {
+        "mode": "llm",
+        "llmUsed": true,
+        "llmCalls": 2,
+        "elapsedMs": 2993,
+        "usage": [
+          {
+            "inputTokens": 2086,
+            "outputTokens": 112
+          },
+          {
+            "inputTokens": 7344,
+            "outputTokens": 806
+          }
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "intent": "חיפוש מכנס תרמי",
+        "requirements": [
+          "ביגוד תרמי",
+          "מכנס"
+        ],
+        "retrievalTerms": [
+          "מכנס",
+          "תרמי"
+        ],
+        "candidateCount": 40,
+        "candidatesTruncated": true,
+        "rejectedSelections": 0,
+        "exactMatch": true,
+        "verifiedCount": 8,
+        "filledCount": 0,
+        "indexKind": "local-inverted",
+        "exactCount": 12,
+        "expandedCount": 0,
+        "expansionUnavailable": false,
+        "phase": "deep-llm",
+        "storeContext": {
+          "tenant": "5abfb35b-d727-4424-a8b1-ad3dc1940a59",
+          "platform": "magento",
+          "domain": "rikushet.co.il",
+          "schemaVersion": "studio-9"
+        },
+        "functions": [
+          "rerank"
+        ],
+        "strictAlternatives": true,
+        "cached": false,
+        "searchEngine": "semantix-rikushet",
+        "revision": 9
+      },
+      "top": [
+        {
+          "id": "4774600_001",
+          "title": "מכנס תרמי | EASY WARM | יוניסקס"
+        },
+        {
+          "id": "A1509P_001",
+          "title": "מכנס תרמי ספורטיבי | מנדף זיעה"
+        },
+        {
+          "id": "DS03_001",
+          "title": "מכנס תרמי | OLIMPUS"
+        },
+        {
+          "id": "KG20712_001",
+          "title": "מכנס תרמי | X-WARM"
+        },
+        {
+          "id": "NM10007_001",
+          "title": "מכנס תרמי גברים | SEAMLESS BASE LAYER"
+        },
+        {
+          "id": "NM10460_001",
+          "title": "מכנס תרמי | יונסיקס | SILVER IONS"
+        },
+        {
+          "id": "NM13_001",
+          "title": "מכנס תרמי גברים | ACTION PYRENEES"
+        },
+        {
+          "id": "NM14_001",
+          "title": "מכנס תרמי PYRENEES | נשים"
+        },
+        {
+          "id": "NM1699_001",
+          "title": "מכנס תרמי גברים | DS PRO"
+        },
+        {
+          "id": "NM10461_041",
+          "title": "חולצה תרמית | יונסיקס | SILVER IONS"
+        }
+      ]
+    },
+    {
+      "query": "בקבוק תרמי",
+      "total": 3,
+      "ms": 2744,
+      "tenant": "rikushet@9",
+      "status": "matched",
+      "phase": "deep-llm",
+      "metadata": {
+        "mode": "llm",
+        "llmUsed": true,
+        "llmCalls": 2,
+        "elapsedMs": 2502,
+        "usage": [
+          {
+            "inputTokens": 2089,
+            "outputTokens": 108
+          },
+          {
+            "inputTokens": 7466,
+            "outputTokens": 217
+          }
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "intent": "חיפוש בקבוק תרמי",
+        "requirements": [
+          "בקבוק תרמי"
+        ],
+        "retrievalTerms": [
+          "בקבוק",
+          "תרמי"
+        ],
+        "candidateCount": 40,
+        "candidatesTruncated": true,
+        "rejectedSelections": 0,
+        "exactMatch": true,
+        "verifiedCount": 3,
+        "filledCount": 0,
+        "indexKind": "local-inverted",
+        "exactCount": 7,
+        "expandedCount": 0,
+        "expansionUnavailable": false,
+        "phase": "deep-llm",
+        "storeContext": {
+          "tenant": "5abfb35b-d727-4424-a8b1-ad3dc1940a59",
+          "platform": "magento",
+          "domain": "rikushet.co.il",
+          "schemaVersion": "studio-9"
+        },
+        "functions": [
+          "rerank"
+        ],
+        "strictAlternatives": true,
+        "cached": false,
+        "searchEngine": "semantix-rikushet",
+        "revision": 9
+      },
+      "top": [
+        {
+          "id": "OT10016_055",
+          "title": "בקבוק תרמי | Otentik Flow"
+        },
+        {
+          "id": "VL10062_040",
+          "title": "בקבוק שתייה תרמי | 946 מ״ל | פיה רחבה"
+        },
+        {
+          "id": "VL10103_031",
+          "title": "בקבוק שתייה תרמי | 612 מ״ל | פיה נפתחת"
+        }
+      ]
+    },
+    {
+      "query": "שעון",
+      "total": 32,
+      "ms": 3145,
+      "tenant": "rikushet@9",
+      "status": "matched",
+      "phase": "deep-llm",
+      "metadata": {
+        "mode": "llm",
+        "llmUsed": true,
+        "llmCalls": 2,
+        "elapsedMs": 2918,
+        "usage": [
+          {
+            "inputTokens": 2063,
+            "outputTokens": 85
+          },
+          {
+            "inputTokens": 5740,
+            "outputTokens": 792
+          }
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "intent": "חיפוש שעון",
+        "requirements": [
+          "שעון"
+        ],
+        "retrievalTerms": [
+          "שעון"
+        ],
+        "candidateCount": 32,
+        "candidatesTruncated": false,
+        "rejectedSelections": 0,
+        "exactMatch": true,
+        "verifiedCount": 12,
+        "filledCount": 0,
+        "indexKind": "local-inverted",
+        "exactCount": 32,
+        "expandedCount": 0,
+        "expansionUnavailable": false,
+        "phase": "deep-llm",
+        "storeContext": {
+          "tenant": "5abfb35b-d727-4424-a8b1-ad3dc1940a59",
+          "platform": "magento",
+          "domain": "rikushet.co.il",
+          "schemaVersion": "studio-9"
+        },
+        "functions": [
+          "rerank"
+        ],
+        "strictAlternatives": true,
+        "cached": false,
+        "searchEngine": "semantix-rikushet",
+        "revision": 9
+      },
+      "top": [
+        {
+          "id": "20205300241",
+          "title": "שעון יד ג׳י שוק | DW-9052-2"
+        },
+        {
+          "id": "20205300298",
+          "title": "שעון קסיו | LA670WA-7"
+        },
+        {
+          "id": "20205300649",
+          "title": "שעון קסיו | W800-1A"
+        },
+        {
+          "id": "20205300995",
+          "title": "שעון ג׳י שוק | GD100-1A"
+        },
+        {
+          "id": "20205301066",
+          "title": "שעון | Casio Vintage | A168WA-1"
+        },
+        {
+          "id": "20205301170",
+          "title": "שעון קסיו | F200W-9A"
+        },
+        {
+          "id": "20205301174",
+          "title": "שעון | Casio Standard | F-201WA-9A"
+        },
+        {
+          "id": "20205301175",
+          "title": "שעון קסיו |F91W-1"
+        },
+        {
+          "id": "20205301184",
+          "title": "שעון קסיו | LA670WA-1"
+        },
+        {
+          "id": "20205301186",
+          "title": "שעון קסיו |LA670WGA-1"
+        },
+        {
+          "id": "20205301189",
+          "title": "שעון קסיו | LA670WGA-9D"
+        },
+        {
+          "id": "20205301299",
+          "title": "שעון | Casio Standard | MW-59-1B"
+        }
+      ]
+    },
+    {
+      "query": "טבע נאות",
+      "total": 13,
+      "ms": 3055,
+      "tenant": "rikushet@9",
+      "status": "matched",
+      "phase": "deep-llm",
+      "metadata": {
+        "mode": "llm",
+        "llmUsed": true,
+        "llmCalls": 2,
+        "elapsedMs": 2790,
+        "usage": [
+          {
+            "inputTokens": 2085,
+            "outputTokens": 94
+          },
+          {
+            "inputTokens": 2561,
+            "outputTokens": 756
+          }
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "intent": "חיפוש מוצרים של המותג טבע נאות",
+        "requirements": [
+          "טבע נאות"
+        ],
+        "retrievalTerms": [
+          "טבע נאות"
+        ],
+        "candidateCount": 12,
+        "candidatesTruncated": true,
+        "rejectedSelections": 0,
+        "exactMatch": true,
+        "verifiedCount": 12,
+        "filledCount": 0,
+        "indexKind": "local-inverted",
+        "exactCount": 31,
+        "expandedCount": 0,
+        "expansionUnavailable": false,
+        "phase": "deep-llm",
+        "storeContext": {
+          "tenant": "5abfb35b-d727-4424-a8b1-ad3dc1940a59",
+          "platform": "magento",
+          "domain": "rikushet.co.il",
+          "schemaVersion": "studio-9"
+        },
+        "functions": [
+          "rerank"
+        ],
+        "strictAlternatives": true,
+        "cached": false,
+        "searchEngine": "semantix-rikushet",
+        "revision": 9
+      },
+      "top": [
+        {
+          "id": "TN04_801",
+          "title": "טבע נאות | שחר | נשים"
+        },
+        {
+          "id": "TN07_801",
+          "title": "טבע נאות | שחר | גברים"
+        },
+        {
+          "id": "TN08_001",
+          "title": "טבע נאות | אביב | גברים"
+        },
+        {
+          "id": "TN09_001",
+          "title": "טבע נאות | אביב | נשים"
+        },
+        {
+          "id": "TN17_010",
+          "title": "טבע נאות | נועם | נערים"
+        },
+        {
+          "id": "TN29_011",
+          "title": "טבע נאות | עומר | נשים"
+        },
+        {
+          "id": "TN31_054",
+          "title": "טבע נאות | שחר ויגן | נשים"
+        },
+        {
+          "id": "TN32_031",
+          "title": "טבע נאות | EVA שחר | יוניסקס"
+        },
+        {
+          "id": "IL10038_002",
+          "title": "סנדלי נשים | Hurricane XLT 2 | מבית Teva"
+        },
+        {
+          "id": "IL10044_001",
+          "title": "סנדלי נשים | Winsted | מבית Teva"
+        },
+        {
+          "id": "KG10711_041",
+          "title": "סנדלי גברים | TEVA HURRICANE XLT 2 BLACK"
+        },
+        {
+          "id": "KG10715_001",
+          "title": "סנדל גברים"
+        }
+      ]
+    },
+    {
+      "query": "שק שינה",
+      "total": 9,
+      "ms": 3294,
+      "tenant": "rikushet@9",
+      "status": "matched",
+      "phase": "deep-llm",
+      "metadata": {
+        "mode": "llm",
+        "llmUsed": true,
+        "llmCalls": 2,
+        "elapsedMs": 3084,
+        "usage": [
+          {
+            "inputTokens": 2046,
+            "outputTokens": 115
+          },
+          {
+            "inputTokens": 2049,
+            "outputTokens": 606
+          }
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "intent": "חיפוש שק שינה",
+        "requirements": [
+          "שק שינה"
+        ],
+        "retrievalTerms": [
+          "שק שינה",
+          "שקי שינה",
+          "שק\"ש"
+        ],
+        "candidateCount": 9,
+        "candidatesTruncated": false,
+        "rejectedSelections": 0,
+        "exactMatch": true,
+        "verifiedCount": 9,
+        "filledCount": 0,
+        "indexKind": "local-inverted",
+        "exactCount": 9,
+        "expandedCount": 0,
+        "expansionUnavailable": false,
+        "phase": "deep-llm",
+        "storeContext": {
+          "tenant": "5abfb35b-d727-4424-a8b1-ad3dc1940a59",
+          "platform": "magento",
+          "domain": "rikushet.co.il",
+          "schemaVersion": "studio-9"
+        },
+        "functions": [
+          "rerank"
+        ],
+        "strictAlternatives": true,
+        "cached": false,
+        "searchEngine": "semantix-rikushet",
+        "revision": 9
+      },
+      "top": [
+        {
+          "id": "12001800009",
+          "title": "שק שינה טייני"
+        },
+        {
+          "id": "12010800013",
+          "title": "שק שינה מומיה | Sasta"
+        },
+        {
+          "id": "12014100003",
+          "title": "שק שינה מעלות נוחות ’0’ צלסיוס | MUMMY 180 | שמאל"
+        },
+        {
+          "id": "12105200013",
+          "title": "Deuter Dreamlite 500 שק שינה"
+        },
+        {
+          "id": "12110800001",
+          "title": "שק שינה | Valley"
+        },
+        {
+          "id": "12114100008",
+          "title": "שק שינה שמאל 5 מעלות | GN MUMMY light"
+        },
+        {
+          "id": "12114100009",
+          "title": "שק שינה ימין | GN MUMMY light"
+        },
+        {
+          "id": "12115200011",
+          "title": "שק שינה 12 מעלות | DRAGONFLY MICRO"
+        },
+        {
+          "id": "12158800015",
+          "title": "שק שינה | שמאל |DS VORAS"
+        }
+      ]
+    },
+    {
+      "query": "שקיות חימום",
+      "total": 0,
+      "ms": 1761,
+      "tenant": "rikushet@9",
+      "status": "empty",
+      "phase": "no-related-products",
+      "metadata": {
+        "mode": "llm",
+        "llmUsed": true,
+        "llmCalls": 2,
+        "elapsedMs": 1523,
+        "usage": [
+          {
+            "inputTokens": 2116,
+            "outputTokens": 119
+          },
+          {
+            "inputTokens": 5914,
+            "outputTokens": 9
+          }
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "intent": "חיפוש שקיות חימום",
+        "requirements": [
+          "שקיות חימום"
+        ],
+        "retrievalTerms": [
+          "שקיות",
+          "חימום",
+          "שקיות חימום"
+        ],
+        "candidateCount": 27,
+        "candidatesTruncated": true,
+        "rejectedSelections": 0,
+        "failureReason": "llm-rejected-all",
+        "exactMatch": false,
+        "fullMatch": false,
+        "phase": "no-related-products",
+        "storeContext": {
+          "tenant": "5abfb35b-d727-4424-a8b1-ad3dc1940a59",
+          "platform": "magento",
+          "domain": "rikushet.co.il",
+          "schemaVersion": "studio-9"
+        },
+        "closestFallback": false,
+        "alternativesDeclined": true,
+        "strictAlternatives": true,
+        "cached": false,
+        "searchEngine": "semantix-rikushet",
+        "revision": 9
+      },
+      "top": []
+    },
+    {
+      "query": "דרגות",
+      "total": 0,
+      "ms": 1022,
+      "tenant": "rikushet@9",
+      "status": "clarify",
+      "phase": "no-related-products",
+      "metadata": {
+        "mode": "llm",
+        "llmUsed": true,
+        "llmCalls": 1,
+        "elapsedMs": 821,
+        "usage": [
+          {
+            "inputTokens": 2077,
+            "outputTokens": 103
+          }
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "intent": "חיפוש דרגות",
+        "phase": "no-related-products",
+        "storeContext": {
+          "tenant": "5abfb35b-d727-4424-a8b1-ad3dc1940a59",
+          "platform": "magento",
+          "domain": "rikushet.co.il",
+          "schemaVersion": "studio-9"
+        },
+        "exactMatch": false,
+        "fullMatch": false,
+        "closestFallback": false,
+        "alternativesDeclined": true,
+        "strictAlternatives": true,
+        "cached": false,
+        "searchEngine": "semantix-rikushet",
+        "revision": 9
+      },
+      "top": []
+    }
+  ]
+}

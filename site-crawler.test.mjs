@@ -2,6 +2,7 @@ import {test} from 'node:test';import assert from 'node:assert/strict';
 import {robotsRules,robotsAllows,parseProductPage,runCrawl,mergeCrawl,retryAfter,sweepStoreApi,pagesToRead,seedCrawl} from './core/site-crawler.mjs';
 import {extractWithSpec,DEFAULT_SPEC} from './core/scraper-builder.mjs';
 import {sellable} from './core/core.mjs';
+import {applyLiveRows} from './existing-client.mjs';
 import {existingProject} from './existing-client.mjs';
 
 test('robots rules: longest match wins, wildcards and other agents are respected',()=>{
@@ -40,6 +41,11 @@ test('a successful retry clears the old page error and replaces its previous obs
  const url='https://s.co/123456',state={queue:[url],next:0,products:{123456:{sku:'123456',price:100}},errors:{[url]:'HTTP 503'},failures:0,robots:{rules:[]}};
  await runCrawl(state,{store:{save:async s=>s},pause:async()=>{},fetcher:async()=>response(200,'<script type="application/ld+json">{"sku":"123456","name":"Product","offers":{"price":49,"availability":"InStock"}}</script>')});
  assert.deepEqual(state.errors,{});assert.equal(state.products['123456'].price,49);assert.equal(state.status,'done');
+});
+test('a crawled page of a product the catalog holds under another id updates it instead of copying it',()=>{
+ const url='https://s.co/product/%d7%a7%d7%90%d7%a8%d7%99/',p=existingProject('s',{dbName:'s'},[{id:'753852',name:'קארי',url,stockStatus:'instock',hidden:true}]);
+ const counts=mergeCrawl(p,{products:{a:{sku:url.split('/')[4],name:'קארי',url:'https://s.co/product/קארי',stockStatus:'instock',price:9,crawledAt:'t'}}});
+ assert.equal(counts.added,0);assert.equal(p.productCards.length,1);assert.equal(p.productCards[0].id,'753852');assert.equal(p.productCards[0].price,9);
 });
 test('merge fills missing authors, refreshes stock and adds products the database lacks',()=>{
  const p=existingProject('s',{dbName:'s'},[{id:'online:iw:IL:011374531',name:'הילד מהיער',url:'https://s.co/011374531',stockStatus:'instock'}]);
@@ -101,4 +107,10 @@ test('backorder is what the store says it is: buyable, kept on merge, and in bot
  const p=existingProject('s',{dbName:'s'},[{id:'7',name:'מגן',url:'https://s.co/p/a7',stockStatus:'instock'}]);
  mergeCrawl(p,{products:{a7:{sku:'a7',name:'מגן',stockStatus:'onbackorder',price:null,crawledAt:'t'}}},{...spec});
  assert.equal(p.productCards[0].stockStatus,'onbackorder');assert.equal(p.catalog.products[0].stockStatus,'onbackorder');
+});
+test('a live refresh keeps pages only the site crawl knows, and lets a store row replace one',()=>{
+ const p=existingProject('s',{dbName:'s'},[{id:'7',name:'מגן',url:'https://s.co/p/7',stockStatus:'instock'}]);
+ p.catalog.products.push({id:'crawl:a',name:'טלפון',url:'https://s.co/p/a',source:'site-crawl',stockStatus:'outofstock'},{id:'crawl:b',name:'טלפון ב',url:'https://s.co/p/b',source:'site-crawl',stockStatus:'outofstock'});
+ const r=applyLiveRows(p,[{id:'7',name:'מגן',url:'https://s.co/p/7',stockStatus:'instock'},{id:'8',name:'טלפון ב',url:'https://s.co/p/b',stockStatus:'instock'}]);
+ assert.equal(r.gone,1,'only the crawl row the store now lists');assert.equal(p.catalog.products.find(x=>x.id==='crawl:a').hidden,undefined);assert.equal(p.catalog.products.find(x=>x.id==='crawl:b').hidden,true);
 });

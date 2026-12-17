@@ -1,0 +1,16 @@
+import 'dotenv/config';
+import {readFileSync,writeFileSync} from 'node:fs';
+import {MongoClient} from 'mongodb';
+const sm=readFileSync('/private/tmp/claude-501/s/489205505379/scratchpad/sm.xml','utf8');
+const urls=[...new Set([...sm.matchAll(/<loc>([^<]*)<\/loc>/g)].map(m=>m[1].trim()))];
+const prod=urls.filter(u=>/\/shop\/(?!inactive)[^/]+\/.+\/[^/?]+$/.test(u)||/ItemID=\d+/.test(u));
+console.log('unique',urls.length,'product-like',prod.length);
+const c=await new MongoClient(process.env.MONGODB_URI).connect();
+const rows=await c.db('manoVino').collection('products').find({},{projection:{id:1,url:1,hidden:1,notInStore:1,name:1}}).toArray();
+const norm=u=>decodeURIComponent(String(u||'')).toLowerCase().replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'');
+const slug=u=>norm(u).split('/').pop();
+const byUrl=new Set(rows.map(r=>norm(r.url))),bySlug=new Set(rows.map(r=>slug(r.url)));
+const missing=prod.filter(u=>!byUrl.has(norm(u))&&!bySlug.has(slug(u)));
+console.log('missing',missing.length);console.log(missing.slice(0,40).join('\n'));
+writeFileSync('/private/tmp/claude-501/s/489205505379/scratchpad/missing.json',JSON.stringify(missing,null,1));
+await c.close();

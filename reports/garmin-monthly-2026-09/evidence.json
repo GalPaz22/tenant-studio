@@ -1,0 +1,1370 @@
+{
+  "rawDistinctQueries": 2532,
+  "sessionTypes": [
+    {
+      "_id": {
+        "a": "string",
+        "b": "string",
+        "alen": 6,
+        "blen": 6
+      },
+      "n": 4
+    },
+    {
+      "_id": {
+        "a": "string",
+        "b": "string",
+        "alen": 28,
+        "blen": 28
+      },
+      "n": 4
+    },
+    {
+      "_id": {
+        "a": "string",
+        "b": "string",
+        "alen": 13,
+        "blen": 13
+      },
+      "n": 63
+    },
+    {
+      "_id": {
+        "a": "string",
+        "b": "string",
+        "alen": 27,
+        "blen": 27
+      },
+      "n": 17
+    },
+    {
+      "_id": {
+        "a": "string",
+        "b": "string",
+        "alen": 37,
+        "blen": 37
+      },
+      "n": 35
+    },
+    {
+      "_id": {
+        "a": "string",
+        "b": "string",
+        "alen": 7,
+        "blen": 7
+      },
+      "n": 30
+    },
+    {
+      "_id": {
+        "a": "missing",
+        "b": "missing",
+        "alen": 0,
+        "blen": 0
+      },
+      "n": 8601
+    }
+  ],
+  "dailyIdentity": [
+    {
+      "_id": "2026-09-21",
+      "n": 204,
+      "hasSession": 3
+    },
+    {
+      "_id": "2026-09-22",
+      "n": 370,
+      "hasSession": 0
+    },
+    {
+      "_id": "2026-09-23",
+      "n": 319,
+      "hasSession": 7
+    },
+    {
+      "_id": "2026-09-24",
+      "n": 312,
+      "hasSession": 5
+    },
+    {
+      "_id": "2026-09-25",
+      "n": 318,
+      "hasSession": 49
+    },
+    {
+      "_id": "2026-09-26",
+      "n": 295,
+      "hasSession": 16
+    },
+    {
+      "_id": "2026-09-27",
+      "n": 285,
+      "hasSession": 0
+    },
+    {
+      "_id": "2026-09-28",
+      "n": 307,
+      "hasSession": 50
+    },
+    {
+      "_id": "2026-09-29",
+      "n": 347,
+      "hasSession": 3
+    },
+    {
+      "_id": "2026-09-30",
+      "n": 249,
+      "hasSession": 2
+    },
+    {
+      "_id": "2026-10-01",
+      "n": 252,
+      "hasSession": 6
+    },
+    {
+      "_id": "2026-10-02",
+      "n": 268,
+      "hasSession": 13
+    },
+    {
+      "_id": "2026-10-03",
+      "n": 252,
+      "hasSession": 5
+    },
+    {
+      "_id": "2026-10-04",
+      "n": 361,
+      "hasSession": 4
+    },
+    {
+      "_id": "2026-10-05",
+      "n": 259,
+      "hasSession": 3
+    },
+    {
+      "_id": "2026-10-06",
+      "n": 329,
+      "hasSession": 181
+    },
+    {
+      "_id": "2026-10-07",
+      "n": 343,
+      "hasSession": 342
+    },
+    {
+      "_id": "2026-10-08",
+      "n": 286,
+      "hasSession": 286
+    },
+    {
+      "_id": "2026-10-09",
+      "n": 304,
+      "hasSession": 304
+    },
+    {
+      "_id": "2026-10-10",
+      "n": 245,
+      "hasSession": 245
+    },
+    {
+      "_id": "2026-10-11",
+      "n": 378,
+      "hasSession": 378
+    },
+    {
+      "_id": "2026-10-12",
+      "n": 239,
+      "hasSession": 239
+    },
+    {
+      "_id": "2026-10-13",
+      "n": 328,
+      "hasSession": 328
+    },
+    {
+      "_id": "2026-10-14",
+      "n": 243,
+      "hasSession": 243
+    },
+    {
+      "_id": "2026-10-15",
+      "n": 307,
+      "hasSession": 284
+    },
+    {
+      "_id": "2026-10-16",
+      "n": 345,
+      "hasSession": 345
+    },
+    {
+      "_id": "2026-10-17",
+      "n": 342,
+      "hasSession": 342
+    },
+    {
+      "_id": "2026-10-18",
+      "n": 374,
+      "hasSession": 372
+    },
+    {
+      "_id": "2026-10-19",
+      "n": 291,
+      "hasSession": 291
+    },
+    {
+      "_id": "2026-10-20",
+      "n": 302,
+      "hasSession": 302
+    },
+    {
+      "_id": "2026-10-21",
+      "n": 298,
+      "hasSession": 298
+    },
+    {
+      "_id": "2026-10-22",
+      "n": 269,
+      "hasSession": 269
+    },
+    {
+      "_id": "2026-10-23",
+      "n": 289,
+      "hasSession": 289
+    },
+    {
+      "_id": "2026-10-24",
+      "n": 243,
+      "hasSession": 243
+    }
+  ],
+  "evidence": [
+    {
+      "query": "epix",
+      "n": 78,
+      "accessoryFirst": 12,
+      "allTop3Accessories": 12,
+      "duplicateNamesTop10": 8,
+      "first": {
+        "at": "2026-09-02T09:06:35.230Z",
+        "engine": "unknown",
+        "names": [
+          "שעון ספורט epix™ Pro (Gen 2) – Sapphire Edition | 51mm",
+          "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+          "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Titanium",
+          "שעון ספורט fēnix® 8 – 47mm AMOLED",
+          "שעון ספורט fēnix® 8 – 47mm Sapphire Solar TITANIUM",
+          "שעון ספורט fēnix® E – 47mm AMOLED"
+        ]
+      },
+      "last": {
+        "at": "2026-09-30T20:57:21.424Z",
+        "engine": "garmin-semantix@17",
+        "names": [
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Moss/Graphite",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Moss",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Ember Orange",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Moss",
+          "מטען לשעוני GARMIN עם חיבור Type-C",
+          "רצועה QuickFit® 22 Watch Bands",
+          "QuickFit® 26 Watch Bands Heathered Black Nylon",
+          "QuickFit® 26 Watch Bands Tactical Coyote Tan Nylon",
+          "שעון ספורט epix™ Pro (Gen 2) – Sapphire Edition | 51mm",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Graphite"
+        ]
+      }
+    },
+    {
+      "query": "cirqa",
+      "n": 131,
+      "accessoryFirst": 15,
+      "allTop3Accessories": 15,
+      "duplicateNamesTop10": 0,
+      "first": {
+        "at": "2026-09-01T16:41:12.021Z",
+        "engine": "unknown",
+        "names": [
+          "צמיד בריאות Cirqa™, צבע: אפור בהיר, מידה: L-XL",
+          "צמיד בריאות Cirqa™, צבע: אפור, מידה: S-M",
+          "צמיד בריאות Cirqa™, צבע: ורוד סגול, מידה: L-XL",
+          "צמיד בריאות Cirqa™, צבע: ורוד סגול, מידה: S-M",
+          "צמיד בריאות Cirqa™, צבע: כחול כהה, מידה: L-XL",
+          "צמיד בריאות Cirqa™, צבע: כחול כהה, מידה: S-M",
+          "צמיד בריאות Cirqa™, צבע: שחור, מידה: L-XL",
+          "צמיד בריאות Cirqa™, צבע: שחור, מידה: S-M",
+          "רצועה חלופית ל- Cirqa, מידה: L-XL, צבע: כחול",
+          "רצועה חלופית ל- Cirqa, מידה: S-M, צבע: צהוב"
+        ]
+      },
+      "last": {
+        "at": "2026-09-30T08:55:23.090Z",
+        "engine": "garmin-semantix@16",
+        "names": [
+          "רצועה חלופית ל-Cirqa, מידה: L-XL, צבע: צהוב",
+          "רצועה חלופית ל-Cirqa, מידה: L-XL, צבע: זית כהה",
+          "רצועה חלופית ל-Cirqa, מידה: L-XL, צבע: תכלת",
+          "רצועה חלופית ל-Cirqa, מידה: S-M, צבע: שחור",
+          "רצועה חלופית לצמיד Cirqa, מידה: S-M, צבע: כחול כהה",
+          "רצועה חלופית ל- Cirqa, מידה: S-M, צבע: צהוב",
+          "רצועה חלופית ל-Cirqa, מידה: S-M, צבע: תכלת",
+          "רצועה חלופית ל- Cirqa, מידה: L-XL, צבע: כחול",
+          "רצועת זרוע ל-Cirqa, מידה: L-XL, צבע: שחור",
+          "רצועת זרוע ל-Cirqa, מידה: S-M, צבע: שחור"
+        ]
+      }
+    },
+    {
+      "query": "venu 4",
+      "n": 214,
+      "accessoryFirst": 0,
+      "allTop3Accessories": 0,
+      "duplicateNamesTop10": 42,
+      "first": {
+        "at": "2026-09-01T00:54:29.754Z",
+        "engine": "unknown",
+        "names": [
+          "שעון ספורט חכם Venu® 4 (41mm) - Beige Leather",
+          "שעון ספורט חכם Venu® 4 (41mm) - Black",
+          "שעון ספורט חכם Venu® 4 (41mm) - Bone",
+          "שעון ספורט חכם Venu® 4 (41mm) - Periwinkle",
+          "שעון ספורט חכם Venu® 4 (45mm) - Brown Leather",
+          "שעון ספורט חכם Venu® 4 (45mm) - Slate + Black",
+          "Venu 4 (45mm), Black w/ Silver + Gray",
+          "שעון ספורט חכם Venu® 4 (45mm) - Citron"
+        ]
+      },
+      "last": {
+        "at": "2026-09-30T19:14:14.425Z",
+        "engine": "garmin-semantix@17",
+        "names": [
+          "Venu® 4 (45mm) - Slate + Black",
+          "Venu® 4 (45mm) - Citron",
+          "Venu® 4 (41mm) - Periwinkle",
+          "Venu® 4 (41mm) - Beige Leather",
+          "Venu® 4 (45mm) - Brown Leather",
+          "Venu 4 (45mm), Black w/ Silver + Gray",
+          "שעון ספורט חכם Venu® 4 (41mm) - Black",
+          "מטען לשעוני GARMIN עם חיבור Type-C",
+          "מטען לשעוני GARMIN",
+          "שעון ספורט חכם Venu® 4 (41mm) - Bone"
+        ]
+      }
+    },
+    {
+      "query": "265",
+      "n": 183,
+      "accessoryFirst": 0,
+      "allTop3Accessories": 0,
+      "duplicateNamesTop10": 170,
+      "first": {
+        "at": "2026-09-01T06:56:02.391Z",
+        "engine": "unknown",
+        "names": [
+          "Forerunner® 265 | 46mm",
+          "Forerunner® 265 | 46mm",
+          "Forerunner® 265 | 46mm"
+        ]
+      },
+      "last": {
+        "at": "2026-09-30T20:46:47.897Z",
+        "engine": "garmin-semantix@17",
+        "names": [
+          "Forerunner® 265 | 46mm",
+          "Forerunner® 265 | 46mm",
+          "Forerunner® 265 | 46mm",
+          "Forerunner® 265S | 42mm",
+          "Forerunner® 265S | 42mm",
+          "Forerunner® 265S | 42mm",
+          "מטען לשעוני GARMIN עם חיבור Type-C"
+        ]
+      }
+    },
+    {
+      "query": "forerunner",
+      "n": 177,
+      "accessoryFirst": 0,
+      "allTop3Accessories": 0,
+      "duplicateNamesTop10": 177,
+      "first": {
+        "at": "2026-09-01T06:31:44.489Z",
+        "engine": "unknown",
+        "names": [
+          "Forerunner 165 Music | 43mm",
+          "Forerunner 165 Music | 43mm",
+          "Forerunner 165 Music | 43mm",
+          "Forerunner 165 Music | 43mm",
+          "Forerunner 165 | 43mm",
+          "Forerunner 165 | 43mm",
+          "Forerunner® 265 | 46mm",
+          "Forerunner® 265 | 46mm",
+          "Forerunner® 265 | 46mm",
+          "Forerunner® 970 – Black/Amp Yellow| 47mm"
+        ]
+      },
+      "last": {
+        "at": "2026-09-30T16:51:39.947Z",
+        "engine": "garmin-semantix@17",
+        "names": [
+          "Forerunner® 570 - Black| 42mm",
+          "Forerunner® 570 - Whitestone/Cloud Blue| 42mm",
+          "Forerunner® 570 - Black| 47mm",
+          "Forerunner® 970 – Black/Amp Yellow| 47mm",
+          "Forerunner® 570 - Raspberry w/ Bone Mango Band| 42mm",
+          "Forerunner® 570 Imperial Amp Yellow w/ Whitestone Turquoise Band| 47mm",
+          "Forerunner® 965 | 47mm",
+          "Forerunner® 965 | 47mm",
+          "Forerunner® 55 | 42mm",
+          "Forerunner 165 Music | 43mm"
+        ]
+      }
+    },
+    {
+      "query": "vivoactive",
+      "n": 79,
+      "accessoryFirst": 0,
+      "allTop3Accessories": 0,
+      "duplicateNamesTop10": 40,
+      "first": {
+        "at": "2026-09-01T17:54:04.929Z",
+        "engine": "unknown",
+        "names": [
+          "שעון ספורט - vívoactive® 6 ורוד",
+          "שעון ספורט - vívoactive® 6 שחור",
+          "שעון ספורט - vívoactive® 5",
+          "שעון ספורט חכם Venu® 4 (41mm) - Beige Leather",
+          "Lily 2 Active - כסוף סגול",
+          "חבילה ללא סנסור, מיועד למי שכבר יש לו סנסור לטיפול - תוכנית טיפולים מלאה הכוללת 10 טיפולים 5 מפגשים וסדנה",
+          "חבילה ללא סנסור, מיועד למי שכבר יש לו סנסור לטיפול - תוכנית טיפולים מורחבת הכוללת 10 טיפולים 3 מפגשים וסדנה",
+          "חבילה ללא סנסור, מיועד למי שכבר יש לו סנסור לטיפול - תוכנית טיפולים מתקדמת הכוללת 10 טיפולים",
+          "צמיד חכם vivosmart 5 - מידה L",
+          "Venu 4 (45mm), Black w/ Silver + Gray"
+        ]
+      },
+      "last": {
+        "at": "2026-09-30T13:18:08.663Z",
+        "engine": "garmin-semantix@16",
+        "names": [
+          "שעון ספורט - vívoactive® 6 שחור",
+          "שעון ספורט - vívoactive® 6 ורוד",
+          "שעון ספורט - vívoactive® 6 זהב עם רצועת סיליקון שנהב",
+          "שעון ספורט - vívoactive® 5",
+          "שעון ספורט - vívoactive® 5",
+          "שעון ספורט - vívoactive® 5",
+          "שעון ספורט - vívoactive® 5",
+          "מטען לשעוני GARMIN עם חיבור Type-C",
+          "רצועה Quick Release Bands (20 mm)",
+          "רצועה Quick Release Bands (18 mm)"
+        ]
+      }
+    },
+    {
+      "query": "רצועה",
+      "n": 83,
+      "accessoryFirst": 83,
+      "allTop3Accessories": 83,
+      "duplicateNamesTop10": 25,
+      "first": {
+        "at": "2026-09-01T16:57:33.907Z",
+        "engine": "unknown",
+        "names": [
+          "רצועה Quick Release Bands (18 mm)",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Moss",
+          "רצועה QuickFit® 22 Watch Bands",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Ember Orange",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Moss",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Whitestone",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Moss/Graphite",
+          "רצועה Quick Release Bands (20 mm)",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Graphite",
+          "רצועה QuickFit® 22 Watch Bands"
+        ]
+      },
+      "last": {
+        "at": "2026-09-30T16:48:56.565Z",
+        "engine": "garmin-semantix@17",
+        "names": [
+          "רצועת דופק HRM-600™ M-XL",
+          "רצועה Quick Release Bands (20 mm)",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Moss/Graphite",
+          "רצועה QuickFit® 22 Watch Bands",
+          "רצועה QuickFit® 22 Watch Bands",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Moss",
+          "רצועה QuickFit® 22 Watch Bands",
+          "רצועה QuickFit® 22 Watch Bands",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Ember Orange",
+          "רצועה QuickFit® 22 Watch Bands"
+        ]
+      }
+    },
+    {
+      "query": "פניקס",
+      "n": 16,
+      "accessoryFirst": 1,
+      "allTop3Accessories": 1,
+      "duplicateNamesTop10": 1,
+      "first": {
+        "at": "2026-09-02T06:31:11.016Z",
+        "engine": "unknown",
+        "names": [
+          "שעון ספורט fēnix® 7X Pro – Sapphire Solar Edition | 51mm",
+          "שעון ספורט fēnix® 8 – 43mm AMOLED",
+          "שעון ספורט fēnix® 8 – 47mm AMOLED",
+          "שעון ספורט fēnix® 8 – 51mm AMOLED",
+          "שעון ספורט fēnix® 8 – 47mm AMOLED Sapphire TITANIUM",
+          "שעון ספורט fēnix® 8 – 43mm AMOLED Sapphire TITANIUM",
+          "שעון ספורט fēnix® 8 – 51mm AMOLED Sapphire TITANIUM",
+          "fēnix® 9 Pro | 47mm Carbon Gray DLC Titanium with Black/Pebble Gray Silicone Band",
+          "fēnix® 9 Pro inReach | 47mm Titanium with Autumn Orange/Spark Orange Silicone band",
+          "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Carbon grey DLC titanium"
+        ]
+      },
+      "last": {
+        "at": "2026-09-25T14:44:52.505Z",
+        "engine": "garmin-semantix@9",
+        "names": [
+          "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Titanium",
+          "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+          "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Titanium",
+          "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+          "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+          "שעון ספורט fēnix® 8 pro – MICROLED (51mm)",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Moss/Graphite",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Moss",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Ember Orange",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Moss"
+        ]
+      }
+    },
+    {
+      "query": "פיניקס",
+      "n": 47,
+      "accessoryFirst": 7,
+      "allTop3Accessories": 0,
+      "duplicateNamesTop10": 38,
+      "first": {
+        "at": "2026-09-02T06:31:17.975Z",
+        "engine": "unknown",
+        "names": [
+          "שעון ספורט fēnix® 7X Pro – Sapphire Solar Edition | 51mm",
+          "שעון ספורט  fēnix® 7X Pro – Sapphire Solar Edition | 51mm",
+          "שעון ספורט fēnix® 8 – 43mm AMOLED",
+          "שעון ספורט fēnix® 8 – 47mm AMOLED",
+          "שעון ספורט fēnix® 8 – 51mm AMOLED",
+          "שעון ספורט fēnix® 8 – 47mm AMOLED Sapphire TITANIUM",
+          "שעון ספורט fēnix® 8 – 43mm AMOLED Sapphire TITANIUM",
+          "שעון ספורט fēnix® 8 – 43mm AMOLED Sapphire",
+          "שעון ספורט fēnix® 8 – 51mm AMOLED Sapphire TITANIUM",
+          "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Titanium"
+        ]
+      },
+      "last": {
+        "at": "2026-09-29T10:44:31.423Z",
+        "engine": "garmin-semantix@16",
+        "names": [
+          "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Titanium",
+          "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Titanium",
+          "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+          "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+          "שעון ספורט  fēnix® 7X Pro – Sapphire Solar Edition | 51mm",
+          "שעון ספורט fēnix® 7X Pro – Sapphire Solar Edition | 51mm",
+          "שעון ספורט fēnix® 8 – 43mm AMOLED",
+          "שעון ספורט fēnix® 8 – 43mm AMOLED Sapphire",
+          "שעון ספורט fēnix® 8 – 43mm AMOLED Sapphire TITANIUM",
+          "שעון ספורט fēnix® 8 – 47mm AMOLED Sapphire TITANIUM"
+        ]
+      }
+    },
+    {
+      "query": "fenix 8",
+      "n": 179,
+      "accessoryFirst": 0,
+      "allTop3Accessories": 0,
+      "duplicateNamesTop10": 34,
+      "first": {
+        "at": "2026-08-31T21:02:19.245Z",
+        "engine": "unknown",
+        "names": [
+          "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+          "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Titanium",
+          "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+          "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Titanium",
+          "שעון ספורט fēnix® 8 – 43mm AMOLED Sapphire TITANIUM",
+          "שעון ספורט fēnix® 8 – 47mm AMOLED",
+          "שעון ספורט fēnix® 8 – 47mm AMOLED Sapphire TITANIUM",
+          "שעון ספורט fēnix® 8 – 51mm AMOLED",
+          "שעון ספורט fēnix® 8 – 51mm AMOLED Sapphire TITANIUM",
+          "שעון ספורט fēnix® 8 pro – MICROLED (51mm)"
+        ]
+      },
+      "last": {
+        "at": "2026-09-30T15:49:38.181Z",
+        "engine": "garmin-semantix@17",
+        "names": [
+          "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Titanium",
+          "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Titanium",
+          "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+          "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+          "שעון ספורט fēnix® 8 – 43mm AMOLED",
+          "שעון ספורט fēnix® 8 – 43mm AMOLED Sapphire",
+          "שעון ספורט fēnix® 8 – 43mm AMOLED Sapphire TITANIUM",
+          "שעון ספורט fēnix® 8 – 47mm AMOLED Sapphire TITANIUM",
+          "שעון ספורט fēnix® 8 – 47mm AMOLED Sapphire TITANIUM",
+          "שעון ספורט fēnix® 8 – 51mm AMOLED Sapphire TITANIUM"
+        ]
+      }
+    },
+    {
+      "query": "אוזניות",
+      "n": 55,
+      "accessoryFirst": 0,
+      "allTop3Accessories": 0,
+      "duplicateNamesTop10": 0,
+      "first": {
+        "at": "2026-09-01T08:04:30.716Z",
+        "engine": "unknown",
+        "names": [
+          "מבצע ללא עלות - אוזניות Skullcandy בצבע אדום",
+          "מבצע ללא עלות - אוזניות Skullcandy בצבע שחור",
+          "שעון ספורט - vívoactive® 6 זהב עם רצועת סיליקון שנהב",
+          "שעון ספורט fēnix® 7 Pro – Sapphire Solar Edition | 47mm",
+          "שעון ספורט fēnix® 7X Pro – Sapphire Solar Edition | 51mm",
+          "שעון ספורט חכם - Venu® 3S | 41mm Soft Gold Stainless Steel Bezel with Ivory Case and Silicone Band",
+          "שעון ספורט חכם - Venu® 3S | 41mm Soft Gold Stainless Steel Bezel with French Gray Case and Silicone Band",
+          "שעון ספורט חכם - Venu® 3 | 45mm",
+          "שעון ספורט - vívoactive® 5",
+          "Forerunner 165 Music | 43mm"
+        ]
+      },
+      "last": {
+        "at": "2026-09-30T12:18:53.569Z",
+        "engine": "garmin-semantix@16",
+        "names": []
+      }
+    },
+    {
+      "query": "165",
+      "n": 93,
+      "accessoryFirst": 0,
+      "allTop3Accessories": 0,
+      "duplicateNamesTop10": 93,
+      "first": {
+        "at": "2026-09-01T11:06:53.446Z",
+        "engine": "unknown",
+        "names": [
+          "Forerunner 165 Music | 43mm",
+          "Forerunner 165 Music | 43mm",
+          "Forerunner 165 Music | 43mm",
+          "Forerunner 165 Music | 43mm",
+          "Forerunner 165 | 43mm",
+          "Forerunner 165 | 43mm"
+        ]
+      },
+      "last": {
+        "at": "2026-09-30T17:37:18.465Z",
+        "engine": "garmin-semantix@17",
+        "names": [
+          "Forerunner 165 Music | 43mm",
+          "Forerunner 165 Music | 43mm",
+          "Forerunner 165 Music | 43mm",
+          "Forerunner 165 | 43mm",
+          "Forerunner 165 | 43mm",
+          "Forerunner 165 Music | 43mm",
+          "רצועה Quick Release Bands (20 mm)"
+        ]
+      }
+    },
+    {
+      "query": "970",
+      "n": 126,
+      "accessoryFirst": 0,
+      "allTop3Accessories": 0,
+      "duplicateNamesTop10": 5,
+      "first": {
+        "at": "2026-09-01T11:32:32.984Z",
+        "engine": "unknown",
+        "names": [
+          "Forerunner® 970 – Black/Amp Yellow| 47mm",
+          "Forerunner® 970 - French Gray/Indigo| 47mm",
+          "Forerunner® 970 – Whitestone/Amp Yellow| 47mm"
+        ]
+      },
+      "last": {
+        "at": "2026-09-30T15:03:33.462Z",
+        "engine": "garmin-semantix@16",
+        "names": [
+          "Forerunner® 970 – Black/Amp Yellow| 47mm",
+          "Forerunner® 970 – French Gray/Indigo| 47mm",
+          "Forerunner® 970 – Whitestone/Amp Yellow| 47mm",
+          "Varia™ RearVue 820"
+        ]
+      }
+    },
+    {
+      "query": "570",
+      "n": 83,
+      "accessoryFirst": 0,
+      "allTop3Accessories": 0,
+      "duplicateNamesTop10": 4,
+      "first": {
+        "at": "2026-09-02T12:46:29.118Z",
+        "engine": "unknown",
+        "names": [
+          "Forerunner® 570 - Black| 42mm",
+          "Forerunner® 570 - Black| 47mm",
+          "Forerunner® 570 - Whitestone/Cloud Blue| 42mm",
+          "Forerunner® 570 Imperial Amp Yellow w/ Whitestone Turquoise Band| 47mm",
+          "Forerunner® 570 - Imperial Purple/Indigo| 47mm",
+          "Forerunner® 570 - Raspberry w/ Bone Mango Band| 42mm"
+        ]
+      },
+      "last": {
+        "at": "2026-09-30T15:47:55.261Z",
+        "engine": "garmin-semantix@17",
+        "names": [
+          "Forerunner® 570 - Black| 42mm",
+          "Forerunner® 570 - Whitestone/Cloud Blue| 42mm",
+          "Forerunner® 570 - Black| 47mm",
+          "Forerunner® 570 - Raspberry w/ Bone Mango Band| 42mm",
+          "Forerunner® 570 Imperial Amp Yellow w/ Whitestone Turquoise Band| 47mm",
+          "Forerunner® 570 - Imperial Purple/Indigo| 47mm"
+        ]
+      }
+    },
+    {
+      "query": "enduro",
+      "n": 32,
+      "accessoryFirst": 0,
+      "allTop3Accessories": 0,
+      "duplicateNamesTop10": 0,
+      "first": {
+        "at": "2026-09-01T19:46:04.806Z",
+        "engine": "unknown",
+        "names": [
+          "שעון ספורט Enduro™ 3",
+          "שעון ספורט fēnix® 8 – 43mm AMOLED",
+          "שעון ספורט fēnix® 8 – 47mm AMOLED",
+          "שעון ספורט fēnix® 8 – 51mm AMOLED",
+          "שעון ספורט fēnix® 8 – 47mm AMOLED Sapphire TITANIUM",
+          "שעון ספורט fēnix® 8 – 43mm AMOLED Sapphire TITANIUM",
+          "שעון ספורט fēnix® 8 – 43mm AMOLED Sapphire",
+          "שעון ספורט fēnix® 8 – 47mm Sapphire Solar TITANIUM",
+          "שעון ספורט fēnix® 7X Pro – Sapphire Solar Edition | 51mm",
+          "שעון ספורט  fēnix® 7X Pro – Sapphire Solar Edition | 51mm"
+        ]
+      },
+      "last": {
+        "at": "2026-09-30T12:27:53.168Z",
+        "engine": "garmin-semantix@16",
+        "names": [
+          "שעון ספורט Enduro™ 3"
+        ]
+      }
+    },
+    {
+      "query": "venu x1",
+      "n": 19,
+      "accessoryFirst": 0,
+      "allTop3Accessories": 0,
+      "duplicateNamesTop10": 2,
+      "first": {
+        "at": "2026-09-01T21:50:29.673Z",
+        "engine": "unknown",
+        "names": [
+          "Venu®  X1 Black",
+          "Venu®  X1 French Gray",
+          "Venu®  X1  Moss Green"
+        ]
+      },
+      "last": {
+        "at": "2026-09-30T19:09:52.195Z",
+        "engine": "garmin-semantix@17",
+        "names": [
+          "Venu®  X1 Black",
+          "Venu®  X1  Moss Green",
+          "Venu®  X1 French Gray"
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": 94425,
+      "name": "Skullcandy Method 360 ANC, Sound by Bose אדום",
+      "permalink": "https://www.garmin.co.il/product/skullcandy-method-360-anc-sound-by-bose-%d7%90%d7%93%d7%95%d7%9d-2/",
+      "price": 420,
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://www.garmin.co.il/product/skullcandy-method-360-anc-sound-by-bose-%d7%90%d7%93%d7%95%d7%9d-2/",
+      "hidden": false
+    },
+    {
+      "id": 94412,
+      "name": "Skullcandy Method 360 ANC, Sound by Bose חום ברונזה",
+      "permalink": "https://www.garmin.co.il/product/skullcandy-method-360-anc-sound-by-bose-%d7%97%d7%95%d7%9d-%d7%91%d7%a8%d7%95%d7%a0%d7%96%d7%94-2/",
+      "price": 420,
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://www.garmin.co.il/product/skullcandy-method-360-anc-sound-by-bose-%d7%97%d7%95%d7%9d-%d7%91%d7%a8%d7%95%d7%a0%d7%96%d7%94-2/",
+      "hidden": false
+    },
+    {
+      "id": 94418,
+      "name": "Skullcandy Method 360 ANC, Sound by Bose לבן",
+      "permalink": "https://www.garmin.co.il/product/skullcandy-method-360-anc-sound-by-bose-%d7%9c%d7%91%d7%9f-2/",
+      "price": 420,
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://www.garmin.co.il/product/skullcandy-method-360-anc-sound-by-bose-%d7%9c%d7%91%d7%9f-2/",
+      "hidden": false
+    },
+    {
+      "id": 94401,
+      "name": "Skullcandy Method 360 ANC, Sound by Bose מנומר",
+      "permalink": "https://www.garmin.co.il/product/skullcandy-method-360-anc-sound-by-bose-%d7%9e%d7%a0%d7%95%d7%9e%d7%a8-2/",
+      "price": 420,
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://www.garmin.co.il/product/skullcandy-method-360-anc-sound-by-bose-%d7%9e%d7%a0%d7%95%d7%9e%d7%a8-2/",
+      "hidden": false
+    },
+    {
+      "id": 94406,
+      "name": "Skullcandy Method 360 ANC, Sound by Bose שחור",
+      "permalink": "https://www.garmin.co.il/?post_type=product&p=94406",
+      "price": 420,
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://www.garmin.co.il/?post_type=product&p=94406",
+      "hidden": true
+    },
+    {
+      "id": 11067,
+      "name": "epix 2 SappCarrera White Ti w/Silicone Band EMEA",
+      "permalink": "https://www.garmin.co.il/?post_type=product&p=11067",
+      "price": 3999,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/?post_type=product&p=11067",
+      "hidden": true
+    },
+    {
+      "id": 75393,
+      "name": "אוזניות Skullcandy בצבע מנומר",
+      "permalink": "https://www.garmin.co.il/product/skullcandy-method-360-anc-sound-by-bose-%d7%9e%d7%a0%d7%95%d7%9e%d7%a8/",
+      "price": 499,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/skullcandy-method-360-anc-sound-by-bose-%d7%9e%d7%a0%d7%95%d7%9e%d7%a8/",
+      "hidden": false
+    },
+    {
+      "id": 75392,
+      "name": "אוזניות Skullcandy בצבע שחור",
+      "price": 499,
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://www.garmin.co.il/?post_type=product&p=75392",
+      "permalink": "https://www.garmin.co.il/?post_type=product&p=75392",
+      "hidden": true
+    },
+    {
+      "id": 34411,
+      "name": "חבילה טיפולית של חברת NeuroBrave, הכוללת שעון ספורט epix™ Pro (Gen 2) – Sapphire Edition | 47mm",
+      "permalink": "https://www.garmin.co.il/?post_type=product&p=34411",
+      "price": 4400,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/?post_type=product&p=34411",
+      "hidden": true
+    },
+    {
+      "id": 34412,
+      "name": "חבילה טיפולית של חברת NeuroBrave, הכוללת שעון ספורט epix™ Pro (Gen 2) – Sapphire Edition | 51mm",
+      "permalink": "https://www.garmin.co.il/?post_type=product&p=34412",
+      "price": 4790,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/?post_type=product&p=34412",
+      "hidden": true
+    },
+    {
+      "id": 30438,
+      "name": "חבילה טיפולית של חברת NeuroBrave, הכוללת שעון ספורט epix™ Pro (Gen 2) – Standard Edition | 51mm",
+      "permalink": "https://www.garmin.co.il/?post_type=product&p=30438",
+      "price": 3850,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/?post_type=product&p=30438",
+      "hidden": true
+    },
+    {
+      "id": 75395,
+      "name": "מבצע ללא עלות - אוזניות Skullcandy בצבע אדום",
+      "price": 499,
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://www.garmin.co.il/product/skullcandy-method-360-anc-sound-by-bose-%d7%90%d7%93%d7%95%d7%9d/",
+      "permalink": "https://www.garmin.co.il/product/skullcandy-method-360-anc-sound-by-bose-%d7%90%d7%93%d7%95%d7%9d/",
+      "hidden": false
+    },
+    {
+      "id": 75394,
+      "name": "מבצע ללא עלות - אוזניות Skullcandy בצבע ברונזה",
+      "price": 499,
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://www.garmin.co.il/product/skullcandy-method-360-anc-sound-by-bose-%d7%97%d7%95%d7%9d-%d7%91%d7%a8%d7%95%d7%a0%d7%96%d7%94/",
+      "permalink": "https://www.garmin.co.il/product/skullcandy-method-360-anc-sound-by-bose-%d7%97%d7%95%d7%9d-%d7%91%d7%a8%d7%95%d7%a0%d7%96%d7%94/",
+      "hidden": false
+    },
+    {
+      "id": 75391,
+      "name": "מבצע ללא עלות - אוזניות Skullcandy בצבע לבן",
+      "price": 499,
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://www.garmin.co.il/product/skullcandy-method-360-anc-sound-by-bose-%d7%9c%d7%91%d7%9f/",
+      "permalink": "https://www.garmin.co.il/product/skullcandy-method-360-anc-sound-by-bose-%d7%9c%d7%91%d7%9f/",
+      "hidden": false
+    },
+    {
+      "id": 88887,
+      "name": "צמיד בריאות Cirqa™, צבע: אפור בהיר, מידה: L-XL",
+      "permalink": "https://www.garmin.co.il/product/cirqa-french-gray-l-xl/",
+      "price": 899,
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://www.garmin.co.il/product/cirqa-french-gray-l-xl/",
+      "hidden": false
+    },
+    {
+      "id": 88822,
+      "name": "צמיד בריאות Cirqa™, צבע: אפור, מידה: S-M",
+      "permalink": "https://www.garmin.co.il/product/cirqa-french-gray-s-m/",
+      "price": 899,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/cirqa-french-gray-s-m/",
+      "hidden": false
+    },
+    {
+      "id": 88888,
+      "name": "צמיד בריאות Cirqa™, צבע: ורוד סגול, מידה: L-XL",
+      "permalink": "https://www.garmin.co.il/product/cirqa-mauve-l-xl/",
+      "price": 899,
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://www.garmin.co.il/product/cirqa-mauve-l-xl/",
+      "hidden": false
+    },
+    {
+      "id": 88870,
+      "name": "צמיד בריאות Cirqa™, צבע: ורוד סגול, מידה: S-M",
+      "permalink": "https://www.garmin.co.il/product/cirqa-mauve-s-m/",
+      "price": 899,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/cirqa-mauve-s-m/",
+      "hidden": false
+    },
+    {
+      "id": 88889,
+      "name": "צמיד בריאות Cirqa™, צבע: כחול כהה, מידה: L-XL",
+      "permalink": "https://www.garmin.co.il/product/cirqa-captain-blue-l-xl/",
+      "price": 899,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/cirqa-captain-blue-l-xl/",
+      "hidden": false
+    },
+    {
+      "id": 88878,
+      "name": "צמיד בריאות Cirqa™, צבע: כחול כהה, מידה: S-M",
+      "permalink": "https://www.garmin.co.il/product/cirqa-captain-blue-s-m/",
+      "price": 899,
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://www.garmin.co.il/product/cirqa-captain-blue-s-m/",
+      "hidden": false
+    },
+    {
+      "id": 88886,
+      "name": "צמיד בריאות Cirqa™, צבע: שחור, מידה: L-XL",
+      "permalink": "https://www.garmin.co.il/product/cirqa-black-l-xl/",
+      "price": 899,
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://www.garmin.co.il/product/cirqa-black-l-xl/",
+      "hidden": false
+    },
+    {
+      "id": 88348,
+      "name": "צמיד בריאות Cirqa™, צבע: שחור, מידה: S-M",
+      "permalink": "https://www.garmin.co.il/product/cirqa-black-s-m/",
+      "price": 899,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/cirqa-black-s-m/",
+      "hidden": false
+    },
+    {
+      "id": 5388,
+      "name": "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Ember Orange",
+      "price": 199,
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://www.garmin.co.il/product/%d7%a8%d7%a6%d7%95%d7%a2%d7%94-22-%d7%9e%d7%9e-%d7%9c%d7%a1%d7%93%d7%a8%d7%aa-fenix-5-6-7-epix-series-fr935-945-fog-grey-ember-orange/",
+      "permalink": "https://www.garmin.co.il/product/%d7%a8%d7%a6%d7%95%d7%a2%d7%94-22-%d7%9e%d7%9e-%d7%9c%d7%a1%d7%93%d7%a8%d7%aa-fenix-5-6-7-epix-series-fr935-945-fog-grey-ember-orange/",
+      "hidden": false
+    },
+    {
+      "id": 5385,
+      "name": "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Moss",
+      "price": 199,
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://www.garmin.co.il/product/%d7%a8%d7%a6%d7%95%d7%a2%d7%94-22-%d7%9e%d7%9e-%d7%9c%d7%a1%d7%93%d7%a8%d7%aa-fenix-5-6-7-epix-series-fr935-945-fog-grey-moss/",
+      "permalink": "https://www.garmin.co.il/product/%d7%a8%d7%a6%d7%95%d7%a2%d7%94-22-%d7%9e%d7%9e-%d7%9c%d7%a1%d7%93%d7%a8%d7%aa-fenix-5-6-7-epix-series-fr935-945-fog-grey-moss/",
+      "hidden": false
+    },
+    {
+      "id": 5379,
+      "name": "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Graphite",
+      "permalink": "https://www.garmin.co.il/product/%d7%a8%d7%a6%d7%95%d7%a2%d7%94-22-%d7%9e%d7%9e-%d7%9c%d7%a1%d7%93%d7%a8%d7%aa-fenix-5-6-7-epix-series-fr935-945-graphite/",
+      "price": 199,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/%d7%a8%d7%a6%d7%95%d7%a2%d7%94-22-%d7%9e%d7%9e-%d7%9c%d7%a1%d7%93%d7%a8%d7%aa-fenix-5-6-7-epix-series-fr935-945-graphite/",
+      "hidden": false
+    },
+    {
+      "id": 5390,
+      "name": "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Moss",
+      "price": 199,
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://www.garmin.co.il/product/%d7%a8%d7%a6%d7%95%d7%a2%d7%94-22-%d7%9e%d7%9e-%d7%9c%d7%a1%d7%93%d7%a8%d7%aa-fenix-5-6-7-epix-series-fr935-945-moss/",
+      "permalink": "https://www.garmin.co.il/product/%d7%a8%d7%a6%d7%95%d7%a2%d7%94-22-%d7%9e%d7%9e-%d7%9c%d7%a1%d7%93%d7%a8%d7%aa-fenix-5-6-7-epix-series-fr935-945-moss/",
+      "hidden": false
+    },
+    {
+      "id": 5380,
+      "name": "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Moss/Graphite",
+      "price": 199,
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://www.garmin.co.il/product/%d7%a8%d7%a6%d7%95%d7%a2%d7%94-22-%d7%9e%d7%9e-%d7%9c%d7%a1%d7%93%d7%a8%d7%aa-fenix-5-6-7-epix-series-fr935-945-moss-graphite/",
+      "permalink": "https://www.garmin.co.il/product/%d7%a8%d7%a6%d7%95%d7%a2%d7%94-22-%d7%9e%d7%9e-%d7%9c%d7%a1%d7%93%d7%a8%d7%aa-fenix-5-6-7-epix-series-fr935-945-moss-graphite/",
+      "hidden": false
+    },
+    {
+      "id": 5383,
+      "name": "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Whitestone",
+      "price": 199,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/%d7%a8%d7%a6%d7%95%d7%a2%d7%94-22-%d7%9e%d7%9e-%d7%9c%d7%a1%d7%93%d7%a8%d7%aa-fenix-5-6-7-epix-series-fr935-945-whitestone/",
+      "permalink": "https://www.garmin.co.il/product/%d7%a8%d7%a6%d7%95%d7%a2%d7%94-22-%d7%9e%d7%9e-%d7%9c%d7%a1%d7%93%d7%a8%d7%aa-fenix-5-6-7-epix-series-fr935-945-whitestone/",
+      "hidden": false
+    },
+    {
+      "id": 88987,
+      "name": "רצועה חלופית ל- Cirqa, מידה: L-XL, צבע: כחול",
+      "permalink": "https://www.garmin.co.il/product/cirqa-smart-band-rplcmnt-wristbnd-l-xl-cptblue/",
+      "price": 209,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/cirqa-smart-band-rplcmnt-wristbnd-l-xl-cptblue/",
+      "hidden": false
+    },
+    {
+      "id": 87890,
+      "name": "רצועה חלופית ל- Cirqa, מידה: S-M, צבע: צהוב",
+      "permalink": "https://www.garmin.co.il/product/cirqa-rplcmnt-wristbnd-s-m-citron/",
+      "price": 209,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/cirqa-rplcmnt-wristbnd-s-m-citron/",
+      "hidden": false
+    },
+    {
+      "id": 87884,
+      "name": "רצועה חלופית ל-Cirqa, מידה: L-XL, צבע: זית כהה",
+      "permalink": "https://www.garmin.co.il/product/cirqa-rplcmnt-wristbnd-l-xl-drkolive/",
+      "price": 209,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/cirqa-rplcmnt-wristbnd-l-xl-drkolive/",
+      "hidden": false
+    },
+    {
+      "id": 87883,
+      "name": "רצועה חלופית ל-Cirqa, מידה: L-XL, צבע: צהוב",
+      "permalink": "https://www.garmin.co.il/product/cirqa-rplcmnt-wristbnd-l-xl-citron/",
+      "price": 209,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/cirqa-rplcmnt-wristbnd-l-xl-citron/",
+      "hidden": false
+    },
+    {
+      "id": 87885,
+      "name": "רצועה חלופית ל-Cirqa, מידה: L-XL, צבע: תכלת",
+      "permalink": "https://www.garmin.co.il/product/cirqa-rplcmnt-wristbnd-l-xl-frchblue/",
+      "price": 209,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/cirqa-rplcmnt-wristbnd-l-xl-frchblue/",
+      "hidden": false
+    },
+    {
+      "id": 87886,
+      "name": "רצועה חלופית ל-Cirqa, מידה: S-M, צבע: שחור",
+      "permalink": "https://www.garmin.co.il/product/cirqa-rplcmnt-wristbnd-s-m-black/",
+      "price": 209,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/cirqa-rplcmnt-wristbnd-s-m-black/",
+      "hidden": false
+    },
+    {
+      "id": 87892,
+      "name": "רצועה חלופית ל-Cirqa, מידה: S-M, צבע: תכלת",
+      "permalink": "https://www.garmin.co.il/product/p_010-14472-17h/",
+      "price": 209,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/p_010-14472-17h/",
+      "hidden": false
+    },
+    {
+      "id": 88985,
+      "name": "רצועה חלופית לCirqa, מידה: L-XL, צבע: אפור",
+      "permalink": "https://www.garmin.co.il/product/cirqa-smart-band-rplcmnt-wristbnd-l-xl-frchgray/",
+      "price": 209,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/cirqa-smart-band-rplcmnt-wristbnd-l-xl-frchgray/",
+      "hidden": false
+    },
+    {
+      "id": 88986,
+      "name": "רצועה חלופית לCirqa, מידה: L-XL, צבע: סגלגל",
+      "permalink": "https://www.garmin.co.il/product/cirqa-smart-band-rplcmnt-wristbnd-l-xl-mauve/",
+      "price": 209,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/cirqa-smart-band-rplcmnt-wristbnd-l-xl-mauve/",
+      "hidden": false
+    },
+    {
+      "id": 88983,
+      "name": "רצועה חלופית לCirqa, מידה: L-XL, צבע: שחור",
+      "permalink": "https://www.garmin.co.il/product/cirqa-smart-band-rplcmnt-wristbnd-l-xl-black/",
+      "price": 209,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/cirqa-smart-band-rplcmnt-wristbnd-l-xl-black/",
+      "hidden": false
+    },
+    {
+      "id": 87887,
+      "name": "רצועה חלופית לCirqa, מידה: S-M, צבע: אפור",
+      "permalink": "https://www.garmin.co.il/product/cirqa-rplcmnt-wristbnd-s-m-gray/",
+      "price": 209,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/cirqa-rplcmnt-wristbnd-s-m-gray/",
+      "hidden": false
+    },
+    {
+      "id": 87891,
+      "name": "רצועה חלופית לCirqa, מידה: S-M, צבע: זית כהה",
+      "permalink": "https://www.garmin.co.il/product/p_010-14472-16h/",
+      "price": 209,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/p_010-14472-16h/",
+      "hidden": false
+    },
+    {
+      "id": 87888,
+      "name": "רצועה חלופית לCirqa, מידה: S-M, צבע: סגלגל",
+      "permalink": "https://www.garmin.co.il/product/cirqa-rplcmnt-wristbnd-s-m-mauve/",
+      "price": 209,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/cirqa-rplcmnt-wristbnd-s-m-mauve/",
+      "hidden": false
+    },
+    {
+      "id": 87889,
+      "name": "רצועה חלופית לצמיד Cirqa, מידה: S-M, צבע: כחול כהה",
+      "permalink": "https://www.garmin.co.il/product/cirqa-rplcmnt-wristbnd-s-m-cpt-blue/",
+      "price": 209,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/cirqa-rplcmnt-wristbnd-s-m-cpt-blue/",
+      "hidden": false
+    },
+    {
+      "id": 89021,
+      "name": "רצועת זרוע ל-Cirqa, מידה: L-XL, צבע: שחור",
+      "permalink": "https://www.garmin.co.il/product/cirqa-rplcmnt-armbnd-l-xl-black-cirqa-l-xl/",
+      "price": 239,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/cirqa-rplcmnt-armbnd-l-xl-black-cirqa-l-xl/",
+      "hidden": false
+    },
+    {
+      "id": 89022,
+      "name": "רצועת זרוע ל-Cirqa, מידה: S-M, צבע: שחור",
+      "permalink": "https://www.garmin.co.il/product/cirqa-rplcmnt-armbnd-s-m-black-cirqa-s-m/",
+      "price": 239,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/cirqa-rplcmnt-armbnd-s-m-black-cirqa-s-m/",
+      "hidden": false
+    },
+    {
+      "id": 5716,
+      "name": "שעון מולטיספורט epix™ (Gen 2) - Standard Edition | 47mm",
+      "permalink": "https://www.garmin.co.il/?post_type=product&p=5716",
+      "price": 3699,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/?post_type=product&p=5716",
+      "hidden": true
+    },
+    {
+      "id": 5715,
+      "name": "שעון ספורט epix™ (Gen 2) - Sapphire Edition | 47mm",
+      "permalink": "https://www.garmin.co.il/?post_type=product&p=5715",
+      "price": 3999,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/?post_type=product&p=5715",
+      "hidden": true
+    },
+    {
+      "id": 5707,
+      "name": "שעון ספורט epix™ Pro (Gen 2) – Sapphire Edition | 42mm",
+      "permalink": "https://www.garmin.co.il/?post_type=product&p=5707",
+      "price": 4299,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/?post_type=product&p=5707",
+      "hidden": true
+    },
+    {
+      "id": 5706,
+      "name": "שעון ספורט epix™ Pro (Gen 2) – Sapphire Edition | 42mm",
+      "permalink": "https://www.garmin.co.il/?post_type=product&p=5706",
+      "price": 4299,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/?post_type=product&p=5706",
+      "hidden": true
+    },
+    {
+      "id": 5711,
+      "name": "שעון ספורט epix™ Pro (Gen 2) – Sapphire Edition | 47mm",
+      "permalink": "https://www.garmin.co.il/?post_type=product&p=5711",
+      "price": 4299,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/?post_type=product&p=5711",
+      "hidden": true
+    },
+    {
+      "id": 5710,
+      "name": "שעון ספורט epix™ Pro (Gen 2) – Sapphire Edition | 47mm",
+      "permalink": "https://www.garmin.co.il/?post_type=product&p=5710",
+      "price": 4299,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/?post_type=product&p=5710",
+      "hidden": true
+    },
+    {
+      "id": 5713,
+      "name": "שעון ספורט epix™ Pro (Gen 2) – Sapphire Edition | 51mm",
+      "permalink": "https://www.garmin.co.il/product/epix-pro-gen-2-sapphire-edition-6/",
+      "price": 4689,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/product/epix-pro-gen-2-sapphire-edition-6/",
+      "hidden": false
+    },
+    {
+      "id": 5708,
+      "name": "שעון ספורט epix™ Pro (Gen 2) – Standard Edition | 42mm",
+      "permalink": "https://www.garmin.co.il/?post_type=product&p=5708",
+      "price": 3399,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/?post_type=product&p=5708",
+      "hidden": true
+    },
+    {
+      "id": 30436,
+      "name": "שעון ספורט epix™ Pro (Gen 2) – Standard Edition | 42mm Neurobrave",
+      "permalink": "https://www.garmin.co.il/?post_type=product&p=30436",
+      "price": 3500,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/?post_type=product&p=30436",
+      "hidden": true
+    },
+    {
+      "id": 5709,
+      "name": "שעון ספורט epix™ Pro (Gen 2) – Standard Edition | 47mm",
+      "permalink": "https://www.garmin.co.il/?post_type=product&p=5709",
+      "price": 3399,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/?post_type=product&p=5709",
+      "hidden": true
+    },
+    {
+      "id": 5714,
+      "name": "שעון ספורט epix™ Pro (Gen 2) – Standard Edition | 51mm",
+      "permalink": "https://www.garmin.co.il/?post_type=product&p=5714",
+      "price": 3749,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/?post_type=product&p=5714",
+      "hidden": true
+    },
+    {
+      "id": 34410,
+      "name": "שעון ספורט epix™ Pro (Gen 2) – Standard Edition | Neurobrave 47mm",
+      "permalink": "https://www.garmin.co.il/?post_type=product&p=34410",
+      "price": 3500,
+      "stockStatus": "outofstock",
+      "stock_status": "outofstock",
+      "url": "https://www.garmin.co.il/?post_type=product&p=34410",
+      "hidden": true
+    },
+    {
+      "id": 5712,
+      "name": "שעון ספורט epix™ Pro Gen 2 – Sapphire Edition | 51mm",
+      "permalink": "https://www.garmin.co.il/?post_type=product&p=5712",
+      "price": 4689,
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://www.garmin.co.il/?post_type=product&p=5712",
+      "hidden": true
+    },
+    {
+      "id": 2440,
+      "name": "שעון ספורט חכם Epix Pro (Gen 2) 42mm",
+      "permalink": "https://www.garmin.co.il/?post_type=product&p=2440",
+      "price": 5000,
+      "stockStatus": "instock",
+      "stock_status": "instock",
+      "url": "https://www.garmin.co.il/?post_type=product&p=2440",
+      "hidden": true
+    }
+  ]
+}

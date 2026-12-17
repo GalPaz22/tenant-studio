@@ -67,19 +67,26 @@ function decode(body,encoding=''){
 }
 
 // Pinned-DNS public HTTPS fetch that returns raw bytes and does NOT follow redirects (the browser does, inside the mirror).
-export async function fetchOrigin(url,{userAgent,accept,language,ajax}={}){
+export async function fetchOrigin(url,{userAgent,accept,language,ajax,method='GET',body,contentType}={}){
  const u=new URL(url);
  if(u.protocol!=='https:'||u.username||u.password||u.port&&u.port!=='443')throw Error('נדרשת כתובת HTTPS ציבורית');
  const answers=await lookup(u.hostname,{all:true,family:4});
  if(!answers.length||answers.some(x=>!publicAddress(x.address)))throw Error('כתובת רשת פנימית אינה מותרת');
  return new Promise((ok,fail)=>{
-  const req=https.request(u,{agent:scrapeAgent(),method:'GET',headers:{'User-Agent':userAgent||'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36','Accept':accept||'*/*','Accept-Language':language||'he-IL,he;q=0.9,en;q=0.8','Accept-Encoding':'gzip, deflate, br',...(ajax?{'X-Requested-With':'XMLHttpRequest'}:{})},lookup:(_h,o,cb)=>o.all?cb(null,[{address:answers[0].address,family:4}]):cb(null,answers[0].address,4)},res=>{
+  const req=https.request(u,{agent:scrapeAgent(),method,headers:{'User-Agent':userAgent||'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36','Accept':accept||'*/*','Accept-Language':language||'he-IL,he;q=0.9,en;q=0.8','Accept-Encoding':'gzip, deflate, br',...(ajax?{'X-Requested-With':'XMLHttpRequest'}:{}),...(contentType?{'Content-Type':contentType}:{}),...(body?{'Content-Length':Buffer.byteLength(body)}:{})},lookup:(_h,o,cb)=>o.all?cb(null,[{address:answers[0].address,family:4}]):cb(null,answers[0].address,4)},res=>{
    let size=0;const chunks=[];
    res.on('data',c=>{size+=c.length;if(size>MAX_BYTES)req.destroy(Error('המשאב גדול מדי למראה'));else chunks.push(c);});
    res.on('end',()=>{try{ok({status:res.statusCode,headers:res.headers,body:decode(Buffer.concat(chunks),res.headers['content-encoding'])})}catch(e){fail(e)}});
    res.on('error',fail);
-  });req.setTimeout(20000,()=>req.destroy(Error('תם הזמן לטעינת האתר')));req.on('error',fail);req.end();
+  });req.setTimeout(20000,()=>req.destroy(Error('תם הזמן לטעינת האתר')));req.on('error',fail);req.end(body||undefined);
  });
+}
+
+// Storefronts that read their catalog over POST: takeover.mirrorReads names those reads, "/ajax.php?search" being that
+// path with exactly those parameters. Everything else that is not a GET stays out of the read-only mirror.
+export function readablePost(reads,path){
+ const u=new URL(path,'http://x'),keys=[...u.searchParams.keys()].sort().join('&');
+ return (reads||[]).some(r=>{const [at,q='']=r.split('?');return at===u.pathname&&q.split('&').sort().join('&')===keys;});
 }
 
 export function createMirror({dataDir,fetcher=fetchOrigin}){
@@ -98,11 +105,13 @@ export function createMirror({dataDir,fetcher=fetchOrigin}){
  const blocked=new Map(); // project id → time until which background (harvest) fetches are paused
  async function raw(project,href,{refresh=false,background=false,...request}={}){
   if(!mirrorHosts(project.url).includes(new URL(href).hostname.toLowerCase()))throw Error('מחוץ לאתר הלקוח');
-  let r=await cached(project.id,href,refresh);if(r)return r;
+  // A forwarded POST is a live read: never answered from, or kept in, the cache.
+  const forwarded=!!request.method;
+  let r=forwarded?null:await cached(project.id,href,refresh);if(r)return r;
   if(background&&(blocked.get(project.id)||0)>Date.now())throw new SiteBlocked(blocked.get(project.id));
   r=await fetcher(href,request);
   if(isChallenge(r)){const until=Date.now()+10*60000;blocked.set(project.id,until);throw new SiteBlocked(until);}
-  await store(project.id,href,r).catch(()=>{});
+  if(!forwarded)await store(project.id,href,r).catch(()=>{});
   return r;
  }
  // Origin text (cached, un-rewritten) for native search harvesting; null unless a 200 text response.
@@ -113,10 +122,10 @@ export function createMirror({dataDir,fetcher=fetchOrigin}){
  // project: {id,url}; path: origin path+query (starting with /). Returns {status,headers,body}.
  // transform({url,text,type}) may return replacement origin text (before URL rewriting) or null.
  // overlay: the snippet injected into HTML, or a function returning it (called after transform has run).
- async function serve(project,path,{prefix='/demo/'+project.id,absolute=prefix,refresh=false,userAgent,accept,language,ajax,overlay,transform}={}){
+ async function serve(project,path,{prefix='/demo/'+project.id,absolute=prefix,refresh=false,userAgent,accept,language,ajax,method,body:sent,contentType,overlay,transform}={}){
   const origin=new URL(project.url).origin,hosts=mirrorHosts(project.url);
   const target=new URL(path,origin);if(!hosts.includes(target.hostname.toLowerCase()))throw Error('מחוץ לאתר הלקוח');
-  const r=await raw(project,target.href,{refresh,userAgent,accept,language,ajax});
+  const r=await raw(project,target.href,{refresh,userAgent,accept,language,ajax,...(method&&{method,body:sent,contentType})});
   const headers={};
   for(const [k,v] of Object.entries(r.headers||{}))if(!DROP.has(k.toLowerCase()))headers[k]=v;
   if(headers.location){const loc=new URL(headers.location,target);headers.location=hosts.includes(loc.hostname.toLowerCase())?prefix+loc.pathname+loc.search+loc.hash:loc.href;}

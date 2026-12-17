@@ -1,0 +1,231 @@
+{
+  "at": "2026-11-18T10:08:11.762Z",
+  "revision": 9,
+  "digest": "74162469a4b1c416c05f7866",
+  "preview": true,
+  "searches": [
+    {
+      "query": "דרגות",
+      "tenant": "rikushet@9",
+      "returned": 0,
+      "status": "clarify",
+      "ms": 279,
+      "top": [],
+      "strictAlternatives": true
+    },
+    {
+      "query": "שקיות חימום",
+      "tenant": "rikushet@9",
+      "returned": 0,
+      "status": "empty",
+      "ms": 2468,
+      "top": [],
+      "strictAlternatives": true
+    },
+    {
+      "query": "צופים",
+      "tenant": "rikushet@9",
+      "returned": 0,
+      "status": "empty",
+      "ms": 1882,
+      "top": [],
+      "strictAlternatives": true
+    },
+    {
+      "query": "lowa",
+      "tenant": "rikushet@9",
+      "returned": 0,
+      "status": "empty",
+      "ms": 1886,
+      "top": [],
+      "strictAlternatives": true
+    },
+    {
+      "query": "zxqv999999",
+      "tenant": "rikushet@9",
+      "returned": 0,
+      "status": "clarify",
+      "ms": 1186,
+      "top": [],
+      "strictAlternatives": true
+    },
+    {
+      "query": "לדרמן",
+      "tenant": "rikushet@9",
+      "returned": 8,
+      "status": "matched",
+      "ms": 191,
+      "top": [
+        "אולר לדרמן | RAPTOR רפטור",
+        "אולר לדרמן מושחם | REBAR",
+        "אולר לדרמן מושחם | SURGE",
+        "אולר לדרמן | SURGE",
+        "אולר לדרמן | WINGMAN"
+      ],
+      "strictAlternatives": true
+    },
+    {
+      "query": "שעון",
+      "tenant": "rikushet@9",
+      "returned": 24,
+      "status": "matched",
+      "ms": 4512,
+      "top": [
+        "שעון יד ג׳י שוק | DW-9052-2",
+        "שעון קסיו | LA670WA-7",
+        "שעון קסיו | W800-1A",
+        "שעון ג׳י שוק | GD100-1A",
+        "שעון | Casio Vintage | A168WA-1"
+      ],
+      "strictAlternatives": true
+    },
+    {
+      "query": "טבע נאות",
+      "tenant": "rikushet@9",
+      "returned": 12,
+      "status": "matched",
+      "ms": 3182,
+      "top": [
+        "טבע נאות | שחר | נשים",
+        "טבע נאות | שחר | גברים",
+        "טבע נאות | אביב | גברים",
+        "טבע נאות | אביב | נשים",
+        "טבע נאות | נועם | נערים"
+      ],
+      "strictAlternatives": true
+    },
+    {
+      "query": "osprey",
+      "tenant": "rikushet@9",
+      "returned": 8,
+      "status": "matched",
+      "ms": 2886,
+      "top": [
+        "תרמיל גב | Osprey | Aether 65",
+        "תרמיל גב | Osprey | Atmos AG 65",
+        "תרמיל גב | Osprey | Sirrus 44 | נשים",
+        "תרמיל גב | Osprey | Kestrel 58",
+        "תרמיל גב | Osprey | Kestrel 48"
+      ],
+      "strictAlternatives": true
+    },
+    {
+      "query": "מוצילה",
+      "tenant": "rikushet@9",
+      "returned": 13,
+      "status": "matched",
+      "ms": 195,
+      "top": [
+        "תיק מוצ׳ילה | 36 ליטר",
+        "תרמיל גב | Osprey | Aether 65",
+        "תרמיל גב | Osprey | Atmos AG 65",
+        "תרמיל גב | Osprey | Kestrel 58",
+        "תרמיל גב | Osprey | Kestrel 48"
+      ],
+      "strictAlternatives": true
+    },
+    {
+      "query": "נעליים",
+      "tenant": "rikushet@9",
+      "returned": 24,
+      "status": "matched",
+      "ms": 1451,
+      "top": [
+        "נעליים טקטיות לגברים | SOL",
+        "נעל טיולים | DELTA",
+        "נעל בצבע שחור עם סמל בחזית",
+        "מגף עבודה | דגם 510 | שחור | גברים",
+        "מגף עבודה | דגם 510 | שחור | נשים"
+      ],
+      "strictAlternatives": true
+    },
+    {
+      "query": "פנס ראש",
+      "tenant": "rikushet@9",
+      "returned": 11,
+      "status": "matched",
+      "ms": 3061,
+      "top": [
+        "פנס ראש",
+        "פנס ראש אנרג’ייזר 250 | לומן 2 מצבים | Energizer",
+        "פנס ראש 325 | לומן 4 מצבים",
+        "פנס ראש 400 לומן | 5 מצבים 836000 ENERGIZER",
+        "פנס ראש | 1000 לומן"
+      ],
+      "strictAlternatives": true
+    },
+    {
+      "query": "שק שינה",
+      "tenant": "rikushet@9",
+      "returned": 9,
+      "status": "matched",
+      "ms": 3104,
+      "top": [
+        "שק שינה טייני",
+        "שק שינה מומיה | Sasta",
+        "שק שינה מעלות נוחות ’0’ צלסיוס | MUMMY 180 | שמאל",
+        "Deuter Dreamlite 500 שק שינה",
+        "שק שינה | Valley"
+      ],
+      "strictAlternatives": true
+    },
+    {
+      "query": "חולצה תרמית",
+      "tenant": "rikushet@9",
+      "returned": 15,
+      "status": "matched",
+      "ms": 3557,
+      "top": [
+        "חולצה תרמית",
+        "חולצה תרמית | EASY WARM | יוניסקס",
+        "חולצה תרמית Olympus | יוניסקס",
+        "חולצה תרמית יוניסקס | Snowy Olympus",
+        "חולצה תרמית | Lapland | יוניסקס"
+      ],
+      "strictAlternatives": true
+    },
+    {
+      "query": "גז פלפל",
+      "tenant": "rikushet@9",
+      "returned": 3,
+      "status": "matched",
+      "ms": 1169,
+      "top": [
+        "משגר פלפל - Guardian Angel 3",
+        "פונדה בודדת(קורדורה) – נרתיק גז פלפל קטן",
+        "נרתיק טקטי | OC Spray Holster 38/110 נרתיק לתרסיס פלפל"
+      ],
+      "strictAlternatives": true
+    },
+    {
+      "query": "תיק גב לואה",
+      "tenant": "rikushet@9",
+      "returned": 1,
+      "status": "matched",
+      "ms": 2276,
+      "top": [
+        "תיק גב לואה ירוק 100 ליטר"
+      ],
+      "strictAlternatives": true
+    }
+  ],
+  "autocomplete": [],
+  "legacy": [
+    {
+      "query": "דרגות",
+      "returned": 0
+    },
+    {
+      "query": "שקיות חימום",
+      "returned": 0
+    },
+    {
+      "query": "לדרמן",
+      "returned": 8
+    }
+  ],
+  "engineCommit": "34aac295a49acd4577f4f4d535e7dff38b8b8f2f",
+  "searchPassed": true,
+  "autocompletePending": true,
+  "passed": false
+}

@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "styles": {
+    "shadow": "rgba(0, 0, 0, 0.08) 0px 0.966694px 8.70025px 0px",
+    "radius": "18px",
+    "titleSize": "16px",
+    "priceSize": "16px"
+  },
+  "desktop": {
+    "display": "flex",
+    "gridWidth": 1400,
+    "cardWidth": 350
+  },
+  "mobile": {
+    "gridWidth": 381.46875,
+    "cardWidth": 190.734375
+  },
+  "checks": [
+    "old generic mismatch reproduced",
+    "Matat CSS parity",
+    "desktop layout",
+    "two mobile columns",
+    "product cards stay inside viewport",
+    "empty-message recovery",
+    "empty/error fallback"
+  ],
+  "productionCalls": 0
+}

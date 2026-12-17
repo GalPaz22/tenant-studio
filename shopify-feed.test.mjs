@@ -36,7 +36,7 @@ test('requests are verified with the app secret, and the code is exchanged for a
 });
 
 test('the catalog is read page by page, with every variant, waiting when Shopify throttles',async()=>{
- const node=(n,more=false)=>({id:'gid://shopify/Product/'+n,title:'מוצר '+n,handle:'p'+n,descriptionHtml:'',vendor:'V',productType:'כוסות',tags:['a'],status:n===3?'DRAFT':'ACTIVE',onlineStoreUrl:n===2?null:'https://x/p'+n,images:{nodes:[{url:'https://cdn/'+n+'.jpg'}]},
+ const node=(n,more=false)=>({id:'gid://shopify/Product/'+n,title:'מוצר '+n,handle:'p'+n,descriptionHtml:'',vendor:'V',productType:'כוסות',collections:{nodes:[],pageInfo:{hasNextPage:false}},tags:['a'],status:n===3?'DRAFT':'ACTIVE',onlineStoreUrl:n===2?null:'https://x/p'+n,images:{nodes:[{url:'https://cdn/'+n+'.jpg'}]},
   variants:{nodes:[{id:'gid://shopify/ProductVariant/'+n+'1',title:'A',sku:'s'+n,price:'10.00',compareAtPrice:'15.00',barcode:null,availableForSale:true}],pageInfo:{hasNextPage:more,endCursor:more?'vc':null}}});
  const waits=[],seen=[];let throttled=false;
  const fetch=async(url,o)=>{const {query,variables}=JSON.parse(o.body);seen.push(variables);assert.equal(o.headers['X-Shopify-Access-Token'],'tok');assert.equal(url,'https://fox.myshopify.com/admin/api/2026-07/graphql.json');

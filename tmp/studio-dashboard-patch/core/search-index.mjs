@@ -1,0 +1,1 @@
+/Users/galpaz/Desktop/tenant-studio/core/search-index.mjs

@@ -1,0 +1,10 @@
+process.chdir('/Users/galpaz/Desktop/tenant-studio');await import('/Users/galpaz/Desktop/tenant-studio/node_modules/dotenv/config.js');
+const R='/Users/galpaz/Desktop/tenant-studio/';const {readPublished}=await import(R+'core/module-publish.mjs');const {createStore}=await import(R+'store.mjs');const {hash}=await import(R+'core/hash.mjs');
+const {MongoClient}=await import(R+'node_modules/mongodb/lib/index.js');const {gunzipSync}=await import('node:zlib');
+const p=await createStore(R+'data').read('3f506890-504c-4878-93e8-6d832c4b3fb4');
+const c=new MongoClient(process.env.MONGODB_URI);await c.connect();const col=c.db('yashas-wood').collection('semantix_module');
+const head=await col.findOne({_id:'yashas-wood:head'});const parts=await col.find({kind:'part',slug:'yashas-wood',digest:head.digest}).sort({part:1}).toArray();
+const ed=JSON.parse(gunzipSync(Buffer.concat(parts.map(x=>x.data.buffer))).toString());
+console.log(JSON.stringify({headRevision:head.revision,digest:head.digest,parts:parts.length,profileMatches:hash(ed.profile)===hash(p.revisions.at(-1).profile),productTypes:Object.keys(ed.profile.productTypes||{}).length,rerank:!!ed.profile.hooks?.rerank,spelling:Object.keys(ed.profile.queryAliases).filter(k=>['ספריה','תחפושת','shira','לאייפד'].includes(k)),cards:ed.snapshot.productCards.length,popular:ed.snapshot.productCards.filter(x=>x.popularity).length}));
+const user=await c.db('users').collection('users').findOne({$or:[{username:'yashas-wood'},{dbName:'yashas-wood'}]},{projection:{username:1,dbName:1,semantix:1,platform:1}});console.log('user',JSON.stringify(user));
+await c.close();process.exit(0);

@@ -19,11 +19,13 @@ export async function fetchPublic(input, redirects=0,options={}) {
    let size=0;const chunks=[];
    res.on('data',c=>{size+=c.length;if(size>maxBytes)req.destroy(Error(maxBytes===3*1024*1024?'Source exceeds 3 MB':'Source exceeds configured feed limit'));else chunks.push(c)});
    res.on('end',()=>resolve({status:res.statusCode,headers:res.headers,body:Buffer.concat(chunks).toString()}));res.on('error',reject);
-  });req.setTimeout(15000,()=>req.destroy(Error('Source timeout')));req.on('error',reject);req.end(options.body);
+  });req.setTimeout(15000,()=>req.destroy(Error('Source timeout')));req.on('error',reject);
+  // A socket that fails after the request gave up (network gone, laptop asleep) must not crash the server.
+  req.on('socket',s=>s.on('error',()=>{}));req.end(options.body);
  });
  if(status>=300&&status<400&&headers.location){if(redirects>=3)throw Error('Too many redirects');const next=new URL(headers.location,url);if(Object.keys(options.headers||{}).length&&next.origin!==url.origin)throw Error('Authorized source redirected outside its origin');if(options.method==='POST')throw Error('POST source redirect is not supported');return fetchPublic(next.href,redirects+1,options)}
  if(status!==200)throw Error('Source HTTP '+status);
- return body;
+ return options.includeResponse?{body,headers,status}:body;
 }
 const text=s=>String(s??'').replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&#(x[0-9a-f]+|[0-9]+);/gi,(_,code)=>{const n=code[0].toLowerCase()==='x'?parseInt(code.slice(1),16):Number(code);return n>0&&n<=0x10ffff?String.fromCodePoint(n):''}).trim();
 function product(raw,platform,origin) {

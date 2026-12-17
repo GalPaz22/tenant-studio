@@ -1,0 +1,22 @@
+/* Steimatzky's own loader (the store's green ring, /pub/media/loading_image/default/loading.gif at 2rem) in place of
+   every Semantix spinner and loading bar. Built into dist/semantix-steimatzky.js by build-bundle.mjs. */
+
+/* Enter → /?sx_q= : the page waits for the results (pre-paint, or the engine's own shell rule) */
+#maincontent:not(:has([data-semantix-typed]))::before{border:0!important;border-radius:0!important;width:2rem!important;height:2rem!important;background:url(/pub/media/loading_image/default/loading.gif) center/contain no-repeat!important;animation:none!important}
+
+/* Results page: the loader above the grid while Semantix's results come */
+[data-semantix-bar-loader] .sx-track{display:none!important}
+[data-semantix-bar-loader]::before{content:'';display:block;width:2rem;height:2rem;background:url(/pub/media/loading_image/default/loading.gif) center/contain no-repeat}
+[data-semantix-bar-loader] .sx-text{color:#095d0e!important;opacity:1!important}
+
+/* Store-search loader and "loading more" at the end of the grid */
+[data-semantix-store-loader] i,[data-semantix-store-more] i{display:none!important}
+[data-semantix-store-loader]::before,[data-semantix-store-more]::before{content:'';display:block;width:2rem;height:2rem;background:url(/pub/media/loading_image/default/loading.gif) center/contain no-repeat}
+
+/* Typing: while the suggestions are on their way, the store's own dropdown under the field with its ring
+   (.idus_loader_search), as the store's search shows it; its suggestions stay hidden. */
+html[data-semantix-typing] #header-search-form div.search_autocomplete{display:flex!important;min-height:6rem}
+html[data-semantix-typing] #header-search-form div.search_autocomplete .idus_loader_search{visibility:visible;opacity:1}
+
+/* Typing: the thin bar over the suggestions while new ones load */
+[data-semantix-loading]::before{background-image:linear-gradient(90deg,transparent,#095d0e,transparent)!important;opacity:.8!important}

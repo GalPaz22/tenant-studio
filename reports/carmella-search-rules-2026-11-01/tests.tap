@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: always-results survives an exact guard that rejects every candidate and marks alternatives truthfully
+ok 1 - always-results survives an exact guard that rejects every candidate and marks alternatives truthfully
+  ---
+  duration_ms: 2.579709
+  ...
+# Subtest: unknown queries and a failed model still return sellable results
+ok 2 - unknown queries and a failed model still return sellable results
+  ---
+  duration_ms: 5.183334
+  ...
+# Subtest: relaxed tenant matches are alternatives, matching family results remain direct, and pagination preserves the labels
+ok 3 - relaxed tenant matches are alternatives, matching family results remain direct, and pagination preserves the labels
+  ---
+  duration_ms: 0.393958
+  ...
+# Subtest: the fallback is opt-in and cannot invent results for an empty eligible catalog
+ok 4 - the fallback is opt-in and cannot invent results for an empty eligible catalog
+  ---
+  duration_ms: 0.208917
+  ...
+# Subtest: autocomplete returns source-backed alternatives without calling a model for an unknown query
+ok 5 - autocomplete returns source-backed alternatives without calling a model for an unknown query
+  ---
+  duration_ms: 43.960125
+  ...
+# Subtest: lexical-first answers a guarded compound food query without calling the model
+ok 6 - lexical-first answers a guarded compound food query without calling the model
+  ---
+  duration_ms: 0.30925
+  ...
+# Subtest: internal identity guards preserve the merchant ranking of fresh products
+ok 7 - internal identity guards preserve the merchant ranking of fresh products
+  ---
+  duration_ms: 0.811583
+  ...
+# Subtest: rewriting is applied before retrieval and final alternative labeling
+ok 8 - rewriting is applied before retrieval and final alternative labeling
+  ---
+  duration_ms: 0.222917
+  ...
+# Subtest: source-derived food families and main-ingredient terms keep the requested item, including future products
+ok 9 - source-derived food families and main-ingredient terms keep the requested item, including future products
+  ---
+  duration_ms: 28.693708
+  ...
+# Subtest: dietary evidence comes from explicit source declarations, and staple ingredients lead prepared foods
+ok 10 - dietary evidence comes from explicit source declarations, and staple ingredients lead prepared foods
+  ---
+  duration_ms: 14.343
+  ...
+# Subtest: transforms are idempotent, retain the previous source rules and protect commercial fields
+ok 11 - transforms are idempotent, retain the previous source rules and protect commercial fields
+  ---
+  duration_ms: 13.615125
+  ...
+# Subtest: missing exact matches still yield closest source-backed candidates and encode constraints for alternative labels
+ok 12 - missing exact matches still yield closest source-backed candidates and encode constraints for alternative labels
+  ---
+  duration_ms: 14.099834
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 111.6765

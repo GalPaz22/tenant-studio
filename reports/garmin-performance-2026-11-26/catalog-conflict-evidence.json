@@ -1,0 +1,23 @@
+{
+  "checkedOn": "2026-11-26",
+  "source": "Read-only garmin.products inspection",
+  "scope": "Six returned products matching Venu 4, 41mm, Bone or Black; this is a targeted check, not an exhaustive catalog audit.",
+  "productIds": [49028, 47329, 94306, 94307, 69893, 56931],
+  "titleSizeMm": 41,
+  "allSixPhysicalSizeAttribute": "45x45x12 מ״מ",
+  "allSixScreenSizeAttribute": "1.4 inches",
+  "allSixWristRangeAttribute": "135-200 mm",
+  "modelAttributeConflicts": [
+    {"productId": 49028, "attributeModel": "Venu 3", "titleModel": "Venu 4"},
+    {"productId": 94306, "attributeModel": "Venu 3", "titleModel": "Venu 4"},
+    {"productId": 56931, "attributeModel": "Venu 3", "titleModel": "Venu 4"}
+  ],
+  "conversationEvidence": {
+    "createdAt": "2026-11-25T20:01:05.301Z",
+    "selection": "Venu 3S 41mm vs Venu 4 41mm Bone vs Venu 4 41mm Black",
+    "answerDescribedVenu4AsMm": 45,
+    "recordedToolsInComparisonTurn": [],
+    "interpretation": "The comparison contradicts the selected item titles. The same 45mm discrepancy exists in catalog inputs; this check does not establish the entire model context or independently verify the correct specifications."
+  },
+  "productionChanges": false
+}

@@ -1,0 +1,95 @@
+/* Semantix search results takeover.
+   The product cards carry their own (theme) classes; this only styles the
+   wrapper grid and the surrounding chrome. */
+
+.semantix-sr-root {
+	width: 100%;
+	max-width: 1400px;
+	margin: 0 auto;
+	padding: 30px 20px;
+	box-sizing: border-box;
+}
+
+.semantix-sr-meta {
+	margin-bottom: 24px;
+	padding-bottom: 16px;
+	border-bottom: 2px solid #eee;
+}
+
+.semantix-sr-count {
+	font-size: 18px;
+	font-weight: 600;
+	color: #555;
+}
+
+/* Cards declare their own max-width (e.g. 281px); flex-wrap lays them out
+   responsively and stays centred on the last row. */
+.semantix-sr-grid {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 24px;
+	align-items: stretch;
+}
+
+.semantix-sr-loader {
+	display: none; /* toggled to flex by JS */
+	align-items: center;
+	justify-content: center;
+	gap: 12px;
+	padding: 28px;
+	margin: 24px auto;
+	color: #666;
+	font-weight: 500;
+}
+
+.semantix-sr-spinner {
+	width: 22px;
+	height: 22px;
+	border: 3px solid #eee;
+	border-top-color: #8b7355;
+	border-radius: 50%;
+	animation: semantix-sr-spin 1s linear infinite;
+	flex: 0 0 auto;
+}
+
+@keyframes semantix-sr-spin {
+	to { transform: rotate( 360deg ); }
+}
+
+.semantix-sr-more {
+	text-align: center;
+	margin: 40px 0;
+}
+
+.semantix-sr-more-btn {
+	background: #8b7355;
+	color: #fff;
+	border: none;
+	padding: 14px 44px;
+	border-radius: 50px;
+	font-size: 16px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.semantix-sr-more-btn:hover { transform: translateY( -2px ); }
+.semantix-sr-more-btn:disabled { opacity: 0.6; cursor: default; transform: none; }
+
+.semantix-sr-error {
+	display: none;
+	background: #fee;
+	border: 1px solid #fcc;
+	border-radius: 10px;
+	padding: 16px;
+	margin: 20px 0;
+	color: #c33;
+	text-align: center;
+	font-weight: 500;
+}
+
+@media ( max-width: 768px ) {
+	.semantix-sr-grid { gap: 12px; }
+	.semantix-sr-root { padding: 16px 10px; }
+}

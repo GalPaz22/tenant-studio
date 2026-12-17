@@ -1,0 +1,59 @@
+{
+  "verified": true,
+  "store": "shipi",
+  "apiChecks": [
+    {
+      "path": "/api/customer-dashboard/agent/runs",
+      "method": "GET",
+      "status": 423
+    },
+    {
+      "path": "/api/customer-dashboard/agent/run",
+      "method": "POST",
+      "status": 423
+    },
+    {
+      "path": "/api/customer-dashboard/concierge/settings",
+      "method": "PUT",
+      "status": 423
+    },
+    {
+      "path": "/api/customer-dashboard/concierge/conversations",
+      "method": "GET",
+      "status": 423
+    },
+    {
+      "path": "/api/optimizer/agent/runs",
+      "method": "GET",
+      "status": 423
+    }
+  ],
+  "deepLinkReturnsToAnalytics": true,
+  "onlyChatbotLocked": true,
+  "chatbotNotMounted": true,
+  "backgroundChatRequests": [],
+  "fontWeights": {
+    "amount": "800",
+    "title": "700",
+    "value": "‏3,480 ‏₪"
+  },
+  "pageErrors": [],
+  "tests": 168,
+  "transport": "Local Studio dashboard transport uses previously read-only live Mongo aggregates; authenticated Next route runs normally.",
+  "productionBuild": "passed",
+  "commit": "4fc86556814eca01b5ccaa5ba80c573f5cecd113",
+  "pullRequest": "https://github.com/GalPaz22/semantix/pull/13",
+  "production": {
+    "at": "2026-11-23T12:08:11.984Z",
+    "url": "https://www.semantix.co.il/dashboard/client?store=shipi",
+    "status": 200,
+    "publicBundlesRead": 14,
+    "boldMetricVerified": true,
+    "chatbotLockBundleVerified": true,
+    "unauthenticatedAgentStatus": 401,
+    "deployment": "success",
+    "mergeCommit": "6ebf25250fee1cc5d03c04089b29b065020beeae",
+    "deploymentUrl": "https://vercel.com/galpaz22s-projects/semantix/3XZXJMHD9arWm8W55NAhwvP8mKW8",
+    "scope": "Production deployment and public bundle; authenticated lock and deep-link behavior verified locally. No authenticated production session created."
+  }
+}

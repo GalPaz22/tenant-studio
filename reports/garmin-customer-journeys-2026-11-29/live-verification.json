@@ -1,0 +1,173 @@
+{
+  "at": "2026-11-29T17:28:44.220Z",
+  "listTotal": 1849,
+  "listRows": 12,
+  "checked": [
+    {
+      "counts": {
+        "clicks": 1,
+        "carts": 0,
+        "purchases": 0
+      },
+      "paymentVerification": "ok",
+      "stepKinds": [
+        "search",
+        "concierge",
+        "recommendation",
+        "click"
+      ],
+      "steps": 5,
+      "device": {
+        "type": "מובייל",
+        "system": "iPhone",
+        "browser": "אפליקציית אינסטגרם"
+      },
+      "visit": {
+        "from": "2026-11-29T17:12:19.565Z",
+        "to": "2026-11-29T17:12:48.538Z",
+        "inactivityMinutes": 30
+      }
+    },
+    {
+      "counts": {
+        "clicks": 1,
+        "carts": 1,
+        "purchases": 1
+      },
+      "paymentVerification": "ok",
+      "stepKinds": [
+        "cart",
+        "search",
+        "concierge",
+        "recommendation",
+        "click",
+        "checkout",
+        "purchase"
+      ],
+      "steps": 20,
+      "device": {
+        "type": "מחשב",
+        "system": "Windows",
+        "browser": "Chrome"
+      },
+      "visit": {
+        "from": "2026-11-28T22:22:36.271Z",
+        "to": "2026-11-28T22:59:36.000Z",
+        "inactivityMinutes": 30
+      }
+    },
+    {
+      "counts": {
+        "clicks": 1,
+        "carts": 1,
+        "purchases": 1
+      },
+      "paymentVerification": "ok",
+      "stepKinds": [
+        "cart",
+        "search",
+        "concierge",
+        "recommendation",
+        "click",
+        "checkout",
+        "purchase"
+      ],
+      "steps": 20,
+      "device": {
+        "type": "מחשב",
+        "system": "Windows",
+        "browser": "Chrome"
+      },
+      "visit": {
+        "from": "2026-11-28T22:22:36.271Z",
+        "to": "2026-11-28T22:59:36.000Z",
+        "inactivityMinutes": 30
+      }
+    },
+    {
+      "counts": {
+        "clicks": 1,
+        "carts": 1,
+        "purchases": 1
+      },
+      "paymentVerification": "ok",
+      "stepKinds": [
+        "cart",
+        "search",
+        "concierge",
+        "recommendation",
+        "click",
+        "checkout",
+        "purchase"
+      ],
+      "steps": 20,
+      "device": {
+        "type": "מחשב",
+        "system": "Windows",
+        "browser": "Chrome"
+      },
+      "visit": {
+        "from": "2026-11-28T22:22:36.271Z",
+        "to": "2026-11-28T22:59:36.000Z",
+        "inactivityMinutes": 30
+      }
+    },
+    {
+      "counts": {
+        "clicks": 1,
+        "carts": 1,
+        "purchases": 1
+      },
+      "paymentVerification": "ok",
+      "stepKinds": [
+        "cart",
+        "search",
+        "concierge",
+        "recommendation",
+        "click",
+        "checkout",
+        "purchase"
+      ],
+      "steps": 20,
+      "device": {
+        "type": "מחשב",
+        "system": "Windows",
+        "browser": "Chrome"
+      },
+      "visit": {
+        "from": "2026-11-28T22:22:36.271Z",
+        "to": "2026-11-28T22:59:36.000Z",
+        "inactivityMinutes": 30
+      }
+    },
+    {
+      "counts": {
+        "clicks": 3,
+        "carts": 1,
+        "purchases": 1
+      },
+      "paymentVerification": "ok",
+      "stepKinds": [
+        "search",
+        "concierge",
+        "recommendation",
+        "click",
+        "cart",
+        "checkout",
+        "purchase"
+      ],
+      "steps": 15,
+      "device": {
+        "type": "מחשב",
+        "system": "Mac",
+        "browser": "Chrome"
+      },
+      "visit": {
+        "from": "2026-11-28T20:17:35.684Z",
+        "to": "2026-11-28T20:45:08.000Z",
+        "inactivityMinutes": 30
+      }
+    }
+  ],
+  "paidExamples": 5
+}

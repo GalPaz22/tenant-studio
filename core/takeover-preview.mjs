@@ -49,10 +49,10 @@ export function previewConfig(takeover){
 // Studio search results → the engine's product shape (dashboard-server /search).
 export function engineProducts(matches,productUrl){
  return (matches||[]).map(p=>({id:p.id,name:p.title,url:productUrl(p.url),image:p.image,price:p.price,regularPrice:p.regularPrice,
-  onSale:Number.isFinite(p.regularPrice)&&Number.isFinite(p.price)&&p.regularPrice>p.price,stockStatus:p.stockStatus,author:p.specifications?.author||'',sku:p.sku||'',...(p.seriesFirst&&{seriesFirst:true})}));
+  onSale:Number.isFinite(p.regularPrice)&&Number.isFinite(p.price)&&p.regularPrice>p.price,stockStatus:p.stockStatus,author:p.specifications?.author||'',sku:p.sku||'',tags:p.tags||[],categories:p.categories||[],collections:p.collections||[],badges:p.badges||[],...(p.seriesFirst&&{seriesFirst:true})}));
 }
 // Studio search results → dashboard-server GET /autocomplete rows.
-export const engineSuggestions=(matches,productUrl)=>(matches||[]).map(p=>({suggestion:p.title,source:'products',id:p.id,url:productUrl(p.url),image:p.image,price:p.price}));
+export const engineSuggestions=(matches,productUrl)=>(matches||[]).map(p=>({suggestion:p.title,source:'products',id:p.id,url:productUrl(p.url),image:p.image,price:p.price,...(p.regularPrice!=null?{regularPrice:p.regularPrice}:{}),...(p.badges?.length?{badges:p.badges}:{})}));
 export const enginePage=(r,productUrl)=>({products:engineProducts(r.matches,productUrl),pagination:{hasMore:!!r.nextCursor,nextToken:r.nextCursor||null,totalAvailable:r.total??null,returned:(r.matches||[]).length}});
 
 const logs=new Map(),LIMIT=200;

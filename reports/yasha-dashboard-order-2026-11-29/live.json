@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-11-29T17:18:45.729Z",
+  "revision": "2960e4f82183a53f7238430e15588640300e8372",
+  "automaticActivation": true,
+  "publication": {
+    "available": false,
+    "status": 404
+  },
+  "results": [
+    {
+      "query": "טופר",
+      "savedAt": "2026-11-29T07:42:41.626Z",
+      "engine": "yashas-wood@11",
+      "pages": 2,
+      "products": 6,
+      "expectedPins": 6,
+      "orderMatches": true,
+      "excludedFound": [],
+      "duplicates": 0,
+      "first": [
+        "תוספת למזרן דגם TOPPER VISCO 180*200*8",
+        "תוספת למזרן דגם TOPPER VISCO 160*200*8",
+        "תוספת למזרן דגם TOPPER VISCO 160*190*8",
+        "תוספת למזרן דגם TOPPER VISCO 140*200*8"
+      ],
+      "pass": true
+    },
+    {
+      "query": "סולם",
+      "savedAt": "2026-11-29T07:46:55.470Z",
+      "engine": "yashas-wood@11",
+      "pages": 3,
+      "products": 13,
+      "expectedPins": 13,
+      "orderMatches": true,
+      "excludedFound": [],
+      "duplicates": 0,
+      "first": [
+        "סולם שוודי מתכוונן נינג’ה",
+        "סולם שוודי משקופים",
+        "מתקן מתח ביתי למבוגרים",
+        "מאחזי מאנקי בר שוודי"
+      ],
+      "pass": true
+    },
+    {
+      "query": "שרפרף",
+      "savedAt": "2026-11-29T07:45:27.269Z",
+      "engine": "yashas-wood@11",
+      "pages": 3,
+      "products": 12,
+      "expectedPins": 12,
+      "orderMatches": true,
+      "excludedFound": [],
+      "duplicates": 0,
+      "first": [
+        "דרגש לעצמאות",
+        "דרגשרפשף",
+        "שרפרף אחסון",
+        "דרגש /סולם עמידה"
+      ],
+      "pass": true
+    }
+  ],
+  "pass": true
+}

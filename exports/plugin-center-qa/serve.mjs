@@ -1,0 +1,9 @@
+import {mkdtemp} from 'node:fs/promises';import {join} from 'node:path';import {tmpdir} from 'node:os';
+import {existingProject} from '../../existing-client.mjs';import {createStore} from '../../store.mjs';import {attachPlugin} from '../../core/plugin-workspace.mjs';
+const dir=await mkdtemp(join(tmpdir(),'plugin-ui-'));process.env.STUDIO_DATA_DIR=dir;process.env.PORT=process.env.STUDIO_PORT='49329';
+const p=existingProject('חנות בדיקת תוסף',{dbName:'test'},[{id:'1',name:'מוצר בדיקה',stockStatus:'instock',price:80}]);
+attachPlugin(p,{name:'test-plugin',platform:'woocommerce',files:[{path:'test-plugin/plugin.php',encoding:'utf8',content:'<?php\n/** Plugin Name: Test plugin */\n'},{path:'test-plugin/mobile.css',encoding:'utf8',content:'.chat { padding: 8px; }'},{path:'test-plugin/tracking.js',encoding:'utf8',content:'window.trackingEnabled = true;'},{path:'test-plugin/image.png',encoding:'base64',content:'AQID'}]});await createStore(dir).save(p);
+const {app}=await import('../../server.mjs');let step=0,hash=null,revision=null;
+app.locals.studioAgent=async prompt=>{const cycle=step++%4;if(cycle===0)return {tools:[{name:'plugin_read',path:'test-plugin/mobile.css'}]};if(cycle===1){const matches=[...prompt.matchAll(/"hash":"([a-f0-9]{64})"/g)];hash=matches.at(-1)[1];revision=Number([...prompt.matchAll(/"revision":(\d+)/g)].at(-1)[1]);return {tools:[{name:'plugin_patch',path:'test-plugin/mobile.css',expectedHash:hash,expectedRevision:revision,before:'.chat { padding: 8px; }',after:'.chat { padding: 16px; }',note:'ריווח מובייל'}]};}if(cycle===2)return {tools:[{name:'plugin_validate'}]};return {message:'עודכן ריווח הצ׳אט. בדיקת החבילה עברה. יתר הקבצים נשמרו.'};};
+app.locals.studioServices={dashboardUser:async()=>null,signals:async()=>[],createSearch:()=>async()=>({matches:[],total:0,metadata:{phase:'lexical'}})};
+app.listen(49329,'127.0.0.1',()=>console.log('Ready '+p.id));

@@ -1,0 +1,45 @@
+TAP version 13
+# Subtest: a transformProduct function adds knowledge the catalog lacks: pasta shapes become searchable as pasta
+ok 1 - a transformProduct function adds knowledge the catalog lacks: pasta shapes become searchable as pasta
+  ---
+  duration_ms: 21.661917
+  ...
+# Subtest: attribute functions cover products added by sync without editing the profile or capturing IDs
+ok 2 - attribute functions cover products added by sync without editing the profile or capturing IDs
+  ---
+  duration_ms: 14.105667
+  ...
+# Subtest: rewriteQuery and rerank shape a search; results report the function
+ok 3 - rewriteQuery and rerank shape a search; results report the function
+  ---
+  duration_ms: 35.686125
+  ...
+# Subtest: isolation: escape routes are rejected, and a runaway or crashing function never breaks the search
+ok 4 - isolation: escape routes are rejected, and a runaway or crashing function never breaks the search
+  ---
+  duration_ms: 235.528333
+  ...
+# Subtest: the agent writes a function after it runs on real samples; a failing function is rejected and nothing is saved
+ok 5 - the agent writes a function after it runs on real samples; a failing function is rejected and nothing is saved
+  ---
+  duration_ms: 22.483334
+  ...
+# Subtest: the exported mini server carries the functions and their isolated worker
+ok 6 - the exported mini server carries the functions and their isolated worker
+  ---
+  duration_ms: 1.5105
+  ...
+# Subtest: a module releases the untransformed catalog once transformProduct succeeded; the studio keeps it
+ok 7 - a module releases the untransformed catalog once transformProduct succeeded; the studio keeps it
+  ---
+  duration_ms: 22.472042
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 574.4015

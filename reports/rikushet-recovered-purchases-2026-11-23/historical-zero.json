@@ -1,0 +1,5 @@
+{
+  "at": "2026-11-23T12:11:54.669Z",
+  "sources": [],
+  "note": "Aggregate zero-search records may span outside the cohort and do not establish same-visit failure or immutable historical state. Native query logs have no explicit native-zero field."
+}

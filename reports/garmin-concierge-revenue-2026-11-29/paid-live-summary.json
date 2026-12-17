@@ -1,0 +1,298 @@
+[
+  {
+    "days": 7,
+    "status": "ok",
+    "dbName": "garmin",
+    "schemaVersion": 3,
+    "window": {
+      "from": "2026-11-22T17:14:24.207Z",
+      "to": "2026-11-29T17:14:24.207Z"
+    },
+    "inactivityMinutes": 30,
+    "visits": 588,
+    "engagedVisits": 100,
+    "recommendationVisits": 569,
+    "clickVisits": 267,
+    "cartVisits": 26,
+    "purchaseVisits": 5,
+    "clickRate": 0.45408163265306123,
+    "cartRate": 0.04421768707482993,
+    "purchaseRate": 0.008503401360544218,
+    "recommended": {
+      "clickVisits": 176,
+      "cartVisits": 14,
+      "purchaseVisits": 2,
+      "clickRate": 0.29931972789115646,
+      "cartRate": 0.023809523809523808,
+      "purchaseRate": 0.003401360544217687
+    },
+    "paymentVerification": {
+      "status": "ok",
+      "checkedAt": "2026-11-29T17:14:31.374Z",
+      "excludedOrders": 1,
+      "excludedStatuses": {
+        "failed": 1
+      }
+    },
+    "revenue": {
+      "orders": 5,
+      "measuredOrders": 5,
+      "missingOrders": 0,
+      "conflictingOrders": 0,
+      "totals": [
+        {
+          "currency": "ILS",
+          "amount": 6120,
+          "orders": 5
+        }
+      ]
+    },
+    "recommendedRevenue": {
+      "orders": 2,
+      "measuredOrders": 2,
+      "missingOrders": 0,
+      "conflictingOrders": 0,
+      "totals": [
+        {
+          "currency": "ILS",
+          "amount": 2490,
+          "orders": 2
+        }
+      ]
+    },
+    "followUp": {
+      "hours": 24,
+      "revenue": {
+        "orders": 8,
+        "measuredOrders": 8,
+        "missingOrders": 0,
+        "conflictingOrders": 0,
+        "totals": [
+          {
+            "currency": "ILS",
+            "amount": 10160,
+            "orders": 8
+          }
+        ]
+      },
+      "recommendedRevenue": {
+        "orders": 4,
+        "measuredOrders": 4,
+        "missingOrders": 0,
+        "conflictingOrders": 0,
+        "totals": [
+          {
+            "currency": "ILS",
+            "amount": 5140,
+            "orders": 4
+          }
+        ]
+      }
+    },
+    "coverage": {
+      "conversations": 706,
+      "identifiedConversations": 701,
+      "conversationsWithProducts": 680,
+      "orders": 624,
+      "identifiedOrders": 597
+    }
+  },
+  {
+    "days": 30,
+    "status": "ok",
+    "dbName": "garmin",
+    "schemaVersion": 3,
+    "window": {
+      "from": "2026-10-30T17:14:24.207Z",
+      "to": "2026-11-29T17:14:24.207Z"
+    },
+    "inactivityMinutes": 30,
+    "visits": 2134,
+    "engagedVisits": 286,
+    "recommendationVisits": 2070,
+    "clickVisits": 1013,
+    "cartVisits": 85,
+    "purchaseVisits": 14,
+    "clickRate": 0.4746954076850984,
+    "cartRate": 0.039831302717900655,
+    "purchaseRate": 0.006560449859418931,
+    "recommended": {
+      "clickVisits": 559,
+      "cartVisits": 40,
+      "purchaseVisits": 5,
+      "clickRate": 0.2619493908153702,
+      "cartRate": 0.01874414245548266,
+      "purchaseRate": 0.0023430178069353325
+    },
+    "paymentVerification": {
+      "status": "ok",
+      "checkedAt": "2026-11-29T17:14:43.234Z",
+      "excludedOrders": 3,
+      "excludedStatuses": {
+        "failed": 2,
+        "cancelled": 1
+      }
+    },
+    "revenue": {
+      "orders": 14,
+      "measuredOrders": 14,
+      "missingOrders": 0,
+      "conflictingOrders": 0,
+      "totals": [
+        {
+          "currency": "ILS",
+          "amount": 24406,
+          "orders": 14
+        }
+      ]
+    },
+    "recommendedRevenue": {
+      "orders": 5,
+      "measuredOrders": 5,
+      "missingOrders": 0,
+      "conflictingOrders": 0,
+      "totals": [
+        {
+          "currency": "ILS",
+          "amount": 8220,
+          "orders": 5
+        }
+      ]
+    },
+    "followUp": {
+      "hours": 24,
+      "revenue": {
+        "orders": 26,
+        "measuredOrders": 26,
+        "missingOrders": 0,
+        "conflictingOrders": 0,
+        "totals": [
+          {
+            "currency": "ILS",
+            "amount": 46674,
+            "orders": 26
+          }
+        ]
+      },
+      "recommendedRevenue": {
+        "orders": 8,
+        "measuredOrders": 8,
+        "missingOrders": 0,
+        "conflictingOrders": 0,
+        "totals": [
+          {
+            "currency": "ILS",
+            "amount": 13530,
+            "orders": 8
+          }
+        ]
+      }
+    },
+    "coverage": {
+      "conversations": 2627,
+      "identifiedConversations": 2614,
+      "conversationsWithProducts": 2538,
+      "orders": 2654,
+      "identifiedOrders": 1938
+    }
+  },
+  {
+    "days": 90,
+    "status": "ok",
+    "dbName": "garmin",
+    "schemaVersion": 3,
+    "window": {
+      "from": "2026-08-31T17:14:24.207Z",
+      "to": "2026-11-29T17:14:24.207Z"
+    },
+    "inactivityMinutes": 30,
+    "visits": 2139,
+    "engagedVisits": 291,
+    "recommendationVisits": 2075,
+    "clickVisits": 1017,
+    "cartVisits": 85,
+    "purchaseVisits": 14,
+    "clickRate": 0.47545582047685836,
+    "cartRate": 0.039738195418419824,
+    "purchaseRate": 0.0065451145395044414,
+    "recommended": {
+      "clickVisits": 562,
+      "cartVisits": 40,
+      "purchaseVisits": 5,
+      "clickRate": 0.262739597942964,
+      "cartRate": 0.018700327255726974,
+      "purchaseRate": 0.0023375409069658717
+    },
+    "paymentVerification": {
+      "status": "ok",
+      "checkedAt": "2026-11-29T17:14:43.234Z",
+      "excludedOrders": 3,
+      "excludedStatuses": {
+        "failed": 2,
+        "cancelled": 1
+      }
+    },
+    "revenue": {
+      "orders": 14,
+      "measuredOrders": 14,
+      "missingOrders": 0,
+      "conflictingOrders": 0,
+      "totals": [
+        {
+          "currency": "ILS",
+          "amount": 24406,
+          "orders": 14
+        }
+      ]
+    },
+    "recommendedRevenue": {
+      "orders": 5,
+      "measuredOrders": 5,
+      "missingOrders": 0,
+      "conflictingOrders": 0,
+      "totals": [
+        {
+          "currency": "ILS",
+          "amount": 8220,
+          "orders": 5
+        }
+      ]
+    },
+    "followUp": {
+      "hours": 24,
+      "revenue": {
+        "orders": 26,
+        "measuredOrders": 26,
+        "missingOrders": 0,
+        "conflictingOrders": 0,
+        "totals": [
+          {
+            "currency": "ILS",
+            "amount": 46674,
+            "orders": 26
+          }
+        ]
+      },
+      "recommendedRevenue": {
+        "orders": 8,
+        "measuredOrders": 8,
+        "missingOrders": 0,
+        "conflictingOrders": 0,
+        "totals": [
+          {
+            "currency": "ILS",
+            "amount": 13530,
+            "orders": 8
+          }
+        ]
+      }
+    },
+    "coverage": {
+      "conversations": 2643,
+      "identifiedConversations": 2630,
+      "conversationsWithProducts": 2551,
+      "orders": 5298,
+      "identifiedOrders": 3467
+    }
+  }
+]

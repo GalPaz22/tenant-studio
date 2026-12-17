@@ -77,7 +77,7 @@ export function scrapeFetch(url,init={}){
    const chunks=[];res.on('data',c=>chunks.push(c));res.on('error',fail);
    res.on('end',()=>{const body=Buffer.concat(chunks);ok({status:res.statusCode,ok:res.statusCode>=200&&res.statusCode<300,headers:{get:n=>{const v=res.headers[String(n).toLowerCase()];return v===undefined?null:Array.isArray(v)?v.join(', '):v;}},text:async()=>body.toString(),json:async()=>JSON.parse(body.toString())});});
   });
-  req.on('error',fail);init.signal?.addEventListener('abort',()=>req.destroy(init.signal.reason||Error('aborted')),{once:true});req.end(init.body);
+  req.on('error',fail);req.on('socket',s=>s.on('error',()=>{}));init.signal?.addEventListener('abort',()=>req.destroy(init.signal.reason||Error('aborted')),{once:true});req.end(init.body);
  });
 }
 export const scrapeExit=()=>{const p=proxyConfig();return p?{proxied:true,kind:p.kind,host:p.host,port:p.port}:{proxied:false};};

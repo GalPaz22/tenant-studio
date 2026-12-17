@@ -1,0 +1,1489 @@
+{
+  "at": "2026-11-01T11:23:01.864Z",
+  "revision": 23,
+  "digest": "d01aedeb0e4c0ba6a3c82ff1",
+  "previewHeader": true,
+  "searches": [
+    {
+      "query": "מיקרופון קריוקי",
+      "tenant": "shipi@23",
+      "total": 2,
+      "returned": 2,
+      "ms": 24435,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "415951",
+          "title": "מיקרופון קריוקי אלחוטי לבן עם רמקול מובנה, בלוטות’ 5.0 ואפקטים לשינוי קול | Hoco BK5 Cantando",
+          "type": "מיקרופונים",
+          "models": []
+        },
+        {
+          "id": "447793",
+          "title": "מיקרופון אלחוטי נייד לקריוקי, הקלטות ופודקאסטים עם תכונות AI מתקדמות | JBL EasySing Mic Mini",
+          "type": "מיקרופונים",
+          "models": []
+        }
+      ]
+    },
+    {
+      "query": "מיקרופון לקריוקי",
+      "tenant": "shipi@23",
+      "total": 1,
+      "returned": 1,
+      "ms": 27451,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "ranking": [
+          "מוצרים פופולריים (isWooPopular) קודם"
+        ],
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "447793",
+          "title": "מיקרופון אלחוטי נייד לקריוקי, הקלטות ופודקאסטים עם תכונות AI מתקדמות | JBL EasySing Mic Mini",
+          "type": "מיקרופונים",
+          "models": []
+        }
+      ]
+    },
+    {
+      "query": "מיקרופונים לקריוקי",
+      "tenant": "shipi@23",
+      "total": 2,
+      "returned": 2,
+      "ms": 5733,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "415951",
+          "title": "מיקרופון קריוקי אלחוטי לבן עם רמקול מובנה, בלוטות’ 5.0 ואפקטים לשינוי קול | Hoco BK5 Cantando",
+          "type": "מיקרופונים",
+          "models": []
+        },
+        {
+          "id": "447793",
+          "title": "מיקרופון אלחוטי נייד לקריוקי, הקלטות ופודקאסטים עם תכונות AI מתקדמות | JBL EasySing Mic Mini",
+          "type": "מיקרופונים",
+          "models": []
+        }
+      ]
+    },
+    {
+      "query": "מיקרפון karaoke",
+      "tenant": "shipi@23",
+      "total": 2,
+      "returned": 2,
+      "ms": 199,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "415951",
+          "title": "מיקרופון קריוקי אלחוטי לבן עם רמקול מובנה, בלוטות’ 5.0 ואפקטים לשינוי קול | Hoco BK5 Cantando",
+          "type": "מיקרופונים",
+          "models": []
+        },
+        {
+          "id": "447793",
+          "title": "מיקרופון אלחוטי נייד לקריוקי, הקלטות ופודקאסטים עם תכונות AI מתקדמות | JBL EasySing Mic Mini",
+          "type": "מיקרופונים",
+          "models": []
+        }
+      ]
+    },
+    {
+      "query": "מסכי מחשב",
+      "tenant": "shipi@23",
+      "total": 6,
+      "returned": 6,
+      "ms": 209,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "359700",
+          "title": "מסך נייד כפול FHD ללפטופ עם חיבורי USB-C ו-HDMI ורמקולים מובנים | S2 Triple Screen Extender",
+          "type": null,
+          "models": [
+            "galaxys2"
+          ]
+        },
+        {
+          "id": "359726",
+          "title": "מסך נייד 14\" FHD ללפטופ עם חיבורי USB-C ו-HDMI מתכוונן | S1 Dual Screen Extender",
+          "type": null,
+          "models": [
+            "galaxys1"
+          ]
+        },
+        {
+          "id": "413165",
+          "title": "מסך מחשב 24 אינץ’ Full HD IPS עם 120Hz, 1ms MPRT, רמקולים מובנים והגנת עיניים | Philips 24E1N1100A",
+          "type": "מחשבים ומסכים",
+          "models": []
+        },
+        {
+          "id": "414558",
+          "title": "מסך נייד כפול Full HD ללפטופ דק במיוחד עם חיבור USB-C ורמקול מובנה | Uperfect S8 Ultra",
+          "type": null,
+          "models": [
+            "galaxys8ultra"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "מסך מחשב",
+      "tenant": "shipi@23",
+      "total": 6,
+      "returned": 6,
+      "ms": 8796,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "359700",
+          "title": "מסך נייד כפול FHD ללפטופ עם חיבורי USB-C ו-HDMI ורמקולים מובנים | S2 Triple Screen Extender",
+          "type": null,
+          "models": [
+            "galaxys2"
+          ]
+        },
+        {
+          "id": "359726",
+          "title": "מסך נייד 14\" FHD ללפטופ עם חיבורי USB-C ו-HDMI מתכוונן | S1 Dual Screen Extender",
+          "type": null,
+          "models": [
+            "galaxys1"
+          ]
+        },
+        {
+          "id": "413165",
+          "title": "מסך מחשב 24 אינץ’ Full HD IPS עם 120Hz, 1ms MPRT, רמקולים מובנים והגנת עיניים | Philips 24E1N1100A",
+          "type": "מחשבים ומסכים",
+          "models": []
+        },
+        {
+          "id": "414558",
+          "title": "מסך נייד כפול Full HD ללפטופ דק במיוחד עם חיבור USB-C ורמקול מובנה | Uperfect S8 Ultra",
+          "type": null,
+          "models": [
+            "galaxys8ultra"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "כיסויים",
+      "tenant": "shipi@23",
+      "total": 500,
+      "returned": 12,
+      "ms": 2803,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functionErrors": [
+          "rerank: Script execution timed out after 100ms"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "127877",
+          "title": "מגן כיסוי OtterBox Symmetry שחור לאייפון 11 הכיסוי החזק בעולם",
+          "type": "כיסויים",
+          "models": [
+            "iphone11"
+          ]
+        },
+        {
+          "id": "274637",
+          "title": "כיסוי לגלקסי טאב A9 פלוס 11\" Dulero Case חזק במיוחד עמיד בפני נפילות קשות הגנה של 360",
+          "type": "כיסויים",
+          "models": [
+            "galaxytaba9plus"
+          ]
+        },
+        {
+          "id": "172842",
+          "title": "כיסוי לאייר טאג מחזיק מפתחות AirTag Key Ring דמוי עור שחור",
+          "type": "כיסויים",
+          "models": []
+        },
+        {
+          "id": "126996",
+          "title": "כיסוי סיליקון לאייפון 11 עם פינות בולמות זעזועים Shock Proof",
+          "type": "כיסויים",
+          "models": [
+            "iphone11"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "כיסויים עד 100000",
+      "tenant": "shipi@23",
+      "total": 500,
+      "returned": 12,
+      "ms": 2873,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functionErrors": [
+          "rerank: Script execution timed out after 100ms"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "127877",
+          "title": "מגן כיסוי OtterBox Symmetry שחור לאייפון 11 הכיסוי החזק בעולם",
+          "type": "כיסויים",
+          "models": [
+            "iphone11"
+          ]
+        },
+        {
+          "id": "274637",
+          "title": "כיסוי לגלקסי טאב A9 פלוס 11\" Dulero Case חזק במיוחד עמיד בפני נפילות קשות הגנה של 360",
+          "type": "כיסויים",
+          "models": [
+            "galaxytaba9plus"
+          ]
+        },
+        {
+          "id": "172842",
+          "title": "כיסוי לאייר טאג מחזיק מפתחות AirTag Key Ring דמוי עור שחור",
+          "type": "כיסויים",
+          "models": []
+        },
+        {
+          "id": "126996",
+          "title": "כיסוי סיליקון לאייפון 11 עם פינות בולמות זעזועים Shock Proof",
+          "type": "כיסויים",
+          "models": [
+            "iphone11"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "מיקרופונים",
+      "tenant": "shipi@23",
+      "total": 58,
+      "returned": 12,
+      "ms": 262,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "ranking": [
+          "סמארטפונים ומכשירים קודם"
+        ],
+        "functions": [
+          "rerank"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "137709",
+          "title": "מיקרופון דש איכותי לסמארטפון עם קליפס לחולצה",
+          "type": "מיקרופונים",
+          "models": []
+        },
+        {
+          "id": "198138",
+          "title": "מיקרופון דש אלחוטי טייפ סי עם קליפס לחולצה להקלטת סרטונים",
+          "type": "מיקרופונים",
+          "models": []
+        },
+        {
+          "id": "198127",
+          "title": "מיקרופון דש אלחוטי לאייפון חיבור Lightning עם קליפס לחולצה | סאונד באיכות גבוהה להקלטת סרטונים",
+          "type": "מיקרופונים",
+          "models": []
+        },
+        {
+          "id": "221266",
+          "title": "זוג מיקרופונים אלחוטיים לאייפון דש עם קליפס לחולצה להקלטת סרטונים עם סאונד מעולה",
+          "type": "מיקרופונים",
+          "models": []
+        }
+      ]
+    },
+    {
+      "query": "אוזניות ומיקרופונים",
+      "tenant": "shipi@23",
+      "total": 218,
+      "returned": 12,
+      "ms": 495,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "198138",
+          "title": "מיקרופון דש אלחוטי טייפ סי עם קליפס לחולצה להקלטת סרטונים",
+          "type": "מיקרופונים",
+          "models": []
+        },
+        {
+          "id": "143081",
+          "title": "אוזניות JBL Tune 500 עם מיקרופון מובנה וצליל נקי ורוד",
+          "type": "אוזניות",
+          "models": []
+        },
+        {
+          "id": "221266",
+          "title": "זוג מיקרופונים אלחוטיים לאייפון דש עם קליפס לחולצה להקלטת סרטונים עם סאונד מעולה",
+          "type": "מיקרופונים",
+          "models": []
+        },
+        {
+          "id": "310862",
+          "title": "מיקרופון אלחוטי Type-C עם טכנולוגיית AI להפחתת רעשים | Yesido KR11 – סאונד נקי מכל זווית, בלי כבלים ובלי רעשים",
+          "type": "מיקרופונים",
+          "models": []
+        }
+      ]
+    },
+    {
+      "query": "גלאקסי ווטש",
+      "tenant": "shipi@23",
+      "total": 15,
+      "returned": 12,
+      "ms": 337,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "452876",
+          "title": "שעון חכם סמסונג גלקסי ווטש אולטרה 2 שחור עמיד במיוחד עם מסך בהיר וסוללה עוצמתית | Samsung Galaxy Watch Ultra 2 LTE L715",
+          "type": "שעונים חכמים",
+          "models": [
+            "galaxywatch",
+            "galaxywatch2ultra"
+          ]
+        },
+        {
+          "id": "346547",
+          "title": "שעון חכם Samsung Galaxy Watch 7 44mm ירוק | תומך Wi-Fi ו-Bluetooth",
+          "type": "שעונים חכמים",
+          "models": [
+            "galaxywatch7"
+          ]
+        },
+        {
+          "id": "399710",
+          "title": "שעון חכם Galaxy Watch Ultra 47mm LTE L705 לבן | רצועה לבנה",
+          "type": "שעונים חכמים",
+          "models": [
+            "galaxywatchultra"
+          ]
+        },
+        {
+          "id": "346566",
+          "title": "שעון חכם Samsung Galaxy Watch 7 44mm כסוף | תומך Wi-Fi ו-Bluetooth",
+          "type": "שעונים חכמים",
+          "models": [
+            "galaxywatch7"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "galaxy watch",
+      "tenant": "shipi@23",
+      "total": 15,
+      "returned": 12,
+      "ms": 2389,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "452876",
+          "title": "שעון חכם סמסונג גלקסי ווטש אולטרה 2 שחור עמיד במיוחד עם מסך בהיר וסוללה עוצמתית | Samsung Galaxy Watch Ultra 2 LTE L715",
+          "type": "שעונים חכמים",
+          "models": [
+            "galaxywatch",
+            "galaxywatch2ultra"
+          ]
+        },
+        {
+          "id": "346547",
+          "title": "שעון חכם Samsung Galaxy Watch 7 44mm ירוק | תומך Wi-Fi ו-Bluetooth",
+          "type": "שעונים חכמים",
+          "models": [
+            "galaxywatch7"
+          ]
+        },
+        {
+          "id": "399710",
+          "title": "שעון חכם Galaxy Watch Ultra 47mm LTE L705 לבן | רצועה לבנה",
+          "type": "שעונים חכמים",
+          "models": [
+            "galaxywatchultra"
+          ]
+        },
+        {
+          "id": "346566",
+          "title": "שעון חכם Samsung Galaxy Watch 7 44mm כסוף | תומך Wi-Fi ו-Bluetooth",
+          "type": "שעונים חכמים",
+          "models": [
+            "galaxywatch7"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "גלקסי וואטש",
+      "tenant": "shipi@23",
+      "total": 15,
+      "returned": 12,
+      "ms": 268,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "452876",
+          "title": "שעון חכם סמסונג גלקסי ווטש אולטרה 2 שחור עמיד במיוחד עם מסך בהיר וסוללה עוצמתית | Samsung Galaxy Watch Ultra 2 LTE L715",
+          "type": "שעונים חכמים",
+          "models": [
+            "galaxywatch",
+            "galaxywatch2ultra"
+          ]
+        },
+        {
+          "id": "346547",
+          "title": "שעון חכם Samsung Galaxy Watch 7 44mm ירוק | תומך Wi-Fi ו-Bluetooth",
+          "type": "שעונים חכמים",
+          "models": [
+            "galaxywatch7"
+          ]
+        },
+        {
+          "id": "399710",
+          "title": "שעון חכם Galaxy Watch Ultra 47mm LTE L705 לבן | רצועה לבנה",
+          "type": "שעונים חכמים",
+          "models": [
+            "galaxywatchultra"
+          ]
+        },
+        {
+          "id": "346566",
+          "title": "שעון חכם Samsung Galaxy Watch 7 44mm כסוף | תומך Wi-Fi ו-Bluetooth",
+          "type": "שעונים חכמים",
+          "models": [
+            "galaxywatch7"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "galaxy watch9",
+      "tenant": "shipi@23",
+      "total": 2,
+      "returned": 2,
+      "ms": 225,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "452367",
+          "title": "שעון חכם סמסונג גלקסי ווטש 9 40mm שחור עם AI לניהול בריאות ומסך AMOLED בהיר במיוחד | Samsung Galaxy Watch9",
+          "type": "שעונים חכמים",
+          "models": [
+            "galaxywatch9"
+          ]
+        },
+        {
+          "id": "452445",
+          "title": "שעון חכם סמסונג גלקסי ווטש 9 40mm לבן עם AI לניהול בריאות ומסך AMOLED בהיר במיוחד | Samsung Galaxy Watch9",
+          "type": "שעונים חכמים",
+          "models": [
+            "galaxywatch9"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "גלקסי ווטש 9",
+      "tenant": "shipi@23",
+      "total": 2,
+      "returned": 2,
+      "ms": 196,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "452367",
+          "title": "שעון חכם סמסונג גלקסי ווטש 9 40mm שחור עם AI לניהול בריאות ומסך AMOLED בהיר במיוחד | Samsung Galaxy Watch9",
+          "type": "שעונים חכמים",
+          "models": [
+            "galaxywatch9"
+          ]
+        },
+        {
+          "id": "452445",
+          "title": "שעון חכם סמסונג גלקסי ווטש 9 40mm לבן עם AI לניהול בריאות ומסך AMOLED בהיר במיוחד | Samsung Galaxy Watch9",
+          "type": "שעונים חכמים",
+          "models": [
+            "galaxywatch9"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "אפל ווטש",
+      "tenant": "shipi@23",
+      "total": 111,
+      "returned": 12,
+      "ms": 541,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "204289",
+          "title": "שעון חכם Apple Watch Series 7 45mm שחור פלדת אל-חלד תומך GPS ו-Cellular עם רצועת Milanese Loop",
+          "type": "שעונים חכמים",
+          "models": [
+            "applewatch7series"
+          ]
+        },
+        {
+          "id": "250158",
+          "title": "Apple Watch Series SE 2022 44mm כסוף אלומיניום תומך GPS עם רצועת סיליקון לבנה Sport Band",
+          "type": "שעונים חכמים",
+          "models": [
+            "applewatchseries"
+          ]
+        },
+        {
+          "id": "287827",
+          "title": "שעון חכם אפל Apple Watch Series 8 מידה 41mm שחור תומך GPS",
+          "type": "שעונים חכמים",
+          "models": [
+            "applewatch8series"
+          ]
+        },
+        {
+          "id": "396524",
+          "title": "שעון חכם Apple Watch Series 11 42mm 2025 GPS בצבע Silver Aluminum | רצועה סגולה S/M",
+          "type": "שעונים חכמים",
+          "models": [
+            "applewatch11series"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "Apple Watch Series 11",
+      "tenant": "shipi@23",
+      "total": 1,
+      "returned": 1,
+      "ms": 218,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "396524",
+          "title": "שעון חכם Apple Watch Series 11 42mm 2025 GPS בצבע Silver Aluminum | רצועה סגולה S/M",
+          "type": "שעונים חכמים",
+          "models": [
+            "applewatch11series"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "כיסוי אייפון 18",
+      "tenant": "shipi@23",
+      "total": 138,
+      "returned": 12,
+      "ms": 433,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "379588",
+          "title": "מגן שקוף לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "type": "כיסויים",
+          "models": [
+            "iphone17promax",
+            "iphone18promax"
+          ]
+        },
+        {
+          "id": "379553",
+          "title": "מגן שקוף לאייפון 17 פרו / אייפון 18 פרו OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "type": "כיסויים",
+          "models": [
+            "iphone17pro",
+            "iphone18pro"
+          ]
+        },
+        {
+          "id": "379623",
+          "title": "מגן שקוף נצנצים לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "type": "כיסויים",
+          "models": [
+            "iphone17promax",
+            "iphone18promax"
+          ]
+        },
+        {
+          "id": "379583",
+          "title": "מגן שקוף נצנצים לאייפון 17 פרו / אייפון 18 פרו OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "type": "כיסויים",
+          "models": [
+            "iphone17pro",
+            "iphone18pro"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "כיסוי אייפון 17",
+      "tenant": "shipi@23",
+      "total": 488,
+      "returned": 12,
+      "ms": 1948,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "379494",
+          "title": "מגן שקוף לאייפון 17 OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "type": "כיסויים",
+          "models": [
+            "iphone17"
+          ]
+        },
+        {
+          "id": "378383",
+          "title": "כיסוי קשיח לאייפון 17 שחור OtterBox Defender Pro | תומך MagSafe עם הגנה מקיפה כולל לשקע טעינה ולכפתורים",
+          "type": "כיסויים",
+          "models": [
+            "iphone17"
+          ]
+        },
+        {
+          "id": "378330",
+          "title": "כיסוי שקוף לאייפון 17 תומך MagSafe וקשיח במיוחד | Toiko Chiron",
+          "type": "כיסויים",
+          "models": [
+            "iphone17"
+          ]
+        },
+        {
+          "id": "378901",
+          "title": "מגן קשיח לאייפון 17 שקוף/שחור OtterBox Defender Pro XT | תומך MagSafe עם עמידות צבאית",
+          "type": "כיסויים",
+          "models": [
+            "iphone17"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "כיסוי אייפון 18 פרו",
+      "tenant": "shipi@23",
+      "total": 69,
+      "returned": 12,
+      "ms": 287,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "379553",
+          "title": "מגן שקוף לאייפון 17 פרו / אייפון 18 פרו OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "type": "כיסויים",
+          "models": [
+            "iphone17pro",
+            "iphone18pro"
+          ]
+        },
+        {
+          "id": "379583",
+          "title": "מגן שקוף נצנצים לאייפון 17 פרו / אייפון 18 פרו OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "type": "כיסויים",
+          "models": [
+            "iphone17pro",
+            "iphone18pro"
+          ]
+        },
+        {
+          "id": "460598",
+          "title": "כיסוי שקוף לאייפון 18 פרו / אייפון 17 פרו תומך MagSafe להגנה מנפילות קשות במיוחד | ZAGG Crystal Palace Snap",
+          "type": "כיסויים",
+          "models": [
+            "iphone18pro",
+            "iphone17pro"
+          ]
+        },
+        {
+          "id": "461853",
+          "title": "כיסוי שקוף לאייפון 18 פרו / אייפון 17 פרו תומך MagSafe להגנה מנפילות קשות במיוחד | ZAGG Crystal Palace Snap Kickstand",
+          "type": "כיסויים",
+          "models": [
+            "iphone18pro",
+            "iphone17pro"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "כבל סמסונג",
+      "tenant": "shipi@23",
+      "total": 17,
+      "returned": 12,
+      "ms": 221,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "126138",
+          "title": "כבל סמסונג מקורי שחור USB ל-USB-C לטעינה וסנכרון מהירים | Samsung",
+          "type": "כבלים",
+          "models": []
+        },
+        {
+          "id": "169458",
+          "title": "כבל סמסונג USB-A ל-USB-C מקורי באורך 1 מטר לטעינה מהירה Samsung שחור",
+          "type": "כבלים",
+          "models": []
+        },
+        {
+          "id": "169466",
+          "title": "כבל סנכרון וטעינה מקורי Samsung Type-C ל-Type-C באורך 0.8 מטר שחור | לטעינה מהירה וחיבור אמין",
+          "type": "כבלים",
+          "models": []
+        },
+        {
+          "id": "129489",
+          "title": "כבל מקורי לגלקסי 8 USB-A ל-USB-C לבן ללא אריזה Samsung",
+          "type": "כבלים",
+          "models": []
+        }
+      ]
+    },
+    {
+      "query": "מעמד לטאבלט",
+      "tenant": "shipi@23",
+      "total": 65,
+      "returned": 12,
+      "ms": 319,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "232519",
+          "title": "מעמד לספר טאבלט ומחשב נייד עם מבנה עץ ואלומיניום מתכוונן, מתאים גם למקרן | R05",
+          "type": "מעמדים ותושבות",
+          "models": []
+        },
+        {
+          "id": "300381",
+          "title": "סטנד רצפתי מתכתי מתכוונן לסמארטפונים וטאבלטים עד 12.9 אינץ' עם תושבת למגוון זווית צפייה | P86L",
+          "type": "מעמדים ותושבות",
+          "models": []
+        },
+        {
+          "id": "234415",
+          "title": "מעמד עץ למחשב, טאבלט או ספר עם בסיס לבן וזרוע אלומיניום מתכווננת | R04",
+          "type": "מעמדים ותושבות",
+          "models": []
+        },
+        {
+          "id": "207621",
+          "title": "מעמד שולחני אלגנטי מתכוונן לסמארטפון ולטאבלט עם מבנה אלומיניום | P25",
+          "type": "מעמדים ותושבות",
+          "models": []
+        }
+      ]
+    },
+    {
+      "query": "רינג תאורה",
+      "tenant": "shipi@23",
+      "total": 14,
+      "returned": 12,
+      "ms": 227,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "ranking": [
+          "סמארטפונים ומכשירים קודם"
+        ],
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "130664",
+          "title": "רינג פלאש LED לסמארטפון המאפשר צילומי סלפי ווידאו",
+          "type": "חצובות ותאורה",
+          "models": []
+        },
+        {
+          "id": "298605",
+          "title": "רינג לייט נייד לסמארטפון עם תאורת LED מתכווננת | F-100",
+          "type": "חצובות ותאורה",
+          "models": []
+        },
+        {
+          "id": "127892",
+          "title": "רינג לייט 26 ס\"מ כולל חצובה איכותית לגובה 2 מטר עם תאורה בשלושה מצבים לצילום מנצח | XD-26",
+          "type": "חצובות ותאורה",
+          "models": []
+        },
+        {
+          "id": "132341",
+          "title": "רינג לייט 36 ס״מ עם חצובה עד 2 מטר תאורת LED עוצמתית | XD-36",
+          "type": "חצובות ותאורה",
+          "models": []
+        }
+      ]
+    },
+    {
+      "query": "רמקול jbl",
+      "tenant": "shipi@23",
+      "total": 64,
+      "returned": 12,
+      "ms": 284,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "307070",
+          "title": "רמקול JBL Go 4 שחור נייד עם סאונד עוצמתי ועמידות למים",
+          "type": "רמקולים",
+          "models": []
+        },
+        {
+          "id": "307402",
+          "title": "רמקול JBL Go 4 ורוד נייד עם סאונד עוצמתי ועמידות למים",
+          "type": "רמקולים",
+          "models": []
+        },
+        {
+          "id": "171641",
+          "title": "רמקול JBL GO 3 לבן עם מבנה קומפקטי וסאונד עוצמתי יבואן רשמי",
+          "type": "רמקולים",
+          "models": []
+        },
+        {
+          "id": "307391",
+          "title": "רמקול JBL Go 4 לבן נייד עם סאונד עוצמתי ועמידות למים",
+          "type": "רמקולים",
+          "models": []
+        }
+      ]
+    },
+    {
+      "query": "פוקו",
+      "tenant": "shipi@23",
+      "total": 17,
+      "returned": 12,
+      "ms": 218,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "ranking": [
+          "סמארטפונים ומכשירים קודם"
+        ],
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "466959",
+          "title": "טלפון סלולרי שיאומי POCO X8 Pro 12GB/512GB שחור עם סוללה עוצמתית וביצועים לגיימינג | Xiaomi Poco X8 Pro 5G",
+          "type": "סמארטפונים",
+          "models": []
+        },
+        {
+          "id": "190571",
+          "title": "כיסוי שקוף ל Poco X3 Pro עם פינות בולמות זעזועים",
+          "type": "כיסויים",
+          "models": []
+        },
+        {
+          "id": "239718",
+          "title": "כיסוי שקוף לשיאומי Poco X5 Pro קשיח עם פינות בולמות זעזועים",
+          "type": "כיסויים",
+          "models": []
+        },
+        {
+          "id": "250650",
+          "title": "מגן זכוכית מחוסמת לשיאומי POCO X5 PRO",
+          "type": "מגני מסך",
+          "models": []
+        }
+      ]
+    },
+    {
+      "query": "zxqv999999",
+      "tenant": "shipi@23",
+      "total": 1,
+      "returned": 1,
+      "ms": 5109,
+      "metadata": {
+        "mode": "llm",
+        "llmUsed": true,
+        "llmCalls": 3,
+        "elapsedMs": 1896,
+        "usage": [
+          {
+            "inputTokens": 936,
+            "outputTokens": 34
+          },
+          {
+            "inputTokens": 8908,
+            "outputTokens": 127
+          },
+          {
+            "inputTokens": 24211,
+            "outputTokens": 97
+          }
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "intent": "חיפוש מוצר לא ידוע",
+        "phase": "closest-alternatives",
+        "storeContext": {
+          "tenant": "a6e8f510-d27c-4776-95e6-3f7c5d3db2dc",
+          "platform": "woocommerce",
+          "domain": "shipy.co.il",
+          "schemaVersion": "studio-23"
+        },
+        "routerRoute": "lexical",
+        "routerMs": 619,
+        "routerFallback": "rewrites-without-matches",
+        "exactMatch": false,
+        "fullMatch": false,
+        "closestFallback": true,
+        "rankedByModel": true,
+        "functions": [
+          "rerank"
+        ],
+        "verifiedCount": 0,
+        "filledCount": 1,
+        "alwaysResults": true,
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 23
+      },
+      "top": [
+        {
+          "id": "125882",
+          "title": "כיסוי Shock Proof לאייפון 7/8 פלוס",
+          "type": "כיסויים",
+          "matchQuality": "alternative",
+          "models": [
+            "iphone7",
+            "iphone8plus"
+          ]
+        }
+      ]
+    }
+  ],
+  "autocomplete": [
+    {
+      "query": "מיקרופון קריוקי",
+      "returned": 2,
+      "passed": true,
+      "top": [
+        {
+          "id": "415951",
+          "title": "מיקרופון קריוקי אלחוטי לבן עם רמקול מובנה, בלוטות’ 5.0 ואפקטים לשינוי קול | Hoco BK5 Cantando"
+        },
+        {
+          "id": "447793",
+          "title": "מיקרופון אלחוטי נייד לקריוקי, הקלטות ופודקאסטים עם תכונות AI מתקדמות | JBL EasySing Mic Mini"
+        }
+      ]
+    },
+    {
+      "query": "מיקרופון לקריוקי",
+      "returned": 2,
+      "passed": true,
+      "top": [
+        {
+          "id": "415951",
+          "title": "מיקרופון קריוקי אלחוטי לבן עם רמקול מובנה, בלוטות’ 5.0 ואפקטים לשינוי קול | Hoco BK5 Cantando"
+        },
+        {
+          "id": "447793",
+          "title": "מיקרופון אלחוטי נייד לקריוקי, הקלטות ופודקאסטים עם תכונות AI מתקדמות | JBL EasySing Mic Mini"
+        }
+      ]
+    },
+    {
+      "query": "מסכי מחשב",
+      "returned": 6,
+      "passed": true,
+      "top": [
+        {
+          "id": "359700",
+          "title": "מסך נייד כפול FHD ללפטופ עם חיבורי USB-C ו-HDMI ורמקולים מובנים | S2 Triple Screen Extender"
+        },
+        {
+          "id": "359726",
+          "title": "מסך נייד 14\" FHD ללפטופ עם חיבורי USB-C ו-HDMI מתכוונן | S1 Dual Screen Extender"
+        },
+        {
+          "id": "413165",
+          "title": "מסך מחשב 24 אינץ’ Full HD IPS עם 120Hz, 1ms MPRT, רמקולים מובנים והגנת עיניים | Philips 24E1N1100A"
+        }
+      ]
+    },
+    {
+      "query": "כיסויים",
+      "returned": 8,
+      "passed": true,
+      "top": [
+        {
+          "id": "127877",
+          "title": "מגן כיסוי OtterBox Symmetry שחור לאייפון 11 הכיסוי החזק בעולם"
+        },
+        {
+          "id": "274637",
+          "title": "כיסוי לגלקסי טאב A9 פלוס 11\" Dulero Case חזק במיוחד עמיד בפני נפילות קשות הגנה של 360"
+        },
+        {
+          "id": "172842",
+          "title": "כיסוי לאייר טאג מחזיק מפתחות AirTag Key Ring דמוי עור שחור"
+        }
+      ]
+    },
+    {
+      "query": "אוזניות ומיקרופונים",
+      "returned": 8,
+      "passed": true,
+      "top": [
+        {
+          "id": "198138",
+          "title": "מיקרופון דש אלחוטי טייפ סי עם קליפס לחולצה להקלטת סרטונים"
+        },
+        {
+          "id": "143081",
+          "title": "אוזניות JBL Tune 500 עם מיקרופון מובנה וצליל נקי ורוד"
+        },
+        {
+          "id": "221266",
+          "title": "זוג מיקרופונים אלחוטיים לאייפון דש עם קליפס לחולצה להקלטת סרטונים עם סאונד מעולה"
+        }
+      ]
+    },
+    {
+      "query": "גלאקסי ווטש",
+      "returned": 8,
+      "passed": true,
+      "top": [
+        {
+          "id": "452876",
+          "title": "שעון חכם סמסונג גלקסי ווטש אולטרה 2 שחור עמיד במיוחד עם מסך בהיר וסוללה עוצמתית | Samsung Galaxy Watch Ultra 2 LTE L715"
+        },
+        {
+          "id": "346547",
+          "title": "שעון חכם Samsung Galaxy Watch 7 44mm ירוק | תומך Wi-Fi ו-Bluetooth"
+        },
+        {
+          "id": "399710",
+          "title": "שעון חכם Galaxy Watch Ultra 47mm LTE L705 לבן | רצועה לבנה"
+        }
+      ]
+    },
+    {
+      "query": "galaxy watch9",
+      "returned": 2,
+      "passed": true,
+      "top": [
+        {
+          "id": "452367",
+          "title": "שעון חכם סמסונג גלקסי ווטש 9 40mm שחור עם AI לניהול בריאות ומסך AMOLED בהיר במיוחד | Samsung Galaxy Watch9"
+        },
+        {
+          "id": "452445",
+          "title": "שעון חכם סמסונג גלקסי ווטש 9 40mm לבן עם AI לניהול בריאות ומסך AMOLED בהיר במיוחד | Samsung Galaxy Watch9"
+        }
+      ]
+    },
+    {
+      "query": "אפל ווטש",
+      "returned": 8,
+      "passed": true,
+      "top": [
+        {
+          "id": "204289",
+          "title": "שעון חכם Apple Watch Series 7 45mm שחור פלדת אל-חלד תומך GPS ו-Cellular עם רצועת Milanese Loop"
+        },
+        {
+          "id": "250158",
+          "title": "Apple Watch Series SE 2022 44mm כסוף אלומיניום תומך GPS עם רצועת סיליקון לבנה Sport Band"
+        },
+        {
+          "id": "287827",
+          "title": "שעון חכם אפל Apple Watch Series 8 מידה 41mm שחור תומך GPS"
+        }
+      ]
+    },
+    {
+      "query": "כיסוי אייפון 18",
+      "returned": 8,
+      "passed": true,
+      "top": [
+        {
+          "id": "379588",
+          "title": "מגן שקוף לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי"
+        },
+        {
+          "id": "379553",
+          "title": "מגן שקוף לאייפון 17 פרו / אייפון 18 פרו OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי"
+        },
+        {
+          "id": "379623",
+          "title": "מגן שקוף נצנצים לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי"
+        }
+      ]
+    },
+    {
+      "query": "zxqv999999",
+      "returned": 8,
+      "passed": true,
+      "top": [
+        {
+          "id": "127892",
+          "title": "רינג לייט 26 ס\"מ כולל חצובה איכותית לגובה 2 מטר עם תאורה בשלושה מצבים לצילום מנצח | XD-26",
+          "matchQuality": "alternative"
+        },
+        {
+          "id": "132341",
+          "title": "רינג לייט 36 ס״מ עם חצובה עד 2 מטר תאורת LED עוצמתית | XD-36",
+          "matchQuality": "alternative"
+        },
+        {
+          "id": "249151",
+          "title": "חצובה מקצועית 1.8 מטר לטלפון או למצלמה עם תיק נשיאה | TRIPOD F-180T",
+          "matchQuality": "alternative"
+        }
+      ]
+    }
+  ],
+  "legacy": [
+    {
+      "query": "מיקרופון לקריוקי",
+      "returned": 2,
+      "passed": true
+    },
+    {
+      "query": "מסכי מחשב",
+      "returned": 6,
+      "passed": true
+    },
+    {
+      "query": "גלאקסי ווטש",
+      "returned": 12,
+      "passed": true
+    },
+    {
+      "query": "zxqv999999",
+      "returned": 1,
+      "passed": true
+    }
+  ],
+  "functionErrors": [
+    {
+      "query": "כיסויים",
+      "errors": [
+        "rerank: Script execution timed out after 100ms"
+      ]
+    },
+    {
+      "query": "כיסויים עד 100000",
+      "errors": [
+        "rerank: Script execution timed out after 100ms"
+      ]
+    }
+  ],
+  "passed": false,
+  "identityChecksPassed": true,
+  "nonemptyChecksPassed": true,
+  "engineBudgetPending": true
+}

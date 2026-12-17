@@ -1,0 +1,11 @@
+{
+  "at": "2026-11-19T11:37:28.449Z",
+  "status": 200,
+  "url": "https://www.semantix.co.il/dashboard/client?store=rikushet",
+  "publicBundlesRead": 14,
+  "moneyDashboardBundleVerified": true,
+  "mergeCommit": "2ab04225e3b8eaa4e3613ac2966136f32318070c",
+  "productionDeployment": "success",
+  "deploymentUrl": "https://vercel.com/galpaz22s-projects/semantix/5QfxdUZPyNTtyeoysEVbQQmQTfRv",
+  "verificationScope": "Production deployment and public client bundle; live server calculation checked separately read-only, UI checked locally with actual aggregates. No authenticated production session used."
+}

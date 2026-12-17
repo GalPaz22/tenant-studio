@@ -1,0 +1,21 @@
+{
+  "at": "2026-11-29T17:19:18.572Z",
+  "url": "https://www.semantix.co.il/dashboard/client?store=garmin",
+  "status": 200,
+  "publicBundlesRead": 14,
+  "revenuePanelAssetsVerified": true,
+  "unauthenticatedStatus": 401,
+  "authenticatedDashboardVerified": false,
+  "authenticatedVerificationLimit": "Automatic approval rejected minting a QA session; no workaround attempted.",
+  "tests": 196,
+  "productionBuild": true,
+  "liveRangesVerified": [
+    7,
+    30,
+    90
+  ],
+  "independentReconciliationPassed": true,
+  "woocommercePaymentAuditPassed": true,
+  "mergeCommit": "61a1e77f471e7e36cf1c6231bc4cccc75ba939b1",
+  "previewRouteRemoved": true
+}

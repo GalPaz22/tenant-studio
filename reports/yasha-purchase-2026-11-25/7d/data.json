@@ -1,0 +1,754 @@
+{
+  "version": "yasha-paid-order-product-evidence-v1",
+  "generatedAt": "2026-11-25T10:18:29.000Z",
+  "timezone": "Asia/Jerusalem",
+  "window": {
+    "from": "2026-11-18T10:18:29.000Z",
+    "matureSearchesUntil": "2026-11-24T10:18:29.000Z",
+    "observedUntil": "2026-11-25T10:18:29.000Z",
+    "followUpHours": 24
+  },
+  "rollout": {
+    "percent": null,
+    "consistent": true,
+    "updatedAt": null
+  },
+  "head": {
+    "revision": 9,
+    "digest": "9263936e8975e1d9df342d4e",
+    "publishedAt": "2026-11-25T10:20:53.909Z"
+  },
+  "sources": {
+    "queries": 5557,
+    "product_clicks": 5524,
+    "cart": 5230,
+    "checkout_events": 149,
+    "truncated": false
+  },
+  "quality": {
+    "noControlGroup": true,
+    "excludedBotOrTestBrowsers": 0,
+    "duplicateOrders": 0,
+    "conflictingOrders": 0,
+    "invalidMoneyOrders": 0,
+    "recordedOrderContext": 1,
+    "queryIds": 1056,
+    "visitIds": 1056,
+    "searchRowsWithoutBrowser": 265,
+    "allCheckoutEvents": 149,
+    "paidUniqueOrders": 149,
+    "firstPaidOrderAt": "2026-11-18T10:23:42.000Z",
+    "latestPaidOrderAt": "2026-11-25T09:31:18.000Z",
+    "allRecordedPaidOrderTotals": {
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 147272
+        }
+      ],
+      "unknownOrders": 0
+    },
+    "checkoutRowsWithoutBrowser": 0
+  },
+  "funnel": {
+    "matureSearchBrowsers": 459,
+    "pendingSearchBrowsers": 101,
+    "matureSearchEvents": 826,
+    "recordedSearchBrowsers": 560,
+    "searchBrowserBuyers": 16,
+    "searchBrowserOrders": 17,
+    "searchBrowserPurchaseRate": 0.034858387799564274,
+    "searchBrowserOrderTotals": {
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 15747
+        }
+      ],
+      "unknownOrders": 0
+    },
+    "clickedMatchingProduct": {
+      "orders": 10,
+      "buyers": 9,
+      "matchedLines": 13,
+      "quantity": 14,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 5868
+        }
+      ],
+      "unknownValueLines": 0
+    },
+    "clickedMatchingProductAndServerCart": {
+      "orders": 10,
+      "buyers": 9,
+      "matchedLines": 13,
+      "quantity": 14,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 5868
+        }
+      ],
+      "unknownValueLines": 0
+    },
+    "productPurchaseRate": 0.0196078431372549
+  },
+  "recovery": {
+    "previouslyZeroExactQuery": {
+      "orders": 0,
+      "buyers": 0,
+      "matchedLines": 0,
+      "quantity": 0,
+      "reportedItemValue": [],
+      "unknownValueLines": 0
+    },
+    "terms": [],
+    "incrementalRevenue": null,
+    "interpretation": "Historical exact-query zero results show past failures; they do not establish that these orders would not otherwise have occurred. Advanced-mode purchases are not equivalent to previously failed searches."
+  },
+  "nativeReplay": {
+    "complete": true,
+    "checkedTerms": 12,
+    "totalTerms": 12,
+    "validTerms": 12,
+    "zeroResultTerms": 0,
+    "purchasedValueOnNativeZeroQueries": {
+      "orders": 0,
+      "buyers": 0,
+      "matchedLines": 0,
+      "quantity": 0,
+      "reportedItemValue": [],
+      "unknownValueLines": 0
+    },
+    "terms": [],
+    "method": "Current native WordPress HTML search before JavaScript; not a historical snapshot or randomized counterfactual. Only explicit zero-product responses count.",
+    "interpretation": "Observed paid merchandise value linked to queries that return zero products in the current native HTML search. It is not proof of incremental revenue or how the search behaved on the purchase date."
+  },
+  "nativeRelevance": {
+    "complete": true,
+    "checkedAt": "2026-11-25T10:29:06.031Z",
+    "missingPurchasedProduct": {
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 38
+        }
+      ],
+      "unknownValueLines": 0
+    },
+    "purchasedProductBelowFirstPage": {
+      "orders": 2,
+      "buyers": 2,
+      "matchedLines": 2,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 604
+        }
+      ],
+      "unknownValueLines": 0
+    },
+    "combinedNoPurchasedProductOnFirstPage": {
+      "orders": 3,
+      "buyers": 3,
+      "matchedLines": 3,
+      "quantity": 3,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 642
+        }
+      ],
+      "unknownValueLines": 0
+    },
+    "method": "Missing product and below-first-page are separate factual categories, not proof of irrelevant results or incremental sales. Query intent may be ambiguous. Native ranks are from a current HTML replay; Semantix ranks below are from the recorded search that led to purchase."
+  },
+  "modes": [
+    {
+      "mode": "llm",
+      "orders": 10,
+      "buyers": 9,
+      "matchedLines": 12,
+      "quantity": 13,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 5830
+        }
+      ],
+      "unknownValueLines": 0
+    },
+    {
+      "mode": "spelling",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 38
+        }
+      ],
+      "unknownValueLines": 0
+    }
+  ],
+  "terms": [
+    {
+      "query": "מון",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 2385
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "46872",
+          "name": "מיטת ילדים דגם \"מון\""
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "אביב",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 1048
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "44476",
+          "name": "ארונית \"אביב\" עם דלתות"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מגדל למידה",
+      "orders": 2,
+      "buyers": 2,
+      "matchedLines": 2,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 969
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "7301",
+          "name": "מגדל למידה סו שף - מתכוונן"
+        },
+        {
+          "id": "11468",
+          "name": "מגדל למידה קומפקטי מתקפל"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מוט",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 512
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "42863",
+          "name": "מראת עמידה עגולה"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "שירותים",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 301
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "12378",
+          "name": "מדרגות מודולריות מתכווננות"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "הליכון",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 220
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "20936",
+          "name": "הליכון פעלולון ירוק פסטל"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "פאזל צליל",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 2,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 118
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "39501",
+          "name": "פאזל צלילים - חוות הדוד משה - Melissa and Doug"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מסלול מכוניות",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 98
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "12095",
+          "name": "מסלול עץ מגלשה ל-4 מכוניות"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "אוטו",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 92
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "43409",
+          "name": "סט כלי רכב עירוניים - 9 יח' - POLAR B"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "ירקות",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 49
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "13131",
+          "name": "חיתוך ירקות עם סקוץ POLAR"
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "מונסטר",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 38
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "spelling"
+      ],
+      "products": [
+        {
+          "id": "37074",
+          "name": "מודל עץ מכאני - טנדר 4X4 \"מאנסטר טראק\""
+        }
+      ],
+      "historicalZero": []
+    },
+    {
+      "query": "דינוזאור",
+      "orders": 1,
+      "buyers": 1,
+      "matchedLines": 1,
+      "quantity": 1,
+      "reportedItemValue": [
+        {
+          "currency": "ILS",
+          "amount": 38
+        }
+      ],
+      "unknownValueLines": 0,
+      "modes": [
+        "llm"
+      ],
+      "products": [
+        {
+          "id": "37078",
+          "name": "מודל עץ - דינוזאור טריצרטופס"
+        }
+      ],
+      "historicalZero": []
+    }
+  ],
+  "purchaseEvidence": [
+    {
+      "query": "מגדל למידה",
+      "product": "7301",
+      "name": "מגדל למידה סו שף - מתכוונן",
+      "quantity": 1,
+      "currency": "ILS",
+      "value": 461,
+      "deliveredRank": 3,
+      "explicitSearchContext": true,
+      "explicitVisitContext": true
+    },
+    {
+      "query": "מגדל למידה",
+      "product": "11468",
+      "name": "מגדל למידה קומפקטי מתקפל",
+      "quantity": 1,
+      "currency": "ILS",
+      "value": 508,
+      "deliveredRank": 1,
+      "explicitSearchContext": true,
+      "explicitVisitContext": true
+    },
+    {
+      "query": "מונסטר",
+      "product": "37074",
+      "name": "מודל עץ מכאני - טנדר 4X4 \"מאנסטר טראק\"",
+      "quantity": 1,
+      "currency": "ILS",
+      "value": 38,
+      "deliveredRank": 3,
+      "explicitSearchContext": true,
+      "explicitVisitContext": true
+    },
+    {
+      "query": "דינוזאור",
+      "product": "37078",
+      "name": "מודל עץ - דינוזאור טריצרטופס",
+      "quantity": 1,
+      "currency": "ILS",
+      "value": 38,
+      "deliveredRank": 4,
+      "explicitSearchContext": true,
+      "explicitVisitContext": true
+    },
+    {
+      "query": "ירקות",
+      "product": "13131",
+      "name": "חיתוך ירקות עם סקוץ POLAR",
+      "quantity": 1,
+      "currency": "ILS",
+      "value": 49,
+      "deliveredRank": 1,
+      "explicitSearchContext": true,
+      "explicitVisitContext": true
+    },
+    {
+      "query": "פאזל צליל",
+      "product": "39501",
+      "name": "פאזל צלילים - חוות הדוד משה - Melissa and Doug",
+      "quantity": 2,
+      "currency": "ILS",
+      "value": 118,
+      "deliveredRank": 1,
+      "explicitSearchContext": true,
+      "explicitVisitContext": true
+    },
+    {
+      "query": "מוט",
+      "product": "42863",
+      "name": "מראת עמידה עגולה",
+      "quantity": 1,
+      "currency": "ILS",
+      "value": 512,
+      "deliveredRank": 7,
+      "explicitSearchContext": true,
+      "explicitVisitContext": true
+    },
+    {
+      "query": "מון",
+      "product": "46872",
+      "name": "מיטת ילדים דגם \"מון\"",
+      "quantity": 1,
+      "currency": "ILS",
+      "value": 2385,
+      "deliveredRank": 1,
+      "explicitSearchContext": true,
+      "explicitVisitContext": true
+    },
+    {
+      "query": "אביב",
+      "product": "44476",
+      "name": "ארונית \"אביב\" עם דלתות",
+      "quantity": 1,
+      "currency": "ILS",
+      "value": 1048,
+      "deliveredRank": 2,
+      "explicitSearchContext": true,
+      "explicitVisitContext": true
+    },
+    {
+      "query": "הליכון",
+      "product": "20936",
+      "name": "הליכון פעלולון ירוק פסטל",
+      "quantity": 1,
+      "currency": "ILS",
+      "value": 220,
+      "deliveredRank": 2,
+      "explicitSearchContext": true,
+      "explicitVisitContext": true
+    },
+    {
+      "query": "שירותים",
+      "product": "12378",
+      "name": "מדרגות מודולריות מתכווננות",
+      "quantity": 1,
+      "currency": "ILS",
+      "value": 301,
+      "deliveredRank": 7,
+      "explicitSearchContext": true,
+      "explicitVisitContext": true
+    },
+    {
+      "query": "מסלול מכוניות",
+      "product": "12095",
+      "name": "מסלול עץ מגלשה ל-4 מכוניות",
+      "quantity": 1,
+      "currency": "ILS",
+      "value": 98,
+      "deliveredRank": 2,
+      "explicitSearchContext": true,
+      "explicitVisitContext": true
+    },
+    {
+      "query": "אוטו",
+      "product": "43409",
+      "name": "סט כלי רכב עירוניים - 9 יח' - POLAR B",
+      "quantity": 1,
+      "currency": "ILS",
+      "value": 92,
+      "deliveredRank": 7,
+      "explicitSearchContext": true,
+      "explicitVisitContext": true
+    }
+  ],
+  "dailyPaid": [
+    {
+      "day": "2026-11-18",
+      "orders": 13,
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 10894
+        }
+      ],
+      "unknownOrders": 0
+    },
+    {
+      "day": "2026-11-19",
+      "orders": 24,
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 18916
+        }
+      ],
+      "unknownOrders": 0
+    },
+    {
+      "day": "2026-11-20",
+      "orders": 21,
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 14986
+        }
+      ],
+      "unknownOrders": 0
+    },
+    {
+      "day": "2026-11-21",
+      "orders": 10,
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 11424
+        }
+      ],
+      "unknownOrders": 0
+    },
+    {
+      "day": "2026-11-22",
+      "orders": 26,
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 29189
+        }
+      ],
+      "unknownOrders": 0
+    },
+    {
+      "day": "2026-11-23",
+      "orders": 21,
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 15922
+        }
+      ],
+      "unknownOrders": 0
+    },
+    {
+      "day": "2026-11-24",
+      "orders": 29,
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 35694
+        }
+      ],
+      "unknownOrders": 0
+    },
+    {
+      "day": "2026-11-25",
+      "orders": 5,
+      "amounts": [
+        {
+          "currency": "ILS",
+          "amount": 10247
+        }
+      ],
+      "unknownOrders": 0
+    }
+  ],
+  "additionalCoverage": {
+    "matchedLinesWithExplicitSearchId": 13,
+    "matchedLinesWithExplicitVisitId": 13,
+    "shippingOrServiceLinesExcluded": 3,
+    "recordedModes": [
+      "shadow",
+      "not-set"
+    ]
+  },
+  "method": {
+    "attribution": "Same recorded browser session: real Yasha search -> same query click explicitly from injected Semantix results (source=inject) -> product ID present in recorded delivered results -> matching paid-order line within 24h of the first cohort search. Each order line credited once to last eligible click. Cohort first search has full 24h observation. Exact variant conflicts rejected when both sides specify variant.",
+    "strongerChain": "Subset additionally requires server WooCommerce successful add of the same product and credited query between click and order.",
+    "money": "Reported paid-order line price times quantity, capped proportionally to order total with cent conservation; unrelated basket items, shipping and explicitly named shipping/service charge products receive no search credit. Currency totals kept separate. Not reconciled against WooCommerce admin, refunds or payment gateway.",
+    "limitations": [
+      "No randomized native control or before/after comparable purchase baseline. Incremental revenue is not established.",
+      "Explicit search_id and visit_id are required to match when supplied by the click; otherwise linkage uses query text, product IDs, browser session and chronological evidence. Orders do not record visit_id.",
+      "Session identifiers are not people, and unknown bots/manual tests may remain. Same browser may return in another session.",
+      "Tracking only covers recorded events; missing or blocked events and later refunds are not observable.",
+      "Full 24h follow-up is imposed on browser cohorts. Sessions with a recent first search and non-matching product sales are not counted as proven search-item revenue.",
+      "Paid event source is woocommerce_paid_order; is_paid guard verified in local exported commerce.php, not independently re-audited on the live plugin."
+    ]
+  }
+}

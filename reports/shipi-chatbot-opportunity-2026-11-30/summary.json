@@ -1,0 +1,223 @@
+{
+  "generatedAt": "2026-11-30T10:15:56.079Z",
+  "window": {
+    "from": "2026-10-31T22:00:00.000Z",
+    "to": "2026-11-30T10:15:56.079Z",
+    "recentFrom": "2026-11-23T10:15:56.079Z"
+  },
+  "totals": {
+    "events": 10491,
+    "browserSessions": 4288,
+    "distinctQueries": 5099,
+    "withoutSession": 38,
+    "explicitZero": 3,
+    "measuredZero": 10491,
+    "complex": 0
+  },
+  "visits": {
+    "all": 4344,
+    "multiDistinct": 1433,
+    "threePlusDistinct": 611
+  },
+  "phaseCounts": {
+    "lexical-first": 8467,
+    "closest-alternatives": 1103,
+    "deep-llm": 538,
+    "unknown": 17,
+    "router-lexical": 86,
+    "lexical": 261,
+    "spelling": 19
+  },
+  "alternativesPercent": 10.513773710799732,
+  "multipleQueryVisitsPercent": 32.98802946593002,
+  "examples": [
+    {
+      "query": "דונגל מתאים וטוב לסובארו פורסטר 2026",
+      "events": 2,
+      "sessions": 1,
+      "recentEvents": 2,
+      "zero": 0,
+      "measured": 2,
+      "complex": 0,
+      "engines": {
+        "shipi@31": 2
+      },
+      "phases": {
+        "closest-alternatives": 2
+      },
+      "matchedClickEvents": 4,
+      "clickedSessions": 1
+    },
+    {
+      "query": "כיסוי מומלץ לאייפון 14 פרו",
+      "events": 1,
+      "sessions": 1,
+      "recentEvents": 0,
+      "zero": 0,
+      "measured": 1,
+      "complex": 0,
+      "engines": {
+        "shipi@29": 1
+      },
+      "phases": {
+        "lexical-first": 1
+      },
+      "matchedClickEvents": 0,
+      "clickedSessions": 0
+    },
+    {
+      "query": "כיסוי ל fold7 שחור (אני צריל שיכלול מגנט לתושבת לרכב)",
+      "events": 1,
+      "sessions": 1,
+      "recentEvents": 0,
+      "zero": 0,
+      "measured": 1,
+      "complex": 0,
+      "engines": {
+        "shipi@25": 1
+      },
+      "phases": {
+        "closest-alternatives": 1
+      },
+      "matchedClickEvents": 0,
+      "clickedSessions": 0
+    },
+    {
+      "query": "כבל שבצד אחד הוא usb ובצד שני מתאים לאיפון 18 פרו",
+      "events": 1,
+      "sessions": 1,
+      "recentEvents": 1,
+      "zero": 0,
+      "measured": 1,
+      "complex": 0,
+      "engines": {
+        "shipi@31": 1
+      },
+      "phases": {
+        "closest-alternatives": 1
+      },
+      "matchedClickEvents": 1,
+      "clickedSessions": 1
+    }
+  ],
+  "focusedVisits": [
+    {
+      "startedAt": "2026-11-09T12:24:26.383Z",
+      "recent": false,
+      "events": 9,
+      "queries": [
+        "בידורית",
+        "בידורית עם מיקרופון",
+        "כבל מטען אייפון מקורי",
+        "טייפ סי אפל מטען",
+        "טייפ סי כבל אפל",
+        "כבל טייפ סי סמסונג",
+        "כבל טייפ סי אפל",
+        "כבל מאגסייף למאק"
+      ],
+      "zeroEvents": 0
+    },
+    {
+      "startedAt": "2026-11-16T10:38:07.736Z",
+      "recent": false,
+      "events": 4,
+      "queries": [
+        "חיבור type c hdmi",
+        "עכבר ומקלדת אלחוטיים",
+        "עכבר ומקלדת אלחוטיים מתאים למאק",
+        "מקלדת ועכבר אלחוטי מתאים לmacos"
+      ],
+      "zeroEvents": 0
+    },
+    {
+      "startedAt": "2026-11-17T07:52:01.686Z",
+      "recent": false,
+      "events": 3,
+      "queries": [
+        "כיסוי ל fold7 שחור (אני צריל שיכלול מגנט לתושבת לרכב)",
+        "כיסוי ל fold7 שחור"
+      ],
+      "zeroEvents": 0
+    },
+    {
+      "startedAt": "2026-11-18T15:23:08.121Z",
+      "recent": false,
+      "events": 6,
+      "queries": [
+        "דונגל",
+        "מםצל",
+        "מפצל",
+        "עכבר"
+      ],
+      "zeroEvents": 0
+    },
+    {
+      "startedAt": "2026-11-21T14:59:39.526Z",
+      "recent": false,
+      "events": 3,
+      "queries": [
+        "רצועה לריצה",
+        "נרתיק נשיאה פלאפון"
+      ],
+      "zeroEvents": 0
+    },
+    {
+      "startedAt": "2026-11-22T12:09:35.538Z",
+      "recent": false,
+      "events": 11,
+      "queries": [
+        "כיסוי מומלץ לאייפון 14 פרו",
+        "מגן מסך",
+        "מגן מסך זכוכית לאייפון פרו 14 בולם זעזועים",
+        "כיסוי בולם זעזועים לאייפון 14 פרו",
+        "מגן אייפון 14 פרו",
+        "כיסוי בולם זעזועים לאייפון 14 פרו",
+        "מגן מסך לאייפון פרו 15 pure gear",
+        "מגן מסך לאייפון פרו 14 pure gear",
+        "מגן מסך 14 פרו פיורגיר",
+        "מגן מסך זכוכית פיורגיר אייפון 14 פרו"
+      ],
+      "zeroEvents": 0
+    },
+    {
+      "startedAt": "2026-11-22T12:42:03.312Z",
+      "recent": false,
+      "events": 2,
+      "queries": [
+        "רכב",
+        "דונגל"
+      ],
+      "zeroEvents": 0
+    },
+    {
+      "startedAt": "2026-11-23T08:18:04.271Z",
+      "recent": false,
+      "events": 5,
+      "queries": [
+        "אוזניות לריצה",
+        "jbl רמקול",
+        "jbl 7",
+        "אוזניות over ear"
+      ],
+      "zeroEvents": 0
+    },
+    {
+      "startedAt": "2026-11-25T11:26:54.236Z",
+      "recent": true,
+      "events": 2,
+      "queries": [
+        "רמקולים",
+        "רמקולים קטנים לפודקאסט"
+      ],
+      "zeroEvents": 0
+    }
+  ],
+  "limitations": [
+    "Search events and browser identifiers are not unique people; a visit is split after 30 minutes without a recorded search.",
+    "Known bot/test browsers and current pinned identifiers excluded; unmarked manual tests and bots can remain.",
+    "Empty deliveredProducts is not treated as zero; only explicit zero_results is used.",
+    "Click evidence covers injected same-product results only; missing clicks are not proof of failure or abandonment.",
+    "Long queries, refinements and device compatibility do not themselves prove demand for a chatbot.",
+    "No production writes, storefront searches or model calls. Numeric identifiers and potential private query strings are redacted in saved outputs."
+  ]
+}

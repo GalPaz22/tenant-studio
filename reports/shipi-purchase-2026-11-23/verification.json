@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-23T10:25:34.955Z",
+  "checks": "passed",
+  "nativeTerms": 98,
+  "validNativeResponses": 98,
+  "zeroResultTerms": 31,
+  "matchedItemRevenue": 14171.15,
+  "nativeZeroItemRevenue": 3480,
+  "allTermAndDailyMoneyTotalsReconciled": true,
+  "deduplicatedOrders": true,
+  "noCustomerIdentifiersInReport": true,
+  "moneyUnitTests": {
+    "passed": 7,
+    "failed": 0
+  },
+  "pdf": {
+    "pages": 4,
+    "visualReview": "passed",
+    "pageNumbering": "passed",
+    "bytes": 280337,
+    "sha256": "0044042b16664e2a00db83716253f71199c3b122ef87d2019f0ef1343f6f3401"
+  }
+}

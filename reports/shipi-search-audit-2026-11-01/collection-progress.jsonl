@@ -1,0 +1,777 @@
+{
+  "window": {
+    "from": "2026-10-02T08:24:45.000Z",
+    "to": "2026-11-01T08:24:45.000Z",
+    "recentFrom": "2026-10-29T08:24:45.000Z"
+  },
+  "head": {
+    "_id": "shipi:head",
+    "kind": "head",
+    "slug": "shipi",
+    "revision": 17,
+    "digest": "1e82e218f4365071c06ba4a7",
+    "parts": 2,
+    "bytes": 8806405,
+    "rawBytes": 133891388,
+    "products": 16906,
+    "previous": "ff3f49826c2082f7d44a8f9c",
+    "publishedAt": "2026-11-01T07:12:56.911Z",
+    "publishedBy": "tenant-studio"
+  },
+  "sources": {
+    "queries": {
+      "rows": 689,
+      "truncated": false
+    },
+    "product_clicks": {
+      "rows": 561,
+      "truncated": false
+    },
+    "cart": {
+      "rows": 171,
+      "truncated": false
+    },
+    "checkout_events": {
+      "rows": 39,
+      "truncated": false
+    }
+  },
+  "totals": {
+    "searches": 689,
+    "clicks": 281,
+    "carts": 73,
+    "zero": 110,
+    "measured": 685
+  },
+  "distinctQueries": 394,
+  "top": [
+    {
+      "query": "כיסוי לגלקסי s25 אולטרה",
+      "n": 15,
+      "s": 1,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 13,
+      "carts": 0
+    },
+    {
+      "query": "מעמד לטאבלט",
+      "n": 14,
+      "s": 2,
+      "recent": 1,
+      "zero": 0,
+      "clicks": 10,
+      "carts": 4
+    },
+    {
+      "query": "מתכוונן",
+      "n": 11,
+      "s": 1,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 9,
+      "carts": 6
+    },
+    {
+      "query": "מעמד",
+      "n": 10,
+      "s": 1,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 14,
+      "carts": 3
+    },
+    {
+      "query": "כבל סמסונג",
+      "n": 10,
+      "s": 3,
+      "recent": 1,
+      "zero": 0,
+      "clicks": 8,
+      "carts": 2
+    },
+    {
+      "query": "כיסוי אייפון 17",
+      "n": 9,
+      "s": 4,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 4,
+      "carts": 2
+    },
+    {
+      "query": "מקל סלפי",
+      "n": 8,
+      "s": 2,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 10,
+      "carts": 0
+    },
+    {
+      "query": "otterbox",
+      "n": 7,
+      "s": 4,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 5,
+      "carts": 0
+    },
+    {
+      "query": "רמקול jbl",
+      "n": 7,
+      "s": 4,
+      "recent": 7,
+      "zero": 0,
+      "clicks": 2,
+      "carts": 0
+    },
+    {
+      "query": "מגן מצלמה",
+      "n": 6,
+      "s": 3,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 5,
+      "carts": 3
+    },
+    {
+      "query": "כיסוי מקורי לאייפון 15 פרו מקס",
+      "n": 6,
+      "s": 1,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 2,
+      "carts": 2
+    },
+    {
+      "query": "כבל",
+      "n": 5,
+      "s": 3,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 7,
+      "carts": 0
+    },
+    {
+      "query": "a56",
+      "n": 5,
+      "s": 2,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 4,
+      "carts": 1
+    },
+    {
+      "query": "מטען לרכב",
+      "n": 5,
+      "s": 3,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 3,
+      "carts": 1
+    },
+    {
+      "query": "בוסטר",
+      "n": 5,
+      "s": 2,
+      "recent": 1,
+      "zero": 0,
+      "clicks": 3,
+      "carts": 0
+    },
+    {
+      "query": "מעמד ואקום",
+      "n": 5,
+      "s": 5,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 1,
+      "carts": 0
+    },
+    {
+      "query": "מעמד לרכב",
+      "n": 5,
+      "s": 4,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 1,
+      "carts": 0
+    },
+    {
+      "query": "כיסוי מאגסייף 15",
+      "n": 5,
+      "s": 2,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 0,
+      "carts": 0
+    },
+    {
+      "query": "מעמד לטלפון",
+      "n": 4,
+      "s": 2,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 5,
+      "carts": 1
+    },
+    {
+      "query": "כיסוי שקוף 15",
+      "n": 4,
+      "s": 3,
+      "recent": 1,
+      "zero": 0,
+      "clicks": 3,
+      "carts": 1
+    },
+    {
+      "query": "מגן",
+      "n": 4,
+      "s": 2,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 3,
+      "carts": 4
+    },
+    {
+      "query": "ipad air",
+      "n": 4,
+      "s": 1,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 3,
+      "carts": 0
+    },
+    {
+      "query": "כיסוי אייפון 16 פרו",
+      "n": 4,
+      "s": 1,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 3,
+      "carts": 0
+    },
+    {
+      "query": "רינג",
+      "n": 4,
+      "s": 4,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 2,
+      "carts": 0
+    },
+    {
+      "query": "איירפודס",
+      "n": 4,
+      "s": 3,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 2,
+      "carts": 1
+    },
+    {
+      "query": "כיסוי שקוף 13",
+      "n": 4,
+      "s": 3,
+      "recent": 1,
+      "zero": 0,
+      "clicks": 1,
+      "carts": 0
+    },
+    {
+      "query": "כיסוי שקוף 17",
+      "n": 4,
+      "s": 3,
+      "recent": 2,
+      "zero": 0,
+      "clicks": 0,
+      "carts": 0
+    },
+    {
+      "query": "כיסוי מקלדת",
+      "n": 4,
+      "s": 3,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 0,
+      "carts": 0
+    },
+    {
+      "query": "אגום יין",
+      "n": 4,
+      "s": 4,
+      "recent": 1,
+      "zero": 1,
+      "clicks": 0,
+      "carts": 0
+    },
+    {
+      "query": "כיסוי ארנק",
+      "n": 4,
+      "s": 3,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 0,
+      "carts": 0
+    },
+    {
+      "query": "מעמד לאוטו",
+      "n": 4,
+      "s": 4,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 0,
+      "carts": 0
+    },
+    {
+      "query": "כיסוי 15",
+      "n": 4,
+      "s": 2,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 0,
+      "carts": 0
+    },
+    {
+      "query": "אייפון 15",
+      "n": 4,
+      "s": 1,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 0,
+      "carts": 0
+    },
+    {
+      "query": "jbl tour",
+      "n": 3,
+      "s": 2,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 11,
+      "carts": 0
+    },
+    {
+      "query": "מטען נייד אפל ווטש",
+      "n": 3,
+      "s": 1,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 6,
+      "carts": 0
+    },
+    {
+      "query": "jbl",
+      "n": 3,
+      "s": 2,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 3,
+      "carts": 1
+    },
+    {
+      "query": "bose",
+      "n": 3,
+      "s": 1,
+      "recent": 3,
+      "zero": 0,
+      "clicks": 3,
+      "carts": 0
+    },
+    {
+      "query": "iphone",
+      "n": 3,
+      "s": 1,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 2,
+      "carts": 0
+    },
+    {
+      "query": "כיסוי אייפון 17 פרו",
+      "n": 3,
+      "s": 2,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 2,
+      "carts": 0
+    },
+    {
+      "query": "ארנק אייפון 17",
+      "n": 3,
+      "s": 2,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 1,
+      "carts": 0
+    },
+    {
+      "query": "דיסק און קי",
+      "n": 3,
+      "s": 2,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 1,
+      "carts": 0
+    },
+    {
+      "query": "מגן s26",
+      "n": 3,
+      "s": 1,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 1,
+      "carts": 1
+    },
+    {
+      "query": "מחשב",
+      "n": 3,
+      "s": 2,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 1,
+      "carts": 0
+    },
+    {
+      "query": "sf13",
+      "n": 3,
+      "s": 1,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 1,
+      "carts": 0
+    },
+    {
+      "query": "כיסוי איירפודס",
+      "n": 3,
+      "s": 2,
+      "recent": 0,
+      "zero": 0,
+      "clicks": 1,
+      "carts": 0
+    }
+  ],
+  "recentTop": [
+    {
+      "query": "רמקול jbl",
+      "n": 7
+    },
+    {
+      "query": "bose",
+      "n": 3
+    },
+    {
+      "query": "גנרטור",
+      "n": 3
+    },
+    {
+      "query": "כבל 5 מטר",
+      "n": 3
+    },
+    {
+      "query": "כיסוי שקוף 17",
+      "n": 2
+    },
+    {
+      "query": "רמקול bose",
+      "n": 2
+    },
+    {
+      "query": "5 מטר",
+      "n": 2
+    },
+    {
+      "query": "אייפון 17 פרו 256",
+      "n": 2
+    },
+    {
+      "query": "xiaomi",
+      "n": 2
+    },
+    {
+      "query": "מעמד לטאבלט",
+      "n": 1
+    },
+    {
+      "query": "כבל סמסונג",
+      "n": 1
+    },
+    {
+      "query": "בוסטר",
+      "n": 1
+    },
+    {
+      "query": "כיסוי שקוף 15",
+      "n": 1
+    },
+    {
+      "query": "כיסוי שקוף 13",
+      "n": 1
+    },
+    {
+      "query": "אגום יין",
+      "n": 1
+    },
+    {
+      "query": "18 פרו",
+      "n": 1
+    },
+    {
+      "query": "רינג תאורה",
+      "n": 1
+    },
+    {
+      "query": "אוזניות חוטיות",
+      "n": 1
+    },
+    {
+      "query": "מטען נייד",
+      "n": 1
+    },
+    {
+      "query": "אייפון 17 פרו",
+      "n": 1
+    },
+    {
+      "query": "אדום יין",
+      "n": 1
+    },
+    {
+      "query": "כבלים",
+      "n": 1
+    },
+    {
+      "query": "פאוור באנק",
+      "n": 1
+    },
+    {
+      "query": "אייפון 18",
+      "n": 1
+    },
+    {
+      "query": "כבל שעון אפל",
+      "n": 1
+    }
+  ],
+  "telemetry": [
+    {
+      "engine": "unknown",
+      "phase": "unknown",
+      "searches": 547,
+      "zero": 110,
+      "llm": 0,
+      "cached": 0,
+      "timings": {
+        "samples": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      }
+    },
+    {
+      "engine": "shipi@10",
+      "phase": "unknown",
+      "searches": 85,
+      "zero": 0,
+      "llm": 0,
+      "cached": 0,
+      "timings": {
+        "samples": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      }
+    },
+    {
+      "engine": "shipi@11",
+      "phase": "unknown",
+      "searches": 5,
+      "zero": 0,
+      "llm": 0,
+      "cached": 0,
+      "timings": {
+        "samples": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      }
+    },
+    {
+      "engine": "shipi@12",
+      "phase": "unknown",
+      "searches": 10,
+      "zero": 0,
+      "llm": 0,
+      "cached": 0,
+      "timings": {
+        "samples": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      }
+    },
+    {
+      "engine": "shipi@13",
+      "phase": "unknown",
+      "searches": 20,
+      "zero": 0,
+      "llm": 0,
+      "cached": 0,
+      "timings": {
+        "samples": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      }
+    },
+    {
+      "engine": "shipi@13",
+      "phase": "lexical-first",
+      "searches": 4,
+      "zero": 0,
+      "llm": 0,
+      "cached": 4,
+      "timings": {
+        "samples": 4,
+        "p50": 20126,
+        "p95": 25008,
+        "max": 25008
+      }
+    },
+    {
+      "engine": "shipi@16",
+      "phase": "lexical-first",
+      "searches": 9,
+      "zero": 0,
+      "llm": 0,
+      "cached": 4,
+      "timings": {
+        "samples": 9,
+        "p50": 222,
+        "p95": 57436,
+        "max": 57436
+      }
+    },
+    {
+      "engine": "shipi@16",
+      "phase": "deep-llm",
+      "searches": 1,
+      "zero": 0,
+      "llm": 1,
+      "cached": 0,
+      "timings": {
+        "samples": 1,
+        "p50": 12184,
+        "p95": 12184,
+        "max": 12184
+      }
+    },
+    {
+      "engine": "shipi@17",
+      "phase": "lexical-first",
+      "searches": 7,
+      "zero": 0,
+      "llm": 0,
+      "cached": 1,
+      "timings": {
+        "samples": 7,
+        "p50": 20,
+        "p95": 48575,
+        "max": 48575
+      }
+    },
+    {
+      "engine": "shipi@17",
+      "phase": "deep-llm",
+      "searches": 1,
+      "zero": 0,
+      "llm": 1,
+      "cached": 0,
+      "timings": {
+        "samples": 1,
+        "p50": 3343,
+        "p95": 3343,
+        "max": 3343
+      }
+    }
+  ],
+  "perDay": [
+    {
+      "day": "2026-10-21",
+      "searches": 381,
+      "clicks": 410,
+      "carts": 132,
+      "purchases": 31
+    },
+    {
+      "day": "2026-10-22",
+      "searches": 96,
+      "clicks": 130,
+      "carts": 36,
+      "purchases": 8
+    },
+    {
+      "day": "2026-10-23",
+      "searches": 2,
+      "clicks": 0,
+      "carts": 0,
+      "purchases": 0
+    },
+    {
+      "day": "2026-10-25",
+      "searches": 18,
+      "clicks": 1,
+      "carts": 0,
+      "purchases": 0
+    },
+    {
+      "day": "2026-10-26",
+      "searches": 72,
+      "clicks": 7,
+      "carts": 0,
+      "purchases": 0
+    },
+    {
+      "day": "2026-10-27",
+      "searches": 34,
+      "clicks": 4,
+      "carts": 0,
+      "purchases": 0
+    },
+    {
+      "day": "2026-10-28",
+      "searches": 5,
+      "clicks": 0,
+      "carts": 0,
+      "purchases": 0
+    },
+    {
+      "day": "2026-10-29",
+      "searches": 42,
+      "clicks": 4,
+      "carts": 0,
+      "purchases": 0
+    },
+    {
+      "day": "2026-10-30",
+      "searches": 8,
+      "clicks": 0,
+      "carts": 0,
+      "purchases": 0
+    },
+    {
+      "day": "2026-10-31",
+      "searches": 16,
+      "clicks": 3,
+      "carts": 1,
+      "purchases": 0
+    },
+    {
+      "day": "2026-11-01",
+      "searches": 15,
+      "clicks": 2,
+      "carts": 2,
+      "purchases": 0
+    }
+  ]
+}

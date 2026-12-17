@@ -26,16 +26,17 @@ export async function productRoutes(app, options = {}) {
         if (typeof query !== "string" || query.length > 200 || !["all", "visible", "hidden"].includes(visibility) || !["all", "boosted"].includes(promotion) || !Number.isInteger(pageNumber) || pageNumber < 1 || pageNumber > 1000000)
             return reply.code(400).send({ error: "Invalid product filters" });
         const rx = new RegExp(query.trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i");
-        const search = query.trim() ? { $or: [{ name: rx }, { sku: rx }, { category: rx }, { id: rx }, ...(Number.isFinite(Number(query.trim())) ? [{ id: Number(query.trim()) }] : [])] } : {};
-        const filter = { ...search, ...(promotion === "boosted" ? { boost: { $gt: 0 } } : {}), ...(visibility === "hidden" ? { hidden: true } : visibility === "visible" ? { hidden: { $ne: true } } : {}) };
+        const search = query.trim() ? { $or: [{ name: rx }, { sku: rx }, { category: rx }, { categories: rx }, { 'categories.name': rx }, { id: rx }, ...(Number.isFinite(Number(query.trim())) ? [{ id: Number(query.trim()) }] : [])] } : {};
+        const inventory = { notInStore: { $ne: true } };
+        const filter = { ...inventory, ...search, ...(promotion === "boosted" ? { boost: { $gt: 0 } } : {}), ...(visibility === "hidden" ? { hidden: true } : visibility === "visible" ? { hidden: { $ne: true } } : {}) };
         const products = (await tenantDb(store.dbName)).collection("products");
         const [rows, total, totalAll, totalHidden] = await Promise.all([
-            products.find(filter).project({ _id: 1, id: 1, name: 1, sku: 1, price: 1, category: 1, image: 1, images: 1, hidden: 1, boost: 1, stockStatus: 1, stock_status: 1 }).sort({ _id: 1 }).skip((pageNumber - 1) * limit).limit(limit).maxTimeMS(15000).toArray(),
+            products.find(filter).project({ _id: 1, id: 1, name: 1, sku: 1, price: 1, category: 1, categories: 1, image: 1, images: 1, hidden: 1, boost: 1, stockStatus: 1, stock_status: 1 }).sort({ _id: 1 }).skip((pageNumber - 1) * limit).limit(limit).maxTimeMS(15000).toArray(),
             products.countDocuments(filter, { maxTimeMS: 15000 }),
-            products.countDocuments({}, { maxTimeMS: 15000 }),
-            products.countDocuments({ hidden: true }, { maxTimeMS: 15000 }),
+            products.countDocuments(inventory, { maxTimeMS: 15000 }),
+            products.countDocuments({ ...inventory, hidden: true }, { maxTimeMS: 15000 }),
         ]);
-        return { products: rows, total, page: pageNumber, limit, totalPages: Math.ceil(total / limit), stats: { total: totalAll, hidden: totalHidden, visible: totalAll - totalHidden } };
+        return { products: rows.map(p=>({...p,category:p.category?.length?p.category:(Array.isArray(p.categories)?p.categories:[]).map(c=>typeof c==='string'?c:c.name).filter(Boolean)})), total, page: pageNumber, limit, totalPages: Math.ceil(total / limit), stats: { total: totalAll, hidden: totalHidden, visible: totalAll - totalHidden } };
     });
     app.put("/dashboard/products/boost", async (req, reply) => {
         const { tenant } = req.query;

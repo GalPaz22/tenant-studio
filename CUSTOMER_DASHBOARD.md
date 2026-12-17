@@ -51,3 +51,52 @@ separately from persistence; interrupted turns cannot save Studio drafts.
 Run `npm test`. Coverage includes the existing Studio tests, migrated analytics
 and product tests, independent customer authentication/ownership, in-process
 streaming, stale drafts and management requests that remain pending approval.
+
+## Full WooCommerce catalog synchronization
+
+The Products panel exposes `GET/PUT /dashboard/catalog-sync` and
+`POST /dashboard/catalog-sync/run` through the same authenticated customer
+bridge. A manual request returns 202 immediately. The cloud Studio service
+executes the work even after the dashboard closes. Settings, progress, the last
+successful counts and restart-safe two-minute leases live in
+`control_plane.catalog_sync`, keyed by the authenticated store's dbName. Enable
+automatic synchronization in the panel; the default interval is 15 minutes
+(configurable from 5 minutes to a week). A failed automatic run retries after
+five minutes. No local project, open browser, WordPress cron or model is needed.
+
+The reader prefers the store's saved WooCommerce read credentials. If none are
+available, it reads the complete Store API inventory and independently compares
+every ID with the published WordPress product inventory. A filtered public feed
+fails with an instruction to connect read credentials. Every page must succeed,
+counts and IDs must match, and unexpectedly losing over half a populated catalog
+stops the run before writes. Scope is every **published parent product**,
+including out-of-stock and backorder products; draft/private products are not
+made searchable. Variation references are retained; this does not fetch each
+variation's separate inventory record.
+
+Writes are bounded bulk updates of changed source fields, preserving Mongo/native
+IDs, manual hiding/boosts, AI descriptions and embeddings. Missing products are
+marked `notInStore`, not deleted. There is no automatic AI reclassification or
+embedding regeneration. New products use the published tenant's deterministic
+rules at runtime. Source names/descriptions/specifications follow the feed.
+
+After all writes succeed, the service changes `<tenant>.semantix_module`'s
+`catalog:head` version and clears the available search cache. Updated tenant
+modules check this tiny marker every 15 seconds **on search/autocomplete
+requests**, reload only when it changes, and rebuild in the background. A
+completed dashboard run confirms database writes and invalidation publication;
+it does not assert that a live search instance has acknowledged the version.
+The old 12-hour fallback remains for writers that do not publish this marker.
+
+Release Studio, the frontend and the updated `shipi` / `tenant-b553bbf7` search
+loaders together. The frontend changes are in `semantix-front-hebrew`; live
+module copies are in `dashboard-server`. This does not disable existing legacy
+sync/plugin writers: they may still update the same catalog or perform AI work.
+The new runner detects source-field drift on its next full reconciliation.
+
+For deployment verification, the operator can inspect state using
+`node scripts/catalog-sync.mjs <dbName>` (read only). After all three services
+are released, `node scripts/catalog-sync.mjs <dbName> --enable --run` enables
+15-minute scheduling and executes the first complete run. The two stores are
+`shipi` and `woo-beautics-shop-co-il`. Settings can then be edited from the
+dashboard. This command does not deploy code or install a local timer.

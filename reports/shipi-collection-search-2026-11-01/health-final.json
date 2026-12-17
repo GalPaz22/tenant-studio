@@ -1,0 +1,29 @@
+{
+  "revision": "d307b84a7749d56033c4fca85d734e7db9cc7885",
+  "features": {
+    "querySearchLayouts": true,
+    "weeklyReviewV1": true,
+    "experimentPublication": true
+  },
+  "status": "healthy",
+  "timestamp": "2026-11-01T11:25:25.917Z",
+  "uptime": 216.875314587,
+  "services": {
+    "redis": {
+      "connected": true,
+      "client": true,
+      "ping": true,
+      "status": "healthy"
+    },
+    "mongodb": {
+      "connected": true,
+      "status": "healthy"
+    },
+    "aiModels": {
+      "circuitBreakerOpen": false,
+      "failures": 0,
+      "lastFailureTime": null,
+      "status": "operational"
+    }
+  }
+}

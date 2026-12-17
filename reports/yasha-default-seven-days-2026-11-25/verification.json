@@ -1,0 +1,52 @@
+{
+  "verified": true,
+  "api": [
+    {
+      "suffix": "?store=manoVino",
+      "reportDays": 7,
+      "defaultDays": 7
+    },
+    {
+      "suffix": "?days=30",
+      "reportDays": 30,
+      "defaultDays": 7
+    }
+  ],
+  "firstRequestUsesServerDefault": true,
+  "yashaInitialDays": 7,
+  "manualThirtyDaysPreservedOnRefresh": true,
+  "reloadRestoresSevenDays": true,
+  "adminYashaDefaultSeven": true,
+  "adminReselectRestoresDefault": true,
+  "requestRanges": [
+    null,
+    "30",
+    "30",
+    null,
+    null,
+    "30",
+    null
+  ],
+  "pageErrors": [],
+  "transport": "Authenticated local Next server; local Studio date-range fixture transport. No production authentication or writes.",
+  "unitTests": {
+    "passed": 168,
+    "failed": 0
+  },
+  "productionBuild": "passed",
+  "commit": "0ab95192bc5076a988536601a6c9b8f6aeb26358",
+  "pullRequest": "https://github.com/GalPaz22/semantix/pull/17",
+  "mergeCommit": "95d83f3c5e87421749edd02e715b033d2947bd28",
+  "previewDeployment": "success",
+  "productionDeployment": "success",
+  "production": {
+    "verifiedAt": "2026-11-25T10:13:54.604Z",
+    "url": "https://www.semantix.co.il/dashboard/client?store=yashas-wood",
+    "status": 200,
+    "yashaDefaultBundleVerified": true,
+    "unauthenticatedApiStatus": 401,
+    "mergeCommit": "95d83f3c5e87421749edd02e715b033d2947bd28",
+    "deploymentUrl": "https://vercel.com/galpaz22s-projects/semantix/9NQTEnt6RaWzTooQpJjTRy5mvyLZ",
+    "scope": "Production deployment and updated public client bundle verified; authenticated default-range behavior verified locally without creating a production session."
+  }
+}

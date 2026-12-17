@@ -1,0 +1,1 @@
+/Users/galpaz/Desktop/tenant-studio/hebrew-orthography.test.mjs

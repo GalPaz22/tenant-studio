@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-01T08:57:15.643Z",
+  "revision": 18,
+  "checks": [
+    {
+      "query": "אייפון 17 פרו 256",
+      "total": 0,
+      "returned": 0,
+      "phase": "closest-alternatives",
+      "ms": 6981,
+      "passed": true
+    },
+    {
+      "query": "סוני אוזניות קשת",
+      "total": 0,
+      "returned": 0,
+      "phase": "closest-alternatives",
+      "ms": 7137,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

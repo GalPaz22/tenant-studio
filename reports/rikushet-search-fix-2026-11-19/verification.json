@@ -1,0 +1,2166 @@
+{
+  "at": "2026-11-19T10:38:14.015Z",
+  "source": "live-catalog",
+  "base": {
+    "_id": "rikushet:head",
+    "kind": "head",
+    "slug": "rikushet",
+    "revision": 9,
+    "digest": "74162469a4b1c416c05f7866",
+    "parts": 1,
+    "bytes": 258485,
+    "rawBytes": 3133741,
+    "products": 1437,
+    "previous": "507550f82e2261280d1f8113",
+    "publishedAt": "2026-11-18T09:59:33.209Z",
+    "publishedBy": "tenant-studio"
+  },
+  "revision": 10,
+  "profile": {
+    "name": "ריקושט",
+    "domain": "rikushet.co.il",
+    "productTypes": {
+      "תיק": {
+        "categories": [
+          "תיקים",
+          "תרמילים"
+        ],
+        "queryAliases": []
+      },
+      "שק שינה": {
+        "categories": [
+          "שקי שינה"
+        ],
+        "queryAliases": [
+          "שק שינה",
+          "שקי שינה",
+          "שק\"ש"
+        ]
+      },
+      "מזרן שטח": {
+        "categories": [
+          "מזרני שטח"
+        ],
+        "queryAliases": [
+          "מזרן שטח",
+          "מזרני שטח",
+          "מזרון שטח",
+          "מזרוני שטח",
+          "פלציב"
+        ]
+      },
+      "מנעול": {
+        "categories": [
+          "מנעולים"
+        ],
+        "queryAliases": [
+          "מנעול",
+          "מנעולים",
+          "מנעול קוד"
+        ]
+      },
+      "אריזה חכמה": {
+        "categories": [
+          "אריזה חכמה"
+        ],
+        "queryAliases": [
+          "אריזה חכמה",
+          "מארז אריזה",
+          "קיוביק"
+        ]
+      },
+      "חגורת כסף": {
+        "categories": [
+          "חגורות כסף"
+        ],
+        "queryAliases": [
+          "חגורת כסף",
+          "חגורות כסף",
+          "פאוץ' כסף"
+        ]
+      },
+      "תג מזוודה": {
+        "categories": [
+          "תגי מזוודה"
+        ],
+        "queryAliases": [
+          "תג מזוודה",
+          "תגי מזוודה",
+          "תווית זיהוי"
+        ]
+      },
+      "סל כביסה": {
+        "categories": [
+          "סלי כביסה"
+        ],
+        "queryAliases": [
+          "סל כביסה",
+          "סלי כביסה",
+          "שק כביסה"
+        ]
+      },
+      "תרמיל": {
+        "categories": [],
+        "queryAliases": [
+          "תרמיל",
+          "תרמילים",
+          "תרמיל גב",
+          "תיק גב",
+          "תיקי גב",
+          "מוצ'ילה",
+          "מוצ'ילות",
+          "תיק מוצ'ילה",
+          "תיק צבא",
+          "תיקי צבא",
+          "תיק לצבא",
+          "תיק חיילים",
+          "תיק לחיילים",
+          "תיק טיולים",
+          "ילקוט",
+          "ילקוטים"
+        ]
+      },
+      "צימידן": {
+        "categories": [],
+        "queryAliases": [
+          "צימידן",
+          "צימידנים"
+        ]
+      },
+      "תיק רחצה": {
+        "categories": [],
+        "queryAliases": [
+          "תיק רחצה",
+          "תיקי רחצה"
+        ]
+      },
+      "תיק צד": {
+        "categories": [],
+        "queryAliases": [
+          "תיק צד",
+          "תיקי צד"
+        ]
+      },
+      "מזוודה": {
+        "categories": [],
+        "queryAliases": [
+          "מזוודה",
+          "מזוודות"
+        ]
+      }
+    },
+    "colors": {},
+    "finishes": {},
+    "queryAliases": {
+      "צימדן": "צימידן",
+      "צימדנים": "צימידנים",
+      "מוצילה": "מוצ'ילה",
+      "מוצילות": "מוצ'ילות",
+      "שקש": "שק שינה",
+      "שקשין": "שק שינה",
+      "מזרון": "מזרן",
+      "מזרונים": "מזרנים",
+      "מנעולי": "מנעולים",
+      "חגורות כסף": "חגורת כסף",
+      "תגי מזוודה": "תג מזוודה",
+      "סלי כביסה": "סל כביסה",
+      "טרמית": "תרמית",
+      "טרמי": "תרמי",
+      "טרמיות": "תרמיות",
+      "טרמיים": "תרמיים"
+    },
+    "semanticAliases": {
+      "לצבא": [
+        "חיילים",
+        "צבאי"
+      ],
+      "לטיולים": [
+        "מטיילים",
+        "שטח",
+        "קמפינג"
+      ],
+      "לנסיעות": [
+        "מזוודה",
+        "טיסה"
+      ],
+      "גדול": [
+        "נפח גדול",
+        "ענק"
+      ],
+      "קטן": [
+        "נפח קטן",
+        "קומפקטי"
+      ],
+      "קל": [
+        "קל משקל"
+      ],
+      "עמיד למים": [
+        "אטום למים",
+        "נגד גשם"
+      ]
+    },
+    "tagDefinitions": {
+      "עמיד למים": {
+        "definition": "מוצר שמתואר במפורש כ'אטום למים', 'עמיד בפני מים', 'דוחה מים' או 'כולל כיסוי גשם מובנה' במפרט או בתיאור שלו, או עשוי מ'בד שמשונית' או חומרים דומים הידועים בעמידותם למים. יש להוציא מוצרים שאינם מציינים במפורש עמידות למים.",
+        "queryAliases": [
+          "עמיד למים",
+          "אטום למים",
+          "נגד גשם",
+          "דוחה מים",
+          "שמשונית"
+        ]
+      },
+      "קל משקל": {
+        "definition": "מוצר שמתואר במפורש כ'קל משקל', 'קל במיוחד', 'סופר קומפקטי' או 'ULTRA LIGHT' במפרט או בתיאור שלו, או מציין משקל נמוך באופן חריג עבור קטגוריית המוצר שלו (לדוגמה, שק שינה במשקל 590 גרם). יש להוציא מוצרים שאינם מציינים במפורש קלות משקל.",
+        "queryAliases": [
+          "קל משקל",
+          "קל",
+          "קליל",
+          "קומפקטי",
+          "אולטרה לייט"
+        ]
+      },
+      "לצבא": {
+        "definition": "מוצר שמתואר במפורש כ'מתאים לחיילים', 'לצבא', 'צבאי' או 'למתגייסים' במפרט או בתיאור שלו.",
+        "queryAliases": [
+          "לצבא",
+          "צבאי",
+          "חיילים",
+          "מתגייסים"
+        ]
+      },
+      "לטיולים": {
+        "definition": "מוצר שמתואר במפורש כ'מתאים למטיילים', 'לטיולים', 'לשטח' או 'לקמפינג' במפרט או בתיאור שלו.",
+        "queryAliases": [
+          "לטיולים",
+          "מטיילים",
+          "שטח",
+          "קמפינג"
+        ]
+      },
+      "עם גלגלים": {
+        "definition": "מוצר שמתואר במפורש כ'בעל גלגלים' או 'עם גלגלים' במפרט או בתיאור שלו.",
+        "queryAliases": [
+          "עם גלגלים",
+          "גלגלים"
+        ]
+      },
+      "עם תא לטאבלט": {
+        "definition": "מוצר שמתואר במפורש כ'תא לטאבלט' במפרט או בתיאור שלו.",
+        "queryAliases": [
+          "תא לטאבלט",
+          "כיס לטאבלט"
+        ]
+      },
+      "עם מערכת גב מאווררת": {
+        "definition": "מוצר שמתואר במפורש כ'מערכת גב מאווררת', 'מערכת גב Air System' או 'גב מרופד ומאוורר' במפרט או בתיאור שלו.",
+        "queryAliases": [
+          "מערכת גב מאווררת",
+          "גב מאוורר",
+          "Air System"
+        ]
+      },
+      "תקן TSA": {
+        "definition": "מוצר שמתואר במפורש כ'מותאם לתקן TSA', 'מאושר TSA' או 'Travel Sentry' במפרט או בתיאור שלו.",
+        "queryAliases": [
+          "תקן TSA",
+          "TSA",
+          "Travel Sentry"
+        ]
+      }
+    },
+    "badgeCandidates": {},
+    "badgeRules": [],
+    "indexFields": [
+      "name",
+      "id",
+      "categories",
+      "tags",
+      "colors",
+      "finishes",
+      "productType",
+      "price",
+      "stockStatus",
+      "hidden"
+    ],
+    "pipeline": {
+      "maxCandidates": 100,
+      "lightweightRouter": false,
+      "pageSize": 24,
+      "expansion": "sparse",
+      "expandBelow": 8
+    },
+    "scopedAliases": [
+      {
+        "id": "alias-5f85fdbac79ded76",
+        "term": "תרמוס",
+        "productIds": [
+          "16405300075",
+          "16405300079",
+          "16405300080"
+        ],
+        "mode": "only"
+      },
+      {
+        "id": "alias-57235263e467b59f",
+        "term": "טרמוס",
+        "productIds": [
+          "16405300075",
+          "16405300079",
+          "16405300080"
+        ],
+        "mode": "only"
+      },
+      {
+        "id": "alias-a655416396ac4cd0",
+        "term": "מוצילה",
+        "productIds": [
+          "10501800068",
+          "CH10044_001",
+          "CH10044_40",
+          "CH10046_001",
+          "CH10046_050",
+          "CH10047_001",
+          "CH10048_001",
+          "CH10052_050",
+          "CH10001_001",
+          "CH10002_001",
+          "CH10004_001",
+          "JWA65417_013",
+          "1801090_502",
+          "1801090_050",
+          "1801091_001",
+          "1801091_020",
+          "1801091_050",
+          "1801092_055",
+          "10501800058",
+          "10510801501",
+          "10510801725",
+          "KGN1_050",
+          "10501800053"
+        ],
+        "mode": "only"
+      }
+    ],
+    "hooks": {
+      "transformProduct": {
+        "code": "function rikushetBaseTransformProduct(product, ctx) {\n  const title = product.title || '';\n  const tags = Array.isArray(product.tags) ? [...product.tags] : [];\n  const add = t => { if (t && !tags.includes(t)) tags.push(t); };\n  if (/osprey|velocity|kestrel|aether|atmos|kyte|sirrus|מוצ׳ילה|מוצילה/i.test(title)) { add('מוצילה'); add('מוצ׳ילה'); }\n  // The brand as the store prints it on its cards, plus the spellings shoppers type.\n  const brand = String(product.brand || '').replace(/[’']/g, '').trim();\n  if (brand) {\n    add(brand);\n    const b = brand.toLowerCase();\n    const aliases = [\n      [/wolfskin|וולפסקין/, ['jack wolfskin', 'ג׳ק וולפסקין']],\n      [/hydroflask|hydro flask/, ['hydro flask', 'hydroflask', 'הידרו פלאסק']],\n      [/קסיו|casio/, ['casio', 'קסיו']],\n      [/ג.?י שוק|g.?shock/, ['g shock', 'g-shock', 'gshock', 'ג׳י שוק']],\n      [/לדרמן|leatherman/, ['leatherman', 'לדרמן']],\n      [/בלנדסטון|blundstone/, ['blundstone', 'בלנדסטון']],\n      [/טבע נאות|teva/, ['teva', 'טבע נאות']],\n      [/columbia/, ['columbia', 'קולומביה']],\n      [/north face/, ['the north face', 'north face', 'נורת׳ פייס']],\n      [/^outdoor/, ['outdoor', 'outdoor revolution']],\n      [/go nature/, ['go nature', 'גו נייצ׳ר']],\n      [/redback|רדבק/, ['redback', 'רדבק']],\n      [/hoka/, ['hoka', 'הוקה']],\n      [/salomon/, ['salomon', 'סלומון']],\n      [/osprey/, ['osprey', 'אוספרי']],\n      [/deuter/, ['deuter', 'דויטר']],\n      [/שרש|source/, ['source', 'שרש']]\n    ];\n    for (const [rx, names] of aliases) if (rx.test(b)) names.forEach(add);\n  }\n  // Words shoppers type that the titles do not hold (live queries 14.11).\n  const words = [\n    [/בקבוק|בקבוקר|שלוקר|מערכת שתי|camelbak|hydro ?flask/i, ['מימיה', 'מימייה', 'מימיות', 'מימיה צבאית']],\n    [/מיתר|פרקורד|paracord/i, ['חבל', 'חבלים', 'פרקורד', 'paracord', 'מיתר צניחה']],\n    [/סכין|אולר/, ['סכין', 'סכינים']],\n    [/כובע גרב|beanie/i, ['מצנפת', 'מצנפות']],\n    [/גז פלפל|תרסיס פלפל|משגר פלפל|guardian angel/i, ['גז פלפל', 'ספריי פלפל', 'גז מדמיע']],\n    [/\bled\b/i, ['לד']],\n    [/לואה|lowa/i, ['lowa', 'לואה']],\n    [/north face/i, ['northface', 'the north face', 'נורת׳ פייס']]\n  ];\n  for (const [rx, names] of words) if (rx.test(title) || rx.test(brand)) names.forEach(add);\n  return { ...product, tags };\n}\nfunction rikushetIsThermalWear(product){\n const t=String(product.title||product.name||'').toLowerCase();\n return /חולצ|גופיי|מכנס|גטקס|גרב|מעיל|כובע|כפפ|בלקלאוו|חם צוואר|ביגוד/.test(t)&&/(^|[^א-תa-z])[תט]רמי(?:ת|ות|ים)?(?=$|[^א-תa-z])|תרמולייט|thermal|thermolite/i.test(t);\n}\nfunction rikushetThermalVocabulary(product){\n if(!rikushetIsThermalWear(product))return product;\n const tags=Array.isArray(product.tags)?[...product.tags]:[],add=t=>{if(!tags.includes(t))tags.push(t);};\n for(const t of ['תרמי','תרמית','תרמיים','תרמיות','טרמי','ביגוד תרמי'])add(t);\n const title=String(product.title||product.name||'');\n if(/נשים|יוניסקס|יונסיקס|unisex/i.test(title))for(const t of ['נשים','לנשים'])add(t);\n if(/גברים|יוניסקס|יונסיקס|unisex/i.test(title))for(const t of ['גברים','לגברים'])add(t);\n return {...product,tags};\n}\nfunction transformProduct(product, ctx) { return rikushetThermalVocabulary(rikushetBaseTransformProduct(product, ctx)); }",
+        "note": "מילות חיפוש תרמי/תרמית וקהל מפורש בכותרת, רק לביגוד תרמי אמיתי",
+        "updatedAt": "2026-11-19T10:38:13.847Z"
+      },
+      "rerank": {
+        "code": "function previousRerank(matches, query, ctx) {\n  const q = ctx.normalize(query);\n  let order = matches;\n  if (q.includes('מוציל')) {\n    const isBrandOrMochila = (item) => {\n      const t = (item.title || '').toLowerCase();\n      return t.includes('osprey') || t.includes('velocity') || t.includes('מוצ׳ילה') || t.includes('מוצילה');\n    };\n    const isArmy = (item) => {\n      const t = (item.title || '');\n      return t.includes('צבא') || t.includes('חייל') || t.includes('חיילים') || t.includes('טקטי');\n    };\n    const brandMochilas = [], others = [], army = [];\n    for (const m of matches) {\n      if (isBrandOrMochila(m)) brandMochilas.push(m);\n      else if (isArmy(m)) army.push(m);\n      else others.push(m);\n    }\n    order = [...brandMochilas, ...others, ...army];\n  }\n  const after = (test) => { const a = [], b = []; for (const m of order) (test(m) ? b : a).push(m); order = [...a, ...b]; };\n  // Shoes before shoe care, unless the shopper asks for the care.\n  if (/נעל/.test(q) && !/משח|מברש|שרוכ|ספוג/.test(q)) after(m => /משחת נעל|מברשת נעל|שרוכי נעל|לנעליים/.test(m.title || ''));\n  // Rope before sapper tape (חבלה).\n  if (/(^|s)חבל(ים)?(s|$)/.test(q)) after(m => /חבלה/.test(m.title || ''));\n  // With nothing to match, the catalog's first products (travel bags, a luggage scale) came back as filler.\n  if (!/נסיע|מזווד|טרולי|צימידן|תיק|משקל|duffel|travel|luggage|טיול|חו.?ל/.test(q)) {\n    const filler = new Set(['10101800010', '10101800003', '10101800004', 'LILO121_020', '01800000001', '10101800001']);\n    order = order.filter(m => !filler.has(String(m.id)));\n  }\n  // One card per product: the store's colours and sizes of one product share its title.\n  const seen = new Set(), ids = [];\n  for (const m of order) {\n    const t = String(m.title || '').replace(/\\s+/g, ' ').trim().toLowerCase();\n    if (t && seen.has(t)) continue;\n    seen.add(t);\n    ids.push(m.id);\n  }\n  return ids;\n}\nfunction rikushetAccept(product,query){\n const q=String(query||'').toLowerCase().replace(/[׳״’'\"`]/g,'').replace(/\\s+/g,' ').trim();\n const title=String(product.title||product.name||'').toLowerCase();\n const brand=String(product.brand||'').toLowerCase();\n if (/(שקי[תו]|שקיות|כרית|כריות|שק|פד|פדים|מחממי|מחמם|warmer|warmers)/.test(q)&&/חימ|חמום|חימום|ידיים|רגליים|hand.?warm|foot.?warm|heat.?pack/.test(q)) {\n  if (!/שקית|שקיות|כרית|כריות|פד|מחמ[םי]|warmer|heat.?pack/.test(title)||!/חימ|חימום|חמום|ידיים|רגליים|warm|heat/.test(title)) return false;\n }\n if (/(^|\\s)(דרגה|דרגות)(\\s|$)/.test(q)&&!/(^|\\s)(דרגה|דרגות)(\\s|$)|rank insignia|rank badge/.test(title)) return false;\n if (/^(צופים|מדים לצופים|מדי צופים|חולצת צופים|מכנסי צופים)$/.test(q)&&!(/צופ/.test(title)||/חאקי/.test(title)&&/חולצ|מכנס|מדים|מדי /.test(title))) return false;\n if (/(^|\\s)(lowa|לואה)(\\s|$)/.test(q)&&!/תיק|תרמיל/.test(q)&&!(/lowa|לואה/.test(brand+' '+title)&&/נעל|מגף|boot|shoe/.test(title))) return false;\n return true;\n}\nfunction rikushetSearchBaseRerank(matches, query, ctx) { return previousRerank(matches.filter(p => rikushetAccept(p, query)), query, ctx); }\nfunction rikushetIsThermalWear(product){\n const t=String(product.title||product.name||'').toLowerCase();\n return /חולצ|גופיי|מכנס|גטקס|גרב|מעיל|כובע|כפפ|בלקלאוו|חם צוואר|ביגוד/.test(t)&&/(^|[^א-תa-z])[תט]רמי(?:ת|ות|ים)?(?=$|[^א-תa-z])|תרמולייט|thermal|thermolite/i.test(t);\n}\nfunction rikushetThermalOrder(matches,query){\n const q=String(query||'').toLowerCase().replace(/[׳״’'\"`]/g,'').replace(/\\s+/g,' ').trim();\n const thermal=/(^|\\s)[תט]רמי(?:ת|ות|ים)?(?=$|\\s)/.test(q);\n if(thermal){\n  const shirt=/חולצ|גופיי/.test(q),pants=/מכנס|גטקס/.test(q),socks=/גרב/.test(q),bottle=/בקבוק/.test(q);\n  if(shirt||pants||socks||bottle)matches=matches.filter(p=>{const t=String(p.title||p.name||'');return bottle&&/בקבוק/.test(t)||rikushetIsThermalWear(p)&&(shirt&&/חולצ|גופיי/.test(t)||pants&&/מכנס|גטקס/.test(t)||socks&&/גרב/.test(t));});\n }\n // Audience / clothing requests need an actual thermal garment. A backpack is not thermal wear (תרמיל ≠ תרמי).\n if(thermal&&/ביגוד|(^|\\s)ל?נשים(?=$|\\s)|(^|\\s)ל?גברים(?=$|\\s)/.test(q)&&!/בקבוק|תרמוס|טרמוס|כוס|מימיה|מימייה/.test(q))matches=matches.filter(rikushetIsThermalWear);\n const broad=q.replace(/(^|\\s)ל?(?:נשים|גברים)(?=$|\\s)/g,' ').replace(/\\s+/g,' ').trim();\n if(!/^(?:ביגוד\\s+)?[תט]רמי(?:ת|ות|ים)?$/.test(broad))return matches;\n const shirts=[],pants=[],socks=[],otherWear=[],other=[];\n for(const p of matches){\n  const t=String(p.title||p.name||'');\n  if(/חולצ|גופיי/.test(t)&&/[תט]רמי|תרמולייט|thermal|thermolite/i.test(t))shirts.push(p);\n  else if(/מכנס|גטקס/.test(t)&&/[תט]רמי|תרמולייט|thermal|thermolite/i.test(t))pants.push(p);\n  else if(/גרב/.test(t)&&/[תט]רמי|תרמולייט|thermal|thermolite/i.test(t))socks.push(p);\n  else if(/כובע|כפפ|בלקלאוו|חם צוואר|ביגוד/.test(t)&&/[תט]רמי|תרמולייט|thermal|thermolite/i.test(t))otherWear.push(p);\n  else other.push(p);\n }\n const first=[];\n for(let i=0;i<Math.max(shirts.length,pants.length,socks.length);i++)for(const list of [shirts,pants,socks])if(list[i])first.push(list[i]);\n return [...first,...otherWear,...other];\n}\nfunction rerank(matches, query, ctx) { const ids = rikushetSearchBaseRerank(matches, query, ctx); const byId = new Map(matches.map(p => [String(p.id), p])); return rikushetThermalOrder(ids.map(id => byId.get(String(id))).filter(Boolean), query).map(p => p.id); }",
+        "note": "תרמי כללי: גיוון ביגוד לפני מכלי שתייה; בקשת ביגוד תרמי אינה תרמיל או פליז",
+        "updatedAt": "2026-11-19T10:38:13.847Z"
+      },
+      "rewriteQuery": {
+        "code": "function rewriteQuery(query, ctx) {\n  const q = String(query || '').trim();\n  if (/^(גז|ספריי|ספרי|תרסיס|מרסס) ?פלפל$/.test(q)) return 'ספריי פלפל';\n  return query;\n}",
+        "note": "גז פלפל → ספריי פלפל",
+        "updatedAt": "2026-11-14T21:31:32.143Z"
+      }
+    },
+    "hookData": {
+      "rikushetSearchRules": {
+        "strictAlternatives": true,
+        "version": "2026-11-19",
+        "thermalClothingFirst": true,
+        "fastLiteralSearch": true
+      }
+    }
+  },
+  "checks": [
+    {
+      "query": "תרמי",
+      "total": 38,
+      "ms": 8,
+      "status": "matched",
+      "phase": "lexical",
+      "llmUsed": false,
+      "top": [
+        {
+          "id": "1774700_001",
+          "title": "חולצה תרמית | EASY WARM | יוניסקס"
+        },
+        {
+          "id": "4774600_001",
+          "title": "מכנס תרמי | EASY WARM | יוניסקס"
+        },
+        {
+          "id": "NM1639_010",
+          "title": "גרב קומנדו | תרמולייט"
+        },
+        {
+          "id": "DS02_001",
+          "title": "חולצה תרמית Olympus | יוניסקס"
+        },
+        {
+          "id": "A1509P_001",
+          "title": "מכנס תרמי ספורטיבי | מנדף זיעה"
+        },
+        {
+          "id": "NM5050_001",
+          "title": "גרבי coolmax תרמולייט"
+        },
+        {
+          "id": "ds023_041",
+          "title": "חולצה תרמית יוניסקס | Snowy Olympus"
+        },
+        {
+          "id": "DS03_001",
+          "title": "מכנס תרמי | OLIMPUS"
+        },
+        {
+          "id": "DS10004_001",
+          "title": "חולצה תרמית | Lapland | יוניסקס"
+        },
+        {
+          "id": "KG20712_001",
+          "title": "מכנס תרמי | X-WARM"
+        },
+        {
+          "id": "JW1808682_013",
+          "title": "חולצה תרמית | Sky Thermal"
+        },
+        {
+          "id": "NM10007_001",
+          "title": "מכנס תרמי גברים | SEAMLESS BASE LAYER"
+        }
+      ],
+      "ids": [
+        "1774700_001",
+        "4774600_001",
+        "NM1639_010",
+        "DS02_001",
+        "A1509P_001",
+        "NM5050_001",
+        "ds023_041",
+        "DS03_001",
+        "DS10004_001",
+        "KG20712_001",
+        "JW1808682_013",
+        "NM10007_001",
+        "KG15200_041",
+        "NM10460_001",
+        "NG02_041",
+        "NM13_001",
+        "NM10006_001",
+        "NM14_001",
+        "NM10366_041",
+        "NM1699_001",
+        "NM10404_041",
+        "NM10461_001",
+        "NM11_001",
+        "NM12_001",
+        "NM1701_001",
+        "NM1702_001",
+        "NM10330_001",
+        "OT10016_055",
+        "VL10062_040",
+        "VL10103_031",
+        "17208100002",
+        "17208100003",
+        "DS10041_001",
+        "JWA60330_001",
+        "JWA65237_051",
+        "JWA65299_001",
+        "KG10297_001",
+        "KG1207_001"
+      ]
+    },
+    {
+      "query": "טרמי",
+      "total": 38,
+      "ms": 2,
+      "status": "matched",
+      "phase": "lexical",
+      "llmUsed": false,
+      "top": [
+        {
+          "id": "1774700_001",
+          "title": "חולצה תרמית | EASY WARM | יוניסקס"
+        },
+        {
+          "id": "4774600_001",
+          "title": "מכנס תרמי | EASY WARM | יוניסקס"
+        },
+        {
+          "id": "NM1639_010",
+          "title": "גרב קומנדו | תרמולייט"
+        },
+        {
+          "id": "DS02_001",
+          "title": "חולצה תרמית Olympus | יוניסקס"
+        },
+        {
+          "id": "A1509P_001",
+          "title": "מכנס תרמי ספורטיבי | מנדף זיעה"
+        },
+        {
+          "id": "NM5050_001",
+          "title": "גרבי coolmax תרמולייט"
+        },
+        {
+          "id": "ds023_041",
+          "title": "חולצה תרמית יוניסקס | Snowy Olympus"
+        },
+        {
+          "id": "DS03_001",
+          "title": "מכנס תרמי | OLIMPUS"
+        },
+        {
+          "id": "DS10004_001",
+          "title": "חולצה תרמית | Lapland | יוניסקס"
+        },
+        {
+          "id": "KG20712_001",
+          "title": "מכנס תרמי | X-WARM"
+        },
+        {
+          "id": "JW1808682_013",
+          "title": "חולצה תרמית | Sky Thermal"
+        },
+        {
+          "id": "NM10007_001",
+          "title": "מכנס תרמי גברים | SEAMLESS BASE LAYER"
+        }
+      ],
+      "ids": [
+        "1774700_001",
+        "4774600_001",
+        "NM1639_010",
+        "DS02_001",
+        "A1509P_001",
+        "NM5050_001",
+        "ds023_041",
+        "DS03_001",
+        "DS10004_001",
+        "KG20712_001",
+        "JW1808682_013",
+        "NM10007_001",
+        "KG15200_041",
+        "NM10460_001",
+        "NG02_041",
+        "NM13_001",
+        "NM10006_001",
+        "NM14_001",
+        "NM10366_041",
+        "NM1699_001",
+        "NM10404_041",
+        "NM10461_001",
+        "NM11_001",
+        "NM12_001",
+        "NM1701_001",
+        "NM1702_001",
+        "NM10330_001",
+        "OT10016_055",
+        "VL10062_040",
+        "VL10103_031",
+        "17208100002",
+        "17208100003",
+        "DS10041_001",
+        "JWA60330_001",
+        "JWA65237_051",
+        "JWA65299_001",
+        "KG10297_001",
+        "KG1207_001"
+      ]
+    },
+    {
+      "query": "שעון",
+      "total": 32,
+      "ms": 1,
+      "status": "matched",
+      "phase": "lexical",
+      "llmUsed": false,
+      "top": [
+        {
+          "id": "20205300241",
+          "title": "שעון יד ג׳י שוק | DW-9052-2"
+        },
+        {
+          "id": "20205300298",
+          "title": "שעון קסיו | LA670WA-7"
+        },
+        {
+          "id": "20205300649",
+          "title": "שעון קסיו | W800-1A"
+        },
+        {
+          "id": "20205300995",
+          "title": "שעון ג׳י שוק | GD100-1A"
+        },
+        {
+          "id": "20205301066",
+          "title": "שעון | Casio Vintage | A168WA-1"
+        },
+        {
+          "id": "20205301170",
+          "title": "שעון קסיו | F200W-9A"
+        },
+        {
+          "id": "20205301174",
+          "title": "שעון | Casio Standard | F-201WA-9A"
+        },
+        {
+          "id": "20205301175",
+          "title": "שעון קסיו |F91W-1"
+        },
+        {
+          "id": "20205301184",
+          "title": "שעון קסיו | LA670WA-1"
+        },
+        {
+          "id": "20205301186",
+          "title": "שעון קסיו |LA670WGA-1"
+        },
+        {
+          "id": "20205301189",
+          "title": "שעון קסיו | LA670WGA-9D"
+        },
+        {
+          "id": "20205301299",
+          "title": "שעון | Casio Standard | MW-59-1B"
+        }
+      ],
+      "ids": [
+        "20205300241",
+        "20205300298",
+        "20205300649",
+        "20205300995",
+        "20205301066",
+        "20205301170",
+        "20205301174",
+        "20205301175",
+        "20205301184",
+        "20205301186",
+        "20205301189",
+        "20205301299",
+        "20205301395",
+        "20205301842",
+        "20205301886",
+        "20205301936",
+        "20205301962",
+        "20205302038",
+        "20205302110",
+        "20205302209",
+        "20205302219",
+        "20205302220",
+        "20205302297",
+        "20205302399",
+        "20205302441",
+        "20205302672",
+        "20205302677",
+        "20205302685",
+        "20205302689",
+        "20205302693",
+        "ti100640_010",
+        "TI10492_071"
+      ]
+    },
+    {
+      "query": "טבע נאות",
+      "total": 13,
+      "ms": 1,
+      "status": "matched",
+      "phase": "lexical",
+      "llmUsed": false,
+      "top": [
+        {
+          "id": "TN04_801",
+          "title": "טבע נאות | שחר | נשים"
+        },
+        {
+          "id": "TN07_801",
+          "title": "טבע נאות | שחר | גברים"
+        },
+        {
+          "id": "TN08_001",
+          "title": "טבע נאות | אביב | גברים"
+        },
+        {
+          "id": "TN09_001",
+          "title": "טבע נאות | אביב | נשים"
+        },
+        {
+          "id": "TN17_010",
+          "title": "טבע נאות | נועם | נערים"
+        },
+        {
+          "id": "TN29_011",
+          "title": "טבע נאות | עומר | נשים"
+        },
+        {
+          "id": "TN31_054",
+          "title": "טבע נאות | שחר ויגן | נשים"
+        },
+        {
+          "id": "TN32_031",
+          "title": "טבע נאות | EVA שחר | יוניסקס"
+        },
+        {
+          "id": "IL10038_002",
+          "title": "סנדלי נשים | Hurricane XLT 2 | מבית Teva"
+        },
+        {
+          "id": "IL10044_001",
+          "title": "סנדלי נשים | Winsted | מבית Teva"
+        },
+        {
+          "id": "KG10711_041",
+          "title": "סנדלי גברים | TEVA HURRICANE XLT 2 BLACK"
+        },
+        {
+          "id": "KG10715_001",
+          "title": "סנדל גברים"
+        }
+      ],
+      "ids": [
+        "TN04_801",
+        "TN07_801",
+        "TN08_001",
+        "TN09_001",
+        "TN17_010",
+        "TN29_011",
+        "TN31_054",
+        "TN32_031",
+        "IL10038_002",
+        "IL10044_001",
+        "KG10711_041",
+        "KG10715_001",
+        "TN23_059"
+      ]
+    },
+    {
+      "query": "שק שינה",
+      "total": 9,
+      "ms": 1,
+      "status": "matched",
+      "phase": "lexical",
+      "llmUsed": false,
+      "top": [
+        {
+          "id": "12001800009",
+          "title": "שק שינה טייני"
+        },
+        {
+          "id": "12010800013",
+          "title": "שק שינה מומיה | Sasta"
+        },
+        {
+          "id": "12014100003",
+          "title": "שק שינה מעלות נוחות ’0’ צלסיוס | MUMMY 180 | שמאל"
+        },
+        {
+          "id": "12105200013",
+          "title": "Deuter Dreamlite 500 שק שינה"
+        },
+        {
+          "id": "12110800001",
+          "title": "שק שינה | Valley"
+        },
+        {
+          "id": "12114100008",
+          "title": "שק שינה שמאל 5 מעלות | GN MUMMY light"
+        },
+        {
+          "id": "12114100009",
+          "title": "שק שינה ימין | GN MUMMY light"
+        },
+        {
+          "id": "12115200011",
+          "title": "שק שינה 12 מעלות | DRAGONFLY MICRO"
+        },
+        {
+          "id": "12158800015",
+          "title": "שק שינה | שמאל |DS VORAS"
+        }
+      ],
+      "ids": [
+        "12001800009",
+        "12010800013",
+        "12014100003",
+        "12105200013",
+        "12110800001",
+        "12114100008",
+        "12114100009",
+        "12115200011",
+        "12158800015"
+      ]
+    },
+    {
+      "query": "חולצה תרמית",
+      "total": 14,
+      "ms": 1,
+      "status": "matched",
+      "phase": "lexical",
+      "llmUsed": false,
+      "top": [
+        {
+          "id": "KG15200_041",
+          "title": "חולצה תרמית"
+        },
+        {
+          "id": "1774700_001",
+          "title": "חולצה תרמית | EASY WARM | יוניסקס"
+        },
+        {
+          "id": "DS02_001",
+          "title": "חולצה תרמית Olympus | יוניסקס"
+        },
+        {
+          "id": "ds023_041",
+          "title": "חולצה תרמית יוניסקס | Snowy Olympus"
+        },
+        {
+          "id": "DS10004_001",
+          "title": "חולצה תרמית | Lapland | יוניסקס"
+        },
+        {
+          "id": "JW1808682_013",
+          "title": "חולצה תרמית | Sky Thermal"
+        },
+        {
+          "id": "NM10006_001",
+          "title": "חולצה תרמית | DESERT SNOW PRO"
+        },
+        {
+          "id": "NM10404_041",
+          "title": "חולצה תרמית יוניסקס | חימום ונוחות מושלמת לכל תנאי מזג האוויר"
+        },
+        {
+          "id": "NM10461_001",
+          "title": "חולצה תרמית | יונסיקס | SILVER IONS"
+        },
+        {
+          "id": "NM11_001",
+          "title": "חולצה תרמית גברים | ACTION"
+        },
+        {
+          "id": "NM12_001",
+          "title": "חולצה תרמית נשים | ACTION"
+        },
+        {
+          "id": "NM1701_001",
+          "title": "חולצה תרמית נשים | DS PRO"
+        }
+      ],
+      "ids": [
+        "KG15200_041",
+        "1774700_001",
+        "DS02_001",
+        "ds023_041",
+        "DS10004_001",
+        "JW1808682_013",
+        "NM10006_001",
+        "NM10404_041",
+        "NM10461_001",
+        "NM11_001",
+        "NM12_001",
+        "NM1701_001",
+        "NM1702_001",
+        "NG02_041"
+      ]
+    },
+    {
+      "query": "מכנס תרמי",
+      "total": 9,
+      "ms": 1,
+      "status": "matched",
+      "phase": "lexical",
+      "llmUsed": false,
+      "top": [
+        {
+          "id": "4774600_001",
+          "title": "מכנס תרמי | EASY WARM | יוניסקס"
+        },
+        {
+          "id": "A1509P_001",
+          "title": "מכנס תרמי ספורטיבי | מנדף זיעה"
+        },
+        {
+          "id": "DS03_001",
+          "title": "מכנס תרמי | OLIMPUS"
+        },
+        {
+          "id": "KG20712_001",
+          "title": "מכנס תרמי | X-WARM"
+        },
+        {
+          "id": "NM10007_001",
+          "title": "מכנס תרמי גברים | SEAMLESS BASE LAYER"
+        },
+        {
+          "id": "NM10460_001",
+          "title": "מכנס תרמי | יונסיקס | SILVER IONS"
+        },
+        {
+          "id": "NM13_001",
+          "title": "מכנס תרמי גברים | ACTION PYRENEES"
+        },
+        {
+          "id": "NM14_001",
+          "title": "מכנס תרמי PYRENEES | נשים"
+        },
+        {
+          "id": "NM1699_001",
+          "title": "מכנס תרמי גברים | DS PRO"
+        }
+      ],
+      "ids": [
+        "4774600_001",
+        "A1509P_001",
+        "DS03_001",
+        "KG20712_001",
+        "NM10007_001",
+        "NM10460_001",
+        "NM13_001",
+        "NM14_001",
+        "NM1699_001"
+      ]
+    },
+    {
+      "query": "גרביים",
+      "total": 10,
+      "ms": 0,
+      "status": "matched",
+      "phase": "lexical",
+      "llmUsed": false,
+      "top": [
+        {
+          "id": "NM1655_050",
+          "title": "מארז 2 זוגות גרביים למטיילים"
+        },
+        {
+          "id": "NMY9835_010",
+          "title": "גרביים לחיילים מידה גדולה | אנטי בקטריאלי | 48-50"
+        },
+        {
+          "id": "NM10459_010",
+          "title": "2 זוגות | גרבי קולמקס MULTIFUNCTION | אנטי-מיקרוביאלי"
+        },
+        {
+          "id": "NM106_010",
+          "title": "גרבי קומנדו | קופרון | סיב נחושת | אנטי בקטריאליות"
+        },
+        {
+          "id": "NM1637_010",
+          "title": "גרבי קומנדו | קולמקס | מנדף"
+        },
+        {
+          "id": "NM1639_010",
+          "title": "גרב קומנדו | תרמולייט"
+        },
+        {
+          "id": "NM30_010",
+          "title": "גרב ULTRA PRO"
+        },
+        {
+          "id": "NM5050_001",
+          "title": "גרבי coolmax תרמולייט"
+        },
+        {
+          "id": "NM10439_010",
+          "title": "מארז 5 זוגות גרבי לחייל ולחיילת | אנטי בקטריאלי"
+        },
+        {
+          "id": "NM1658_001",
+          "title": "גרב פרימיום למטיילים"
+        }
+      ],
+      "ids": [
+        "NM1655_050",
+        "NMY9835_010",
+        "NM10459_010",
+        "NM106_010",
+        "NM1637_010",
+        "NM1639_010",
+        "NM30_010",
+        "NM5050_001",
+        "NM10439_010",
+        "NM1658_001"
+      ]
+    },
+    {
+      "query": "כפפות",
+      "total": 20,
+      "ms": 1,
+      "status": "matched",
+      "phase": "lexical",
+      "llmUsed": false,
+      "top": [
+        {
+          "id": "24504600066",
+          "title": "כפפות האבי ווייט סקרינטאפ M שחור 801805"
+        },
+        {
+          "id": "ds10066_001",
+          "title": "כפפות אופנתיות Gloves Black"
+        },
+        {
+          "id": "ds10066_021",
+          "title": "כפפות אופנתיות Gloves Bordo"
+        },
+        {
+          "id": "ds10066_043",
+          "title": "כפפות אופנתיות Gloves Khaki"
+        },
+        {
+          "id": "ds10066_050",
+          "title": "כפפות אופנתיות Gloves Blue"
+        },
+        {
+          "id": "GKNM03_001",
+          "title": "כפפות טאצ׳"
+        },
+        {
+          "id": "GKNM04_001",
+          "title": "כפפות פליז טאץ"
+        },
+        {
+          "id": "JW1901086_001",
+          "title": "כפפות | Highloft"
+        },
+        {
+          "id": "JW1910791_001",
+          "title": "כפפות | Allrounder"
+        },
+        {
+          "id": "RS10036_997",
+          "title": "כפפות להרמת משקולות ספנקדס + ריפוד"
+        },
+        {
+          "id": "RS10041_001",
+          "title": "כפפות להרמת משקולות דגם 5702 מרופד + לולאת אצבע"
+        },
+        {
+          "id": "RS10042_001",
+          "title": "כפפות להרמת משקולות - נשים FITNESS GLOVES"
+        }
+      ],
+      "ids": [
+        "24504600066",
+        "ds10066_001",
+        "ds10066_021",
+        "ds10066_043",
+        "ds10066_050",
+        "GKNM03_001",
+        "GKNM04_001",
+        "JW1901086_001",
+        "JW1910791_001",
+        "RS10036_997",
+        "RS10041_001",
+        "RS10042_001",
+        "SY10031_001",
+        "SY10060_001",
+        "sy10095_001",
+        "T93M5G_001",
+        "TS10072_001",
+        "VF10449_013",
+        "vf11388_001",
+        "18558800009"
+      ]
+    },
+    {
+      "query": "לדרמן",
+      "total": 10,
+      "ms": 1,
+      "status": "matched",
+      "phase": "lexical",
+      "llmUsed": false,
+      "top": [
+        {
+          "id": "18605300008",
+          "title": "אולר לדרמן | RAPTOR רפטור"
+        },
+        {
+          "id": "18605300076",
+          "title": "אולר לדרמן מושחם | REBAR"
+        },
+        {
+          "id": "18605300099",
+          "title": "אולר לדרמן מושחם | SURGE"
+        },
+        {
+          "id": "18605300100",
+          "title": "אולר לדרמן | SURGE"
+        },
+        {
+          "id": "18605300106",
+          "title": "אולר לדרמן | WINGMAN"
+        },
+        {
+          "id": "18605300141",
+          "title": "אולר לדרמן | ערכת ביטים מורחבת"
+        },
+        {
+          "id": "18605300314",
+          "title": "אולר לדרמן | REV"
+        },
+        {
+          "id": "18605300319",
+          "title": "אולר לדרמן | MICRA | שחור"
+        },
+        {
+          "id": "11116_001",
+          "title": "נרתיק ניילון M | עם כיס"
+        },
+        {
+          "id": "18605300117",
+          "title": "נרתיק ניילון | Large | ארוך"
+        }
+      ],
+      "ids": [
+        "18605300008",
+        "18605300076",
+        "18605300099",
+        "18605300100",
+        "18605300106",
+        "18605300141",
+        "18605300314",
+        "18605300319",
+        "11116_001",
+        "18605300117"
+      ]
+    },
+    {
+      "query": "osprey",
+      "total": 8,
+      "ms": 1,
+      "status": "matched",
+      "phase": "lexical",
+      "llmUsed": false,
+      "top": [
+        {
+          "id": "CH10001_001",
+          "title": "תרמיל גב | Osprey | Aether 65"
+        },
+        {
+          "id": "CH10004_001",
+          "title": "תרמיל גב | Osprey | Atmos AG 65"
+        },
+        {
+          "id": "CH10023_010",
+          "title": "תרמיל גב | Osprey | Sirrus 44 | נשים"
+        },
+        {
+          "id": "CH10044_001",
+          "title": "תרמיל גב | Osprey | Kestrel 58"
+        },
+        {
+          "id": "CH10046_001",
+          "title": "תרמיל גב | Osprey | Kestrel 48"
+        },
+        {
+          "id": "CH10047_001",
+          "title": "תרמיל גב | Osprey | Kestrel 38"
+        },
+        {
+          "id": "CH10048_001",
+          "title": "תרמיל גב | Osprey | Kyte 58 | נשים"
+        },
+        {
+          "id": "CH10052_050",
+          "title": "תרמיל גב | Osprey | Escapist 25"
+        }
+      ],
+      "ids": [
+        "CH10001_001",
+        "CH10004_001",
+        "CH10023_010",
+        "CH10044_001",
+        "CH10046_001",
+        "CH10047_001",
+        "CH10048_001",
+        "CH10052_050"
+      ]
+    },
+    {
+      "query": "פנס ראש",
+      "total": 11,
+      "ms": 0,
+      "status": "matched",
+      "phase": "lexical",
+      "llmUsed": false,
+      "top": [
+        {
+          "id": "14105300052",
+          "title": "פנס ראש"
+        },
+        {
+          "id": "14100900063",
+          "title": "פנס ראש אנרג’ייזר 250 | לומן 2 מצבים | Energizer"
+        },
+        {
+          "id": "14100900064",
+          "title": "פנס ראש 325 | לומן 4 מצבים"
+        },
+        {
+          "id": "14100900068",
+          "title": "פנס ראש 400 לומן | 5 מצבים 836000 ENERGIZER"
+        },
+        {
+          "id": "14100900070",
+          "title": "פנס ראש | 1000 לומן"
+        },
+        {
+          "id": "14105300073",
+          "title": "פנס ראש | 400 לומנס | NEO3"
+        },
+        {
+          "id": "14105300076",
+          "title": "פנס ראש נטען | NEO1R"
+        },
+        {
+          "id": "14105300077",
+          "title": "פנס ראש נטען | NEO5R"
+        },
+        {
+          "id": "14115700001",
+          "title": "פנס ראש עם חיישן"
+        },
+        {
+          "id": "14155500041",
+          "title": "פנס ראש | 450 לומן | עמיד במים ואבק IP67"
+        },
+        {
+          "id": "VL10071_041",
+          "title": "פנס ראש | 350 לומן | אור אדום לראיית לילה"
+        }
+      ],
+      "ids": [
+        "14105300052",
+        "14100900063",
+        "14100900064",
+        "14100900068",
+        "14100900070",
+        "14105300073",
+        "14105300076",
+        "14105300077",
+        "14115700001",
+        "14155500041",
+        "VL10071_041"
+      ]
+    },
+    {
+      "query": "תרמי לנשים",
+      "total": 12,
+      "ms": 4,
+      "status": "matched",
+      "phase": "lexical",
+      "llmUsed": false,
+      "top": [
+        {
+          "id": "1774700_001",
+          "title": "חולצה תרמית | EASY WARM | יוניסקס"
+        },
+        {
+          "id": "4774600_001",
+          "title": "מכנס תרמי | EASY WARM | יוניסקס"
+        },
+        {
+          "id": "DS02_001",
+          "title": "חולצה תרמית Olympus | יוניסקס"
+        },
+        {
+          "id": "NM10460_001",
+          "title": "מכנס תרמי | יונסיקס | SILVER IONS"
+        },
+        {
+          "id": "ds023_041",
+          "title": "חולצה תרמית יוניסקס | Snowy Olympus"
+        },
+        {
+          "id": "NM14_001",
+          "title": "מכנס תרמי PYRENEES | נשים"
+        },
+        {
+          "id": "DS10004_001",
+          "title": "חולצה תרמית | Lapland | יוניסקס"
+        },
+        {
+          "id": "NG02_041",
+          "title": "(ל.מ) חולצה טרמית-THERMAL BASE LAYER SHIRT-UNISEX-OLIVE-XL"
+        },
+        {
+          "id": "NM10404_041",
+          "title": "חולצה תרמית יוניסקס | חימום ונוחות מושלמת לכל תנאי מזג האוויר"
+        },
+        {
+          "id": "NM10461_001",
+          "title": "חולצה תרמית | יונסיקס | SILVER IONS"
+        },
+        {
+          "id": "NM12_001",
+          "title": "חולצה תרמית נשים | ACTION"
+        },
+        {
+          "id": "NM1701_001",
+          "title": "חולצה תרמית נשים | DS PRO"
+        }
+      ],
+      "ids": [
+        "1774700_001",
+        "4774600_001",
+        "DS02_001",
+        "NM10460_001",
+        "ds023_041",
+        "NM14_001",
+        "DS10004_001",
+        "NG02_041",
+        "NM10404_041",
+        "NM10461_001",
+        "NM12_001",
+        "NM1701_001"
+      ]
+    },
+    {
+      "query": "תרמי גברים",
+      "total": 15,
+      "ms": 1,
+      "status": "matched",
+      "phase": "lexical",
+      "llmUsed": false,
+      "top": [
+        {
+          "id": "NM11_001",
+          "title": "חולצה תרמית גברים | ACTION"
+        },
+        {
+          "id": "NM10007_001",
+          "title": "מכנס תרמי גברים | SEAMLESS BASE LAYER"
+        },
+        {
+          "id": "NM1702_001",
+          "title": "חולצה תרמית גברים | DS PRO"
+        },
+        {
+          "id": "NM13_001",
+          "title": "מכנס תרמי גברים | ACTION PYRENEES"
+        },
+        {
+          "id": "1774700_001",
+          "title": "חולצה תרמית | EASY WARM | יוניסקס"
+        },
+        {
+          "id": "NM1699_001",
+          "title": "מכנס תרמי גברים | DS PRO"
+        },
+        {
+          "id": "DS02_001",
+          "title": "חולצה תרמית Olympus | יוניסקס"
+        },
+        {
+          "id": "4774600_001",
+          "title": "מכנס תרמי | EASY WARM | יוניסקס"
+        },
+        {
+          "id": "ds023_041",
+          "title": "חולצה תרמית יוניסקס | Snowy Olympus"
+        },
+        {
+          "id": "NM10460_001",
+          "title": "מכנס תרמי | יונסיקס | SILVER IONS"
+        },
+        {
+          "id": "DS10004_001",
+          "title": "חולצה תרמית | Lapland | יוניסקס"
+        },
+        {
+          "id": "NG02_041",
+          "title": "(ל.מ) חולצה טרמית-THERMAL BASE LAYER SHIRT-UNISEX-OLIVE-XL"
+        }
+      ],
+      "ids": [
+        "NM11_001",
+        "NM10007_001",
+        "NM1702_001",
+        "NM13_001",
+        "1774700_001",
+        "NM1699_001",
+        "DS02_001",
+        "4774600_001",
+        "ds023_041",
+        "NM10460_001",
+        "DS10004_001",
+        "NG02_041",
+        "NM10404_041",
+        "NM10461_001",
+        "NM10330_001"
+      ]
+    },
+    {
+      "query": "ביגוד תרמי",
+      "total": 27,
+      "ms": 2,
+      "status": "matched",
+      "phase": "lexical",
+      "llmUsed": false,
+      "top": [
+        {
+          "id": "1774700_001",
+          "title": "חולצה תרמית | EASY WARM | יוניסקס"
+        },
+        {
+          "id": "4774600_001",
+          "title": "מכנס תרמי | EASY WARM | יוניסקס"
+        },
+        {
+          "id": "NM1639_010",
+          "title": "גרב קומנדו | תרמולייט"
+        },
+        {
+          "id": "DS02_001",
+          "title": "חולצה תרמית Olympus | יוניסקס"
+        },
+        {
+          "id": "A1509P_001",
+          "title": "מכנס תרמי ספורטיבי | מנדף זיעה"
+        },
+        {
+          "id": "NM5050_001",
+          "title": "גרבי coolmax תרמולייט"
+        },
+        {
+          "id": "ds023_041",
+          "title": "חולצה תרמית יוניסקס | Snowy Olympus"
+        },
+        {
+          "id": "DS03_001",
+          "title": "מכנס תרמי | OLIMPUS"
+        },
+        {
+          "id": "DS10004_001",
+          "title": "חולצה תרמית | Lapland | יוניסקס"
+        },
+        {
+          "id": "KG20712_001",
+          "title": "מכנס תרמי | X-WARM"
+        },
+        {
+          "id": "JW1808682_013",
+          "title": "חולצה תרמית | Sky Thermal"
+        },
+        {
+          "id": "NM10007_001",
+          "title": "מכנס תרמי גברים | SEAMLESS BASE LAYER"
+        }
+      ],
+      "ids": [
+        "1774700_001",
+        "4774600_001",
+        "NM1639_010",
+        "DS02_001",
+        "A1509P_001",
+        "NM5050_001",
+        "ds023_041",
+        "DS03_001",
+        "DS10004_001",
+        "KG20712_001",
+        "JW1808682_013",
+        "NM10007_001",
+        "KG15200_041",
+        "NM10460_001",
+        "NG02_041",
+        "NM13_001",
+        "NM10006_001",
+        "NM14_001",
+        "NM10366_041",
+        "NM1699_001",
+        "NM10404_041",
+        "NM10461_001",
+        "NM11_001",
+        "NM12_001",
+        "NM1701_001",
+        "NM1702_001",
+        "NM10330_001"
+      ]
+    },
+    {
+      "query": "בקבוק תרמי",
+      "total": 3,
+      "ms": 2339,
+      "status": "matched",
+      "phase": "deep-llm",
+      "llmUsed": true,
+      "top": [
+        {
+          "id": "OT10016_055",
+          "title": "בקבוק תרמי | Otentik Flow"
+        },
+        {
+          "id": "VL10062_040",
+          "title": "בקבוק שתייה תרמי | 946 מ״ל | פיה רחבה"
+        },
+        {
+          "id": "VL10103_031",
+          "title": "בקבוק שתייה תרמי | 612 מ״ל | פיה נפתחת"
+        }
+      ],
+      "ids": [
+        "OT10016_055",
+        "VL10062_040",
+        "VL10103_031"
+      ]
+    },
+    {
+      "query": "טבע נאות שחר נשים",
+      "total": 2,
+      "ms": 2,
+      "status": "matched",
+      "phase": "lexical",
+      "llmUsed": false,
+      "top": [
+        {
+          "id": "TN04_801",
+          "title": "טבע נאות | שחר | נשים"
+        },
+        {
+          "id": "TN31_054",
+          "title": "טבע נאות | שחר ויגן | נשים"
+        }
+      ],
+      "ids": [
+        "TN04_801",
+        "TN31_054"
+      ]
+    },
+    {
+      "query": "מוצילה",
+      "total": 13,
+      "ms": 5,
+      "status": "matched",
+      "phase": "lexical",
+      "llmUsed": false,
+      "top": [
+        {
+          "id": "10501800068",
+          "title": "תיק מוצ׳ילה | 36 ליטר"
+        },
+        {
+          "id": "CH10001_001",
+          "title": "תרמיל גב | Osprey | Aether 65"
+        },
+        {
+          "id": "CH10004_001",
+          "title": "תרמיל גב | Osprey | Atmos AG 65"
+        },
+        {
+          "id": "CH10044_001",
+          "title": "תרמיל גב | Osprey | Kestrel 58"
+        },
+        {
+          "id": "CH10046_001",
+          "title": "תרמיל גב | Osprey | Kestrel 48"
+        },
+        {
+          "id": "CH10047_001",
+          "title": "תרמיל גב | Osprey | Kestrel 38"
+        },
+        {
+          "id": "CH10048_001",
+          "title": "תרמיל גב | Osprey | Kyte 58 | נשים"
+        },
+        {
+          "id": "CH10052_050",
+          "title": "תרמיל גב | Osprey | Escapist 25"
+        },
+        {
+          "id": "10510801501",
+          "title": "תרמיל קל-גב | 90 ליטר"
+        },
+        {
+          "id": "10510801725",
+          "title": "תרמיל גב |80 ליטר| Outdoor Revolution"
+        },
+        {
+          "id": "10501800058",
+          "title": "תרמיל לחיילים | 85 ליטר"
+        },
+        {
+          "id": "1801091_001",
+          "title": "תיק צבא וטיולים | 80 ליטר | TRACKER"
+        }
+      ],
+      "ids": [
+        "10501800068",
+        "CH10001_001",
+        "CH10004_001",
+        "CH10044_001",
+        "CH10046_001",
+        "CH10047_001",
+        "CH10048_001",
+        "CH10052_050",
+        "10510801501",
+        "10510801725",
+        "10501800058",
+        "1801091_001",
+        "1801092_055"
+      ]
+    },
+    {
+      "query": "נעליים",
+      "total": 37,
+      "ms": 3,
+      "status": "matched",
+      "phase": "lexical",
+      "llmUsed": false,
+      "top": [
+        {
+          "id": "BR10022_001",
+          "title": "נעליים טקטיות לגברים | SOL"
+        },
+        {
+          "id": "GN10122_997",
+          "title": "נעל טיולים | DELTA"
+        },
+        {
+          "id": "MH10005_001",
+          "title": "נעל בצבע שחור עם סמל בחזית"
+        },
+        {
+          "id": "20510_001",
+          "title": "מגף עבודה | דגם 510 | שחור | גברים"
+        },
+        {
+          "id": "21510_001",
+          "title": "מגף עבודה | דגם 510 | שחור | נשים"
+        },
+        {
+          "id": "21561_080",
+          "title": "מגף עבודה | דגם 561 | חום בהיר | נשים"
+        },
+        {
+          "id": "GL10040_080",
+          "title": "מגף עבודה | דגם UBOK | חום כהה | גברים ונשים"
+        },
+        {
+          "id": "GN10125_997",
+          "title": "נעלי שטח | AKU CIMON GTX"
+        },
+        {
+          "id": "GN108_050",
+          "title": "Go Nature Ultra Trak | נעלי טיולים גברים"
+        },
+        {
+          "id": "KG10206_001",
+          "title": "נעלי טיולים לגבר | Salomon X Ultra 4 Mid Wide Gore-Tex"
+        },
+        {
+          "id": "KG10240_019",
+          "title": "נעלי טיולים | PIONEER MID"
+        },
+        {
+          "id": "KG10290_001",
+          "title": "נעלי טיולים לגבר | Quest Rove Gore-Tex"
+        }
+      ],
+      "ids": [
+        "BR10022_001",
+        "GN10122_997",
+        "MH10005_001",
+        "20510_001",
+        "21510_001",
+        "21561_080",
+        "GL10040_080",
+        "GN10125_997",
+        "GN108_050",
+        "KG10206_001",
+        "KG10240_019",
+        "KG10290_001",
+        "KG10331_001",
+        "KG10359_010",
+        "KG10379_041",
+        "KG10761_001",
+        "MH10003_001",
+        "MH10004_001",
+        "MH10006_002",
+        "NBMBEC_001",
+        "NBMSYN_001",
+        "TA10001_032",
+        "TA10003_001",
+        "TA10004_001",
+        "TN17_010",
+        "TN23_059",
+        "TW10050_010",
+        "TW10104_001",
+        "18715700085",
+        "18715700168",
+        "19000900003",
+        "19715700005",
+        "19715700009",
+        "19715700010",
+        "19715700013",
+        "19715700016",
+        "T142_080"
+      ]
+    },
+    {
+      "query": "גז פלפל",
+      "total": 3,
+      "ms": 2276,
+      "status": "matched",
+      "phase": "deep-llm",
+      "llmUsed": true,
+      "top": [
+        {
+          "id": "18411100037",
+          "title": "משגר פלפל - Guardian Angel 3"
+        },
+        {
+          "id": "18705200017",
+          "title": "פונדה בודדת(קורדורה) – נרתיק גז פלפל קטן"
+        },
+        {
+          "id": "18708300072",
+          "title": "נרתיק טקטי | OC Spray Holster 38/110 נרתיק לתרסיס פלפל"
+        }
+      ],
+      "ids": [
+        "18411100037",
+        "18705200017",
+        "18708300072"
+      ]
+    },
+    {
+      "query": "תיק גב לואה",
+      "total": 1,
+      "ms": 1955,
+      "status": "matched",
+      "phase": "deep-llm",
+      "llmUsed": true,
+      "top": [
+        {
+          "id": "18722200046",
+          "title": "תיק גב לואה ירוק 100 ליטר"
+        }
+      ],
+      "ids": [
+        "18722200046"
+      ]
+    },
+    {
+      "query": "דרגות",
+      "total": 0,
+      "ms": 1080,
+      "status": "clarify",
+      "phase": "no-related-products",
+      "llmUsed": true,
+      "top": [],
+      "ids": []
+    },
+    {
+      "query": "שקיות חימום",
+      "total": 0,
+      "ms": 1890,
+      "status": "empty",
+      "phase": "no-related-products",
+      "llmUsed": true,
+      "top": [],
+      "ids": []
+    },
+    {
+      "query": "צופים",
+      "total": 0,
+      "ms": 2343,
+      "status": "empty",
+      "phase": "deep-llm",
+      "llmUsed": true,
+      "top": [],
+      "ids": []
+    },
+    {
+      "query": "lowa",
+      "total": 0,
+      "ms": 1786,
+      "status": "empty",
+      "phase": "deep-llm",
+      "llmUsed": true,
+      "top": [],
+      "ids": []
+    },
+    {
+      "query": "zxqv999999",
+      "total": 0,
+      "ms": 960,
+      "status": "clarify",
+      "phase": "no-related-products",
+      "llmUsed": true,
+      "top": [],
+      "ids": []
+    }
+  ],
+  "suggestions": [
+    {
+      "query": "תרמי",
+      "total": 38,
+      "top": [
+        {
+          "id": "1774700_001",
+          "title": "חולצה תרמית | EASY WARM | יוניסקס"
+        },
+        {
+          "id": "4774600_001",
+          "title": "מכנס תרמי | EASY WARM | יוניסקס"
+        },
+        {
+          "id": "NM1639_010",
+          "title": "גרב קומנדו | תרמולייט"
+        },
+        {
+          "id": "DS02_001",
+          "title": "חולצה תרמית Olympus | יוניסקס"
+        },
+        {
+          "id": "A1509P_001",
+          "title": "מכנס תרמי ספורטיבי | מנדף זיעה"
+        },
+        {
+          "id": "NM5050_001",
+          "title": "גרבי coolmax תרמולייט"
+        },
+        {
+          "id": "ds023_041",
+          "title": "חולצה תרמית יוניסקס | Snowy Olympus"
+        },
+        {
+          "id": "DS03_001",
+          "title": "מכנס תרמי | OLIMPUS"
+        }
+      ]
+    },
+    {
+      "query": "טרמי",
+      "total": 38,
+      "top": [
+        {
+          "id": "NG02_041",
+          "title": "(ל.מ) חולצה טרמית-THERMAL BASE LAYER SHIRT-UNISEX-OLIVE-XL"
+        },
+        {
+          "id": "4774600_001",
+          "title": "מכנס תרמי | EASY WARM | יוניסקס"
+        },
+        {
+          "id": "NM1639_010",
+          "title": "גרב קומנדו | תרמולייט"
+        },
+        {
+          "id": "1774700_001",
+          "title": "חולצה תרמית | EASY WARM | יוניסקס"
+        },
+        {
+          "id": "A1509P_001",
+          "title": "מכנס תרמי ספורטיבי | מנדף זיעה"
+        },
+        {
+          "id": "NM5050_001",
+          "title": "גרבי coolmax תרמולייט"
+        },
+        {
+          "id": "DS02_001",
+          "title": "חולצה תרמית Olympus | יוניסקס"
+        },
+        {
+          "id": "DS03_001",
+          "title": "מכנס תרמי | OLIMPUS"
+        }
+      ]
+    },
+    {
+      "query": "בקבוק תרמי",
+      "total": 3,
+      "top": [
+        {
+          "id": "OT10016_055",
+          "title": "בקבוק תרמי | Otentik Flow"
+        },
+        {
+          "id": "VL10062_040",
+          "title": "בקבוק שתייה תרמי | 946 מ״ל | פיה רחבה"
+        },
+        {
+          "id": "VL10103_031",
+          "title": "בקבוק שתייה תרמי | 612 מ״ל | פיה נפתחת"
+        }
+      ]
+    },
+    {
+      "query": "חולצה תרמית",
+      "total": 14,
+      "top": [
+        {
+          "id": "KG15200_041",
+          "title": "חולצה תרמית"
+        },
+        {
+          "id": "1774700_001",
+          "title": "חולצה תרמית | EASY WARM | יוניסקס"
+        },
+        {
+          "id": "DS02_001",
+          "title": "חולצה תרמית Olympus | יוניסקס"
+        },
+        {
+          "id": "ds023_041",
+          "title": "חולצה תרמית יוניסקס | Snowy Olympus"
+        },
+        {
+          "id": "DS10004_001",
+          "title": "חולצה תרמית | Lapland | יוניסקס"
+        },
+        {
+          "id": "JW1808682_013",
+          "title": "חולצה תרמית | Sky Thermal"
+        },
+        {
+          "id": "NM10006_001",
+          "title": "חולצה תרמית | DESERT SNOW PRO"
+        },
+        {
+          "id": "NM10404_041",
+          "title": "חולצה תרמית יוניסקס | חימום ונוחות מושלמת לכל תנאי מזג האוויר"
+        }
+      ]
+    },
+    {
+      "query": "שעון",
+      "total": 32,
+      "top": [
+        {
+          "id": "20205300241",
+          "title": "שעון יד ג׳י שוק | DW-9052-2"
+        },
+        {
+          "id": "20205300298",
+          "title": "שעון קסיו | LA670WA-7"
+        },
+        {
+          "id": "20205300649",
+          "title": "שעון קסיו | W800-1A"
+        },
+        {
+          "id": "20205300995",
+          "title": "שעון ג׳י שוק | GD100-1A"
+        },
+        {
+          "id": "20205301066",
+          "title": "שעון | Casio Vintage | A168WA-1"
+        },
+        {
+          "id": "20205301170",
+          "title": "שעון קסיו | F200W-9A"
+        },
+        {
+          "id": "20205301174",
+          "title": "שעון | Casio Standard | F-201WA-9A"
+        },
+        {
+          "id": "20205301175",
+          "title": "שעון קסיו |F91W-1"
+        }
+      ]
+    },
+    {
+      "query": "טבע נאות",
+      "total": 13,
+      "top": [
+        {
+          "id": "TN04_801",
+          "title": "טבע נאות | שחר | נשים"
+        },
+        {
+          "id": "TN07_801",
+          "title": "טבע נאות | שחר | גברים"
+        },
+        {
+          "id": "TN08_001",
+          "title": "טבע נאות | אביב | גברים"
+        },
+        {
+          "id": "TN09_001",
+          "title": "טבע נאות | אביב | נשים"
+        },
+        {
+          "id": "TN17_010",
+          "title": "טבע נאות | נועם | נערים"
+        },
+        {
+          "id": "TN29_011",
+          "title": "טבע נאות | עומר | נשים"
+        },
+        {
+          "id": "TN31_054",
+          "title": "טבע נאות | שחר ויגן | נשים"
+        },
+        {
+          "id": "TN32_031",
+          "title": "טבע נאות | EVA שחר | יוניסקס"
+        }
+      ]
+    },
+    {
+      "query": "שק שינה",
+      "total": 9,
+      "top": [
+        {
+          "id": "12001800009",
+          "title": "שק שינה טייני"
+        },
+        {
+          "id": "12010800013",
+          "title": "שק שינה מומיה | Sasta"
+        },
+        {
+          "id": "12014100003",
+          "title": "שק שינה מעלות נוחות ’0’ צלסיוס | MUMMY 180 | שמאל"
+        },
+        {
+          "id": "12105200013",
+          "title": "Deuter Dreamlite 500 שק שינה"
+        },
+        {
+          "id": "12110800001",
+          "title": "שק שינה | Valley"
+        },
+        {
+          "id": "12114100008",
+          "title": "שק שינה שמאל 5 מעלות | GN MUMMY light"
+        },
+        {
+          "id": "12114100009",
+          "title": "שק שינה ימין | GN MUMMY light"
+        },
+        {
+          "id": "12115200011",
+          "title": "שק שינה 12 מעלות | DRAGONFLY MICRO"
+        }
+      ]
+    },
+    {
+      "query": "דרגות",
+      "total": 0,
+      "top": []
+    },
+    {
+      "query": "שקיות חימום",
+      "total": 0,
+      "top": []
+    },
+    {
+      "query": "צופים",
+      "total": 0,
+      "top": []
+    },
+    {
+      "query": "lowa",
+      "total": 0,
+      "top": []
+    },
+    {
+      "query": "מוצילה",
+      "total": 13,
+      "top": [
+        {
+          "id": "10501800068",
+          "title": "תיק מוצ׳ילה | 36 ליטר"
+        },
+        {
+          "id": "CH10001_001",
+          "title": "תרמיל גב | Osprey | Aether 65"
+        },
+        {
+          "id": "CH10004_001",
+          "title": "תרמיל גב | Osprey | Atmos AG 65"
+        },
+        {
+          "id": "CH10044_001",
+          "title": "תרמיל גב | Osprey | Kestrel 58"
+        },
+        {
+          "id": "CH10046_001",
+          "title": "תרמיל גב | Osprey | Kestrel 48"
+        },
+        {
+          "id": "CH10047_001",
+          "title": "תרמיל גב | Osprey | Kestrel 38"
+        },
+        {
+          "id": "CH10048_001",
+          "title": "תרמיל גב | Osprey | Kyte 58 | נשים"
+        },
+        {
+          "id": "CH10052_050",
+          "title": "תרמיל גב | Osprey | Escapist 25"
+        }
+      ]
+    }
+  ],
+  "retainedBaselineProducts": [
+    {
+      "query": "תרמי",
+      "checked": 12,
+      "lost": 0,
+      "rejectedWrongProductType": []
+    },
+    {
+      "query": "טרמי",
+      "checked": 12,
+      "lost": 0,
+      "rejectedWrongProductType": []
+    },
+    {
+      "query": "חולצה תרמית",
+      "checked": 12,
+      "lost": 0,
+      "rejectedWrongProductType": []
+    },
+    {
+      "query": "מכנס תרמי",
+      "checked": 9,
+      "lost": 0,
+      "rejectedWrongProductType": [
+        {
+          "id": "NM10461_041",
+          "title": "חולצה תרמית | יונסיקס | SILVER IONS"
+        }
+      ]
+    },
+    {
+      "query": "בקבוק תרמי",
+      "checked": 3,
+      "lost": 0,
+      "rejectedWrongProductType": []
+    },
+    {
+      "query": "שעון",
+      "checked": 12,
+      "lost": 0,
+      "rejectedWrongProductType": []
+    },
+    {
+      "query": "טבע נאות",
+      "checked": 12,
+      "lost": 0,
+      "rejectedWrongProductType": []
+    },
+    {
+      "query": "שק שינה",
+      "checked": 9,
+      "lost": 0,
+      "rejectedWrongProductType": []
+    },
+    {
+      "query": "שקיות חימום",
+      "checked": 0,
+      "lost": 0,
+      "rejectedWrongProductType": []
+    },
+    {
+      "query": "דרגות",
+      "checked": 0,
+      "lost": 0,
+      "rejectedWrongProductType": []
+    }
+  ],
+  "passed": true
+}

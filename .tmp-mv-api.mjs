@@ -1,0 +1,11 @@
+import 'dotenv/config';
+import {readFileSync} from 'node:fs';
+import {MongoClient} from 'mongodb';
+const it=JSON.parse(readFileSync('/private/tmp/claude-501/s/489205505379/scratchpad/api.json','utf8'));
+const c=await new MongoClient(process.env.MONGODB_URI).connect();
+const ids=new Set((await c.db('manoVino').collection('products').find({},{projection:{id:1}}).toArray()).map(r=>String(r.id)));
+const miss=it.filter(x=>!ids.has(String(x.ItemID)));
+console.log('api not in db',miss.length,'active',miss.filter(x=>x.IsActive).length);
+console.log(miss.slice(0,15).map(x=>[x.ItemID,x.Name,x.IsActive,x.Price,x.ItemUrl]));
+const apiIds=new Set(it.map(x=>String(x.ItemID)));console.log('db not in api',[...ids].filter(i=>!apiIds.has(i)).length);
+await c.close();

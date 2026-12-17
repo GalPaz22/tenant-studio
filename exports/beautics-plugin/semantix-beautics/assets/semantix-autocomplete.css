@@ -1,0 +1,244 @@
+/* Semantix Autocomplete dropdown.
+   Width / max-height / offset are set inline from the admin settings;
+   everything else is styling you can override in your theme. */
+
+.semantix-ac-dropdown {
+	position: absolute !important;
+	z-index: 100000 !important;
+	top: 100% !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	box-sizing: border-box !important;
+	font-family: inherit;
+
+	/* Reset positioning & handle alignment relative to search bar container */
+	left: 0 !important;
+	right: auto !important;
+	bottom: auto !important;
+	transform: none !important;
+	max-width: calc(100vw - 20px) !important;
+	min-width: min(320px, calc(100vw - 20px)) !important;
+	height: auto !important;
+
+	/* The visible styling is on .semantix-ac-results-holder */
+	background: transparent !important;
+	border: none !important;
+	box-shadow: none !important;
+}
+
+/* Align right in RTL */
+[dir="rtl"] .semantix-ac-dropdown {
+	right: 0 !important;
+	left: auto !important;
+}
+
+.semantix-ac-results-holder {
+	background: #fff;
+	border: 1px solid #e2e8f0;
+	border-radius: 8px;
+	box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+	overflow: hidden;
+	box-sizing: border-box;
+	text-align: start;
+}
+
+/* Header row styling */
+.semantix-ac-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 12px 16px;
+	border-bottom: 1px solid #f1f5f9;
+	cursor: default;
+	box-sizing: border-box;
+}
+
+.semantix-ac-q {
+	font-weight: 700;
+	font-size: 15px;
+	color: #0f172a;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.semantix-ac-h {
+	flex: 0 0 auto;
+	font-size: 12px;
+	color: #64748b;
+	font-weight: 500;
+}
+
+/* Results list */
+.semantix-ac-results-list {
+	overflow-y: auto;
+	overflow-x: hidden;
+	box-sizing: border-box;
+	-webkit-overflow-scrolling: touch;
+}
+
+.semantix-ac-results-list::-webkit-scrollbar {
+	width: 6px;
+}
+
+.semantix-ac-results-list::-webkit-scrollbar-track {
+	background: transparent;
+}
+
+.semantix-ac-results-list::-webkit-scrollbar-thumb {
+	background: #cbd5e1;
+	border-radius: 3px;
+}
+
+.semantix-ac-results-list::-webkit-scrollbar-thumb:hover {
+	background: #94a3b8;
+}
+
+.semantix-ac-results-list-inner {
+	display: flex !important;
+	flex-direction: column !important;
+}
+
+/* Individual suggestion items */
+.semantix-ac-item {
+	box-sizing: border-box !important;
+	border-bottom: 1px solid #f1f5f9 !important;
+	transition: background-color 0.15s ease !important;
+	cursor: pointer;
+}
+
+.semantix-ac-item:last-child {
+	border-bottom: none !important;
+}
+
+.semantix-ac-item:hover,
+.semantix-ac-item.is-active {
+	background-color: #fdf5f8 !important;
+}
+
+/* Link wrapper inside item */
+.semantix-ac-dropdown a.semantix-ac-item-link {
+	display: flex !important;
+	align-items: center !important;
+	gap: 16px !important;
+	padding: 12px 16px !important;
+	text-decoration: none !important;
+	color: #0f172a !important;
+	box-sizing: border-box !important;
+	direction: inherit !important;
+	width: 100% !important;
+}
+
+/* Thumbnail image wrapper */
+.semantix-ac-img-wrapper {
+	position: relative !important;
+	width: 56px !important;
+	height: 56px !important;
+	flex: 0 0 56px !important;
+	display: flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	overflow: hidden !important;
+	border-radius: 6px !important;
+	background: #f8fafc !important;
+	padding: 2px !important;
+	box-sizing: border-box !important;
+	border: 1px solid #e2e8f0 !important;
+}
+
+.semantix-ac-dropdown img.semantix-ac-img {
+	max-width: 100% !important;
+	max-height: 100% !important;
+	object-fit: contain !important;
+	display: block !important;
+	width: auto !important;
+	height: auto !important;
+}
+
+/* Content block (title + price stacked) */
+.semantix-ac-text {
+	flex: 1 1 auto !important;
+	display: flex !important;
+	flex-direction: column !important;
+	justify-content: center !important;
+	gap: 4px !important;
+	min-width: 0 !important;
+	text-align: inherit !important;
+}
+
+.semantix-ac-title {
+	font-weight: 700 !important;
+	font-size: 14px !important;
+	color: #1e293b !important;
+	line-height: 1.4 !important;
+	overflow: hidden !important;
+	text-overflow: ellipsis !important;
+	display: -webkit-box !important;
+	-webkit-line-clamp: 2 !important;
+	-webkit-box-orient: vertical !important;
+	white-space: normal !important;
+}
+
+/* Price element styling */
+.semantix-ac-price {
+	font-weight: 700 !important;
+	font-size: 13px !important;
+	color: #64748b !important;
+	white-space: nowrap !important;
+	margin-top: 2px !important;
+}
+
+.semantix-ac-price .woocommerce-Price-amount {
+	font-weight: 700 !important;
+	color: #0f172a !important;
+}
+
+/* Sale items: a small "מבצע" pill on the thumbnail, and the sale price in bold
+   next to the regular price struck through. */
+.semantix-ac-sale-badge {
+	position: absolute !important;
+	top: 0 !important;
+	inset-inline-start: 0 !important;
+	z-index: 1 !important;
+	display: inline-flex !important;
+	align-items: center !important;
+	height: 15px !important;
+	padding: 0 5px !important;
+	border-radius: 0 0 0 6px !important;
+	/* The theme's own sale-pill colours (.matat_sale_badge). */
+	background: #ffd6e0 !important;
+	color: #000 !important;
+	font-size: 9px !important;
+	font-weight: 700 !important;
+	line-height: 1 !important;
+	white-space: nowrap !important;
+}
+
+/* No thumbnail to sit on: the pill follows the price instead. */
+.semantix-ac-price .semantix-ac-sale-badge {
+	position: static !important;
+	margin-inline-start: 8px !important;
+	border-radius: 3px !important;
+	vertical-align: middle !important;
+}
+
+.semantix-ac-price ins {
+	text-decoration: none !important;
+	background: none !important;
+}
+
+.semantix-ac-price ins .woocommerce-Price-amount {
+	color: #d6336c !important;
+}
+
+.semantix-ac-price del {
+	text-decoration: line-through !important;
+	margin-inline-end: 6px !important;
+	color: #9aa3ae !important;
+}
+
+.semantix-ac-price del .woocommerce-Price-amount {
+	color: #9aa3ae !important;
+	font-weight: 400 !important;
+}

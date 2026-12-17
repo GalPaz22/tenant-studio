@@ -1,0 +1,14 @@
+{
+  "_id": "manovino:head",
+  "kind": "head",
+  "slug": "manovino",
+  "revision": 14,
+  "digest": "d3300fba2e835f26c313d252",
+  "parts": 1,
+  "bytes": 634204,
+  "rawBytes": 3453953,
+  "products": 2324,
+  "previous": "33d540f333685fa53eb301b6",
+  "publishedAt": "2026-10-24T16:10:17.777Z",
+  "publishedBy": "tenant-studio"
+}

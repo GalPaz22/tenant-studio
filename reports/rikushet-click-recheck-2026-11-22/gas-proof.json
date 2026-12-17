@@ -1,0 +1,182 @@
+{
+  "head": {
+    "revision": 13,
+    "digest": "733922336525d0387e7bf9f1",
+    "publishedAt": "2026-11-22T11:11:44.933Z"
+  },
+  "reports": [
+    {
+      "order": {
+        "arm": "native",
+        "at": "2026-11-20T17:30:16.871Z",
+        "total": 451.03,
+        "currency": "ILS",
+        "status": null,
+        "items": [
+          {
+            "sku": "15110800013",
+            "name": "כירת גז ניידת",
+            "quantity": 1,
+            "price": 81.2
+          },
+          {
+            "sku": "17208100003",
+            "name": "צידנית 40 ליטר | תחתית קשיחה | לקמפינג",
+            "quantity": 1,
+            "price": 105.84
+          },
+          {
+            "sku": "OT10014_010",
+            "name": "ציליה לים | Otentik Large\n גודל הצללה: 2.3 על 2.3 מטר",
+            "quantity": 1,
+            "price": 231.99
+          }
+        ]
+      },
+      "products": [],
+      "clicks": [
+        {
+          "at": "2026-11-20T17:16:54.149Z",
+          "arm": "native",
+          "query": "כירת גז",
+          "lane": "results_page",
+          "mode": null,
+          "source": "native",
+          "querySource": "provided",
+          "engine": null,
+          "revision": null,
+          "zeroResults": null,
+          "status": null,
+          "deliveredIds": null,
+          "deliveredProducts": null,
+          "pageUrl": null,
+          "referrer": null,
+          "clientAt": "2026-11-20T17:16:53.770Z",
+          "clickReferenceFound": null,
+          "product": "134992",
+          "path": "https://www.rikushet.co.il/15110800013",
+          "sameVisit": true,
+          "searchContextFound": true,
+          "botUserAgent": false
+        }
+      ],
+      "carts": [
+        {
+          "at": "2026-11-20T17:17:00.128Z",
+          "arm": "native",
+          "query": "כירת גז",
+          "lane": "clicked_result",
+          "mode": null,
+          "source": "cart-response",
+          "querySource": null,
+          "engine": null,
+          "revision": null,
+          "zeroResults": null,
+          "status": null,
+          "deliveredIds": null,
+          "deliveredProducts": null,
+          "pageUrl": null,
+          "referrer": null,
+          "clientAt": "2026-11-20T17:17:00.128Z",
+          "clickReferenceFound": true,
+          "product": "134992",
+          "path": "/15110800013",
+          "sameVisit": true,
+          "searchContextFound": true,
+          "botUserAgent": false
+        }
+      ],
+      "queryContexts": [
+        {
+          "at": "2026-11-20T17:16:55.765Z",
+          "arm": "native",
+          "query": "כירת גז",
+          "lane": null,
+          "mode": null,
+          "source": null,
+          "querySource": null,
+          "engine": null,
+          "revision": null,
+          "zeroResults": null,
+          "status": null,
+          "deliveredIds": null,
+          "deliveredProducts": [
+            "גזייה | volcano"
+          ],
+          "pageUrl": null,
+          "referrer": null,
+          "clientAt": "2026-11-20T17:16:55.765Z",
+          "clickReferenceFound": null,
+          "product": null,
+          "path": null,
+          "sameVisit": true,
+          "searchContextFound": true,
+          "botUserAgent": false
+        }
+      ]
+    }
+  ],
+  "liveSearch": {
+    "at": "2026-11-22T16:08:41.765Z",
+    "query": "כירת גז",
+    "httpStatus": 200,
+    "tenant": "rikushet@13",
+    "returned": 1,
+    "total": 1,
+    "status": "matched",
+    "metadata": {
+      "mode": "llm",
+      "llmUsed": true,
+      "llmCalls": 2,
+      "elapsedMs": 2290,
+      "usage": [
+        {
+          "inputTokens": 2105,
+          "outputTokens": 109
+        },
+        {
+          "inputTokens": 8053,
+          "outputTokens": 86
+        }
+      ],
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "intent": "חיפוש כירת גז",
+      "requirements": [
+        "כירת גז"
+      ],
+      "retrievalTerms": [
+        "כירת גז",
+        "גז בישול",
+        "כירה",
+        "גז"
+      ],
+      "candidateCount": 40,
+      "candidatesTruncated": true,
+      "rejectedSelections": 0,
+      "exactMatch": true,
+      "verifiedCount": 1,
+      "filledCount": 0,
+      "phase": "deep-llm",
+      "storeContext": {
+        "tenant": "5abfb35b-d727-4424-a8b1-ad3dc1940a59",
+        "platform": "magento",
+        "domain": "rikushet.co.il",
+        "schemaVersion": "studio-13"
+      },
+      "functions": [
+        "rerank"
+      ],
+      "cached": false,
+      "searchEngine": "semantix-rikushet",
+      "revision": 13
+    },
+    "products": [
+      {
+        "id": "15158800001",
+        "name": "גזייה לשטח | Titan Power"
+      }
+    ]
+  }
+}

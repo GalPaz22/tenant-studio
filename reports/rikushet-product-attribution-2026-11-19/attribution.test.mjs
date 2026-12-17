@@ -1,0 +1,22 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {attribute,DAY} from './attribution.mjs';
+const start=Date.parse('2026-11-16T12:00:00Z'),at=n=>new Date(start+n*60000).toISOString();
+function fixture(){
+ const b={session_id:'visitor',visit_id:'visit',search_id:'search',ab_tests:{semantix_takeover:'semantix'}};
+ return {queries:[{...b,query:'תרמי',timestamp:at(0)}],clicks:[{...b,event_id:'click',search_query:'תרמי',search_link:'results_page',product_id:'99',product_url:'https://www.rikushet.co.il/brands/SKU_RED',timestamp:at(1)}],confirmed:[{...b,event_id:'add',click_id:'click',search_query:'תרמי',search_link:'clicked_result',product_id:'99',card_path:'/brands/SKU_RED',timestamp:at(2)}],orders:[{...b,order_id:'order',event_type:'checkout_completed',items:[{id:'SKU_RED',name:'חולצה',quantity:2,price:10},{id:'OTHER',quantity:1,price:99}],currency:'ILS',timestamp:at(3)}],products:[],exposures:[]};
+}
+const run=d=>attribute(d,{from:new Date(start),to:new Date(start+2*DAY)});
+test('same SKU, linked click and confirmed add, counts only the purchased matching line',()=>{const r=run(fixture()),g=r.fullResultsMature24h[0];assert.equal(g.convertedSearchContexts,1);assert.equal(g.ordersWithAttributedProduct,1);assert.equal(g.confirmedAddOrderLines,1);assert.deepEqual(g.itemValueByCurrency,{ILS:20});});
+test('a search followed by buying another product is not search conversion',()=>{const d=fixture();d.orders[0].items=[{id:'OTHER',quantity:1,price:99}];assert.equal(run(d).current[0].ordersWithAttributedProduct,0);});
+test('purchase search id alone does not attribute products',()=>{const d=fixture();d.clicks=[];d.confirmed=[];assert.equal(run(d).current[0].ordersWithAttributedProduct,0);});
+test('same browser in a different visit is only sensitivity evidence',()=>{const d=fixture();d.orders[0].visit_id='next-visit';const r=run(d);assert.equal(r.current[0].ordersWithAttributedProduct,0);assert.equal(r.crossVisitSensitivity[0].ordersWithAttributedProduct,1);});
+test('exact product names with different color SKU do not match',()=>{const d=fixture();d.orders[0].items=[{id:'SKU_BLUE',name:'חולצה',quantity:1,price:10}];assert.equal(run(d).current[0].ordersWithAttributedProduct,0);});
+test('duplicate clicks, query logs and orders do not inflate denominator or revenue',()=>{const d=fixture();d.clicks.push({...d.clicks[0]});d.queries.push({...d.queries[0]});d.orders.push({...d.orders[0]});const r=run(d);assert.equal(r.current[0].searchContexts,1);assert.equal(r.current[0].ordersWithAttributedProduct,1);assert.deepEqual(r.current[0].itemValueByCurrency,{ILS:20});});
+test('an action after the order is not evidence',()=>{const d=fixture();d.clicks[0].timestamp=at(4);d.confirmed[0].timestamp=at(5);assert.equal(run(d).current[0].ordersWithAttributedProduct,0);});
+test('other browser or order arm does not match',()=>{for(const field of ['session_id','ab_tests']){const d=fixture();d.orders[0][field]=field==='session_id'?'someone-else':{semantix_takeover:'native'};assert.equal(run(d).current[0].ordersWithAttributedProduct,0);}});
+test('a false click id cannot prove the confirmed-add stage',()=>{const d=fixture();d.confirmed[0].click_id='missing';const r=run(d);assert.equal(r.current[0].ordersWithAttributedProduct,1);assert.equal(r.current[0].confirmedAddOrderLines,0);});
+test('recent searches are excluded from mature numerator and denominator',()=>{const d=fixture();const r=attribute(d,{from:new Date(start),to:new Date(start+600000)});assert.equal(r.current[0].ordersWithAttributedProduct,1);assert.equal(r.mature24h[0].searchContexts,0);assert.equal(r.mature24h[0].ordersWithAttributedProduct,0);});
+test('last product touch assigns one item to one query',()=>{const d=fixture(),q={...d.queries[0],search_id:'search2',query:'חולצה',timestamp:at(2.2)};d.queries.push(q);d.clicks.push({...d.clicks[0],search_id:'search2',search_query:'חולצה',event_id:'click2',timestamp:at(2.3)});const r=run(d);assert.equal(r.lineEvidence[0].query,'חולצה');assert.equal(r.current[0].matchedOrderLines,1);});
+test('missing line price is unknown, not zero revenue',()=>{const d=fixture();d.orders[0].items[0].price=null;const r=run(d);assert.equal(r.lineEvidence[0].itemValue,null);assert.equal(r.current[0].unknownValueLines,1);assert.deepEqual(r.current[0].itemValueByCurrency,{});});
+test('a checkout event without an order id is not a recorded purchase',()=>{const d=fixture();delete d.orders[0].order_id;assert.equal(run(d).current[0].ordersWithAttributedProduct,0);});

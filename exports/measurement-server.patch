@@ -1,0 +1,60 @@
+--- a/server.js
++++ b/server.js
+@@ -1,5 +1,6 @@
+ import { ExpiringMap, withTimeout } from './memory-lifecycle.mjs';
+ import { createMemoryMonitor } from './memory-monitor.mjs';
++import {hasTrackingEventId, insertTrackingEvent} from './tracking-events.mjs';
+ import express from "express";
+ import bodyParser from "body-parser";
+ import { MongoClient, ObjectId } from "mongodb";
+@@ -17752,7 +17753,7 @@
+ 
+     console.log(`[SEARCH-TO-CART] Checking for duplicates within timestamp range: ${thirtyMinutesAgo.toISOString()} to ${thirtyMinutesFromNow.toISOString()} for query: ${enhancedDocument.search_query}`);
+ 
+-    const existingDocument = await targetCollection.findOne(queryForExisting);
++    const existingDocument = hasTrackingEventId(enhancedDocument) ? null : await targetCollection.findOne(queryForExisting);
+     if (existingDocument) {
+       console.log(`[SEARCH-TO-CART] Duplicate document found (within 30-min window), preventing insertion. Existing ID: ${existingDocument._id}`);
+       return res.status(200).json({ success: true, message: "Document already exists within 30-minute window, no new insertion." });
+@@ -17760,7 +17761,8 @@
+ 
+     console.log(`[SEARCH-TO-CART] Inserting into collection: ${targetCollection.collectionName}`);
+     // Save to appropriate collection
+-    const insertResult = await targetCollection.insertOne(enhancedDocument);
++    const insertResult = await insertTrackingEvent(targetCollection, enhancedDocument);
++    if (insertResult.duplicate) return res.status(200).json({success: true, message: 'Event already recorded.'});
+     console.log(`[SEARCH-TO-CART] Insert result:`, insertResult);
+     
+     // Handle query complexity feedback for conversion events.
+--- /dev/null
++++ b/tracking-events.mjs
+@@ -0,0 +1,12 @@
++import {createHash} from 'node:crypto';
++
++export const hasTrackingEventId = document => typeof document.event_id === 'string' && /^[A-Za-z0-9_-]{1,128}$/.test(document.event_id);
++// A stable Mongo _id makes retries atomic without adding an index to legacy data.
++// Separate cart actions have separate event IDs, even in the same session.
++export async function insertTrackingEvent(collection, document) {
++  const data = hasTrackingEventId(document)
++    ? {...document, _id: 'sx-' + createHash('sha256').update(String(document.event_type) + ':' + document.event_id).digest('hex')}
++    : document;
++  try { return {duplicate: false, ...await collection.insertOne(data)}; }
++  catch (error) { if (hasTrackingEventId(document) && error.code === 11000) return {duplicate: true}; throw error; }
++}
+--- /dev/null
++++ b/tracking-events.test.mjs
+@@ -0,0 +1,14 @@
++import {test} from 'node:test';
++import assert from 'node:assert/strict';
++import {insertTrackingEvent,hasTrackingEventId} from './tracking-events.mjs';
++
++test('distinct cart actions survive; concurrent retries of one event record once', async()=>{
++ const rows=new Map(),collection={async insertOne(row){if(rows.has(row._id)){const e=Error('duplicate');e.code=11000;throw e;}rows.set(row._id,row);return {insertedId:row._id};}};
++ const event={event_id:'cart-1',event_type:'add_to_cart',session_id:'vis-123456789',product_id:'woo_product_7'};
++ const results=await Promise.all(Array.from({length:5},()=>insertTrackingEvent(collection,event)));
++ assert.equal(rows.size,1);assert.equal(results.filter(x=>x.duplicate).length,4);
++ await insertTrackingEvent(collection,{...event,event_id:'cart-2'});assert.equal(rows.size,2);
++ await insertTrackingEvent(collection,{...event,event_type:'checkout_completed'});assert.equal(rows.size,3);
++ assert.equal(hasTrackingEventId({event_id:{$gt:''}}),false);
++ await assert.rejects(insertTrackingEvent({insertOne:async()=>{throw Error('offline');}},event),/offline/);
++});

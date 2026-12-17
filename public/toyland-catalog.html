@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>טוילנד — ייבוא הקטלוג לדמו</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.6 system-ui,sans-serif;margin:0;background:#f4f6f8;color:#18212d}main{max-width:760px;margin:9vh auto;padding:32px;background:white;border:1px solid #e0e5eb;border-radius:20px}h1{font-size:2rem;margin:8px 0}p{color:#546274}a{color:#235dba}small{font-size:.875rem;color:#657284}.count{font-size:2.5rem;font-weight:750;margin:24px 0 4px;font-variant-numeric:tabular-nums}progress{width:100%;height:16px;accent-color:#df321c}nav{display:flex;gap:20px;flex-wrap:wrap;margin-top:28px}.error{color:#a62121;white-space:pre-wrap}@media(max-width:600px){main{margin:16px;padding:24px}h1{font-size:1.6rem}}
+</style>
+<main>
+<small>Semantix · טוילנד</small>
+<h1>הקטלוג המלא לדמו החיפוש</h1>
+<p id="status" role="status">טוען את מצב הייבוא…</p>
+<div class="count" id="count">—</div>
+<progress id="progress" max="100" value="0" aria-label="התקדמות ייבוא המוצרים"></progress>
+<p id="details"></p>
+<p id="error" class="error"></p>
+<small>הנתונים מתעדכנים בדמו בכל 50 עמודים. מחירים נלקחים מהאתר בזמן הקריאה; זמינות המלאי אינה מאומתת.</small>
+<nav><a id="demo" href="http://828bc228-37d4-40c3-990b-8739afdc9f74.demo.localhost:4320/?__semantix_mode=overlay" target="_blank" rel="noopener">פתיחת דמו החיפוש</a><a href="/?tenant=828bc228-37d4-40c3-990b-8739afdc9f74">פתיחה בסטודיו</a></nav>
+</main>
+<script type="module">
+const id='828bc228-37d4-40c3-990b-8739afdc9f74',el=id=>document.getElementById(id),n=v=>Number(v||0).toLocaleString('he-IL');
+let token,lastCount=null,lastRead=0;
+async function request(path){const res=await fetch('/api/'+path,{headers:{'X-Studio-Token':token}});if(!res.ok){token=null;throw Error('לא ניתן לקרוא כרגע את מצב הייבוא. ייתכן שהשרת אינו פעיל.');}return res.json();}
+async function refresh(){try{
+ if(!token)token=(await(await fetch('/api/session')).json()).token;
+ const listing=await request('projects'),meta=listing.find(p=>p.id===id);if(!meta)throw Error('הפרויקט לא נמצא');
+ if(lastCount===meta.products&&Date.now()-lastRead<120000)return;
+ const p=await request('projects/'+id),s=p.fullCatalogImport;if(!s){el('status').textContent='הייבוא עדיין לא התחיל';return;}
+ lastCount=meta.products;lastRead=Date.now();
+ el('status').textContent={running:'הסריקה המלאה מתבצעת. המוצרים שכבר נקראו זמינים בדמו.',complete:'הייבוא המלא הושלם והדמו עודכן.',paused:'הייבוא מושהה; ההתקדמות נשמרה.',needs_attention:'הסריקה נעצרה ודורשת בדיקה; ההתקדמות נשמרה.'}[s.status]||s.status;
+ el('count').textContent=n(s.products)+' מתוך '+n(s.expectedTotal)+' מוצרים';
+ el('progress').value=s.expectedTotal?Math.min(100,100*s.products/s.expectedTotal):0;
+ const hours=s.estimatedRemainingMinutes?Math.ceil(s.estimatedRemainingMinutes/60):0;
+ el('details').textContent=n(s.pagesRead)+' עמודים נקראו'+(s.status==='running'&&hours?' · זמן משוער שנותר: כ־'+hours+' שעות':'')+' · עדכון אחרון: '+new Date(s.updatedAt).toLocaleString('he-IL',{timeZone:'Asia/Jerusalem'});
+ el('error').textContent=(s.errors||[]).map(e=>e.message).join('\n');
+}catch(e){el('error').textContent=e.message;}}
+await refresh();setInterval(refresh,30000);
+</script>
+</html>

@@ -1,6 +1,7 @@
 import {MongoClient} from 'mongodb';
 import {buildSearchIndex} from './search-index.mjs';
 import {hash} from './catalog.mjs';
+import {taxonomySummary} from './taxonomy.mjs';
 const number=v=>typeof v==='number'&&Number.isFinite(v)?v:null;
 // Queries group case- and space-insensitively ("Kindle"/"kindle"); the most searched spelling is shown.
 const queryKey=q=>typeof q==='string'?q.trim().toLowerCase().replace(/\s+/g,' '):'';
@@ -30,8 +31,8 @@ export async function readSearchSignals(p){
 export function catalogContext(p){
  const cards=p.productCards||[],counts=new Map(),fields=new Map();let descriptions=0;
  for(const c of cards){if(c.description)descriptions++;for(const v of [...(c.categories||[]),...(c.tags||[])])counts.set(v,(counts.get(v)||0)+1);for(const k of Object.keys(c.specifications||{}))fields.set(k,(fields.get(k)||0)+1);}
- const sample=cards.filter((_,i)=>i%Math.max(1,Math.floor(cards.length/80))===0).slice(0,80).map(c=>({id:c.id,title:c.title,description:String(c.description||'').slice(0,600),categories:c.categories,tags:c.tags,specifications:c.specifications}));
- return {total:cards.length,withDescription:descriptions,labels:[...counts].sort((a,b)=>b[1]-a[1]).slice(0,200),fields:[...fields],sample,sampling:'סיכום של כל הכרטיסים ועד 80 דוגמאות מפוזרות; המודל אינו קורא כל תיאור במלואו',storeContext:p.storeContext,profile:p.revisions.at(-1)?.profile};
+ const sample=cards.filter((_,i)=>i%Math.max(1,Math.floor(cards.length/80))===0).slice(0,80).map(c=>({id:c.id,title:c.title,description:String(c.description||'').slice(0,600),categories:c.categories,collections:c.collections,tags:c.tags,specifications:c.specifications}));
+ return {taxonomy:taxonomySummary(cards,{limit:40,profile:p.revisions?.at(-1)?.profile}),total:cards.length,withDescription:descriptions,labels:[...counts].sort((a,b)=>b[1]-a[1]).slice(0,200),fields:[...fields],sample,sampling:'סיכום של כל הכרטיסים ועד 80 דוגמאות מפוזרות; המודל אינו קורא כל תיאור במלואו',storeContext:p.storeContext,profile:p.revisions.at(-1)?.profile};
 }
 export async function analyzeExisting(p,agent,signals=readSearchSignals){
  if(!p.existingClient)throw Error('נדרש לקוח קיים');const analytics=await signals(p),context=catalogContext(p);

@@ -1,0 +1,17 @@
+{
+  "platform": "shopify",
+  "slug": "foxhome",
+  "store": "www.foxhome.co.il",
+  "version": "f9427aa23000",
+  "delivery": "theme-app-extension",
+  "status": "generated-not-deployed",
+  "apiBase": "https://api.semantix-ai.com",
+  "siteKey": "set-in-embed-settings",
+  "features": {
+    "autocomplete": true,
+    "resultsPage": "main",
+    "addToCart": "engine"
+  },
+  "engineBytes": 220361,
+  "exportedAt": "2026-10-03T13:56:33.795Z"
+}

@@ -4,7 +4,7 @@
   if (!cfg || window.__semantixWooTracking) return;
   window.__semantixWooTracking = true;
   const ttl = 1800000;
-  let memory = null;
+  let memory = null, typed = '';
   const read = (store, key) => { try { return window[store].getItem(key); } catch { return null; } };
   const write = (store, key, value) => { try { window[store].setItem(key, value); } catch {} };
   const cookie = (key, value) => {
@@ -30,7 +30,9 @@
     write('localStorage', 'semantix_woo_session', JSON.stringify(state));
     write('localStorage', 'semantix_visitor_id', state.id);
     const params = new URLSearchParams(location.search);
-    const query = (typeof queryOverride === 'string' ? queryOverride : params.get('s') || params.get('q') || '').trim().slice(0, 500);
+    // A query typed on this page (live suggestions) is newer than the one in its URL.
+    if (typeof queryOverride === 'string') typed = queryOverride;
+    const query = (typed || params.get('s') || params.get('q') || '').trim().slice(0, 500);
     if (query) write('localStorage', 'semantix_woo_query', query);
     const last = query || read('localStorage', 'semantix_woo_query') || fromCookie('semantix_last_query') || '';
     write('sessionStorage', 'semantix_last_query', last);
@@ -57,7 +59,7 @@
     let card;
     try { card = target.closest([...selectors, 'li.product', '.wc-block-grid__product', '.wc-block-product', '.product-col'].join(',')); } catch { return; }
     if (!card) return;
-    if (!target.matches('.woocommerce-LoopProduct-link,.woocommerce-loop-product__link,.wc-block-grid__product-link,.archive-prod-thumb,.product-name a') && !target.querySelector('img,.woocommerce-loop-product__title,.wc-block-grid__product-title')) return;
+    if (!target.matches('.woocommerce-LoopProduct-link,.woocommerce-loop-product__link,.wc-block-grid__product-link,.archive-prod-thumb,.product-name a,.woocommerce-loop-product__title a') && !target.querySelector('img,.woocommerce-loop-product__title,.wc-block-grid__product-title')) return;
     const id = card.querySelector('[data-product_id]')?.getAttribute('data-product_id') || card.querySelector('.btn-add-cart[data-id]')?.getAttribute('data-id') || /\bpost-(\d+)\b/.exec(card.className)?.[1] || card.getAttribute('data-product-id');
     if (!/^\d+$/.test(id || '')) return;
     const url = new URL(target.href, location.href); if (url.origin !== location.origin) return;

@@ -1,0 +1,21 @@
+{
+  "at": "2026-11-29T17:35:01.875Z",
+  "url": "https://www.semantix.co.il/dashboard/client?store=garmin&panel=journeys",
+  "status": 200,
+  "journeyPanelAssetsVerified": true,
+  "checks": [
+    {
+      "path": "dashboard/journeys",
+      "status": 401
+    },
+    {
+      "path": "dashboard/journeys/cnv_nonexistent",
+      "status": 401
+    }
+  ],
+  "tests": 203,
+  "productionBuild": true,
+  "liveJourneysVerified": 6,
+  "authenticatedDashboardVerified": false,
+  "previewRemoved": true
+}

@@ -106,3 +106,17 @@ test('autocomplete JSON: once the endpoint is known, the site\'s empty "no resul
  assert.equal(out.data[0].order.length,2);assert.match(Object.values(out.data[0].data).join(''),/Book a[\s\S]*Book b|Book b[\s\S]*Book a/);
  assert.equal(fetches,0,'cards already seen and the structure from the last answer: no request to the site');
 });
+
+test('nativeCards: cards come from the template on a cached frame; the site is never searched',async()=>{
+ const frame=`<html><body><span class="results">חיפשת <b>frame</b> , תוצאות: <b>698</b></span><div id="group-subcategories">store counts</div><div class="grid"><div id="item_id_1">old</div><div id="item_id_2">old</div></div><div class="pagination"><a href="/search?page=59&amp;q=frame">59</a></div></body></html>`;
+ const asked=[];const fetchText=async href=>{asked.push(href);return href.endsWith('q=frame')?{type:'text/html',text:frame}:null;};
+ const project={id:'p-tpl',nativeCards:{frame:'/search?q=frame',pageSize:2,remove:['group-subcategories'],count:'(תוצאות:\\s*<b>)\\d[\\d,]*',template:'<div id="item_id_{{id}}"><a href="{{url}}">{{title}}</a> {{price}} <s>{{oldPrice}}</s></div>'}};
+ const stub='<html><body class="limit_no_referer">redirect</body></html>';
+ const search=async()=>({matches:[{...catalog[1],regularPrice:20},catalog[2],catalog[3]],total:3});
+ const out=await createNativeSearch().render({project,url:`${origin}/search?q=Book`,text:stub,type:'text/html',lookup,fetchText,search});
+ assert.deepEqual(asked,[`${origin}/search?q=frame`]);
+ assert.match(out,/חיפשת <b>Book<\/b> , תוצאות: <b>3<\/b>/);
+ assert.match(out,/<div id="item_id_id-b"><a href="\/b0000">Book b<\/a> 11 <s>20<\/s><\/div>\n<div id="item_id_id-c"><a href="\/c0000">Book c<\/a> 12 <s><\/s><\/div><\/div>/);
+ assert.doesNotMatch(out,/store counts|item_id_1|page=59/);
+ assert.match(out,/<span class="current">1<\/span> <a href="\/search\?page=2&amp;q=Book">2<\/a>/);
+});

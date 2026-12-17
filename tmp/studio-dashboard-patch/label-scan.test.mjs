@@ -1,0 +1,1 @@
+/Users/galpaz/Desktop/tenant-studio/label-scan.test.mjs

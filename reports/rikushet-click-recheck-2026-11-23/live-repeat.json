@@ -1,0 +1,67 @@
+{
+  "at": "2026-11-23T09:52:02.476Z",
+  "catalogCount": 1437,
+  "gasProducts": [
+    {
+      "id": 15158800001,
+      "name": "גזייה לשטח | Titan Power",
+      "sku": "15158800001"
+    }
+  ],
+  "httpStatus": 200,
+  "tenant": "rikushet@13",
+  "status": "matched",
+  "total": 1,
+  "metadata": {
+    "mode": "llm",
+    "llmUsed": true,
+    "llmCalls": 2,
+    "elapsedMs": 2352,
+    "usage": [
+      {
+        "inputTokens": 2105,
+        "outputTokens": 92
+      },
+      {
+        "inputTokens": 8053,
+        "outputTokens": 86
+      }
+    ],
+    "models": [
+      "gemini-3.5-flash-lite"
+    ],
+    "intent": "חיפוש כירת גז",
+    "requirements": [
+      "כירת גז"
+    ],
+    "retrievalTerms": [
+      "כירה",
+      "גז"
+    ],
+    "candidateCount": 40,
+    "candidatesTruncated": true,
+    "rejectedSelections": 0,
+    "exactMatch": true,
+    "verifiedCount": 1,
+    "filledCount": 0,
+    "phase": "deep-llm",
+    "storeContext": {
+      "tenant": "5abfb35b-d727-4424-a8b1-ad3dc1940a59",
+      "platform": "magento",
+      "domain": "rikushet.co.il",
+      "schemaVersion": "studio-13"
+    },
+    "functions": [
+      "rerank"
+    ],
+    "cached": false,
+    "searchEngine": "semantix-rikushet",
+    "revision": 13
+  },
+  "products": [
+    {
+      "id": "15158800001",
+      "name": "גזייה לשטח | Titan Power"
+    }
+  ]
+}

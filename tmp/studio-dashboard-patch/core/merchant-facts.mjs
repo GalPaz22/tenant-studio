@@ -1,0 +1,1 @@
+/Users/galpaz/Desktop/tenant-studio/core/merchant-facts.mjs

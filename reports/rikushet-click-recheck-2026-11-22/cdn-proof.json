@@ -1,0 +1,9 @@
+{
+  "at": "2026-11-22T16:11:45.368Z",
+  "url": "https://rikushet-semantix.pages.dev/rikushet/semantix.js",
+  "status": 200,
+  "sha256": "d3366757c76e6e7beadeca272bb582974698f33adbd4048e7a935e5e0c480d04",
+  "noResultsSelector": "[\".message.info.empty\"]",
+  "usesGenericProductGrid": true,
+  "hasUnknownPageAbort": true
+}

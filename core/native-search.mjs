@@ -129,6 +129,90 @@ function transplant(html,from,to){
  return out.replace(/<img\b([^>]*?)\ssrc="[^"]*"/i,(_,a)=>`<img${a} src="${esc(to.image||'')}"`);
 }
 
+// A store that refuses the mirror its search (Konimbo answers some requests with a redirect stub) can carry
+// nativeCards: {frame, template, pageSize?, cardId?, remove?, count?}. Every search then renders on a results page
+// the mirror already holds (the served page when it is one, else `frame`), and each card is `template` filled from
+// the semantix result, so the site is never asked for anything. Template fields: {{id}} {{url}} (path) {{title}}
+// {{brand}} {{image}} {{price}} {{oldPrice}} (empty unless on sale) {{i}}.
+const fillCard=(template,p,i)=>{
+ let path='';try{const u=new URL(p.url);path=u.pathname+u.search;}catch{}
+ const money=n=>Number.isFinite(n)?String(Math.round(n*100)/100):'';
+ const values={id:p.id,url:path,title:p.title||p.name||'',brand:p.brand||'',image:p.image||'',price:money(p.price),oldPrice:p.regularPrice>p.price?money(p.regularPrice):'',i};
+ return template.replace(/\{\{(\w+)\}\}/g,(m,k)=>k in values?esc(String(values[k])).replace(/'/g,'&#39;'):m); // card attributes may be single-quoted
+};
+function cardRegion(text,cardId){
+ const doc=parseDocument(text,{withStartIndices:true,withEndIndices:true}),byParent=new Map();
+ const walk=n=>{if(n.type==='tag'&&cardId.test(n.attribs?.id||'')){if(!byParent.has(n.parent))byParent.set(n.parent,[]);byParent.get(n.parent).push(n);return;}for(const c of n.children||[])walk(c);};
+ walk(doc);
+ const cards=[...byParent.values()].sort((a,b)=>b.length-a.length)[0];
+ return cards?{start:cards[0].startIndex,end:cards.at(-1).endIndex,doc}:null;
+}
+function removeIds(text,ids){
+ if(!ids?.length)return text;
+ const doc=parseDocument(text,{withStartIndices:true,withEndIndices:true}),cut=[];
+ const walk=n=>{if(n.type==='tag'&&ids.includes(n.attribs?.id)){cut.push([n.startIndex,n.endIndex]);return;}for(const c of n.children||[])walk(c);};
+ walk(doc);
+ return cut.sort((a,b)=>b[0]-a[0]).reduce((s,[a,b])=>s.slice(0,a)+s.slice(b+1),text);
+}
+// The store's own cards: {skeleton, cards:{id:{field:html}}} read from cfg.cardsFile (kept out of the project meta).
+// A skeleton is the store's card markup with {{field}} holes; each product fills them with the fragments the store
+// itself rendered for it. A product the file lacks gets fragments from cfg.fallback (templates of product fields).
+const cardFiles=new Map();
+async function storeCards(file){
+ if(!file)return null;
+ const {stat,readFile}=await import('node:fs/promises');
+ try{const m=(await stat(file)).mtimeMs,c=cardFiles.get(file);if(c?.m===m)return c.v;const v=JSON.parse(await readFile(file,'utf8'));cardFiles.set(file,{m,v});return v;}catch{return null}
+}
+function storeCard(sheet,cfg,p,i){
+ const own=sheet.cards?.[p.id];
+ const values={};
+ for(const [k,t] of Object.entries(cfg.fallback||{}))if(!own||!(k in own))values[k]=fillCard(t,p,i);
+ Object.assign(values,own||{},{id:p.id,box:'box'+i});
+ return sheet.skeleton.replace(/\{\{(\w+)\}\}/g,(m,k)=>k in values?String(values[k]):'');
+}
+// will_paginate markup (Rails stores): prev/next labels, inner window 4, outer window 1.
+function railsPager(pager,page,pages,link){
+ if(pages<2)return '<div class="pagination"></div>';
+ const show=new Set();for(let n=1;n<=pages;n++)if(n<=2||n>pages-2||Math.abs(n-page)<=4)show.add(n);
+ const parts=[page>1?`<a href="${link(page-1)}" class="prev_page" rel="prev">${pager.prev}</a>`:`<span class="disabled prev_page">${pager.prev}</span>`];
+ let last=0;for(const n of [...show].sort((x,y)=>x-y)){if(n>last+1)parts.push('<span class="gap">&hellip;</span>');parts.push(n===page?`<span class="current">${n}</span>`:`<a href="${link(n)}"${n===page+1?' rel="next"':n===page-1?' rel="prev"':''}>${n}</a>`);last=n;}
+ parts.push(page<pages?`<a href="${link(page+1)}" class="next_page" rel="next">${pager.next}</a>`:`<span class="disabled next_page">${pager.next}</span>`);
+ return '<div class="pagination">'+parts.join(' ')+'</div>';
+}
+// The store's "found in categories" list, recounted over semantix's results (in the store's own category order).
+function facetBlock(text,fc,counts,q){
+ const doc=parseDocument(text,{withStartIndices:true,withEndIndices:true});let box=null;
+ const walk=n=>{if(box)return;if(n.type==='tag'&&n.attribs?.id===fc.id){const inner=x=>{if(box)return;if(x.type==='tag'&&(x.attribs?.class||'').split(/\s+/).includes(fc.values)){box=x;return;}for(const c of x.children||[])inner(c);};inner(n);if(!box)box=n;return;}for(const c of n.children||[])walk(c);};
+ walk(doc);if(!box)return text;
+ const open=text.indexOf('>',box.startIndex)+1,close=text.lastIndexOf('</',box.endIndex);
+ const titles=Object.keys(fc.links||{}).filter(t=>counts.get(t)).concat([...counts.keys()].filter(t=>!(fc.links||{})[t]&&fc.unlinked));
+ const items=titles.map(t=>fc.item.replace(/\{\{(\w+)\}\}/g,(m,k)=>k==='href'?esc((fc.links[t]||'#')+'?q='+q):k==='title'?esc(t):k==='count'?String(counts.get(t)):m)).join('');
+ return text.slice(0,open)+items+(fc.tail||'')+text.slice(close);
+}
+async function renderTemplate({cfg,url,text,param,fetchText,search}){
+ const cardId=new RegExp(cfg.cardId||'^item_id_\\d+$');
+ let base=text,echo=null,region=/<html[\s>]/i.test(text)?cardRegion(text,cardId):null;
+ if(!region){
+  const frameUrl=new URL(cfg.frame,url).href,f=await fetchText(frameUrl).catch(()=>null);
+  region=f&&cardRegion(f.text,cardId);if(!region)return null;
+  base=f.text;echo=searchParam(frameUrl)?.value||null;
+ }
+ const sheet=await storeCards(cfg.cardsFile);
+ const pageSize=cfg.pageSize||24,page=pageOf(new URL(url)),offset=(page-1)*pageSize;
+ const res=await search(param.value,cfg.facets?240:Math.min(offset+pageSize,240));
+ const all=res.matches||[],results=all.slice(offset,offset+pageSize),total=res.total??all.length;
+ let before=base.slice(0,region.start),after=base.slice(region.end+1);
+ if(echo){before=replaceEcho(before,echo,param.value);after=replaceEcho(after,echo,param.value);}
+ if(cfg.count){const re=new RegExp(cfg.count,'g');before=before.replace(re,(m,a)=>a+total);}
+ if(cfg.facets&&sheet){const counts=new Map();for(const p of all){const t=sheet.cards?.[p.id]?.[cfg.facets.field||'cat'];if(t)counts.set(t,(counts.get(t)||0)+1);}before=facetBlock(before,cfg.facets,counts,param.value);}
+ // The site's pager counts the site's results: ours get one sized to semantix's total.
+ const pages=Math.max(1,Math.ceil(total/pageSize)),q=encodeURIComponent(param.value),link=n=>`/search?page=${n}&amp;q=${q}`;
+ after=after.replace(/<div class="pagination">[\s\S]*?<\/div>/,()=>cfg.pager?railsPager(cfg.pager,page,pages,link):pages<2?'<div class="pagination"></div>':'<div class="pagination">'+Array.from({length:pages},(_,k)=>k+1).map(n=>n===page?`<span class="current">${n}</span>`:`<a href="${link(n)}">${n}</a>`).join(' ')+'</div>');
+ const card=(p,i)=>sheet?.skeleton?storeCard(sheet,cfg,p,cfg.boxPerPage?i:offset+i):fillCard(cfg.template,p,offset+i);
+ return removeIds(before,cfg.remove)+results.map(card).join('\n')+removeIds(after,cfg.remove);
+}
+
+
 // Sites rate-limit search. Harvest requests are budgeted per project (default 12/min); past that, cards are
 // transplanted locally. Every card seen in any response is remembered, so the site is asked only for new ones.
 export function createNativeSearch({concurrency=2,perMinute=12,now=Date.now}={}){
@@ -146,6 +230,7 @@ export function createNativeSearch({concurrency=2,perMinute=12,now=Date.now}={})
   const target=new URL(url),param=searchParam(url);if(!param)return null;
   // Shopify themes also search articles/pages; those responses carry no products and are left alone.
   const kinds=target.searchParams.get('type');if(kinds&&!/product/i.test(kinds))return null;
+  if(project.nativeCards?.template&&project.nativeCards?.frame)return renderTemplate({cfg:project.nativeCards,url,text,param,fetchText,search});
   // Theme sections (Shopify section_id) render different card markup on the same path.
   const key=project.id+':'+target.pathname+':'+(target.searchParams.get('section_id')||''),learned=memory.get(key)||{};
   if(!seen.has(key))seen.set(key,new Map());const cardsSeen=seen.get(key);
@@ -178,8 +263,10 @@ export function createNativeSearch({concurrency=2,perMinute=12,now=Date.now}={})
    for(const {kind,value:k} of keys){
     if(!allow(project.id))return null;
     const t=await fetchText(withQuery(url,param.name,k));tried=true;if(!t)continue;
-    // Until a hit confirms the results list, a harvested page is read without the guessed shape.
-    const shape=learned.confirmed?learned:{},a=analyze(t.text,t.type,lookup,shape),groups=groupsOf(a,lookup,shape);
+    // Until a hit confirms the results list, a harvested page is read without the guessed shape, unless the page
+    // being served itself lists several cards of that shape: a one-result answer would otherwise make its whole
+    // page wrapper the "card" (a Konimbo search for a product id).
+    const shape=learned.confirmed?learned:og&&og.cards.length>=2&&og.card===learned.card?{card:learned.card}:{},a=analyze(t.text,t.type,lookup,shape),groups=groupsOf(a,lookup,shape);
     // HTML: the first list holding it (a widget comes later); JSON: the deepest node (an outer wrapper holds it too).
     const hits=groups.map(g=>({g,c:g.cards.find(c=>c.product.id===p.id)})).filter(x=>x.c),depth=x=>x.g.sig.split('/').length;
     const hit=a.kind==='json'?hits.sort((x,y)=>depth(y)-depth(x))[0]:hits[0];

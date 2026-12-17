@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFile} from 'node:fs/promises';import {withRikushetAlternatives,rikushetAccept} from './scripts/rikushet-alternatives.mjs';import {createHookRunner} from './core/tenant-hooks.mjs';
+test('product identity guards apply through the real tenant hook and accept newly stocked matching products',async()=>{
+ const p=JSON.parse(await readFile('data/5abfb35b-d727-4424-a8b1-ad3dc1940a59.json','utf8')),profile=withRikushetAlternatives(p.revisions.at(-1).profile),runner=createHookRunner(profile.hooks,profile.hookData,{tenant:p.id});
+ try{for(const [query,title,bad] of [['שקיות חימום','שקיות חימום לידיים','חולצה תרמית מחממת'],['דרגות','דרגות סמל לצבא','תיק לצבא'],['צופים','חולצת חאקי לצופים','ציליה לים'],['lowa','נעלי LOWA לטיולים','תיק גב לואה ירוק 100 ליטר']]){const list=[{id:'a',title:bad},{id:'b',title}];assert.deepEqual((await runner.rerank(list,query)).map(x=>x.id),['b']);}assert.ok(rikushetAccept({title:'תיק גב לואה ירוק 100 ליטר'},'תיק גב לואה'));}finally{runner.close();}
+});

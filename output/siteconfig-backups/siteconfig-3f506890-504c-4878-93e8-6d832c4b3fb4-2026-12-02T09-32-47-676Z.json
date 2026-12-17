@@ -1,0 +1,17 @@
+{
+ "projectId": "3f506890-504c-4878-93e8-6d832c4b3fb4",
+ "at": "2026-12-02T09:32:47.676Z",
+ "by": "tenant-studio",
+ "reason": "hide BeRocket native cards",
+ "users": [
+  {
+   "_id": "6ae6e7bd06871fda80f57577",
+   "label": "username:yashas-wood",
+   "siteConfig": {
+    "replace": {
+     "autoLoadMore": true
+    }
+   }
+  }
+ ]
+}

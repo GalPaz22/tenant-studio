@@ -1,0 +1,70 @@
+/* The concierge beside the results: a panel from the right edge, a bottom sheet on phones, in the store's green. Built
+   into dist/semantix-steimatzky.js by build-bundle.mjs. The store's theme styles buttons and inputs hard, so those
+   rules carry !important. */
+.sx-cx-panel,.sx-cx-launcher{--sx-green:#095d0e;--sx-green-dark:#074a0b;--sx-ink:#1d1d1d;--sx-grey:#6f6f6f;--sx-line:#e3e5ea;--sx-soft:#f3f5f2;font-family:inherit}
+.sx-cx-panel{position:fixed;top:0;right:0;bottom:0;z-index:2147483640;display:flex;flex-direction:column;box-sizing:border-box;width:420px;max-width:100vw;background:#fff;color:var(--sx-ink);box-shadow:-10px 0 30px rgba(0,0,0,.14),0 0 0 1px rgba(0,0,0,.06);transform:translateX(calc(100% + 40px));visibility:hidden;transition:transform .38s cubic-bezier(.22,1,.36,1),visibility 0s linear .38s;text-align:start}
+.sx-cx-panel.is-open{transform:none;visibility:visible;transition:transform .38s cubic-bezier(.22,1,.36,1),visibility 0s}
+.sx-cx-panel *,.sx-cx-panel *::before,.sx-cx-panel *::after{box-sizing:border-box}
+.sx-cx-head{display:flex;align-items:center;gap:10px;padding:16px 20px;background:var(--sx-green);color:#fff}
+.sx-cx-tag{flex:none;padding:3px 8px;border-radius:4px;background:rgba(255,255,255,.18);font-size:13px;font-weight:700;line-height:1.3;white-space:nowrap}
+.sx-cx-head h2{flex:1;min-width:0;margin:0;padding:0;color:#fff;font-family:inherit;font-size:19px;font-weight:700;line-height:1.25}
+.sx-cx-panel .sx-cx-close{flex:none;display:grid!important;place-items:center;width:34px!important;height:34px!important;min-width:0!important;min-height:0!important;margin:0!important;padding:0!important;border:0!important;border-radius:6px!important;background:transparent!important;color:#fff!important;box-shadow:none!important;cursor:pointer}
+.sx-cx-panel .sx-cx-close:hover,.sx-cx-panel .sx-cx-close:focus-visible{background:rgba(255,255,255,.18)!important}
+.sx-cx-close svg{display:block;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.sx-cx-thread{display:flex;flex:1;flex-direction:column;gap:14px;min-height:0;overflow-y:auto;overflow-x:hidden;padding:20px;background:#fff;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.sx-cx-intro{margin:0;color:var(--sx-grey);font-size:14px;line-height:1.5}
+.sx-cx-message{max-width:92%;padding:11px 15px;border-radius:12px;font-size:16px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere;animation:sx-cx-message .3s ease both}
+.sx-cx-message strong{font-weight:700}
+@keyframes sx-cx-message{from{opacity:0;transform:translateY(6px)}}
+.sx-cx-agent{align-self:flex-start;background:var(--sx-soft);color:var(--sx-ink)}
+.sx-cx-user{align-self:flex-end;background:var(--sx-green);color:#fff}
+.sx-cx-error{align-self:flex-start;background:#fdf1f0;color:#8a1f17}
+.sx-cx-thinking{display:flex;align-items:center;gap:5px;align-self:flex-start;color:var(--sx-grey);font-size:13px;padding:6px 0}
+.sx-cx-thinking i{display:block;width:6px;height:6px;border-radius:50%;background:var(--sx-green);animation:sx-cx-dot 1.05s ease-in-out infinite}
+.sx-cx-thinking i:nth-child(2){animation-delay:.12s}
+.sx-cx-thinking i:nth-child(3){animation-delay:.24s;margin-inline-end:5px}
+@keyframes sx-cx-dot{0%,60%,100%{opacity:.25;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+.sx-cx-skeleton{display:flex;flex-direction:column;gap:10px;width:100%}
+.sx-cx-skeleton div{height:96px;border-radius:8px;background:var(--sx-line);animation:sx-cx-skeleton 1.3s ease-in-out infinite}
+.sx-cx-skeleton div:nth-child(2){animation-delay:.15s}
+@keyframes sx-cx-skeleton{0%,100%{opacity:.45}50%{opacity:1}}
+.sx-cx-cards{display:flex;flex-direction:column;gap:10px;width:100%}
+.sx-cx-panel a.sx-cx-card{display:flex;align-items:stretch;gap:14px;padding:10px;border:1px solid var(--sx-line);border-radius:8px;background:#fff;color:var(--sx-ink);text-decoration:none;transition:border-color .15s ease}
+.sx-cx-panel a.sx-cx-card:hover{border-color:var(--sx-green);color:var(--sx-ink);text-decoration:none}
+.sx-cx-card-media{flex:0 0 64px;height:92px;display:grid;place-items:center;overflow:hidden;background:var(--sx-soft)}
+.sx-cx-card-media img{max-width:100%;max-height:100%;object-fit:contain}
+.sx-cx-card-body{display:flex;flex:1;flex-direction:column;justify-content:center;gap:5px;min-width:0}
+.sx-cx-card-name{font-size:15px;font-weight:600;line-height:1.35}
+.sx-cx-card-author{color:var(--sx-grey);font-size:13px}
+.sx-cx-card-price{font-size:15px;font-weight:700;color:var(--sx-green)}
+.sx-cx-card-price del{margin-inline-end:8px;color:#b2b2b2;font-weight:400}
+.sx-cx-card-price ins{text-decoration:none;background:none}
+.sx-cx-note{color:var(--sx-grey);font-size:13px;line-height:1.4}
+.sx-cx-compose{display:flex;align-items:stretch;gap:8px;margin:0;padding:12px 20px 16px;border-top:1px solid var(--sx-line);background:#fff}
+.sx-cx-panel .sx-cx-compose input{flex:1;min-width:0;height:46px!important;margin:0!important;padding:0 14px!important;border:1px solid #cfd3cc!important;border-radius:8px!important;background:#fff!important;color:var(--sx-ink)!important;font-family:inherit;font-size:16px!important;box-shadow:none!important;outline:none}
+.sx-cx-panel .sx-cx-compose input:focus{border-color:var(--sx-green)!important}
+.sx-cx-panel .sx-cx-compose input::placeholder{color:#9a9a9a;opacity:1}
+.sx-cx-panel .sx-cx-compose button{flex:none;display:grid!important;place-items:center;width:46px!important;height:46px!important;min-width:0!important;margin:0!important;padding:0!important;border:0!important;border-radius:8px!important;background:var(--sx-green)!important;color:#fff!important;box-shadow:none!important;cursor:pointer}
+.sx-cx-panel .sx-cx-compose button:hover{background:var(--sx-green-dark)!important}
+.sx-cx-panel .sx-cx-compose button:disabled{opacity:.45;cursor:default}
+.sx-cx-compose svg{display:block;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.sx-cx-launcher{position:fixed;right:14px;bottom:68px;z-index:2147483639;display:block!important;width:56px!important;height:56px!important;min-width:0!important;margin:0!important;padding:0!important;border:0!important;border-radius:50%!important;background:transparent!important;box-shadow:none!important;filter:drop-shadow(0 4px 10px rgba(0,0,0,.28));cursor:pointer;transition:transform .2s ease,filter .2s ease;animation:sx-cx-launcher .5s cubic-bezier(.22,1,.36,1) both}
+.sx-cx-launcher:hover,.sx-cx-launcher:focus-visible{transform:scale(1.05);filter:drop-shadow(0 6px 14px rgba(0,0,0,.34))}
+.sx-cx-logo{display:block;width:100%;height:100%;background:url(https://www.steimatzky.co.il/pub/media/favicon/websites/1/favi.png) no-repeat 50% 50%/contain}
+.sx-cx-dot{position:absolute;top:1px;right:1px;width:12px;height:12px;border-radius:50%;background:#e5484d;box-shadow:0 0 0 2px #fff}
+.sx-cx-dot[hidden]{display:none}
+.sx-cx-launcher[hidden]{display:none!important}
+@keyframes sx-cx-launcher{from{opacity:0;transform:translateY(24px)}}
+/* The launcher sits above the store's back-to-top button (#goToTop, 42px at 14px from the corner). */
+/* The panel lies over the page and the page stays as it is: the store's layout overflows if body or #maincontent narrow.
+   Above Cookiebot's badge (2147483631), which would sit on the send button on a phone. */
+@media (max-width:767px){
+.sx-cx-panel{top:auto;left:0;width:100%;height:80vh;height:80dvh;border-radius:16px 16px 0 0;overflow:hidden;box-shadow:0 -10px 30px rgba(0,0,0,.18);transform:translateY(calc(100% + 40px))}
+.sx-cx-head{padding:12px 16px}
+.sx-cx-head h2{font-size:17px}
+.sx-cx-thread{padding:16px}
+.sx-cx-message{max-width:96%;padding:10px 13px;font-size:15px}
+.sx-cx-compose{padding:10px 16px calc(12px + env(safe-area-inset-bottom,0px))}
+.sx-cx-launcher{right:10px;bottom:64px;width:50px!important;height:50px!important}
+}
+@media (prefers-reduced-motion:reduce){.sx-cx-panel,.sx-cx-panel *,.sx-cx-launcher{animation-duration:.01ms!important;transition-duration:.01ms!important}}

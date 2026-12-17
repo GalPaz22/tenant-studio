@@ -1,0 +1,163 @@
+{
+  "head": {
+    "_id": "shipi:head",
+    "kind": "head",
+    "slug": "shipi",
+    "revision": 17,
+    "digest": "1e82e218f4365071c06ba4a7",
+    "parts": 2,
+    "bytes": 8806405,
+    "rawBytes": 133891388,
+    "products": 16906,
+    "previous": "ff3f49826c2082f7d44a8f9c",
+    "publishedAt": "2026-11-01T07:12:56.911Z",
+    "publishedBy": "tenant-studio"
+  },
+  "user": {
+    "collections": {
+      "products": "products"
+    },
+    "syncMode": "studio",
+    "semantix": {
+      "module": "shipi",
+      "enabled": true,
+      "percent": 100,
+      "revision": 10,
+      "updatedAt": "2026-10-29T12:21:12.909Z",
+      "updatedBy": "tenant-studio"
+    }
+  },
+  "samples": {
+    "queries": {
+      "fields": [
+        "_id",
+        "query",
+        "timestamp",
+        "category",
+        "price",
+        "minPrice",
+        "maxPrice",
+        "type",
+        "softCategory",
+        "entity",
+        "deliveredProducts",
+        "isComplex",
+        "session_id",
+        "sessionId",
+        "searchEngine",
+        "elapsedMs",
+        "searchMode",
+        "searchPhase",
+        "llmUsed",
+        "cached",
+        "zero_results"
+      ],
+      "query": "מפצל",
+      "timestamp": "2026-11-01T08:02:53.299Z",
+      "deliveredProducts": 12
+    },
+    "product_clicks": {
+      "fields": [
+        "_id",
+        "event_id",
+        "product_id",
+        "product_name",
+        "search_query",
+        "session_id",
+        "sessionId",
+        "interaction_type",
+        "timestamp",
+        "product_url",
+        "source",
+        "platform",
+        "zero_recovery",
+        "user_agent",
+        "ip_address",
+        "query_source"
+      ],
+      "query": "כבל אפל מקורי",
+      "timestamp": "2026-11-01T08:00:20.706Z"
+    },
+    "product_click_events": null,
+    "cart": {
+      "fields": [
+        "_id",
+        "platform",
+        "timestamp",
+        "site_url",
+        "session_id",
+        "search_query",
+        "event_type",
+        "source",
+        "product_id",
+        "variant_id",
+        "product_name",
+        "quantity",
+        "price",
+        "currency",
+        "event_id",
+        "measurement_mode",
+        "sessionId",
+        "user_agent",
+        "ip_address",
+        "created_at",
+        "upsale",
+        "tier2Product",
+        "tier2Upsell",
+        "conversion_type",
+        "funnel_stage"
+      ],
+      "query": null,
+      "timestamp": "2026-10-21T19:14:29+00:00",
+      "event_type": "add_to_cart"
+    },
+    "add_to_cart_events": null,
+    "checkout_events": {
+      "fields": [
+        "_id",
+        "platform",
+        "timestamp",
+        "site_url",
+        "session_id",
+        "search_query",
+        "event_type",
+        "source",
+        "order_id",
+        "total_price",
+        "currency",
+        "line_items",
+        "event_id",
+        "measurement_mode",
+        "sessionId",
+        "user_agent",
+        "ip_address",
+        "created_at",
+        "upsale",
+        "tier2Product",
+        "tier2Upsell",
+        "conversion_type",
+        "funnel_stage"
+      ],
+      "query": null,
+      "timestamp": "2026-10-21T23:02:01+00:00",
+      "event_type": "checkout_completed"
+    },
+    "zero_searches": {
+      "fields": [
+        "_id",
+        "session_id",
+        "query",
+        "first_seen",
+        "hits",
+        "last_seen",
+        "page_url",
+        "platform",
+        "recovered_count",
+        "source",
+        "user_agent"
+      ],
+      "query": "גנרטור",
+      "timestamp": "2026-11-01T08:01:26.788Z"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+/* Printed or digital chooser over the card's cover, see edition.js. Above the name link's ::before that covers the card. */
+.semantix-product-card .image-wrapper{position:relative}
+.semantix-edition{position:absolute;inset:0;z-index:30;display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:8px;padding:28px 12px 12px;background:rgba(255,255,255,.96);box-shadow:0 0 0 1px #e3e3e3 inset;font-family:inherit;direction:rtl;text-align:center}
+.semantix-edition-title{font-size:14px;font-weight:600;color:#1d1d1d;margin-bottom:4px}
+/* Above the store's rule for every button (green pill, 42px). */
+.semantix-product-card .semantix-edition button.semantix-edition-pick{display:flex;height:auto;transition:none;justify-content:space-between;align-items:center;gap:8px;width:100%;min-height:40px;padding:8px 14px;border:1px solid #095d0e;border-radius:20px;background:#fff;color:#095d0e;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.semantix-product-card .semantix-edition button.semantix-edition-pick:hover,.semantix-product-card .semantix-edition button.semantix-edition-pick:focus-visible{background:#095d0e;color:#fff;outline:none}
+.semantix-edition-price{font-weight:400;white-space:nowrap}
+/* action-close: the store styles every other button as its green pill. */
+.semantix-edition .semantix-edition-close{position:absolute;top:4px;left:6px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;padding:0;border:0;border-radius:50%;background:none;color:#555;font-size:22px;line-height:1;cursor:pointer}
+.semantix-edition .semantix-edition-close:hover,.semantix-edition .semantix-edition-close:focus-visible{background:#f0f0f0;color:#1d1d1d}
+.semantix-product-card .tocart.semantix-edition-wait{opacity:.6}

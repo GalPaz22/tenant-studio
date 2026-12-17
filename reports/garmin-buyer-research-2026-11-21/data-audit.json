@@ -1,0 +1,173 @@
+{
+  "snapshotAt": "2026-11-21T19:52:27.705Z",
+  "identityRows": 296,
+  "profiles": 289,
+  "identityCaptureFirst": "2026-11-16T11:14:51.588Z",
+  "identitySources": {
+    "order": 281,
+    "account": 15
+  },
+  "buyers": 281,
+  "profilesWithoutRecordedOrders": 8,
+  "withEmail": 289,
+  "withPhone": 286,
+  "rawCompletionEvents": 6452,
+  "uniqueRecordedOrders": 4869,
+  "ordersLinkedToProfiles": 296,
+  "ordersLinkedToMultipleProfiles": 0,
+  "orderWindow": {
+    "from": "2026-04-30T19:05:54.000Z",
+    "to": "2026-11-21T19:23:36.000Z"
+  },
+  "linkedOrderWindow": {
+    "from": "2026-10-06T10:19:43.000Z",
+    "to": "2026-11-21T19:23:36.000Z"
+  },
+  "linkedOrdersContainingTreatmentBundle": 200,
+  "buyersWithMultipleOrders": 15,
+  "buyersWithMultipleDirectContactOrders": 9,
+  "linkedOrdersWithDirectContact": 292,
+  "buyerSignals": {
+    "search": 32,
+    "click": 29,
+    "cart": 279,
+    "chat": 14
+  },
+  "buyersWithPostPurchaseActivity": {
+    "search": 4,
+    "click": 3,
+    "cart": 4
+  },
+  "buyerFamilies": {
+    "Forerunner": 91,
+    "Fenix": 74,
+    "Venu": 42,
+    "Vivoactive": 27,
+    "Instinct": 19,
+    "אחר / לא סווג": 14,
+    "חיישני דופק": 8,
+    "רצועות": 4,
+    "Lily": 4,
+    "אביזרים אחרים": 3,
+    "Edge": 1,
+    "Enduro": 1
+  },
+  "topLinkedProducts": [
+    {
+      "name": "תוכנית טיפולים מתקדמת + קליניקה + סדנה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - fēnix® 8 | 47mm  AMOLED Sapphire TITANIUM",
+      "family": "Fenix",
+      "orders": 29,
+      "catalogMatched": true
+    },
+    {
+      "name": "תוכנית טיפולים מתקדמת של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Forerunner® 970 | 47mm",
+      "family": "Forerunner",
+      "orders": 26,
+      "catalogMatched": true
+    },
+    {
+      "name": "תוכנית טיפולים בסיסית של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Forerunner 165 Music | 43mm",
+      "family": "Forerunner",
+      "orders": 16,
+      "catalogMatched": true
+    },
+    {
+      "name": "תוכנית טיפולים מורחבת של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - fēnix® 8 Pro | 47 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+      "family": "Fenix",
+      "orders": 16,
+      "catalogMatched": true
+    },
+    {
+      "name": "תוכנית טיפולים בסיסית של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - vívoactive® 6 שחור",
+      "family": "Vivoactive",
+      "orders": 11,
+      "catalogMatched": true
+    },
+    {
+      "name": "תוכנית טיפולים בסיסית + קליניקה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Venu® 4 (45mm) - שחור",
+      "family": "Venu",
+      "orders": 10,
+      "catalogMatched": true
+    },
+    {
+      "name": "תוכנית טיפולים בסיסית של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - vívoactive® 6 זהב עם רצועת סיליקון שנהב",
+      "family": "Vivoactive",
+      "orders": 9,
+      "catalogMatched": true
+    },
+    {
+      "name": "תוכנית טיפולים בסיסית + קליניקה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Forerunner® 570 Black| 42mm",
+      "family": "Forerunner",
+      "orders": 8,
+      "catalogMatched": true
+    },
+    {
+      "name": "תוכנית טיפולים מלאה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+      "family": "Fenix",
+      "orders": 7,
+      "catalogMatched": true
+    },
+    {
+      "name": "תוכנית טיפולים בסיסית + קליניקה של חברת NeuroBrave הכוללת סנסור חכם מסובסד - Venu® 4 (41mm) - Bone",
+      "family": "Venu",
+      "orders": 6,
+      "catalogMatched": true
+    },
+    {
+      "name": "תוכנית טיפולים מתקדמת + קליניקה + סדנה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - fēnix® 8 | 47mm Solar",
+      "family": "Fenix",
+      "orders": 6,
+      "catalogMatched": true
+    },
+    {
+      "name": "תוכנית טיפולים מורחבת של חברת NeuroBrave  הכוללת סנסור חכם מסובסד - fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Titanium",
+      "family": "Fenix",
+      "orders": 5,
+      "catalogMatched": true
+    },
+    {
+      "name": "Forerunner® 265 | 46mm",
+      "family": "Forerunner",
+      "orders": 5,
+      "catalogMatched": true
+    },
+    {
+      "name": "Instinct® 3 Tactical Edition Solar | 45mm Black",
+      "family": "Instinct",
+      "orders": 5,
+      "catalogMatched": true
+    },
+    {
+      "name": "תוכנית טיפולים בסיסית + קליניקה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Venu® 4 (41mm) - Black",
+      "family": "Venu",
+      "orders": 4,
+      "catalogMatched": true
+    }
+  ],
+  "linkedOrdersWithItems": 296,
+  "linkedOrdersWithStatus": 0,
+  "linkedCurrency": {
+    "ILS": 292,
+    "unknown": 4
+  },
+  "identityFieldNames": [
+    "email",
+    "source",
+    "user_id",
+    "session_id",
+    "order_ids",
+    "phone",
+    "created_at",
+    "updated_at",
+    "first_name",
+    "_id"
+  ],
+  "limitations": [
+    "Uses dashboard email-first profile merge; phone-only and email profiles may be duplicated.",
+    "Shared browser or shared order associations can link multiple profiles; counts are associations, not proven owners.",
+    "Browser completions are not verified paid or fulfilled orders.",
+    "Post-purchase signals mean observed activity >30 minutes after latest linked order; not confirmed abandonment.",
+    "Families are approximate product-name classifications, not ownership, sport or preference claims.",
+    "No contact identifiers, order IDs or browser IDs exported."
+  ]
+}

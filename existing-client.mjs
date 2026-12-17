@@ -4,15 +4,18 @@ import {createDraftRuntime} from './runtime.mjs';
 import {buildSearchIndex} from './core/search-index.mjs';
 import {hash} from './core/catalog.mjs';
 import {retiredRows,processProduct,feedCategories} from './core/core.mjs';
-const list=v=>(Array.isArray(v)?v:typeof v==='string'?v.split(','):[]).map(x=>typeof x==='string'?x:x?.name||x?.label).filter(Boolean);
+const list=v=>[...new Set((Array.isArray(v)?v:typeof v==='string'?v.split(','):[]).map(x=>typeof x==='string'?x:x?.name||x?.title||x?.label).filter(Boolean))];
 export const sourceFieldNames=['author','publisher','isbn','language','originalTitle','originalLanguage','translator','publicationYear','series','brand'];
 export function sourceSpecifications(d){const specs={...(d.specifications||{})};for(const key of sourceFieldNames){const v=d[key];if(typeof v==='string'||typeof v==='number')specs[key]=String(v);else if(Array.isArray(v)&&v.every(x=>typeof x==='string'))specs[key]=v.join(' · ');}return specs;}
 export async function refreshSourceFields(p){
  if(!p.existingClient)throw Error('נדרש לקוח קיים');
  const c=new MongoClient(process.env.STUDIO_DASHBOARD_MONGODB_URI||process.env.MONGODB_URI,{serverSelectionTimeoutMS:8000});
- try{await c.connect();const projection=Object.fromEntries(['id',...sourceFieldNames].map(k=>[k,1]));const cursor=c.db(p.existingClient.dbName).collection(p.existingClient.collection||'products').find({},{projection,maxTimeMS:30000});
+ try{await c.connect();const projection=Object.fromEntries(['id','categories','collections','productTypes','customAttributes',...sourceFieldNames].map(k=>[k,1]));const cursor=c.db(p.existingClient.dbName).collection(p.existingClient.collection||'products').find({},{projection,maxTimeMS:30000});
  const cards=new Map(p.productCards.map(x=>[x.id,x])),raws=new Map(p.catalog.products.map(x=>[String(x.id),x]));const counts={};let updated=0;
- for await(const d of cursor){const id=String(d.id??d._id),card=cards.get(id);if(!card)continue;const specs=sourceSpecifications(d);if(!Object.keys(specs).length)continue;updated++;card.specifications={...card.specifications,...specs};const raw=raws.get(id);if(raw)raw.specifications={...raw.specifications,...specs};for(const k of Object.keys(specs))counts[k]=(counts[k]||0)+1;}
+ for await(const d of cursor){const id=String(d.id??d._id),card=cards.get(id);if(!card)continue;const specs=sourceSpecifications(d),raw=raws.get(id);let touched=false;
+  for(const key of ['categories','collections']){const values=key==='categories'?(d.categories===undefined?feedCategories(d):list(d.categories)):list(d.collections);if(d[key]===undefined&&!values.length)continue;card[key]=values;if(raw)raw[key]=values;counts[key]=(counts[key]||0)+1;touched=true;}
+  if(Object.keys(specs).length){card.specifications={...card.specifications,...specs};if(raw)raw.specifications={...raw.specifications,...specs};for(const k of Object.keys(specs))counts[k]=(counts[k]||0)+1;touched=true;}if(touched)updated++;
+ }
  p.searchIndex=buildSearchIndex(p.productCards,'source-fields-'+Date.now());delete p.vectorIndex;p.mongoPolicyDirty=true;p.existingClient.sourceFields={at:new Date().toISOString(),updated,counts};return p.existingClient.sourceFields;
  }finally{await c.close()}
 }
@@ -48,34 +51,37 @@ export async function importDbField(p,{field,target},open=withProducts){
  return {imported:ids.length,field:target,from:field,notice:'ערכי מקור מהמסד; ניתנים לחיפוש לאחר הבנייה מחדש'};});
 }
 // A merchant Mongo row in the studio's raw catalog shape; retired (core retiredRows) hides what production hides.
-const rawRow=(d,retired)=>({id:String(d.id??d._id),name:String(d.name||d.title||''),description:String(d.enrichedDescription||d.description1||d.description||''),categories:(c=>c.length?c:feedCategories(d))(list(d.categories)),tags:[...new Set([...list(d.tags),...list(d.softCategories),...list(d.category)])],specifications:sourceSpecifications(d),sku:d.sku||'',url:d.url||d.permalink,image:typeof d.image==='string'?d.image:d.image?.src||d.images?.[0]?.src,price:d.price!=null&&d.price!==''&&Number.isFinite(Number(d.price))?Number(d.price):null,regularPrice:d.regular_price!==''&&d.regular_price!=null?Number(d.regular_price):null,stockStatus:d.stockStatus||d.stock_status||(d.available===true?'instock':'unknown'),status:d.status||'ACTIVE',hidden:d.hidden===true||d.notInStore===true||d.catalog_visibility==='hidden'||retired(d)});
+const rawRow=(d,retired)=>({id:String(d.id??d._id),name:String(d.name||d.title||''),description:String(d.enrichedDescription||d.description1||d.description||''),categories:(c=>c.length?c:feedCategories(d))(list(d.categories)),collections:list(d.collections),tags:[...new Set([...list(d.tags),...list(d.softCategories),...list(d.category),...(d.isWooPopular===true?['isWooPopular']:[])])],...(typeof d.isWooPopular==='boolean'&&{popular:d.isWooPopular}),...(Number(d.total_sales)>0&&{popularity:Number(d.total_sales)}),specifications:sourceSpecifications(d),sku:d.sku||'',url:d.url||d.permalink,image:typeof d.image==='string'?d.image:d.image?.src||d.images?.[0]?.src,price:d.price!=null&&d.price!==''&&Number.isFinite(Number(d.price))?Number(d.price):null,regularPrice:d.regular_price!==''&&d.regular_price!=null?Number(d.regular_price):null,stockStatus:d.stockStatus||d.stock_status||(d.available===true?'instock':'unknown'),status:d.status||'ACTIVE',hidden:d.hidden===true||d.notInStore===true||d.catalog_visibility==='hidden'||retired(d)});
 // Live fields production's tenant module (mergeLive) lays over its snapshot from the store's Mongo; only set values win.
 const LIVE_FIELDS=['price','regularPrice','stockStatus','hidden','status','url','image'];
 // The studio's catalog as production serves it: live price/stock/visibility from the store's rows, products added since
 // the import are processed like production's new rows, and products gone from the store are hidden (production drops
-// them). Enriched card fields (tags, types, text) are kept. The search index is rebuilt; Atlas retrieval waits for a build.
+// them). Enriched card fields (tags, types, text) are kept, except the store's own popular flag and sales, which follow
+// the live rows. The search index is rebuilt; Atlas retrieval waits for a build.
 export function applyLiveRows(p,docs,now=new Date()){
- const retired=retiredRows(docs),live=new Map();for(const d of docs){const r=rawRow(d,retired);live.set(r.id,r);}
+ const retired=retiredRows(docs),live=new Map();for(const d of docs){const r=rawRow(d,retired);if(d.categories===undefined&&!feedCategories(d).length)delete r.categories;if(d.collections===undefined)delete r.collections;live.set(r.id,r);}
  const find=id=>live.get(String(id))||live.get(String(id).split(':').pop()),seen=new Set(),counts={rows:docs.length,changed:0,stockChanged:0,priceChanged:0,added:0,gone:0};
- const lay=(x,row)=>{let changed=false;for(const k of LIVE_FIELDS)if(row[k]!==undefined&&row[k]!==null&&x[k]!==row[k]){x[k]=row[k];changed=true;}if(!x.categories?.length&&row.categories?.length){x.categories=row.categories;changed=true;}return changed;};
- const cards=new Map((p.productCards||[]).map(c=>[String(c.id),c]));
+ const lay=(x,row)=>{let changed=false;for(const k of LIVE_FIELDS)if(row[k]!==undefined&&row[k]!==null&&x[k]!==row[k]){x[k]=row[k];changed=true;}for(const key of ['categories','collections'])if(row[key]!==undefined&&JSON.stringify(x[key]||[])!==JSON.stringify(row[key])){x[key]=row[key];changed=true;}if(row.popular!==undefined&&(x.tags||[]).includes('isWooPopular')!==row.popular){x.tags=row.popular?[...(x.tags||[]),'isWooPopular']:x.tags.filter(t=>t!=='isWooPopular');changed=true;}if(row.popularity&&x.popularity!==row.popularity){x.popularity=row.popularity;changed=true;}return changed;};
+ const cards=new Map((p.productCards||[]).map(c=>[String(c.id),c])),liveUrls=new Set([...live.values()].map(r=>r.url));
  for(const raw of p.catalog.products){const row=find(raw.id),card=cards.get(String(raw.id));
+  // A page the site crawl found was never in the store's rows, so it is not gone; once the store lists its URL the live row replaces it.
+  if(!row&&raw.source==='site-crawl'&&!liveUrls.has(raw.url))continue;
   if(!row){if(!raw.hidden){raw.hidden=true;counts.gone++;}if(card)card.hidden=true;continue;}seen.add(row.id);
   const stock=raw.stockStatus,price=raw.price;if(lay(raw,row))counts.changed++;if(raw.stockStatus!==stock)counts.stockChanged++;if(raw.price!==price)counts.priceChanged++;if(card)lay(card,row);}
  const revision=p.revisions.at(-1),client={...revision?.profile,tenantId:p.id,version:'semantix-mini',publishedStatuses:['ACTIVE','publish']};
- for(const [id,row] of live){if(seen.has(id))continue;p.catalog.products.push(row);counts.added++;if(p.productCards)p.productCards.push(processProduct(row,client));}
+ for(const [id,row] of live){if(seen.has(id))continue;p.catalog.products.push(row);counts.added++;if(p.productCards)p.productCards.push({...processProduct(row,client),...(row.popularity&&{popularity:row.popularity})});}
  p.catalog.coverage={...p.catalog.coverage,count:p.catalog.products.length};
  if(p.productCards){p.searchIndex=buildSearchIndex(p.productCards,'live-fields-'+now.getTime());delete p.vectorIndex;p.mongoPolicyDirty=true;}
  p.existingClient.liveFields={at:now.toISOString(),...counts};return {at:now.toISOString(),...counts};
 }
-export const LIVE_PROJECTION={...Object.fromEntries(sourceFieldNames.map(k=>[k,1])),id:1,name:1,title:1,description:1,description1:1,enrichedDescription:1,categories:1,productTypes:1,customAttributes:1,specialLabel:1,tags:1,softCategories:1,category:1,specifications:1,sku:1,url:1,permalink:1,image:1,images:1,price:1,regular_price:1,stockStatus:1,stock_status:1,available:1,status:1,hidden:1,notInStore:1,catalog_visibility:1,lastSeenAt:1,pageCheck:1};
+export const LIVE_PROJECTION={...Object.fromEntries(sourceFieldNames.map(k=>[k,1])),id:1,name:1,title:1,description:1,description1:1,enrichedDescription:1,categories:1,productTypes:1,customAttributes:1,specialLabel:1,tags:1,softCategories:1,category:1,collections:1,specifications:1,sku:1,url:1,permalink:1,image:1,images:1,price:1,regular_price:1,stockStatus:1,stock_status:1,available:1,status:1,hidden:1,notInStore:1,catalog_visibility:1,lastSeenAt:1,pageCheck:1,isWooPopular:1,total_sales:1};
 export const refreshLiveFields=p=>withProducts(p,async col=>applyLiveRows(p,await col.find({},{projection:LIVE_PROJECTION,maxTimeMS:60000}).limit(60001).toArray()));
 export function existingProject(username,user,docs){
  const retired=retiredRows(docs),products=docs.map(d=>rawRow(d,retired));
  let url='https://existing-client.invalid/';for(const p of products){try{const u=new URL(p.url);if(['http:','https:'].includes(u.protocol)){url=u.origin;break}}catch{}}
- const tags=[...new Set(products.flatMap(p=>p.tags))],categories=[...new Set(products.flatMap(p=>p.categories))];
+ const tags=[...new Set(products.flatMap(p=>p.tags))],categories=[...new Set(products.flatMap(p=>p.categories))],collections=[...new Set(products.flatMap(p=>p.collections))];
  const profile={name:username,domain:'retail',productTypes:{},colors:{},finishes:{},queryAliases:{},tagDefinitions:{},badgeCandidates:{categories:[],tags:[]},badgeRules:[],pipeline:{maxCandidates:100,lightweightRouter:true}};
- const p={id:randomUUID(),name:username,url,platform:'custom',status:'draft',events:[],messages:[],revisions:[{number:1,profile,note:'פתיחת לקוח קיים מהנתונים השמורים',createdAt:new Date().toISOString()}],existingClient:{username,dbName:user.dbName,collection:user.collections?.products||'products',loadedAt:new Date().toISOString(),tags,categories},catalog:{products,coverage:{scope:'saved-database-snapshot',complete:true,count:products.length}},storeContext:{name:username,summary:'נתונים שמורים של לקוח קיים',categories, tags},updatedAt:new Date().toISOString()};
+ const p={id:randomUUID(),name:username,url,platform:'custom',status:'draft',events:[],messages:[],revisions:[{number:1,profile,note:'פתיחת לקוח קיים מהנתונים השמורים',createdAt:new Date().toISOString()}],existingClient:{username,dbName:user.dbName,collection:user.collections?.products||'products',loadedAt:new Date().toISOString(),tags,categories,collections},catalog:{products,coverage:{scope:'saved-database-snapshot',complete:true,count:products.length}},storeContext:{name:username,summary:'נתונים שמורים של לקוח קיים',categories,collections, tags},updatedAt:new Date().toISOString()};
  const rt=createDraftRuntime(p,p.revisions[0]);p.productCards=rt.products;p.searchIndex=rt.index;p.productCardsProfileHash=hash(profile);return p;
 }
 // Several users can share a name or a dbName (the store, staff, a studio login). An ambiguous input is not guessed:

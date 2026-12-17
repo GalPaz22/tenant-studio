@@ -1,0 +1,15 @@
+{
+  "at": "2026-11-22T11:35:42.352Z",
+  "query": "the north face",
+  "revision": 10,
+  "snapshotAt": "2026-11-19T10:32:23.435Z",
+  "targetSku": "vf11202_001",
+  "rank": 21,
+  "loggedPrefixLength": 20,
+  "first20ExactMatch": true,
+  "inFirst24": true,
+  "total": 65,
+  "llmUsed": false,
+  "phase": "lexical",
+  "limitation": "A replay from the saved publish-time catalog is corroboration, not a saved historical response or DOM snapshot."
+}

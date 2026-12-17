@@ -1,0 +1,25 @@
+{
+  "platform": "woocommerce",
+  "slug": "yashas-wood",
+  "store": "yashas-wood.co.il",
+  "version": "108aa25a65a8",
+  "delivery": "wordpress-plugin",
+  "status": "generated-not-installed",
+  "apiBase": "https://api.semantix-ai.com",
+  "siteKey": "included",
+  "analyticsProductIdPrefix": "",
+  "features": {
+    "autocomplete": "theme dropdown (matat_autocomplete_search) via GET /autocomplete, 6 store cards",
+    "resultsPage": "main",
+    "addToCart": "engine",
+    "clicks": true,
+    "serverCarts": true,
+    "serverPurchases": true,
+    "sessionIdleMinutes": 30,
+    "infiniteScroll": true
+  },
+  "engineBytes": 352790,
+  "exportedAt": "2026-11-18T13:36:36.047Z",
+  "cards": "store (theme content-product via wc-ajax=semantix_cards), template fallback",
+  "pluginVersion": "1.2.20261207"
+}

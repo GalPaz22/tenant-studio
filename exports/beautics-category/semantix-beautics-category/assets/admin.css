@@ -1,0 +1,55 @@
+.semantix-btcat { max-width: 1100px; }
+.semantix-btcat-lead { font-size: 14px; max-width: 760px; color: #50575e; }
+.semantix-btcat-picker { display: flex; gap: 8px; align-items: center; margin: 16px 0 8px; }
+.semantix-btcat-picker select { min-width: 320px; }
+.semantix-btcat-with { color: #50575e; }
+.semantix-btcat-empty { font-size: 14px; color: #50575e; margin-top: 24px; }
+
+#semantix-btcat-app .sx-bar { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; position: sticky; top: 32px; z-index: 5; background: #f0f0f1; padding: 12px 0; border-bottom: 1px solid #dcdcde; margin-top: 12px; }
+#semantix-btcat-app .sx-bar h2 { margin: 0 0 4px; font-size: 22px; }
+#semantix-btcat-app .sx-updated { margin-inline-start: 12px; color: #646970; }
+#semantix-btcat-app .sx-save { display: flex; align-items: center; gap: 12px; }
+#semantix-btcat-app .sx-dirty { color: #b26200; font-weight: 600; }
+#semantix-btcat-app .sx-ok { color: #008a20; font-weight: 600; }
+
+#semantix-btcat-app .sx-settings,
+#semantix-btcat-app .sx-add { background: #fff; border: 1px solid #dcdcde; border-radius: 6px; padding: 12px 16px; margin: 16px 0; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; }
+#semantix-btcat-app .sx-add { display: block; }
+#semantix-btcat-app .sx-search { width: 320px; margin-inline-start: 8px; }
+#semantix-btcat-app .sx-results { margin: 8px 0 0; max-height: 280px; overflow: auto; }
+#semantix-btcat-app .sx-results li { display: flex; align-items: center; gap: 10px; padding: 4px 0; margin: 0; border-bottom: 1px solid #f0f0f1; }
+#semantix-btcat-app .sx-results img { width: 36px; height: 36px; object-fit: cover; border-radius: 4px; }
+#semantix-btcat-app .sx-results span { flex: 1; }
+#semantix-btcat-app .sx-results em { color: #b26200; font-style: normal; }
+
+#semantix-btcat-app h3 { margin: 24px 0 8px; font-size: 16px; }
+#semantix-btcat-app h3 small { font-weight: 400; color: #646970; }
+#semantix-btcat-app .sx-none,
+#semantix-btcat-app .sx-note { color: #646970; }
+
+#semantix-btcat-app .sx-list { list-style: none; margin: 0; padding: 0; background: #fff; border: 1px solid #dcdcde; border-radius: 6px; }
+#semantix-btcat-app .sx-pinned { border-color: #d63384; box-shadow: inset 4px 0 0 #d63384; }
+#semantix-btcat-app .sx-hidden { opacity: .75; }
+#semantix-btcat-app .sx-card { display: flex; align-items: center; gap: 12px; padding: 8px 12px; margin: 0; border-bottom: 1px solid #f0f0f1; background: #fff; }
+#semantix-btcat-app .sx-card:last-child { border-bottom: 0; }
+#semantix-btcat-app .sx-card.is-out img { filter: grayscale(1); opacity: .6; }
+#semantix-btcat-app .sx-card.ui-sortable-helper { box-shadow: 0 6px 18px rgba(0,0,0,.15); }
+#semantix-btcat-app .sx-handle { cursor: grab; color: #8c8f94; font-size: 18px; letter-spacing: -3px; padding: 0 4px; user-select: none; }
+#semantix-btcat-app .sx-pos { width: 28px; text-align: center; color: #646970; font-variant-numeric: tabular-nums; }
+#semantix-btcat-app .sx-card img { width: 48px; height: 48px; object-fit: cover; border-radius: 4px; background: #f6f7f7; }
+#semantix-btcat-app .sx-info { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+#semantix-btcat-app .sx-title { font-weight: 600; text-decoration: none; }
+#semantix-btcat-app .sx-meta { color: #646970; font-size: 12px; }
+#semantix-btcat-app .sx-tags { display: flex; gap: 4px; }
+#semantix-btcat-app .sx-tag { font-size: 11px; padding: 1px 6px; border-radius: 10px; background: #f0f0f1; }
+#semantix-btcat-app .sx-out { background: #fcf0f1; color: #b32d2e; }
+#semantix-btcat-app .sx-sale { background: #fdf0f6; color: #d63384; }
+#semantix-btcat-app .sx-new { background: #fcf9e8; color: #996800; }
+#semantix-btcat-app .sx-actions { display: flex; gap: 12px; align-items: center; white-space: nowrap; }
+#semantix-btcat-app .sx-danger { color: #b32d2e; }
+#semantix-btcat-app .sx-error { color: #b32d2e; }
+#semantix-btcat-app .sx-who { margin: 10px 0; line-height: 1.7; }
+#semantix-btcat-app .sx-again { background: #edfaef; color: #008a20; }
+#semantix-btcat-app .sx-preview { border-color: #2271b1; box-shadow: inset 4px 0 0 #2271b1; margin-top: 8px; }
+#semantix-btcat-app .sx-settings-global { background: #fff; border: 1px solid #dcdcde; border-radius: 6px; padding: 12px 16px; margin: 28px 0 16px; }
+#semantix-btcat-app .sx-settings-global summary { cursor: pointer; font-weight: 600; }

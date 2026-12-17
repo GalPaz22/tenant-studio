@@ -1,0 +1,97 @@
+{
+  "asOf": "2026-11-18T12:19:41.194Z",
+  "timezone": "Asia/Jerusalem",
+  "source": "garmin.concierge_conversations.transcript.comparison",
+  "period": {
+    "first": "2026-11-16T11:15:19.919Z",
+    "last": "2026-11-18T12:14:09.326Z"
+  },
+  "all": {
+    "comparisons": 9,
+    "uniqueBrowserIds": 4,
+    "viaButton": 4,
+    "viaChat": 5
+  },
+  "confirmedInternal": {
+    "comparisons": 6,
+    "uniqueBrowserIds": 1,
+    "viaButton": 2,
+    "viaChat": 4
+  },
+  "notIdentifiedAsInternal": {
+    "comparisons": 3,
+    "uniqueBrowserIds": 3,
+    "viaButton": 2,
+    "viaChat": 1
+  },
+  "candidateBrowsers": [
+    {
+      "browser": 1,
+      "comparisons": 1,
+      "uniqueBrowserIds": 1,
+      "viaButton": 1,
+      "viaChat": 0,
+      "comparisonTimes": [
+        "2026-11-16T11:47:42.767Z"
+      ],
+      "comparedProducts": [
+        [
+          "מחשבון רכיבה - Edge® 550",
+          "מחשבון רכיבה - Edge® 540"
+        ]
+      ],
+      "recordedCartEvents": 0,
+      "recordedCheckoutCompletedEvents": 0
+    },
+    {
+      "browser": 2,
+      "comparisons": 1,
+      "uniqueBrowserIds": 1,
+      "viaButton": 1,
+      "viaChat": 0,
+      "comparisonTimes": [
+        "2026-11-16T12:13:04.205Z"
+      ],
+      "comparedProducts": [
+        [
+          "שעון ספורט - vívoactive® 6 זהב עם רצועת סיליקון שנהב",
+          "שעון ספורט - vívoactive® 5"
+        ]
+      ],
+      "recordedCartEvents": 0,
+      "recordedCheckoutCompletedEvents": 0
+    },
+    {
+      "browser": 3,
+      "comparisons": 1,
+      "uniqueBrowserIds": 1,
+      "viaButton": 0,
+      "viaChat": 1,
+      "comparisonTimes": [
+        "2026-11-17T16:44:47.484Z"
+      ],
+      "comparedProducts": [
+        [
+          "Forerunner® 265 | 46mm",
+          "Forerunner®70 - צהוב"
+        ]
+      ],
+      "recordedCartEvents": 0,
+      "recordedCheckoutCompletedEvents": 0
+    }
+  ],
+  "findings": [
+    "Six comparisons belong to one browser linked by the store account identity to a semantix.co.il email.",
+    "Three remaining comparisons belong to three browser identifiers with no known internal identity. They are not verified external customers.",
+    "Two remaining browsers have repeated activity over multiple weeks; this alone does not establish internal/test status.",
+    "No matching browser IDs were found in the searched local scripts and reports. This is not proof that they are external.",
+    "No cart or checkout_completed events were found for the remaining browser identifiers; tracking completeness and cross-device identity are unverified."
+  ],
+  "methodology": [
+    "No production data was changed.",
+    "Count recorded comparisons containing at least two products, regardless of tool-call presence.",
+    "Browser IDs persist across visits; they are not verified distinct people.",
+    "Only confirmed internal identities are excluded.",
+    "No personally identifying information, browser IDs, or IP addresses are exported."
+  ]
+}

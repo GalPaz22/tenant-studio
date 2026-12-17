@@ -12,7 +12,7 @@ export function clean(value) {
   const $=load(String(value??''));$('script,style,noscript').remove();
   return $.root().text().replace(/\s+/g,' ').trim();
 }
-const strings=v=>Array.isArray(v)?v.map(x=>clean(typeof x==='object'?x.name:x)).filter(Boolean):typeof v==='string'?v.split(',').map(x=>x.trim()).filter(Boolean):[];
+const strings=v=>Array.isArray(v)?[...new Set(v.map(x=>clean(x&&typeof x==='object'?x.name||x.title||x.label:x)).filter(Boolean))]:typeof v==='string'?v.split(',').map(x=>x.trim()).filter(Boolean):[];
 const amount=v=>v===null||v===undefined||v===''?null:Number.isFinite(Number(v))?Number(v):null;
 export function normalizeRecord(raw,platform,origin,sourceUrl,at=new Date().toISOString()) {
   let p;
@@ -39,7 +39,7 @@ export function normalizeRecord(raw,platform,origin,sourceUrl,at=new Date().toIS
     p={id:String(raw.id??''),name:clean(raw.title),url:origin+'/products/'+raw.handle,sku:raw.sku||'',image:raw.images?.[0]?.src,
       images:(raw.images||[]).map(i=>i.src),price:selected?.price??null,regularPrice:selected?.regularPrice??null,priceRange:priced.length?{min:priced[0].price,max:priced.at(-1).price}:null,currency:raw.currency||null,
       stockStatus:variants.some(v=>v.stockStatus==='instock')?'instock':variants.every(v=>v.stockStatus==='outofstock')&&variants.length?'outofstock':'unknown',
-      categories:strings(raw.product_type),tags:strings(raw.tags),description:clean(raw.body_html),brand:raw.vendor||'',variants,specifications:{}};
+      categories:[...new Set([...strings(raw.product_type),...strings(raw.categories)])],tags:strings(raw.tags),description:clean(raw.body_html),brand:raw.vendor||'',variants,specifications:{}};
   } else {
     const offer=Array.isArray(raw.offers)?raw.offers[0]:raw.offers;
     p={...raw,id:String(raw.id??raw.productID??raw.sku??raw['@id']??''),name:clean(raw.name||raw.title),
@@ -49,6 +49,8 @@ export function normalizeRecord(raw,platform,origin,sourceUrl,at=new Date().toIS
       categories:strings(raw.categories||raw.category),tags:strings(raw.tags),description:clean(raw.description),
       brand:typeof raw.brand==='object'?raw.brand.name:raw.brand||'',variants:raw.variants||[],specifications:raw.specifications||{}};
   }
+  let collections=raw.collections;if(typeof collections==='string'&&collections.trim().startsWith('[')){try{collections=JSON.parse(collections)}catch{throw Error('קולקציות לא תקינות: '+p.id)}}
+  p.collections=strings(collections);
   if(!p.id.trim()||!p.name)throw Error('רשומת מוצר ללא מזהה יציב או שם');
   try {p.url=new URL(p.url,origin).href;if(!['https:','http:'].includes(new URL(p.url).protocol))throw Error();}catch{throw Error('כתובת מוצר לא תקינה: '+p.id)}
   if(typeof p.specifications==='string'){try{p.specifications=JSON.parse(p.specifications)}catch{throw Error('מפרטים לא תקינים: '+p.id)}}
@@ -65,7 +67,7 @@ export function normalizeRecord(raw,platform,origin,sourceUrl,at=new Date().toIS
   p.status=raw.status||'ACTIVE';p.fetchedAt=at;p.sourceUrl=sourceUrl;
   p.contentHash=hash({...p,fetchedAt:undefined,contentHash:undefined});
   p.evidence=[{id:hash([p.id,sourceUrl,p.contentHash]).slice(0,24),sourceUrl,kind:'merchant',observedAt:at,
-    fields:['name','description','specifications','categories','tags','price','stockStatus'],quote:[p.name,p.description,...Object.entries(specs).map(([k,v])=>k+': '+v)].join('\n')}];
+    fields:['name','description','specifications','categories','collections','tags','price','stockStatus'],quote:[p.name,p.description,...p.categories,...p.collections,...Object.entries(specs).map(([k,v])=>k+': '+v)].join('\n')}];
   return p;
 }
 export function jsonProducts(html) {

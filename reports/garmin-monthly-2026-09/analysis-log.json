@@ -1,0 +1,2737 @@
+{
+  "coverage": {
+    "queries": {
+      "rows": 22296,
+      "complete": true
+    },
+    "product_clicks": {
+      "rows": 161158,
+      "complete": true
+    },
+    "cart": {
+      "rows": 33188,
+      "complete": true
+    },
+    "checkout_events": {
+      "rows": 9840,
+      "complete": true
+    }
+  },
+  "catalog": {
+    "rows": 1280,
+    "visibleInStock": 231,
+    "fetchedAt": [
+      {
+        "key": "Sat Oct 24",
+        "n": 1136
+      },
+      {
+        "key": "Tue Jun 23",
+        "n": 129
+      },
+      {
+        "key": "Tue Sep 22",
+        "n": 6
+      },
+      {
+        "key": "Mon Jun 15",
+        "n": 2
+      },
+      {
+        "key": "Thu Jun 11",
+        "n": 2
+      }
+    ]
+  },
+  "august": {
+    "window": {
+      "from": "2026-07-31T21:00:00.000Z",
+      "to": "2026-08-31T21:00:00.000Z"
+    },
+    "searches": 6094,
+    "uniqueQueries": 1868,
+    "searchBrowserIds": 76,
+    "searchEventsWithoutBrowserId": 6009,
+    "searchVisits": 79,
+    "searchesInVisits": 85,
+    "searchesPerVisit": 1.08,
+    "zeroSearches": 59,
+    "measuredSearches": 6094,
+    "zeroFlagEmptyListConflicts": 0,
+    "emptyResultLists": 59,
+    "funnel": {
+      "searchVisits": 79,
+      "clickVisits": 28,
+      "cartVisits": 2,
+      "checkoutVisits": 1,
+      "purchaseVisits": 0,
+      "clickPct": 35.44,
+      "cartPct": 2.53,
+      "purchasePct": 0,
+      "refinedVisits": 2,
+      "refinedPct": 2.53,
+      "clickThenCart": 2,
+      "cartThenCheckout": 0,
+      "cartThenPurchase": 0,
+      "linkedCompletedOrders": 0,
+      "linkedKnownILSGross": 0
+    },
+    "recordedCompletedOrders": 268,
+    "completedEvents": 274,
+    "completionEventsWithoutOrderId": 0,
+    "orderTotals": [
+      {
+        "currency": "UNKNOWN",
+        "orders": 268,
+        "ordersWithAmount": 268,
+        "gross": 699505,
+        "aov": 2610.09
+      }
+    ],
+    "completionMissingBrowser": 0,
+    "searchCoverageOfOrdersPct": 0,
+    "intent": [
+      {
+        "key": "אחר",
+        "n": 1895,
+        "sharePct": 31.1
+      },
+      {
+        "key": "Forerunner / מספר דגם",
+        "n": 1000,
+        "sharePct": 16.41
+      },
+      {
+        "key": "Fenix",
+        "n": 720,
+        "sharePct": 11.81
+      },
+      {
+        "key": "Venu",
+        "n": 517,
+        "sharePct": 8.48
+      },
+      {
+        "key": "רצועות",
+        "n": 426,
+        "sharePct": 6.99
+      },
+      {
+        "key": "צורך / תכונה / קהל",
+        "n": 396,
+        "sharePct": 6.5
+      },
+      {
+        "key": "Instinct",
+        "n": 367,
+        "sharePct": 6.02
+      },
+      {
+        "key": "Vivo",
+        "n": 235,
+        "sharePct": 3.86
+      },
+      {
+        "key": "Lily",
+        "n": 146,
+        "sharePct": 2.4
+      },
+      {
+        "key": "אביזרים אחרים",
+        "n": 144,
+        "sharePct": 2.36
+      },
+      {
+        "key": "מותג כללי",
+        "n": 112,
+        "sharePct": 1.84
+      },
+      {
+        "key": "Epix",
+        "n": 82,
+        "sharePct": 1.35
+      },
+      {
+        "key": "Edge / רכיבה",
+        "n": 32,
+        "sharePct": 0.53
+      },
+      {
+        "key": "שירות ותוכן",
+        "n": 22,
+        "sharePct": 0.36
+      }
+    ],
+    "searchEngine": [
+      {
+        "key": "unknown",
+        "n": 6094
+      }
+    ],
+    "clicks": {
+      "events": 54932,
+      "bySource": [
+        {
+          "key": "native",
+          "n": 51071
+        },
+        {
+          "key": "inject",
+          "n": 3848
+        },
+        {
+          "key": "zero-results",
+          "n": 13
+        }
+      ],
+      "explicitSearchQueryEvents": 4925,
+      "device": [
+        {
+          "key": "other",
+          "n": 54932
+        }
+      ]
+    },
+    "carts": {
+      "events": 4902,
+      "bySource": [
+        {
+          "key": "unknown",
+          "n": 4902
+        }
+      ]
+    }
+  },
+  "september": {
+    "window": {
+      "from": "2026-08-31T21:00:00.000Z",
+      "to": "2026-09-30T21:00:00.000Z"
+    },
+    "searches": 8754,
+    "uniqueQueries": 2370,
+    "searchBrowserIds": 42,
+    "searchEventsWithoutBrowserId": 8601,
+    "searchVisits": 49,
+    "searchesInVisits": 153,
+    "searchesPerVisit": 3.12,
+    "zeroSearches": 16,
+    "measuredSearches": 8754,
+    "zeroFlagEmptyListConflicts": 0,
+    "emptyResultLists": 16,
+    "funnel": {
+      "searchVisits": 49,
+      "clickVisits": 11,
+      "cartVisits": 1,
+      "checkoutVisits": 0,
+      "purchaseVisits": 0,
+      "clickPct": 22.45,
+      "cartPct": 2.04,
+      "purchasePct": 0,
+      "refinedVisits": 8,
+      "refinedPct": 16.33,
+      "clickThenCart": 1,
+      "cartThenCheckout": 0,
+      "cartThenPurchase": 0,
+      "linkedCompletedOrders": 0,
+      "linkedKnownILSGross": 0
+    },
+    "recordedCompletedOrders": 781,
+    "completedEvents": 807,
+    "completionEventsWithoutOrderId": 0,
+    "orderTotals": [
+      {
+        "currency": "UNKNOWN",
+        "orders": 781,
+        "ordersWithAmount": 781,
+        "gross": 1727314,
+        "aov": 2211.67
+      }
+    ],
+    "completionMissingBrowser": 0,
+    "searchCoverageOfOrdersPct": 0,
+    "intent": [
+      {
+        "key": "אחר",
+        "n": 2465,
+        "sharePct": 28.16
+      },
+      {
+        "key": "Forerunner / מספר דגם",
+        "n": 1506,
+        "sharePct": 17.2
+      },
+      {
+        "key": "Fenix",
+        "n": 1072,
+        "sharePct": 12.25
+      },
+      {
+        "key": "Venu",
+        "n": 869,
+        "sharePct": 9.93
+      },
+      {
+        "key": "צורך / תכונה / קהל",
+        "n": 716,
+        "sharePct": 8.18
+      },
+      {
+        "key": "רצועות",
+        "n": 570,
+        "sharePct": 6.51
+      },
+      {
+        "key": "Instinct",
+        "n": 427,
+        "sharePct": 4.88
+      },
+      {
+        "key": "Vivo",
+        "n": 400,
+        "sharePct": 4.57
+      },
+      {
+        "key": "Lily",
+        "n": 239,
+        "sharePct": 2.73
+      },
+      {
+        "key": "אביזרים אחרים",
+        "n": 173,
+        "sharePct": 1.98
+      },
+      {
+        "key": "מותג כללי",
+        "n": 137,
+        "sharePct": 1.56
+      },
+      {
+        "key": "Epix",
+        "n": 110,
+        "sharePct": 1.26
+      },
+      {
+        "key": "שירות ותוכן",
+        "n": 38,
+        "sharePct": 0.43
+      },
+      {
+        "key": "Edge / רכיבה",
+        "n": 32,
+        "sharePct": 0.37
+      }
+    ],
+    "searchEngine": [
+      {
+        "key": "unknown",
+        "n": 7301
+      },
+      {
+        "key": "garmin-semantix@15",
+        "n": 799
+      },
+      {
+        "key": "garmin-semantix@16",
+        "n": 410
+      },
+      {
+        "key": "garmin-semantix@17",
+        "n": 82
+      },
+      {
+        "key": "garmin-semantix@12",
+        "n": 41
+      },
+      {
+        "key": "garmin-semantix@9",
+        "n": 38
+      },
+      {
+        "key": "garmin-semantix@11",
+        "n": 32
+      },
+      {
+        "key": "garmin-semantix@13",
+        "n": 26
+      },
+      {
+        "key": "garmin-semantix@14",
+        "n": 25
+      }
+    ],
+    "clicks": {
+      "events": 51362,
+      "bySource": [
+        {
+          "key": "native",
+          "n": 46431
+        },
+        {
+          "key": "inject",
+          "n": 4931
+        }
+      ],
+      "explicitSearchQueryEvents": 6268,
+      "device": [
+        {
+          "key": "other",
+          "n": 51362
+        }
+      ]
+    },
+    "carts": {
+      "events": 15213,
+      "bySource": [
+        {
+          "key": "unknown",
+          "n": 15212
+        },
+        {
+          "key": "jquery_added_to_cart",
+          "n": 1
+        }
+      ]
+    },
+    "daily": [
+      {
+        "key": "2026-09-01",
+        "n": 234
+      },
+      {
+        "key": "2026-09-02",
+        "n": 290
+      },
+      {
+        "key": "2026-09-03",
+        "n": 227
+      },
+      {
+        "key": "2026-09-04",
+        "n": 284
+      },
+      {
+        "key": "2026-09-05",
+        "n": 239
+      },
+      {
+        "key": "2026-09-06",
+        "n": 306
+      },
+      {
+        "key": "2026-09-07",
+        "n": 261
+      },
+      {
+        "key": "2026-09-08",
+        "n": 264
+      },
+      {
+        "key": "2026-09-09",
+        "n": 305
+      },
+      {
+        "key": "2026-09-10",
+        "n": 355
+      },
+      {
+        "key": "2026-09-11",
+        "n": 774
+      },
+      {
+        "key": "2026-09-12",
+        "n": 217
+      },
+      {
+        "key": "2026-09-13",
+        "n": 246
+      },
+      {
+        "key": "2026-09-14",
+        "n": 286
+      },
+      {
+        "key": "2026-09-15",
+        "n": 260
+      },
+      {
+        "key": "2026-09-16",
+        "n": 275
+      },
+      {
+        "key": "2026-09-17",
+        "n": 253
+      },
+      {
+        "key": "2026-09-18",
+        "n": 259
+      },
+      {
+        "key": "2026-09-19",
+        "n": 253
+      },
+      {
+        "key": "2026-09-20",
+        "n": 160
+      },
+      {
+        "key": "2026-09-21",
+        "n": 204
+      },
+      {
+        "key": "2026-09-22",
+        "n": 370
+      },
+      {
+        "key": "2026-09-23",
+        "n": 319
+      },
+      {
+        "key": "2026-09-24",
+        "n": 312
+      },
+      {
+        "key": "2026-09-25",
+        "n": 318
+      },
+      {
+        "key": "2026-09-26",
+        "n": 295
+      },
+      {
+        "key": "2026-09-27",
+        "n": 285
+      },
+      {
+        "key": "2026-09-28",
+        "n": 307
+      },
+      {
+        "key": "2026-09-29",
+        "n": 347
+      },
+      {
+        "key": "2026-09-30",
+        "n": 249
+      }
+    ],
+    "queries": [
+      {
+        "query": "[שאילתה עם פרטי קשר או קישור]",
+        "intent": "אחר",
+        "searches": 219,
+        "visits": 2,
+        "distinctBrowserIds": 2,
+        "largestBrowserSharePct": 50,
+        "zeroSearches": 2,
+        "measuredSearches": 219,
+        "zeroPct": 0.91,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": 0,
+        "cartPct": 0,
+        "purchasePct": 0,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "מטען לשעוני GARMIN עם חיבור Type-C",
+            "n": 78
+          },
+          {
+            "name": "רצועה QuickFit® 22 Watch Bands",
+            "n": 75
+          },
+          {
+            "name": "מטען לשעוני GARMIN",
+            "n": 72
+          },
+          {
+            "name": "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Titanium",
+            "n": 59
+          },
+          {
+            "name": "שעון ספורט fēnix® E – 47mm AMOLED",
+            "n": 49
+          }
+        ],
+        "latestResults": [
+          "fēnix® 9 Pro inReach | 43mm Titanium with fog gray/dark sandstone silicone band"
+        ]
+      },
+      {
+        "query": "venu 4",
+        "intent": "Venu",
+        "searches": 214,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 214,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "Venu® 4 (41mm) - Periwinkle",
+            "n": 229
+          },
+          {
+            "name": "שעון ספורט חכם Venu® 4 (41mm) - Black",
+            "n": 214
+          },
+          {
+            "name": "שעון ספורט חכם Venu® 4 (41mm) - Bone",
+            "n": 214
+          },
+          {
+            "name": "Venu® 4 (45mm) - Citron",
+            "n": 201
+          },
+          {
+            "name": "Venu® 4 (41mm) - Beige Leather",
+            "n": 187
+          }
+        ],
+        "latestResults": [
+          "Venu® 4 (45mm) - Slate + Black",
+          "Venu® 4 (45mm) - Citron",
+          "Venu® 4 (41mm) - Periwinkle",
+          "Venu® 4 (41mm) - Beige Leather",
+          "Venu® 4 (45mm) - Brown Leather",
+          "Venu 4 (45mm), Black w/ Silver + Gray",
+          "שעון ספורט חכם Venu® 4 (41mm) - Black",
+          "מטען לשעוני GARMIN עם חיבור Type-C",
+          "מטען לשעוני GARMIN",
+          "שעון ספורט חכם Venu® 4 (41mm) - Bone"
+        ]
+      },
+      {
+        "query": "venu",
+        "intent": "Venu",
+        "searches": 202,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 202,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "Venu®  X1 Black",
+            "n": 202
+          },
+          {
+            "name": "שעון ספורט חכם - Venu® 3 | 45mm",
+            "n": 196
+          },
+          {
+            "name": "Venu®  X1  Moss Green",
+            "n": 178
+          },
+          {
+            "name": "Venu 4 (45mm), Black w/ Silver + Gray",
+            "n": 170
+          },
+          {
+            "name": "שעון ספורט חכם Venu® 4 (41mm) - Bone",
+            "n": 170
+          }
+        ],
+        "latestResults": [
+          "Venu®  X1 Black",
+          "Venu®  X1  Moss Green",
+          "Venu®  X1 French Gray",
+          "שעון ספורט חכם - Venu® 3 | 45mm",
+          "Venu® 4 (45mm) - Slate + Black",
+          "Venu® 4 (45mm) - Citron",
+          "Venu® 4 (41mm) - Periwinkle",
+          "Venu® 4 (41mm) - Beige Leather",
+          "Venu® 4 (45mm) - Brown Leather",
+          "Venu® 3S | 41mm Soft Gold Stainless Steel Bezel with Ivory Case"
+        ]
+      },
+      {
+        "query": "265",
+        "intent": "Forerunner / מספר דגם",
+        "searches": 183,
+        "visits": 2,
+        "distinctBrowserIds": 2,
+        "largestBrowserSharePct": 50,
+        "zeroSearches": 0,
+        "measuredSearches": 183,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": 0,
+        "cartPct": 0,
+        "purchasePct": 0,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "Forerunner® 265 | 46mm",
+            "n": 510
+          },
+          {
+            "name": "Forerunner® 265S | 42mm",
+            "n": 114
+          },
+          {
+            "name": "מטען לשעוני GARMIN עם חיבור Type-C",
+            "n": 38
+          },
+          {
+            "name": "תוכנית טיפולים בסיסית + קליניקה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Forerunner® 265 | 46mm",
+            "n": 13
+          },
+          {
+            "name": "שעון ספורט חכם - Forerunner® 265 | 46mm Vibey",
+            "n": 3
+          }
+        ],
+        "latestResults": [
+          "Forerunner® 265 | 46mm",
+          "Forerunner® 265 | 46mm",
+          "Forerunner® 265 | 46mm",
+          "Forerunner® 265S | 42mm",
+          "Forerunner® 265S | 42mm",
+          "Forerunner® 265S | 42mm",
+          "מטען לשעוני GARMIN עם חיבור Type-C"
+        ]
+      },
+      {
+        "query": "fenix 8",
+        "intent": "Fenix",
+        "searches": 179,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 179,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+            "n": 210
+          },
+          {
+            "name": "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+            "n": 198
+          },
+          {
+            "name": "שעון ספורט fēnix® 8 – 51mm AMOLED Sapphire TITANIUM",
+            "n": 182
+          },
+          {
+            "name": "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Titanium",
+            "n": 179
+          },
+          {
+            "name": "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Titanium",
+            "n": 179
+          }
+        ],
+        "latestResults": [
+          "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Titanium",
+          "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Titanium",
+          "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+          "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+          "שעון ספורט fēnix® 8 – 43mm AMOLED",
+          "שעון ספורט fēnix® 8 – 43mm AMOLED Sapphire",
+          "שעון ספורט fēnix® 8 – 43mm AMOLED Sapphire TITANIUM",
+          "שעון ספורט fēnix® 8 – 47mm AMOLED Sapphire TITANIUM",
+          "שעון ספורט fēnix® 8 – 47mm AMOLED Sapphire TITANIUM",
+          "שעון ספורט fēnix® 8 – 51mm AMOLED Sapphire TITANIUM"
+        ]
+      },
+      {
+        "query": "forerunner",
+        "intent": "Forerunner / מספר דגם",
+        "searches": 177,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 177,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "Forerunner 165 Music | 43mm",
+            "n": 658
+          },
+          {
+            "name": "Forerunner® 265 | 46mm",
+            "n": 456
+          },
+          {
+            "name": "Forerunner 165 | 43mm",
+            "n": 320
+          },
+          {
+            "name": "Forerunner® 970 – Black/Amp Yellow| 47mm",
+            "n": 169
+          },
+          {
+            "name": "Forerunner® 965 | 47mm",
+            "n": 34
+          }
+        ],
+        "latestResults": [
+          "Forerunner® 570 - Black| 42mm",
+          "Forerunner® 570 - Whitestone/Cloud Blue| 42mm",
+          "Forerunner® 570 - Black| 47mm",
+          "Forerunner® 970 – Black/Amp Yellow| 47mm",
+          "Forerunner® 570 - Raspberry w/ Bone Mango Band| 42mm",
+          "Forerunner® 570 Imperial Amp Yellow w/ Whitestone Turquoise Band| 47mm",
+          "Forerunner® 965 | 47mm",
+          "Forerunner® 965 | 47mm",
+          "Forerunner® 55 | 42mm",
+          "Forerunner 165 Music | 43mm"
+        ]
+      },
+      {
+        "query": "instinct",
+        "intent": "Instinct",
+        "searches": 142,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 142,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "שעון ספורט חכם - Instinct® 2X Solar - Tactical Edition",
+            "n": 142
+          },
+          {
+            "name": "שעון ספורט חכם - Instinct® 2 Solar - Tactical Edition",
+            "n": 122
+          },
+          {
+            "name": "שעון ספורט חכם - Instinct® 2",
+            "n": 122
+          },
+          {
+            "name": "שעון ספורט חכם - Instinct® 2 Solar",
+            "n": 122
+          },
+          {
+            "name": "שעון ספורט חכם - Instinct® 2 Camo Edition",
+            "n": 122
+          }
+        ],
+        "latestResults": [
+          "שעון ספורט חכם - Instinct® 3 Tactical Edition Amoled | 50mm Black with Black Band",
+          "Instinct® 3 Amoled | 45mm Black Bezel with Black Band",
+          "Instinct® 2X Solar",
+          "שעון ספורט חכם - Instinct® 2X Solar - Tactical Edition",
+          "שעון ספורט חכם - Instinct® 3 Tactical Edition Amoled | 50mm Black with Charcoal Band",
+          "מטען לשעוני GARMIN עם חיבור Type-C",
+          "QuickFit® 26 Watch Bands Granite Blue Silicone",
+          "רצועה QuickFit® 22 Watch Bands",
+          "רצועה QuickFit® 22 Watch Bands",
+          "רצועה QuickFit® 22 Watch Bands"
+        ]
+      },
+      {
+        "query": "lily",
+        "intent": "Lily",
+        "searches": 131,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 131,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "Lily 2 Active - צבע זהב שנהב",
+            "n": 131
+          },
+          {
+            "name": "Lily 2 Active - כסוף סגול",
+            "n": 131
+          },
+          {
+            "name": "Lily 2 Active - ירוק",
+            "n": 24
+          },
+          {
+            "name": "Lily® Bands (14 mm)",
+            "n": 24
+          },
+          {
+            "name": "רצועה Lily® Bands (14 mm)",
+            "n": 24
+          }
+        ],
+        "latestResults": [
+          "Lily 2 Active - צבע זהב שנהב",
+          "Lily 2 Active - כסוף סגול",
+          "Lily 2 Active - ירוק",
+          "Lily® Bands (14 mm)",
+          "רצועה Lily® Bands (14 mm)"
+        ]
+      },
+      {
+        "query": "cirqa",
+        "intent": "אחר",
+        "searches": 131,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 131,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "צמיד בריאות Cirqa™, צבע: אפור בהיר, מידה: L-XL",
+            "n": 116
+          },
+          {
+            "name": "צמיד בריאות Cirqa™, צבע: אפור, מידה: S-M",
+            "n": 116
+          },
+          {
+            "name": "צמיד בריאות Cirqa™, צבע: ורוד סגול, מידה: L-XL",
+            "n": 116
+          },
+          {
+            "name": "צמיד בריאות Cirqa™, צבע: ורוד סגול, מידה: S-M",
+            "n": 116
+          },
+          {
+            "name": "צמיד בריאות Cirqa™, צבע: כחול כהה, מידה: L-XL",
+            "n": 116
+          }
+        ],
+        "latestResults": [
+          "רצועה חלופית ל-Cirqa, מידה: L-XL, צבע: צהוב",
+          "רצועה חלופית ל-Cirqa, מידה: L-XL, צבע: זית כהה",
+          "רצועה חלופית ל-Cirqa, מידה: L-XL, צבע: תכלת",
+          "רצועה חלופית ל-Cirqa, מידה: S-M, צבע: שחור",
+          "רצועה חלופית לצמיד Cirqa, מידה: S-M, צבע: כחול כהה",
+          "רצועה חלופית ל- Cirqa, מידה: S-M, צבע: צהוב",
+          "רצועה חלופית ל-Cirqa, מידה: S-M, צבע: תכלת",
+          "רצועה חלופית ל- Cirqa, מידה: L-XL, צבע: כחול",
+          "רצועת זרוע ל-Cirqa, מידה: L-XL, צבע: שחור",
+          "רצועת זרוע ל-Cirqa, מידה: S-M, צבע: שחור"
+        ]
+      },
+      {
+        "query": "970",
+        "intent": "Forerunner / מספר דגם",
+        "searches": 126,
+        "visits": 3,
+        "distinctBrowserIds": 3,
+        "largestBrowserSharePct": 33.33,
+        "zeroSearches": 0,
+        "measuredSearches": 126,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": 0,
+        "cartPct": 0,
+        "purchasePct": 0,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "Forerunner® 970 – Black/Amp Yellow| 47mm",
+            "n": 126
+          },
+          {
+            "name": "Forerunner® 970 – Whitestone/Amp Yellow| 47mm",
+            "n": 126
+          },
+          {
+            "name": "Forerunner® 970 - French Gray/Indigo| 47mm",
+            "n": 94
+          },
+          {
+            "name": "Forerunner® 970 – French Gray/Indigo| 47mm",
+            "n": 42
+          },
+          {
+            "name": "Varia™ RearVue 820",
+            "n": 34
+          }
+        ],
+        "latestResults": [
+          "Forerunner® 970 – Black/Amp Yellow| 47mm",
+          "Forerunner® 970 – French Gray/Indigo| 47mm",
+          "Forerunner® 970 – Whitestone/Amp Yellow| 47mm",
+          "Varia™ RearVue 820"
+        ]
+      },
+      {
+        "query": "venu 3s",
+        "intent": "Venu",
+        "searches": 112,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 112,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "שעון ספורט חכם - Venu® 3S | 41mm Soft Gold Stainless Steel Bezel with French Gray Case and Silicone Band",
+            "n": 142
+          },
+          {
+            "name": "שעון ספורט חכם - Venu® 3S | 41mm Soft Gold Stainless Steel Bezel with Ivory Case and Silicone Band",
+            "n": 116
+          },
+          {
+            "name": "שעון ספורט חכם - Venu® 3S | 41mm",
+            "n": 97
+          },
+          {
+            "name": "שעון ספורט חכם - Venu® 3S | 41mm Slate Stainless Steel Bezel with Pebble Gray Case and Silicone Band",
+            "n": 97
+          },
+          {
+            "name": "Venu® 3S | 41mm Soft Gold Stainless Steel Bezel with Ivory Case",
+            "n": 26
+          }
+        ],
+        "latestResults": [
+          "Venu® 3S | 41mm Soft Gold Stainless Steel Bezel with Ivory Case",
+          "שעון ספורט חכם - Venu® 3S | 41mm Soft Gold Stainless Steel Bezel with French Gray Case and Silicone Band",
+          "שעון ספורט חכם - Venu® 3S | 41mm Slate Stainless Steel Bezel with Pebble Gray Case and Silicone Band",
+          "שעון ספורט חכם - Venu® 3S | 41mm",
+          "מטען לשעוני GARMIN עם חיבור Type-C",
+          "רצועה Quick Release Bands (18 mm)",
+          "Venu® 3S | 41mm",
+          "רצועה Quick Release Bands (18 mm) - French Gray with Soft Gold Hard",
+          "מטען לשעוני GARMIN באורך מטר"
+        ]
+      },
+      {
+        "query": "fenix",
+        "intent": "Fenix",
+        "searches": 110,
+        "visits": 4,
+        "distinctBrowserIds": 4,
+        "largestBrowserSharePct": 25,
+        "zeroSearches": 0,
+        "measuredSearches": 110,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": 0,
+        "cartPct": 0,
+        "purchasePct": 0,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+            "n": 140
+          },
+          {
+            "name": "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+            "n": 127
+          },
+          {
+            "name": "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Titanium",
+            "n": 110
+          },
+          {
+            "name": "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Titanium",
+            "n": 110
+          },
+          {
+            "name": "שעון ספורט fēnix® 8 – 51mm AMOLED Sapphire TITANIUM",
+            "n": 104
+          }
+        ],
+        "latestResults": [
+          "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Titanium",
+          "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Titanium",
+          "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+          "fēnix® 8 Pro – 51 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+          "שעון ספורט  fēnix® 7X Pro – Sapphire Solar Edition | 51mm",
+          "שעון ספורט fēnix® 7X Pro – Sapphire Solar Edition | 51mm",
+          "שעון ספורט fēnix® 8 – 43mm AMOLED",
+          "שעון ספורט fēnix® 8 – 43mm AMOLED Sapphire",
+          "שעון ספורט fēnix® 8 – 43mm AMOLED Sapphire TITANIUM",
+          "שעון ספורט fēnix® 8 – 47mm AMOLED Sapphire TITANIUM"
+        ]
+      },
+      {
+        "query": "רצועת דופק",
+        "intent": "רצועות",
+        "searches": 102,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 102,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "רצועת דופק HRM-600™ M-XL",
+            "n": 102
+          },
+          {
+            "name": "רצועת דופק HRM-200™ M-XL",
+            "n": 102
+          },
+          {
+            "name": "רצועת דופק HRM-600™ XS-S",
+            "n": 102
+          },
+          {
+            "name": "רצועת דופק HRM-200™ XS-S",
+            "n": 102
+          },
+          {
+            "name": "באנדל לטריינר Tacx NEO 2T הכולל MOTION PLATES, רצועת דופק, מנוי 6 חודשים לאפליקציית Tacx ובנוסף 2 בקבוקים ו-2 מגבות",
+            "n": 102
+          }
+        ],
+        "latestResults": [
+          "רצועת דופק HRM-600™ M-XL",
+          "שעון ספורט - vívoactive® 6 זהב עם רצועת סיליקון שנהב",
+          "באנדל לטריינר Tacx הכולל רצועת דופק, בקבוק ומנוי ל6 חודשים לאפליקציית Tacx",
+          "באנדל לטריינר Tacx NEO 2T הכולל MOTION PLATES, רצועת דופק, מנוי 6 חודשים לאפליקציית Tacx ובנוסף 2 בקבוקים ו-2 מגבות",
+          "שעון ספורט חכם ומחשבון צלילה Descent Mk3i - רצועת טיטניום",
+          "מחשבון רכיבה Garmin EDGE 1050 Bundle",
+          "רצועת דופק HRM-200™ M-XL",
+          "רצועת דופק HRM-200™ XS-S",
+          "רצועת דופק HRM-600™ XS-S"
+        ]
+      },
+      {
+        "query": "instinct 3",
+        "intent": "Instinct",
+        "searches": 99,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 99,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "שעון ספורט חכם - Instinct® 3 Solar | 50mm Black Bezel with Charcoal Band",
+            "n": 94
+          },
+          {
+            "name": "שעון ספורט חכם - Instinct® 3 Tactical Edition Solar | 50mm Black Bezel with Charcoal Band",
+            "n": 94
+          },
+          {
+            "name": "שעון ספורט טקטי חכם - Instinct® 3 Tactical Edition Solar | 45mm Black Bezel with Black Band",
+            "n": 94
+          },
+          {
+            "name": "שעון ספורט חכם - Instinct® 3 Tactical Edition Amoled | 50mm Black with Black Band",
+            "n": 86
+          },
+          {
+            "name": "שעון ספורט חכם - Instinct® 3 Tactical Edition Amoled | 50mm Black with Charcoal Band",
+            "n": 86
+          }
+        ],
+        "latestResults": [
+          "שעון ספורט חכם - Instinct® 3 Tactical Edition Amoled | 50mm Black with Black Band",
+          "Instinct® 3 Amoled | 45mm Black Bezel with Black Band",
+          "שעון ספורט חכם - Instinct® 3 Tactical Edition Amoled | 50mm Black with Charcoal Band",
+          "מטען לשעוני GARMIN עם חיבור Type-C",
+          "QuickFit® 26 Watch Bands Granite Blue Silicone",
+          "רצועה QuickFit® 22 Watch Bands",
+          "QuickFit® 26 Watch Bands Heathered Red Nylon",
+          "QuickFit® 26 Watch Bands Heathered Black Nylon",
+          "מטען לשעוני GARMIN",
+          "QuickFit® 26 Watch Bands Tactical Black Nylon"
+        ]
+      },
+      {
+        "query": "fenix 9",
+        "intent": "Fenix",
+        "searches": 94,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 94,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "fēnix® 9 | 43mm Titanium with Pebble Gray Silicone Band",
+            "n": 90
+          },
+          {
+            "name": "fēnix® 9 | 47mm Titanium with Pebble Gray Silicone Band",
+            "n": 90
+          },
+          {
+            "name": "fēnix® 9 | 43mm Titanium with Fog Gray Silicone Band",
+            "n": 79
+          },
+          {
+            "name": "fēnix® 9 | 47mm Carbon Gray DLC Titanium with black Silicone band",
+            "n": 79
+          },
+          {
+            "name": "fēnix® 9 | 51mm Titanium with Pebble Gray Silicone Band",
+            "n": 65
+          }
+        ],
+        "latestResults": [
+          "fēnix® 9 | 43mm Titanium with Pebble Gray Silicone Band",
+          "fēnix® 9 Pro inReach | 47mm Titanium with Autumn Orange/Spark Orange Silicone band",
+          "fēnix® 9 Pro | 47mm Carbon Gray DLC Titanium with Black/Pebble Gray Silicone Band",
+          "fēnix® 9 Pro | 47mm Titanium with graphite/black silicone band",
+          "fēnix® 9 Pro inReach | 47mm Titanium Graphite/Black Silicone band",
+          "fēnix® 9 | 47mm Titanium with Pebble Gray Silicone Band",
+          "fēnix® 9 | 51mm Titanium with Pebble Gray Silicone Band",
+          "fēnix® 9 Pro | 43mm Autumn Gold Titanium with Cream/Fog Gray Silicone Band",
+          "fēnix® 9 Pro | 51mm Carbon Gray DLC Titanium with Black/Pebble Gray Silicone Band",
+          "fēnix® 9 Pro inReach | 43mm Titanium with fog gray/dark sandstone silicone band"
+        ]
+      },
+      {
+        "query": "165",
+        "intent": "Forerunner / מספר דגם",
+        "searches": 93,
+        "visits": 1,
+        "distinctBrowserIds": 1,
+        "largestBrowserSharePct": 100,
+        "zeroSearches": 0,
+        "measuredSearches": 93,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": 0,
+        "cartPct": 0,
+        "purchasePct": 0,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "Forerunner 165 Music | 43mm",
+            "n": 372
+          },
+          {
+            "name": "Forerunner 165 | 43mm",
+            "n": 186
+          },
+          {
+            "name": "רצועה Quick Release Bands (20 mm)",
+            "n": 13
+          },
+          {
+            "name": "תוכנית טיפולים בסיסית של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Forerunner 165 Music | 43mm",
+            "n": 12
+          }
+        ],
+        "latestResults": [
+          "Forerunner 165 Music | 43mm",
+          "Forerunner 165 Music | 43mm",
+          "Forerunner 165 Music | 43mm",
+          "Forerunner 165 | 43mm",
+          "Forerunner 165 | 43mm",
+          "Forerunner 165 Music | 43mm",
+          "רצועה Quick Release Bands (20 mm)"
+        ]
+      },
+      {
+        "query": "965",
+        "intent": "Forerunner / מספר דגם",
+        "searches": 91,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 91,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "Forerunner® 965 | 47mm",
+            "n": 143
+          },
+          {
+            "name": "רצועה QuickFit® 22 Watch Bands",
+            "n": 76
+          },
+          {
+            "name": "Forerunner® 570 - Imperial Purple/Indigo| 47mm",
+            "n": 65
+          },
+          {
+            "name": "Forerunner® 570 - Black| 47mm",
+            "n": 65
+          },
+          {
+            "name": "Forerunner® 570 - Whitestone/Cloud Blue| 42mm",
+            "n": 65
+          }
+        ],
+        "latestResults": [
+          "Forerunner® 965 | 47mm",
+          "Forerunner® 965 | 47mm",
+          "מטען לשעוני GARMIN עם חיבור Type-C",
+          "רצועה QuickFit® 22 Watch Bands",
+          "רצועה QuickFit® 22 Watch Bands",
+          "רצועה QuickFit® 22 Watch Bands",
+          "רצועה QuickFit® 22 Watch Bands",
+          "רצועה QuickFit® 22 Watch Bands",
+          "Forerunner® 965 | 47mm",
+          "QuickFit® 22 Watch Bands Cyan blue silicone"
+        ]
+      },
+      {
+        "query": "נשים",
+        "intent": "צורך / תכונה / קהל",
+        "searches": 90,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 90,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "Lily 2 Active - צבע זהב שנהב",
+            "n": 83
+          },
+          {
+            "name": "צמיד בריאות Cirqa™, צבע: שחור, מידה: L-XL",
+            "n": 82
+          },
+          {
+            "name": "צמיד בריאות Cirqa™, צבע: אפור בהיר, מידה: L-XL",
+            "n": 82
+          },
+          {
+            "name": "צמיד בריאות Cirqa™, צבע: ורוד סגול, מידה: L-XL",
+            "n": 82
+          },
+          {
+            "name": "צמיד בריאות Cirqa™, צבע: ורוד סגול, מידה: S-M",
+            "n": 82
+          }
+        ],
+        "latestResults": [
+          "שעון ספורט - vívoactive® 6 שחור",
+          "שעון ספורט - vívoactive® 6 ורוד",
+          "שעון ספורט - vívoactive® 6 זהב עם רצועת סיליקון שנהב",
+          "Forerunner® 55 | 42mm",
+          "שעון ספורט - vívoactive® 5",
+          "Venu® 4 (41mm) - Beige Leather",
+          "Forerunner® 55 | 42mm",
+          "שעון ספורט - vívoactive® 5",
+          "שעון ספורט - vívoactive® 5",
+          "שעון ספורט - vívoactive® 5"
+        ]
+      },
+      {
+        "query": "vivo",
+        "intent": "Vivo",
+        "searches": 84,
+        "visits": 2,
+        "distinctBrowserIds": 1,
+        "largestBrowserSharePct": 100,
+        "zeroSearches": 0,
+        "measuredSearches": 84,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": 0,
+        "cartPct": 0,
+        "purchasePct": 0,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "צמיד חכם vivosmart 5 - מידה S / M",
+            "n": 118
+          },
+          {
+            "name": "שעון ספורט - vívoactive® 5",
+            "n": 94
+          },
+          {
+            "name": "צמיד פעילות לילדים vivofit jr. 3 - Marvel Black Panther",
+            "n": 84
+          },
+          {
+            "name": "צמיד חכם vivosmart 5 - מידה L",
+            "n": 78
+          },
+          {
+            "name": "שעון ספורט - vívoactive® 6 ורוד",
+            "n": 70
+          }
+        ],
+        "latestResults": [
+          "צמיד חכם vivosmart 5 - מידה L",
+          "צמיד חכם vivosmart 5 - מידה S / M",
+          "צמיד פעילות לילדים vivofit jr. 3 - Marvel Black Panther",
+          "צמיד חכם vivosmart 5 - מידה S / M",
+          "צמיד חכם vivosmart 5 - מידה S / M"
+        ]
+      },
+      {
+        "query": "רצועה",
+        "intent": "רצועות",
+        "searches": 83,
+        "visits": 1,
+        "distinctBrowserIds": 1,
+        "largestBrowserSharePct": 100,
+        "zeroSearches": 0,
+        "measuredSearches": 83,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": 0,
+        "cartPct": 0,
+        "purchasePct": 0,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "רצועה QuickFit® 22 Watch Bands",
+            "n": 144
+          },
+          {
+            "name": "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Moss",
+            "n": 83
+          },
+          {
+            "name": "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Moss/Graphite",
+            "n": 83
+          },
+          {
+            "name": "רצועה QuickFit® 22 Watch Bands",
+            "n": 82
+          },
+          {
+            "name": "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Ember Orange",
+            "n": 82
+          }
+        ],
+        "latestResults": [
+          "רצועת דופק HRM-600™ M-XL",
+          "רצועה Quick Release Bands (20 mm)",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Moss/Graphite",
+          "רצועה QuickFit® 22 Watch Bands",
+          "רצועה QuickFit® 22 Watch Bands",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Moss",
+          "רצועה QuickFit® 22 Watch Bands",
+          "רצועה QuickFit® 22 Watch Bands",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Ember Orange",
+          "רצועה QuickFit® 22 Watch Bands"
+        ]
+      },
+      {
+        "query": "570",
+        "intent": "Forerunner / מספר דגם",
+        "searches": 83,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 83,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "Forerunner® 570 - Black| 42mm",
+            "n": 83
+          },
+          {
+            "name": "Forerunner® 570 - Black| 47mm",
+            "n": 83
+          },
+          {
+            "name": "Forerunner® 570 - Whitestone/Cloud Blue| 42mm",
+            "n": 83
+          },
+          {
+            "name": "Forerunner® 570 Imperial Amp Yellow w/ Whitestone Turquoise Band| 47mm",
+            "n": 83
+          },
+          {
+            "name": "Forerunner® 570 - Imperial Purple/Indigo| 47mm",
+            "n": 83
+          }
+        ],
+        "latestResults": [
+          "Forerunner® 570 - Black| 42mm",
+          "Forerunner® 570 - Whitestone/Cloud Blue| 42mm",
+          "Forerunner® 570 - Black| 47mm",
+          "Forerunner® 570 - Raspberry w/ Bone Mango Band| 42mm",
+          "Forerunner® 570 Imperial Amp Yellow w/ Whitestone Turquoise Band| 47mm",
+          "Forerunner® 570 - Imperial Purple/Indigo| 47mm"
+        ]
+      },
+      {
+        "query": "vivoactive",
+        "intent": "Vivo",
+        "searches": 79,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 79,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "שעון ספורט - vívoactive® 5",
+            "n": 220
+          },
+          {
+            "name": "שעון ספורט - vívoactive® 6 ורוד",
+            "n": 79
+          },
+          {
+            "name": "שעון ספורט - vívoactive® 6 שחור",
+            "n": 79
+          },
+          {
+            "name": "Lily 2 Active - כסוף סגול",
+            "n": 67
+          },
+          {
+            "name": "חבילה ללא סנסור, מיועד למי שכבר יש לו סנסור לטיפול - תוכנית טיפולים מלאה הכוללת 10 טיפולים 5 מפגשים וסדנה",
+            "n": 65
+          }
+        ],
+        "latestResults": [
+          "שעון ספורט - vívoactive® 6 שחור",
+          "שעון ספורט - vívoactive® 6 ורוד",
+          "שעון ספורט - vívoactive® 6 זהב עם רצועת סיליקון שנהב",
+          "שעון ספורט - vívoactive® 5",
+          "שעון ספורט - vívoactive® 5",
+          "שעון ספורט - vívoactive® 5",
+          "שעון ספורט - vívoactive® 5",
+          "מטען לשעוני GARMIN עם חיבור Type-C",
+          "רצועה Quick Release Bands (20 mm)",
+          "רצועה Quick Release Bands (18 mm)"
+        ]
+      },
+      {
+        "query": "epix",
+        "intent": "Epix",
+        "searches": 78,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 78,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "שעון ספורט epix™ Pro (Gen 2) – Sapphire Edition | 51mm",
+            "n": 78
+          },
+          {
+            "name": "שעון ספורט fēnix® E – 47mm AMOLED",
+            "n": 74
+          },
+          {
+            "name": "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+            "n": 66
+          },
+          {
+            "name": "fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Titanium",
+            "n": 66
+          },
+          {
+            "name": "שעון ספורט fēnix® 8 – 47mm AMOLED",
+            "n": 66
+          }
+        ],
+        "latestResults": [
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Moss/Graphite",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Moss",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Ember Orange",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Moss",
+          "מטען לשעוני GARMIN עם חיבור Type-C",
+          "רצועה QuickFit® 22 Watch Bands",
+          "QuickFit® 26 Watch Bands Heathered Black Nylon",
+          "QuickFit® 26 Watch Bands Tactical Coyote Tan Nylon",
+          "שעון ספורט epix™ Pro (Gen 2) – Sapphire Edition | 51mm",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Graphite"
+        ]
+      },
+      {
+        "query": "forerunner 265",
+        "intent": "Forerunner / מספר דגם",
+        "searches": 69,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 69,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "Forerunner® 265 | 46mm",
+            "n": 207
+          },
+          {
+            "name": "Forerunner® 265S | 42mm",
+            "n": 54
+          },
+          {
+            "name": "מטען לשעוני GARMIN עם חיבור Type-C",
+            "n": 18
+          },
+          {
+            "name": "תוכנית טיפולים בסיסית + קליניקה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Forerunner® 265 | 46mm",
+            "n": 12
+          },
+          {
+            "name": "שעון ספורט חכם - Forerunner® 265 | 46mm Vibey",
+            "n": 12
+          }
+        ],
+        "latestResults": [
+          "Forerunner® 265 | 46mm",
+          "Forerunner® 265 | 46mm",
+          "Forerunner® 265 | 46mm",
+          "Forerunner® 265S | 42mm",
+          "Forerunner® 265S | 42mm",
+          "Forerunner® 265S | 42mm",
+          "מטען לשעוני GARMIN עם חיבור Type-C"
+        ]
+      },
+      {
+        "query": "צמיד",
+        "intent": "אחר",
+        "searches": 67,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 67,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "צמיד חכם vivosmart 5 - מידה S / M",
+            "n": 87
+          },
+          {
+            "name": "צמיד בריאות Cirqa™, צבע: שחור, מידה: L-XL",
+            "n": 67
+          },
+          {
+            "name": "צמיד בריאות Cirqa™, צבע: כחול כהה, מידה: S-M",
+            "n": 67
+          },
+          {
+            "name": "צמיד בריאות Cirqa™, צבע: ורוד סגול, מידה: S-M",
+            "n": 67
+          },
+          {
+            "name": "צמיד בריאות Cirqa™, צבע: אפור, מידה: S-M",
+            "n": 67
+          }
+        ],
+        "latestResults": [
+          "צמיד חכם vivosmart 5 - מידה L",
+          "צמיד חכם vivosmart 5 - מידה S / M",
+          "צמיד פעילות לילדים vivofit jr. 3 - Marvel Black Panther",
+          "צמיד חכם vivosmart 5 - מידה S / M",
+          "צמיד חכם vivosmart 5 - מידה S / M",
+          "צמיד בריאות Cirqa™, צבע: שחור, מידה: S-M",
+          "צמיד בריאות Cirqa™, צבע: אפור, מידה: S-M",
+          "צמיד בריאות Cirqa™, צבע: ורוד סגול, מידה: S-M",
+          "צמיד בריאות Cirqa™, צבע: כחול כהה, מידה: S-M",
+          "צמיד בריאות Cirqa™, צבע: שחור, מידה: L-XL"
+        ]
+      },
+      {
+        "query": "רצועות",
+        "intent": "רצועות",
+        "searches": 63,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 63,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "רצועה Quick Release Bands (20 mm)",
+            "n": 63
+          },
+          {
+            "name": "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Moss/Graphite",
+            "n": 63
+          },
+          {
+            "name": "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Moss",
+            "n": 63
+          },
+          {
+            "name": "רצועה QuickFit® 22 Watch Bands",
+            "n": 63
+          },
+          {
+            "name": "רצועה Quick Release Bands (18 mm)",
+            "n": 56
+          }
+        ],
+        "latestResults": [
+          "שעון ספורט - vívoactive® 6 זהב עם רצועת סיליקון שנהב",
+          "רצועת דופק HRM-600™ M-XL",
+          "S-M רצועת ניטור שינה ™INDEX",
+          "L-XL רצועת ניטור שינה ™INDEX",
+          "רצועה Quick Release Bands (20 mm)",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Moss/Graphite",
+          "רצועה QuickFit® 22 Watch Bands",
+          "רצועה QuickFit® 22 Watch Bands",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Moss",
+          "רצועה QuickFit® 22 Watch Bands"
+        ]
+      },
+      {
+        "query": "fenix 7",
+        "intent": "Fenix",
+        "searches": 63,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 63,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Ember Orange",
+            "n": 63
+          },
+          {
+            "name": "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Moss",
+            "n": 63
+          },
+          {
+            "name": "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Moss",
+            "n": 63
+          },
+          {
+            "name": "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Moss/Graphite",
+            "n": 63
+          },
+          {
+            "name": "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Graphite",
+            "n": 50
+          }
+        ],
+        "latestResults": [
+          "שעון ספורט  fēnix® 7X Pro – Sapphire Solar Edition | 51mm",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Moss/Graphite",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Moss",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Fog Grey/Ember Orange",
+          "רצועה 22 מ\"מ לסדרת Fenix 5/6/7, EPIX Series ,Fr935/945 - Moss",
+          "מטען לשעוני GARMIN עם חיבור Type-C",
+          "QuickFit® 26 Watch Bands Ember Orange Silicone",
+          "QuickFit® 26 Watch Bands Dark Sandstone Silicone",
+          "QuickFit® 26 Watch Bands Lakeside Blue Silicone",
+          "QuickFit® 26 Watch Bands Amp yellow silicone"
+        ]
+      },
+      {
+        "query": "venu 3",
+        "intent": "Venu",
+        "searches": 61,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 61,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "שעון ספורט חכם - Venu® 3 | 45mm",
+            "n": 77
+          },
+          {
+            "name": "שעון ספורט חכם - Venu® 3S | 41mm Soft Gold Stainless Steel Bezel with French Gray Case and Silicone Band",
+            "n": 21
+          },
+          {
+            "name": "Venu®  X1 Black",
+            "n": 21
+          },
+          {
+            "name": "Venu® 3S | 41mm Soft Gold Stainless Steel Bezel with Ivory Case",
+            "n": 12
+          },
+          {
+            "name": "שעון ספורט חכם - Venu® 3S | 41mm",
+            "n": 12
+          }
+        ],
+        "latestResults": [
+          "Venu®  X1 Black",
+          "שעון ספורט חכם - Venu® 3 | 45mm",
+          "Venu® 3S | 41mm Soft Gold Stainless Steel Bezel with Ivory Case",
+          "שעון ספורט חכם - Venu® 3 | 45mm",
+          "שעון ספורט חכם - Venu® 3S | 41mm Soft Gold Stainless Steel Bezel with French Gray Case and Silicone Band",
+          "שעון ספורט חכם - Venu® 3S | 41mm",
+          "שעון ספורט חכם - Venu® 3S | 41mm Slate Stainless Steel Bezel with Pebble Gray Case and Silicone Band",
+          "מטען לשעוני GARMIN עם חיבור Type-C",
+          "רצועה Quick Release Bands (20 mm)",
+          "מטען לשעוני GARMIN"
+        ]
+      },
+      {
+        "query": "אוזניות",
+        "intent": "אחר",
+        "searches": 55,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 8,
+        "measuredSearches": 55,
+        "zeroPct": 14.55,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "מבצע ללא עלות - אוזניות Skullcandy בצבע אדום",
+            "n": 38
+          },
+          {
+            "name": "אוזניות Skullcandy בצבע שחור",
+            "n": 31
+          },
+          {
+            "name": "מבצע ללא עלות - אוזניות Skullcandy בצבע ברונזה",
+            "n": 20
+          },
+          {
+            "name": "מבצע ללא עלות - אוזניות Skullcandy בצבע לבן",
+            "n": 20
+          },
+          {
+            "name": "שעון ספורט - vívoactive® 6 זהב עם רצועת סיליקון שנהב",
+            "n": 18
+          }
+        ],
+        "latestResults": []
+      },
+      {
+        "query": "solar",
+        "intent": "צורך / תכונה / קהל",
+        "searches": 53,
+        "visits": 0,
+        "distinctBrowserIds": 0,
+        "largestBrowserSharePct": null,
+        "zeroSearches": 0,
+        "measuredSearches": 53,
+        "zeroPct": 0,
+        "clickVisits": 0,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": null,
+        "cartPct": null,
+        "purchasePct": null,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "שעון ספורט fēnix® 7X Pro – Sapphire Solar Edition | 51mm",
+            "n": 53
+          },
+          {
+            "name": "שעון ספורט חכם - Instinct® 2X Solar - Tactical Edition",
+            "n": 49
+          },
+          {
+            "name": "שעון ספורט fēnix® 7 Pro – Sapphire Solar Edition | 47mm",
+            "n": 44
+          },
+          {
+            "name": "שעון ספורט חכם - Instinct® 3 Solar | 50mm Black Bezel with Charcoal Band",
+            "n": 44
+          },
+          {
+            "name": "שעון ספורט חכם - Instinct® 3 Tactical Edition Solar | 50mm Black Bezel with Charcoal Band",
+            "n": 44
+          }
+        ],
+        "latestResults": [
+          "שעון ספורט  fēnix® 7X Pro – Sapphire Solar Edition | 51mm",
+          "שעון ספורט fēnix® 7X Pro – Sapphire Solar Edition | 51mm",
+          "שעון ספורט fēnix® 8 – 51mm Sapphire Solar TITANIUM",
+          "שעון ספורט fēnix® 8 – 51mm Sapphire Solar TITANIUM",
+          "שעון ספורט חכם - Instinct® 2X Solar - Tactical Edition",
+          "Instinct® 2X Solar",
+          "quatix® 8 - 51 mm, AMOLED ",
+          "שעון ספורט Enduro™ 3",
+          "מחשבון רכיבה - Edge® 540",
+          "מגן סיליקון למחשבון רכיבה Garmin Edge1040"
+        ]
+      }
+    ],
+    "products": [
+      {
+        "id": "69e764e06d7d031f6e928706",
+        "name": "Forerunner® 965 | 47mm",
+        "price": null,
+        "stock": null,
+        "hidden": null,
+        "url": null,
+        "clicks": 1,
+        "carts": 0,
+        "clickVisits": 1,
+        "cartVisits": 0
+      },
+      {
+        "id": "quickfit-26-watch-bands-spark-orange-graphite-silicone",
+        "name": "QuickFit® 26 Watch Bands Spark Orange/Graphite Silicone",
+        "price": null,
+        "stock": null,
+        "hidden": null,
+        "url": null,
+        "clicks": 1,
+        "carts": 0,
+        "clickVisits": 1,
+        "cartVisits": 0
+      },
+      {
+        "id": "-22---fenix-5-6-7-epix-series-fr935-945-electric-lime-graphite",
+        "name": "רצועה QuickFit® 22 Watch Bands",
+        "price": null,
+        "stock": null,
+        "hidden": null,
+        "url": null,
+        "clicks": 1,
+        "carts": 0,
+        "clickVisits": 1,
+        "cartVisits": 0
+      },
+      {
+        "id": "69e764c96d7d031f6e9280b0",
+        "name": "שעון חכם - MARQ® Adventurer (Gen 2)",
+        "price": null,
+        "stock": null,
+        "hidden": null,
+        "url": null,
+        "clicks": 2,
+        "carts": 0,
+        "clickVisits": 1,
+        "cartVisits": 0
+      },
+      {
+        "id": "69e764be6d7d031f6e927d79",
+        "name": "שעון ספורט Enduro™ 3",
+        "price": null,
+        "stock": null,
+        "hidden": null,
+        "url": null,
+        "clicks": 2,
+        "carts": 0,
+        "clickVisits": 1,
+        "cartVisits": 0
+      },
+      {
+        "id": "69e764b56d7d031f6e927a88",
+        "name": "מטען לשעוני GARMIN באורך מטר",
+        "price": null,
+        "stock": null,
+        "hidden": null,
+        "url": null,
+        "clicks": 1,
+        "carts": 0,
+        "clickVisits": 1,
+        "cartVisits": 0
+      },
+      {
+        "id": "--garmin",
+        "name": "מטען לשעוני GARMIN",
+        "price": null,
+        "stock": null,
+        "hidden": null,
+        "url": null,
+        "clicks": 1,
+        "carts": 0,
+        "clickVisits": 1,
+        "cartVisits": 0
+      },
+      {
+        "id": "69e764a06d7d031f6e9274cd",
+        "name": "שעון ספורט חכם - Instinct® 3 Solar | 45mm Black Bezel with Black Band",
+        "price": null,
+        "stock": null,
+        "hidden": null,
+        "url": null,
+        "clicks": 2,
+        "carts": 0,
+        "clickVisits": 1,
+        "cartVisits": 0
+      },
+      {
+        "id": "69e764e76d7d031f6e92898b",
+        "name": "רצועה Quick Release Bands (18 mm)",
+        "price": null,
+        "stock": null,
+        "hidden": null,
+        "url": null,
+        "clicks": 1,
+        "carts": 0,
+        "clickVisits": 1,
+        "cartVisits": 0
+      },
+      {
+        "id": "garmin-edge-1050-bundle",
+        "name": "מחשבון רכיבה Garmin EDGE 1050 Bundle",
+        "price": null,
+        "stock": null,
+        "hidden": null,
+        "url": null,
+        "clicks": 1,
+        "carts": 0,
+        "clickVisits": 1,
+        "cartVisits": 0
+      },
+      {
+        "id": "-quickfit-26-watch-bands--garmin-heathered-red-nylon",
+        "name": "QuickFit® 26 Watch Bands Heathered Red Nylon",
+        "price": null,
+        "stock": null,
+        "hidden": null,
+        "url": null,
+        "clicks": 1,
+        "carts": 0,
+        "clickVisits": 1,
+        "cartVisits": 0
+      },
+      {
+        "id": "quickfit-26-watch-bands-citron-silicone--3--2",
+        "name": "QuickFit® 26 Watch Bands Spearmint Silicone (סט 3 חלקים)",
+        "price": null,
+        "stock": null,
+        "hidden": null,
+        "url": null,
+        "clicks": 1,
+        "carts": 0,
+        "clickVisits": 1,
+        "cartVisits": 0
+      }
+    ],
+    "refinementPairs": [
+      {
+        "pair": "ווניו → פיניקס",
+        "n": 2
+      },
+      {
+        "pair": "פיניקס → fenix",
+        "n": 2
+      },
+      {
+        "pair": "לשחיה935 → גרמין 935",
+        "n": 1
+      },
+      {
+        "pair": "265 → 165",
+        "n": 1
+      },
+      {
+        "pair": "ווניו בז׳ → רצועה",
+        "n": 1
+      },
+      {
+        "pair": "רצועה לשעון → אינסטינקט",
+        "n": 1
+      },
+      {
+        "pair": "פיניקס 7 → 970",
+        "n": 1
+      },
+      {
+        "pair": "970 → 265",
+        "n": 1
+      },
+      {
+        "pair": "265 → 170",
+        "n": 1
+      },
+      {
+        "pair": "170 → 270",
+        "n": 1
+      },
+      {
+        "pair": "270 → טריינר",
+        "n": 1
+      },
+      {
+        "pair": "טריינר → גוחף",
+        "n": 1
+      },
+      {
+        "pair": "גוחף → גולף",
+        "n": 1
+      },
+      {
+        "pair": "גולף → שעון גולף",
+        "n": 1
+      },
+      {
+        "pair": "שעון גולף → שעון ניווט ימי",
+        "n": 1
+      },
+      {
+        "pair": "פיניקס → אינסטינקא",
+        "n": 1
+      },
+      {
+        "pair": "אינסטינקא → אינסטינקט",
+        "n": 1
+      },
+      {
+        "pair": "אינסטינקט → שעון נשים",
+        "n": 1
+      },
+      {
+        "pair": "שעון נשים → שעון ילדים",
+        "n": 1
+      },
+      {
+        "pair": "שעון ילדים → שעון תריאטלון",
+        "n": 1
+      },
+      {
+        "pair": "שעון תריאטלון → שעון ספורט ימי",
+        "n": 1
+      },
+      {
+        "pair": "שעון ספורט ימי → פיניקס",
+        "n": 1
+      },
+      {
+        "pair": "פיניקס → פניקס",
+        "n": 1
+      },
+      {
+        "pair": "פניקס → פיניקס חדש",
+        "n": 1
+      },
+      {
+        "pair": "פיניקס חדש → ווניו רצועת בז׳",
+        "n": 1
+      }
+    ]
+  },
+  "october": {
+    "window": {
+      "from": "2026-09-30T21:00:00.000Z",
+      "to": "2026-10-24T15:45:13.092Z"
+    },
+    "searches": 7147,
+    "uniqueQueries": 1843,
+    "searchBrowserIds": 2652,
+    "searchEventsWithoutBrowserId": 1535,
+    "searchVisits": 3327,
+    "searchesInVisits": 5612,
+    "searchesPerVisit": 1.69,
+    "zeroSearches": 37,
+    "measuredSearches": 7147,
+    "zeroFlagEmptyListConflicts": 0,
+    "emptyResultLists": 37,
+    "funnel": {
+      "searchVisits": 3327,
+      "clickVisits": 1893,
+      "cartVisits": 155,
+      "checkoutVisits": 89,
+      "purchaseVisits": 0,
+      "clickPct": 56.9,
+      "cartPct": 4.66,
+      "purchasePct": 0,
+      "refinedVisits": 471,
+      "refinedPct": 14.16,
+      "clickThenCart": 133,
+      "cartThenCheckout": 82,
+      "cartThenPurchase": 0,
+      "linkedCompletedOrders": 0,
+      "linkedKnownILSGross": 0
+    },
+    "recordedCompletedOrders": 1498,
+    "completedEvents": 1868,
+    "completionEventsWithoutOrderId": 0,
+    "orderTotals": [
+      {
+        "currency": "UNKNOWN",
+        "orders": 617,
+        "ordersWithAmount": 617,
+        "gross": 1471402,
+        "aov": 2384.77
+      },
+      {
+        "currency": "ILS",
+        "orders": 881,
+        "ordersWithAmount": 881,
+        "gross": 3025190,
+        "aov": 3433.81
+      }
+    ],
+    "completionMissingBrowser": 880,
+    "searchCoverageOfOrdersPct": 0,
+    "intent": [
+      {
+        "key": "אחר",
+        "n": 1966,
+        "sharePct": 27.51
+      },
+      {
+        "key": "Forerunner / מספר דגם",
+        "n": 1292,
+        "sharePct": 18.08
+      },
+      {
+        "key": "רצועות",
+        "n": 861,
+        "sharePct": 12.05
+      },
+      {
+        "key": "Fenix",
+        "n": 684,
+        "sharePct": 9.57
+      },
+      {
+        "key": "Venu",
+        "n": 614,
+        "sharePct": 8.59
+      },
+      {
+        "key": "צורך / תכונה / קהל",
+        "n": 601,
+        "sharePct": 8.41
+      },
+      {
+        "key": "Instinct",
+        "n": 315,
+        "sharePct": 4.41
+      },
+      {
+        "key": "Vivo",
+        "n": 218,
+        "sharePct": 3.05
+      },
+      {
+        "key": "Lily",
+        "n": 172,
+        "sharePct": 2.41
+      },
+      {
+        "key": "מותג כללי",
+        "n": 143,
+        "sharePct": 2
+      },
+      {
+        "key": "אביזרים אחרים",
+        "n": 123,
+        "sharePct": 1.72
+      },
+      {
+        "key": "Epix",
+        "n": 85,
+        "sharePct": 1.19
+      },
+      {
+        "key": "Edge / רכיבה",
+        "n": 47,
+        "sharePct": 0.66
+      },
+      {
+        "key": "שירות ותוכן",
+        "n": 26,
+        "sharePct": 0.36
+      }
+    ],
+    "searchEngine": [
+      {
+        "key": "garmin-semantix@22",
+        "n": 1925
+      },
+      {
+        "key": "garmin-semantix@23",
+        "n": 1856
+      },
+      {
+        "key": "garmin-semantix@17",
+        "n": 1499
+      },
+      {
+        "key": "garmin-semantix@25",
+        "n": 517
+      },
+      {
+        "key": "garmin-semantix@19",
+        "n": 463
+      },
+      {
+        "key": "garmin-semantix@27",
+        "n": 450
+      },
+      {
+        "key": "garmin-semantix@21",
+        "n": 429
+      },
+      {
+        "key": "garmin-semantix@26",
+        "n": 5
+      },
+      {
+        "key": "garmin-semantix@24",
+        "n": 2
+      },
+      {
+        "key": "garmin-semantix@20",
+        "n": 1
+      }
+    ],
+    "clicks": {
+      "events": 51699,
+      "bySource": [
+        {
+          "key": "native",
+          "n": 43850
+        },
+        {
+          "key": "inject",
+          "n": 4119
+        },
+        {
+          "key": "ai_search",
+          "n": 3728
+        },
+        {
+          "key": "zero-results",
+          "n": 2
+        }
+      ],
+      "explicitSearchQueryEvents": 8737,
+      "device": [
+        {
+          "key": "other",
+          "n": 48651
+        },
+        {
+          "key": "mobile",
+          "n": 3048
+        }
+      ]
+    },
+    "carts": {
+      "events": 13073,
+      "bySource": [
+        {
+          "key": "unknown",
+          "n": 11350
+        },
+        {
+          "key": "add_to_cart_link",
+          "n": 1656
+        },
+        {
+          "key": "fetch_intercept",
+          "n": 66
+        },
+        {
+          "key": "jquery_added_to_cart",
+          "n": 1
+        }
+      ]
+    },
+    "queries": [
+      {
+        "query": "265",
+        "intent": "Forerunner / מספר דגם",
+        "searches": 157,
+        "visits": 98,
+        "distinctBrowserIds": 87,
+        "largestBrowserSharePct": 3.06,
+        "zeroSearches": 0,
+        "measuredSearches": 157,
+        "zeroPct": 0,
+        "clickVisits": 69,
+        "cartVisits": 7,
+        "purchaseVisits": 0,
+        "clickPct": 70.41,
+        "cartPct": 7.14,
+        "purchasePct": 0,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "Forerunner® 265 | 46mm",
+            "n": 471
+          },
+          {
+            "name": "Forerunner® 265S | 42mm",
+            "n": 471
+          },
+          {
+            "name": "מטען לשעוני GARMIN עם חיבור Type-C",
+            "n": 157
+          }
+        ],
+        "latestResults": [
+          "Forerunner® 265 | 46mm",
+          "Forerunner® 265 | 46mm",
+          "Forerunner® 265 | 46mm",
+          "Forerunner® 265S | 42mm",
+          "Forerunner® 265S | 42mm",
+          "מטען לשעוני GARMIN עם חיבור Type-C",
+          "Forerunner® 265S | 42mm"
+        ]
+      },
+      {
+        "query": "[שאילתה עם פרטי קשר או קישור]",
+        "intent": "אחר",
+        "searches": 147,
+        "visits": 72,
+        "distinctBrowserIds": 33,
+        "largestBrowserSharePct": 31.94,
+        "zeroSearches": 0,
+        "measuredSearches": 147,
+        "zeroPct": 0,
+        "clickVisits": 17,
+        "cartVisits": 0,
+        "purchaseVisits": 0,
+        "clickPct": 23.61,
+        "cartPct": 0,
+        "purchasePct": 0,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "שעון ספורט fēnix® E – 47mm AMOLED",
+            "n": 28
+          },
+          {
+            "name": "שעון ספורט  fēnix® 7X Pro – Sapphire Solar Edition | 51mm",
+            "n": 23
+          },
+          {
+            "name": "Forerunner 165 | 43mm",
+            "n": 14
+          },
+          {
+            "name": "Forerunner® 265S | 42mm",
+            "n": 12
+          },
+          {
+            "name": "Varia Vue - שילוב של פנס קדמי בעוצמה של 600 לומנס עם מצלמה",
+            "n": 8
+          }
+        ],
+        "latestResults": [
+          "שעון ספורט חכם Venu® 4 (41mm) - Black"
+        ]
+      },
+      {
+        "query": "venu 4",
+        "intent": "Venu",
+        "searches": 141,
+        "visits": 74,
+        "distinctBrowserIds": 55,
+        "largestBrowserSharePct": 8.11,
+        "zeroSearches": 0,
+        "measuredSearches": 141,
+        "zeroPct": 0,
+        "clickVisits": 49,
+        "cartVisits": 3,
+        "purchaseVisits": 0,
+        "clickPct": 66.22,
+        "cartPct": 4.05,
+        "purchasePct": 0,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "Venu® 4 (45mm) - Citron",
+            "n": 141
+          },
+          {
+            "name": "Venu® 4 (41mm) - Periwinkle",
+            "n": 141
+          },
+          {
+            "name": "Venu® 4 (41mm) - Beige Leather",
+            "n": 141
+          },
+          {
+            "name": "Venu® 4 (45mm) - Brown Leather",
+            "n": 141
+          },
+          {
+            "name": "שעון ספורט חכם Venu® 4 (41mm) - Black",
+            "n": 141
+          }
+        ],
+        "latestResults": [
+          "שעון ספורט חכם Venu® 4 (41mm) - Bone",
+          "Venu® 4 (45mm) - Slate + Black",
+          "Venu® 4 (45mm) - Citron",
+          "שעון ספורט חכם Venu® 4 (41mm) - Black",
+          "Venu® 4 (41mm) - Periwinkle",
+          "Venu® 4 (41mm) - Beige Leather",
+          "Venu® 4 (45mm) - Brown Leather",
+          "מטען לשעוני GARMIN באורך מטר",
+          "מטען לשעוני GARMIN עם חיבור Type-C",
+          "מטען לשעוני GARMIN"
+        ]
+      },
+      {
+        "query": "forerunner",
+        "intent": "Forerunner / מספר דגם",
+        "searches": 106,
+        "visits": 50,
+        "distinctBrowserIds": 43,
+        "largestBrowserSharePct": 8,
+        "zeroSearches": 0,
+        "measuredSearches": 106,
+        "zeroPct": 0,
+        "clickVisits": 24,
+        "cartVisits": 4,
+        "purchaseVisits": 0,
+        "clickPct": 48,
+        "cartPct": 8,
+        "purchasePct": 0,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "Forerunner® 965 | 47mm",
+            "n": 184
+          },
+          {
+            "name": "Forerunner® 570 - Black| 42mm",
+            "n": 106
+          },
+          {
+            "name": "Forerunner® 570 - Whitestone/Cloud Blue| 42mm",
+            "n": 106
+          },
+          {
+            "name": "Forerunner® 570 - Black| 47mm",
+            "n": 106
+          },
+          {
+            "name": "Forerunner® 970 – Black/Amp Yellow| 47mm",
+            "n": 106
+          }
+        ],
+        "latestResults": [
+          "Forerunner® 265 | 46mm",
+          "Forerunner® 265 | 46mm",
+          "Forerunner® 265 | 46mm",
+          "Forerunner® 265S | 42mm",
+          "Forerunner® 265S | 42mm",
+          "Forerunner® 570 - Black| 42mm",
+          "Forerunner® 570 - Whitestone/Cloud Blue| 42mm",
+          "Forerunner® 570 - Black| 47mm",
+          "Forerunner® 970 – Black/Amp Yellow| 47mm",
+          "Forerunner® 570 Imperial Amp Yellow w/ Whitestone Turquoise Band| 47mm"
+        ]
+      },
+      {
+        "query": "venu",
+        "intent": "Venu",
+        "searches": 97,
+        "visits": 49,
+        "distinctBrowserIds": 44,
+        "largestBrowserSharePct": 4.08,
+        "zeroSearches": 0,
+        "measuredSearches": 97,
+        "zeroPct": 0,
+        "clickVisits": 29,
+        "cartVisits": 4,
+        "purchaseVisits": 0,
+        "clickPct": 59.18,
+        "cartPct": 8.16,
+        "purchasePct": 0,
+        "explicitILSGross": 0,
+        "topResults": [
+          {
+            "name": "שעון ספורט חכם - Venu® 3 | 45mm",
+            "n": 105
+          },
+          {
+            "name": "Venu®  X1 Black",
+            "n": 97
+          },
+          {
+            "name": "Venu® 4 (45mm) - Citron",
+            "n": 97
+          },
+          {
+            "name": "Venu® 4 (41mm) - Beige Leather",
+            "n": 97
+          },
+          {
+            "name": "Venu® 4 (45mm) - Brown Leather",
+            "n": 97
+          }
+        ],
+        "latestResults": [
+          "Venu®  X1 Black",
+          "שעון ספורט חכם - Venu® 3 | 45mm",
+          "Venu® 4 (45mm) - Citron",
+          "Venu® 4 (41mm) - Beige Leather",
+          "Venu® 4 (45mm) - Brown Leather",
+          "שעון ספורט חכם Venu® 4 (41mm) - Black",
+          "שעון ספורט חכם - Venu® 3 | 45mm",
+          "שעון ספורט חכם - Venu® 3S | 41mm Soft Gold Stainless Steel Bezel with French Gray Case and Silicone Band",
+          "Venu® 3S | 41mm",
+          "רצועה Quick Release Bands (20 mm)"
+        ]
+      }
+    ]
+  }
+}

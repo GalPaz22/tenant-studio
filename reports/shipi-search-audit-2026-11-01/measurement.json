@@ -1,0 +1,338 @@
+{
+  "sessionBuckets": [
+    {
+      "_id": {
+        "bucket": "other-session-unclassified",
+        "engine": "unknown"
+      },
+      "events": 547
+    },
+    {
+      "_id": {
+        "bucket": "other-session-unclassified",
+        "engine": "shipi@12"
+      },
+      "events": 10
+    },
+    {
+      "_id": {
+        "bucket": "other-session-unclassified",
+        "engine": "shipi@10"
+      },
+      "events": 85
+    },
+    {
+      "_id": {
+        "bucket": "missing-session",
+        "engine": "shipi@16"
+      },
+      "events": 3
+    },
+    {
+      "_id": {
+        "bucket": "other-session-unclassified",
+        "engine": "shipi@17"
+      },
+      "events": 8
+    },
+    {
+      "_id": {
+        "bucket": "other-session-unclassified",
+        "engine": "shipi@13"
+      },
+      "events": 24
+    },
+    {
+      "_id": {
+        "bucket": "other-session-unclassified",
+        "engine": "shipi@16"
+      },
+      "events": 7
+    },
+    {
+      "_id": {
+        "bucket": "other-session-unclassified",
+        "engine": "shipi@11"
+      },
+      "events": 5
+    }
+  ],
+  "timing": [
+    {
+      "query": "מפצל",
+      "timestamp": "2026-11-01T08:02:53.299Z",
+      "searchEngine": "shipi@17",
+      "elapsedMs": 25277,
+      "searchPhase": "lexical-first",
+      "llmUsed": false,
+      "cached": false
+    },
+    {
+      "query": "מפצל חשמל ",
+      "timestamp": "2026-11-01T08:02:51.089Z",
+      "searchEngine": "shipi@17",
+      "elapsedMs": 20,
+      "searchPhase": "lexical-first",
+      "llmUsed": false,
+      "cached": false
+    },
+    {
+      "query": "מפצל שקע",
+      "timestamp": "2026-11-01T08:02:18.823Z",
+      "searchEngine": "shipi@17",
+      "elapsedMs": 13,
+      "searchPhase": "lexical-first",
+      "llmUsed": false,
+      "cached": false
+    },
+    {
+      "query": "מתאם ssd",
+      "timestamp": "2026-11-01T08:01:55.888Z",
+      "searchEngine": "shipi@17",
+      "elapsedMs": 11,
+      "searchPhase": "lexical-first",
+      "llmUsed": false,
+      "cached": false
+    },
+    {
+      "query": "מתאם hdmi ל טייפ סי",
+      "timestamp": "2026-11-01T08:01:40.583Z",
+      "searchEngine": "shipi@17",
+      "elapsedMs": 3343,
+      "searchPhase": "deep-llm",
+      "llmUsed": true,
+      "cached": false
+    },
+    {
+      "query": "גנרטור",
+      "timestamp": "2026-11-01T08:01:26.813Z",
+      "searchEngine": "shipi@17",
+      "elapsedMs": 18,
+      "searchPhase": "lexical-first",
+      "llmUsed": false,
+      "cached": false
+    },
+    {
+      "query": "מתאם אוניברסלי מטען ",
+      "timestamp": "2026-11-01T08:01:16.453Z",
+      "searchEngine": "shipi@17",
+      "elapsedMs": 37,
+      "searchPhase": "lexical-first",
+      "llmUsed": false,
+      "cached": false
+    },
+    {
+      "query": "כבל אפל מקורי",
+      "timestamp": "2026-11-01T07:59:54.180Z",
+      "searchEngine": "shipi@17",
+      "elapsedMs": 48575,
+      "searchPhase": "lexical-first",
+      "llmUsed": false,
+      "cached": true
+    },
+    {
+      "query": "כבל 5 מטר",
+      "timestamp": "2026-11-01T07:07:35.844Z",
+      "searchEngine": "shipi@16",
+      "elapsedMs": 32563,
+      "searchPhase": "lexical-first",
+      "llmUsed": false,
+      "cached": true
+    },
+    {
+      "query": "כבלים ",
+      "timestamp": "2026-11-01T07:06:53.810Z",
+      "searchEngine": "shipi@16",
+      "elapsedMs": 245,
+      "searchPhase": "lexical-first",
+      "llmUsed": false,
+      "cached": true
+    },
+    {
+      "query": "כיסוי מקלדת לאייפד A16",
+      "timestamp": "2026-11-01T07:04:42.116Z",
+      "searchEngine": "shipi@16",
+      "elapsedMs": 16,
+      "searchPhase": "lexical-first",
+      "llmUsed": false,
+      "cached": false
+    },
+    {
+      "query": "כיסוי לשיאומי ",
+      "timestamp": "2026-11-01T07:04:17.459Z",
+      "searchEngine": "shipi@16",
+      "elapsedMs": 83,
+      "searchPhase": "lexical-first",
+      "llmUsed": false,
+      "cached": false
+    },
+    {
+      "query": "כיסוי לפוקו ",
+      "timestamp": "2026-11-01T07:04:00.955Z",
+      "searchEngine": "shipi@16",
+      "elapsedMs": 12184,
+      "searchPhase": "deep-llm",
+      "llmUsed": true,
+      "cached": false
+    },
+    {
+      "query": "שיאומי כיסוי ",
+      "timestamp": "2026-11-01T07:03:39.167Z",
+      "searchEngine": "shipi@16",
+      "elapsedMs": 75,
+      "searchPhase": "lexical-first",
+      "llmUsed": false,
+      "cached": false
+    },
+    {
+      "query": "xiaomi",
+      "timestamp": "2026-11-01T06:55:40.523Z",
+      "searchEngine": "shipi@16",
+      "elapsedMs": 57436,
+      "searchPhase": "lexical-first",
+      "llmUsed": false,
+      "cached": true
+    },
+    {
+      "query": "כבל סמסונג",
+      "timestamp": "2026-10-31T16:40:12.148Z",
+      "searchEngine": "shipi@16",
+      "elapsedMs": 71,
+      "searchPhase": "lexical-first",
+      "llmUsed": false,
+      "cached": false
+    },
+    {
+      "query": "מעמד לטאבלט",
+      "timestamp": "2026-10-31T16:40:11.857Z",
+      "searchEngine": "shipi@16",
+      "elapsedMs": 222,
+      "searchPhase": "lexical-first",
+      "llmUsed": false,
+      "cached": true
+    },
+    {
+      "query": "רינג תאורה",
+      "timestamp": "2026-10-31T16:40:11.351Z",
+      "searchEngine": "shipi@16",
+      "elapsedMs": 46882,
+      "searchPhase": "lexical-first",
+      "llmUsed": false,
+      "cached": false
+    },
+    {
+      "query": "xiaomi",
+      "timestamp": "2026-10-31T15:37:24.639Z",
+      "searchEngine": "shipi@13",
+      "elapsedMs": 20126,
+      "searchPhase": "lexical-first",
+      "llmUsed": false,
+      "cached": true
+    },
+    {
+      "query": "פוקו",
+      "timestamp": "2026-10-31T15:36:24.565Z",
+      "searchEngine": "shipi@13",
+      "elapsedMs": 157,
+      "searchPhase": "lexical-first",
+      "llmUsed": false,
+      "cached": true
+    },
+    {
+      "query": "שיאומי",
+      "timestamp": "2026-10-31T15:36:01.816Z",
+      "searchEngine": "shipi@13",
+      "elapsedMs": 272,
+      "searchPhase": "lexical-first",
+      "llmUsed": false,
+      "cached": true
+    },
+    {
+      "query": "סמסונג ",
+      "timestamp": "2026-10-31T15:35:38.152Z",
+      "searchEngine": "shipi@13",
+      "elapsedMs": 25008,
+      "searchPhase": "lexical-first",
+      "llmUsed": false,
+      "cached": true
+    }
+  ],
+  "tracking": [
+    {
+      "source": "product_clicks",
+      "groups": [
+        {
+          "_id": {
+            "source": "woocommerce-shadow",
+            "platform": "woocommerce"
+          },
+          "count": 537,
+          "last": "2026-10-22T08:45:24.246Z"
+        },
+        {
+          "_id": {
+            "source": "inject",
+            "platform": "woocommerce"
+          },
+          "count": 20,
+          "last": "2026-11-01T08:00:20.706Z"
+        },
+        {
+          "_id": {
+            "source": "woocommerce-native",
+            "platform": "woocommerce"
+          },
+          "count": 3,
+          "last": "2026-11-01T07:06:39.664Z"
+        },
+        {
+          "_id": {
+            "source": "autocomplete",
+            "platform": "woocommerce"
+          },
+          "count": 1,
+          "last": "2026-10-25T21:38:38.647Z"
+        }
+      ]
+    },
+    {
+      "source": "cart",
+      "groups": [
+        {
+          "_id": {
+            "source": "woocommerce_add_to_cart",
+            "platform": "woocommerce",
+            "mode": "shadow",
+            "event": "add_to_cart"
+          },
+          "count": 167,
+          "last": "2026-10-22T06:52:20+00:00"
+        },
+        {
+          "_id": {
+            "source": "woocommerce_add_to_cart",
+            "platform": "woocommerce",
+            "event": "add_to_cart"
+          },
+          "count": 4,
+          "last": "2026-11-01T08:00:21+00:00"
+        }
+      ]
+    },
+    {
+      "source": "checkout_events",
+      "groups": [
+        {
+          "_id": {
+            "source": "woocommerce_paid_order",
+            "platform": "woocommerce",
+            "mode": "shadow",
+            "event": "checkout_completed"
+          },
+          "count": 39,
+          "last": "2026-10-22T06:21:39+00:00"
+        }
+      ]
+    }
+  ]
+}

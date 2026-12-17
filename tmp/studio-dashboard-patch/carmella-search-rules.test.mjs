@@ -1,0 +1,1 @@
+/Users/galpaz/Desktop/tenant-studio/carmella-search-rules.test.mjs

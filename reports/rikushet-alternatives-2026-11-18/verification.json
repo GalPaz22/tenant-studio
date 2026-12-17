@@ -1,0 +1,622 @@
+{
+  "at": "2026-11-18T09:52:49.576Z",
+  "base": {
+    "revision": 8,
+    "digest": "507550f82e2261280d1f8113"
+  },
+  "revision": 9,
+  "profile": {
+    "name": "ריקושט",
+    "domain": "rikushet.co.il",
+    "productTypes": {
+      "תיק": {
+        "categories": [
+          "תיקים",
+          "תרמילים"
+        ],
+        "queryAliases": []
+      },
+      "שק שינה": {
+        "categories": [
+          "שקי שינה"
+        ],
+        "queryAliases": [
+          "שק שינה",
+          "שקי שינה",
+          "שק\"ש"
+        ]
+      },
+      "מזרן שטח": {
+        "categories": [
+          "מזרני שטח"
+        ],
+        "queryAliases": [
+          "מזרן שטח",
+          "מזרני שטח",
+          "מזרון שטח",
+          "מזרוני שטח",
+          "פלציב"
+        ]
+      },
+      "מנעול": {
+        "categories": [
+          "מנעולים"
+        ],
+        "queryAliases": [
+          "מנעול",
+          "מנעולים",
+          "מנעול קוד"
+        ]
+      },
+      "אריזה חכמה": {
+        "categories": [
+          "אריזה חכמה"
+        ],
+        "queryAliases": [
+          "אריזה חכמה",
+          "מארז אריזה",
+          "קיוביק"
+        ]
+      },
+      "חגורת כסף": {
+        "categories": [
+          "חגורות כסף"
+        ],
+        "queryAliases": [
+          "חגורת כסף",
+          "חגורות כסף",
+          "פאוץ' כסף"
+        ]
+      },
+      "תג מזוודה": {
+        "categories": [
+          "תגי מזוודה"
+        ],
+        "queryAliases": [
+          "תג מזוודה",
+          "תגי מזוודה",
+          "תווית זיהוי"
+        ]
+      },
+      "סל כביסה": {
+        "categories": [
+          "סלי כביסה"
+        ],
+        "queryAliases": [
+          "סל כביסה",
+          "סלי כביסה",
+          "שק כביסה"
+        ]
+      },
+      "תרמיל": {
+        "categories": [],
+        "queryAliases": [
+          "תרמיל",
+          "תרמילים",
+          "תרמיל גב",
+          "תיק גב",
+          "תיקי גב",
+          "מוצ'ילה",
+          "מוצ'ילות",
+          "תיק מוצ'ילה",
+          "תיק צבא",
+          "תיקי צבא",
+          "תיק לצבא",
+          "תיק חיילים",
+          "תיק לחיילים",
+          "תיק טיולים",
+          "ילקוט",
+          "ילקוטים"
+        ]
+      },
+      "צימידן": {
+        "categories": [],
+        "queryAliases": [
+          "צימידן",
+          "צימידנים"
+        ]
+      },
+      "תיק רחצה": {
+        "categories": [],
+        "queryAliases": [
+          "תיק רחצה",
+          "תיקי רחצה"
+        ]
+      },
+      "תיק צד": {
+        "categories": [],
+        "queryAliases": [
+          "תיק צד",
+          "תיקי צד"
+        ]
+      },
+      "מזוודה": {
+        "categories": [],
+        "queryAliases": [
+          "מזוודה",
+          "מזוודות"
+        ]
+      }
+    },
+    "colors": {},
+    "finishes": {},
+    "queryAliases": {
+      "צימדן": "צימידן",
+      "צימדנים": "צימידנים",
+      "מוצילה": "מוצ'ילה",
+      "מוצילות": "מוצ'ילות",
+      "שקש": "שק שינה",
+      "שקשין": "שק שינה",
+      "מזרון": "מזרן",
+      "מזרונים": "מזרנים",
+      "מנעולי": "מנעולים",
+      "חגורות כסף": "חגורת כסף",
+      "תגי מזוודה": "תג מזוודה",
+      "סלי כביסה": "סל כביסה",
+      "טרמית": "תרמית",
+      "טרמי": "תרמי",
+      "טרמיות": "תרמיות",
+      "טרמיים": "תרמיים"
+    },
+    "semanticAliases": {
+      "לצבא": [
+        "חיילים",
+        "צבאי"
+      ],
+      "לטיולים": [
+        "מטיילים",
+        "שטח",
+        "קמפינג"
+      ],
+      "לנסיעות": [
+        "מזוודה",
+        "טיסה"
+      ],
+      "גדול": [
+        "נפח גדול",
+        "ענק"
+      ],
+      "קטן": [
+        "נפח קטן",
+        "קומפקטי"
+      ],
+      "קל": [
+        "קל משקל"
+      ],
+      "עמיד למים": [
+        "אטום למים",
+        "נגד גשם"
+      ]
+    },
+    "tagDefinitions": {
+      "עמיד למים": {
+        "definition": "מוצר שמתואר במפורש כ'אטום למים', 'עמיד בפני מים', 'דוחה מים' או 'כולל כיסוי גשם מובנה' במפרט או בתיאור שלו, או עשוי מ'בד שמשונית' או חומרים דומים הידועים בעמידותם למים. יש להוציא מוצרים שאינם מציינים במפורש עמידות למים.",
+        "queryAliases": [
+          "עמיד למים",
+          "אטום למים",
+          "נגד גשם",
+          "דוחה מים",
+          "שמשונית"
+        ]
+      },
+      "קל משקל": {
+        "definition": "מוצר שמתואר במפורש כ'קל משקל', 'קל במיוחד', 'סופר קומפקטי' או 'ULTRA LIGHT' במפרט או בתיאור שלו, או מציין משקל נמוך באופן חריג עבור קטגוריית המוצר שלו (לדוגמה, שק שינה במשקל 590 גרם). יש להוציא מוצרים שאינם מציינים במפורש קלות משקל.",
+        "queryAliases": [
+          "קל משקל",
+          "קל",
+          "קליל",
+          "קומפקטי",
+          "אולטרה לייט"
+        ]
+      },
+      "לצבא": {
+        "definition": "מוצר שמתואר במפורש כ'מתאים לחיילים', 'לצבא', 'צבאי' או 'למתגייסים' במפרט או בתיאור שלו.",
+        "queryAliases": [
+          "לצבא",
+          "צבאי",
+          "חיילים",
+          "מתגייסים"
+        ]
+      },
+      "לטיולים": {
+        "definition": "מוצר שמתואר במפורש כ'מתאים למטיילים', 'לטיולים', 'לשטח' או 'לקמפינג' במפרט או בתיאור שלו.",
+        "queryAliases": [
+          "לטיולים",
+          "מטיילים",
+          "שטח",
+          "קמפינג"
+        ]
+      },
+      "עם גלגלים": {
+        "definition": "מוצר שמתואר במפורש כ'בעל גלגלים' או 'עם גלגלים' במפרט או בתיאור שלו.",
+        "queryAliases": [
+          "עם גלגלים",
+          "גלגלים"
+        ]
+      },
+      "עם תא לטאבלט": {
+        "definition": "מוצר שמתואר במפורש כ'תא לטאבלט' במפרט או בתיאור שלו.",
+        "queryAliases": [
+          "תא לטאבלט",
+          "כיס לטאבלט"
+        ]
+      },
+      "עם מערכת גב מאווררת": {
+        "definition": "מוצר שמתואר במפורש כ'מערכת גב מאווררת', 'מערכת גב Air System' או 'גב מרופד ומאוורר' במפרט או בתיאור שלו.",
+        "queryAliases": [
+          "מערכת גב מאווררת",
+          "גב מאוורר",
+          "Air System"
+        ]
+      },
+      "תקן TSA": {
+        "definition": "מוצר שמתואר במפורש כ'מותאם לתקן TSA', 'מאושר TSA' או 'Travel Sentry' במפרט או בתיאור שלו.",
+        "queryAliases": [
+          "תקן TSA",
+          "TSA",
+          "Travel Sentry"
+        ]
+      }
+    },
+    "badgeCandidates": {},
+    "badgeRules": [],
+    "indexFields": [
+      "name",
+      "id",
+      "categories",
+      "tags",
+      "colors",
+      "finishes",
+      "productType",
+      "price",
+      "stockStatus",
+      "hidden"
+    ],
+    "pipeline": {
+      "maxCandidates": 100,
+      "lightweightRouter": false,
+      "pageSize": 24
+    },
+    "scopedAliases": [
+      {
+        "id": "alias-5f85fdbac79ded76",
+        "term": "תרמוס",
+        "productIds": [
+          "16405300075",
+          "16405300079",
+          "16405300080"
+        ],
+        "mode": "only"
+      },
+      {
+        "id": "alias-57235263e467b59f",
+        "term": "טרמוס",
+        "productIds": [
+          "16405300075",
+          "16405300079",
+          "16405300080"
+        ],
+        "mode": "only"
+      },
+      {
+        "id": "alias-a655416396ac4cd0",
+        "term": "מוצילה",
+        "productIds": [
+          "10501800068",
+          "CH10044_001",
+          "CH10044_40",
+          "CH10046_001",
+          "CH10046_050",
+          "CH10047_001",
+          "CH10048_001",
+          "CH10052_050",
+          "CH10001_001",
+          "CH10002_001",
+          "CH10004_001",
+          "JWA65417_013",
+          "1801090_502",
+          "1801090_050",
+          "1801091_001",
+          "1801091_020",
+          "1801091_050",
+          "1801092_055",
+          "10501800058",
+          "10510801501",
+          "10510801725",
+          "KGN1_050",
+          "10501800053"
+        ],
+        "mode": "only"
+      }
+    ],
+    "hooks": {
+      "transformProduct": {
+        "code": "function transformProduct(product, ctx) {\n  const title = product.title || '';\n  const tags = Array.isArray(product.tags) ? [...product.tags] : [];\n  const add = t => { if (t && !tags.includes(t)) tags.push(t); };\n  if (/osprey|velocity|kestrel|aether|atmos|kyte|sirrus|מוצ׳ילה|מוצילה/i.test(title)) { add('מוצילה'); add('מוצ׳ילה'); }\n  // The brand as the store prints it on its cards, plus the spellings shoppers type.\n  const brand = String(product.brand || '').replace(/[’']/g, '').trim();\n  if (brand) {\n    add(brand);\n    const b = brand.toLowerCase();\n    const aliases = [\n      [/wolfskin|וולפסקין/, ['jack wolfskin', 'ג׳ק וולפסקין']],\n      [/hydroflask|hydro flask/, ['hydro flask', 'hydroflask', 'הידרו פלאסק']],\n      [/קסיו|casio/, ['casio', 'קסיו']],\n      [/ג.?י שוק|g.?shock/, ['g shock', 'g-shock', 'gshock', 'ג׳י שוק']],\n      [/לדרמן|leatherman/, ['leatherman', 'לדרמן']],\n      [/בלנדסטון|blundstone/, ['blundstone', 'בלנדסטון']],\n      [/טבע נאות|teva/, ['teva', 'טבע נאות']],\n      [/columbia/, ['columbia', 'קולומביה']],\n      [/north face/, ['the north face', 'north face', 'נורת׳ פייס']],\n      [/^outdoor/, ['outdoor', 'outdoor revolution']],\n      [/go nature/, ['go nature', 'גו נייצ׳ר']],\n      [/redback|רדבק/, ['redback', 'רדבק']],\n      [/hoka/, ['hoka', 'הוקה']],\n      [/salomon/, ['salomon', 'סלומון']],\n      [/osprey/, ['osprey', 'אוספרי']],\n      [/deuter/, ['deuter', 'דויטר']],\n      [/שרש|source/, ['source', 'שרש']]\n    ];\n    for (const [rx, names] of aliases) if (rx.test(b)) names.forEach(add);\n  }\n  // Words shoppers type that the titles do not hold (live queries 14.11).\n  const words = [\n    [/בקבוק|בקבוקר|שלוקר|מערכת שתי|camelbak|hydro ?flask/i, ['מימיה', 'מימייה', 'מימיות', 'מימיה צבאית']],\n    [/מיתר|פרקורד|paracord/i, ['חבל', 'חבלים', 'פרקורד', 'paracord', 'מיתר צניחה']],\n    [/סכין|אולר/, ['סכין', 'סכינים']],\n    [/כובע גרב|beanie/i, ['מצנפת', 'מצנפות']],\n    [/גז פלפל|תרסיס פלפל|משגר פלפל|guardian angel/i, ['גז פלפל', 'ספריי פלפל', 'גז מדמיע']],\n    [/\bled\b/i, ['לד']],\n    [/לואה|lowa/i, ['lowa', 'לואה']],\n    [/north face/i, ['northface', 'the north face', 'נורת׳ פייס']]\n  ];\n  for (const [rx, names] of words) if (rx.test(title) || rx.test(brand)) names.forEach(add);\n  return { ...product, tags };\n}",
+        "note": "מותג כתגית לחיפוש, עם האיותים שגולשים מקלידים, ומילים שחסרות בכותרות (מימיה, חבל, סכינים…)",
+        "updatedAt": "2026-11-14T21:31:32.143Z"
+      },
+      "rerank": {
+        "code": "function previousRerank(matches, query, ctx) {\n  const q = ctx.normalize(query);\n  let order = matches;\n  if (q.includes('מוציל')) {\n    const isBrandOrMochila = (item) => {\n      const t = (item.title || '').toLowerCase();\n      return t.includes('osprey') || t.includes('velocity') || t.includes('מוצ׳ילה') || t.includes('מוצילה');\n    };\n    const isArmy = (item) => {\n      const t = (item.title || '');\n      return t.includes('צבא') || t.includes('חייל') || t.includes('חיילים') || t.includes('טקטי');\n    };\n    const brandMochilas = [], others = [], army = [];\n    for (const m of matches) {\n      if (isBrandOrMochila(m)) brandMochilas.push(m);\n      else if (isArmy(m)) army.push(m);\n      else others.push(m);\n    }\n    order = [...brandMochilas, ...others, ...army];\n  }\n  const after = (test) => { const a = [], b = []; for (const m of order) (test(m) ? b : a).push(m); order = [...a, ...b]; };\n  // Shoes before shoe care, unless the shopper asks for the care.\n  if (/נעל/.test(q) && !/משח|מברש|שרוכ|ספוג/.test(q)) after(m => /משחת נעל|מברשת נעל|שרוכי נעל|לנעליים/.test(m.title || ''));\n  // Rope before sapper tape (חבלה).\n  if (/(^|s)חבל(ים)?(s|$)/.test(q)) after(m => /חבלה/.test(m.title || ''));\n  // With nothing to match, the catalog's first products (travel bags, a luggage scale) came back as filler.\n  if (!/נסיע|מזווד|טרולי|צימידן|תיק|משקל|duffel|travel|luggage|טיול|חו.?ל/.test(q)) {\n    const filler = new Set(['10101800010', '10101800003', '10101800004', 'LILO121_020', '01800000001', '10101800001']);\n    order = order.filter(m => !filler.has(String(m.id)));\n  }\n  // One card per product: the store's colours and sizes of one product share its title.\n  const seen = new Set(), ids = [];\n  for (const m of order) {\n    const t = String(m.title || '').replace(/\\s+/g, ' ').trim().toLowerCase();\n    if (t && seen.has(t)) continue;\n    seen.add(t);\n    ids.push(m.id);\n  }\n  return ids;\n}\nfunction rikushetAccept(product,query){\n const q=String(query||'').toLowerCase().replace(/[׳״’'\"`]/g,'').replace(/\\s+/g,' ').trim();\n const title=String(product.title||product.name||'').toLowerCase();\n const brand=String(product.brand||'').toLowerCase();\n if (/(שקי[תו]|שקיות|כרית|כריות|שק|פד|פדים|מחממי|מחמם|warmer|warmers)/.test(q)&&/חימ|חמום|חימום|ידיים|רגליים|hand.?warm|foot.?warm|heat.?pack/.test(q)) {\n  if (!/שקית|שקיות|כרית|כריות|פד|מחמ[םי]|warmer|heat.?pack/.test(title)||!/חימ|חימום|חמום|ידיים|רגליים|warm|heat/.test(title)) return false;\n }\n if (/(^|\\s)(דרגה|דרגות)(\\s|$)/.test(q)&&!/(^|\\s)(דרגה|דרגות)(\\s|$)|rank insignia|rank badge/.test(title)) return false;\n if (/^(צופים|מדים לצופים|מדי צופים|חולצת צופים|מכנסי צופים)$/.test(q)&&!(/צופ/.test(title)||/חאקי/.test(title)&&/חולצ|מכנס|מדים|מדי /.test(title))) return false;\n if (/(^|\\s)(lowa|לואה)(\\s|$)/.test(q)&&!/תיק|תרמיל/.test(q)&&!(/lowa|לואה/.test(brand+' '+title)&&/נעל|מגף|boot|shoe/.test(title))) return false;\n return true;\n}\nfunction rerank(matches, query, ctx) { return previousRerank(matches.filter(p => rikushetAccept(p, query)), query, ctx); }",
+        "note": "אין מילוי מחוץ לסוג המוצר: שקיות חימום, דרגות, מדי צופים ונעלי LOWA; שאר סדר התוצאות נשמר",
+        "updatedAt": "2026-11-18T09:52:47.496Z"
+      },
+      "rewriteQuery": {
+        "code": "function rewriteQuery(query, ctx) {\n  const q = String(query || '').trim();\n  if (/^(גז|ספריי|ספרי|תרסיס|מרסס) ?פלפל$/.test(q)) return 'ספריי פלפל';\n  return query;\n}",
+        "note": "גז פלפל → ספריי פלפל",
+        "updatedAt": "2026-11-14T21:31:32.143Z"
+      }
+    },
+    "hookData": {
+      "rikushetSearchRules": {
+        "strictAlternatives": true,
+        "version": "2026-11-18"
+      }
+    }
+  },
+  "checks": [
+    {
+      "query": "דרגות",
+      "total": 0,
+      "ms": 1136,
+      "status": "empty",
+      "phase": "no-related-products",
+      "top": []
+    },
+    {
+      "query": "דרגה",
+      "total": 0,
+      "ms": 1334,
+      "status": "clarify",
+      "phase": "no-related-products",
+      "top": []
+    },
+    {
+      "query": "שקיות חימום",
+      "total": 0,
+      "ms": 1842,
+      "status": "empty",
+      "phase": "no-related-products",
+      "top": []
+    },
+    {
+      "query": "שקית חימום",
+      "total": 0,
+      "ms": 2236,
+      "status": "empty",
+      "phase": "deep-llm",
+      "top": []
+    },
+    {
+      "query": "מחממי ידיים",
+      "total": 0,
+      "ms": 996,
+      "status": "empty",
+      "phase": "no-related-products",
+      "top": []
+    },
+    {
+      "query": "צופים",
+      "total": 0,
+      "ms": 1953,
+      "status": "empty",
+      "phase": "deep-llm",
+      "top": []
+    },
+    {
+      "query": "מדי צופים",
+      "total": 0,
+      "ms": 882,
+      "status": "clarify",
+      "phase": "no-related-products",
+      "top": []
+    },
+    {
+      "query": "lowa",
+      "total": 0,
+      "ms": 2149,
+      "status": "empty",
+      "phase": "deep-llm",
+      "top": []
+    },
+    {
+      "query": "לואה",
+      "total": 0,
+      "ms": 1901,
+      "status": "empty",
+      "phase": "deep-llm",
+      "top": []
+    },
+    {
+      "query": "zxqv999999",
+      "total": 0,
+      "ms": 943,
+      "status": "clarify",
+      "phase": "no-related-products",
+      "top": []
+    },
+    {
+      "query": "לדרמן",
+      "total": 10,
+      "ms": 3311,
+      "status": "matched",
+      "phase": "deep-llm",
+      "top": [
+        "אולר לדרמן | RAPTOR רפטור",
+        "אולר לדרמן מושחם | REBAR",
+        "אולר לדרמן מושחם | SURGE",
+        "אולר לדרמן | SURGE",
+        "אולר לדרמן | WINGMAN",
+        "אולר לדרמן | ערכת ביטים מורחבת"
+      ]
+    },
+    {
+      "query": "שעון",
+      "total": 32,
+      "ms": 3375,
+      "status": "matched",
+      "phase": "deep-llm",
+      "top": [
+        "שעון יד ג׳י שוק | DW-9052-2",
+        "שעון קסיו | LA670WA-7",
+        "שעון קסיו | W800-1A",
+        "שעון ג׳י שוק | GD100-1A",
+        "שעון | Casio Vintage | A168WA-1",
+        "שעון קסיו | F200W-9A"
+      ]
+    },
+    {
+      "query": "טבע נאות",
+      "total": 12,
+      "ms": 3011,
+      "status": "matched",
+      "phase": "deep-llm",
+      "top": [
+        "טבע נאות | שחר | נשים",
+        "טבע נאות | שחר | גברים",
+        "טבע נאות | אביב | גברים",
+        "טבע נאות | אביב | נשים",
+        "טבע נאות | נועם | נערים",
+        "טבע נאות | עומר | נשים"
+      ]
+    },
+    {
+      "query": "osprey",
+      "total": 8,
+      "ms": 2577,
+      "status": "matched",
+      "phase": "deep-llm",
+      "top": [
+        "תרמיל גב | Osprey | Aether 65",
+        "תרמיל גב | Osprey | Atmos AG 65",
+        "תרמיל גב | Osprey | Sirrus 44 | נשים",
+        "תרמיל גב | Osprey | Kestrel 58",
+        "תרמיל גב | Osprey | Kestrel 48",
+        "תרמיל גב | Osprey | Kestrel 38"
+      ]
+    },
+    {
+      "query": "מוצילה",
+      "total": 13,
+      "ms": 4,
+      "status": "matched",
+      "phase": "lexical",
+      "top": [
+        "תיק מוצ׳ילה | 36 ליטר",
+        "תרמיל גב | Osprey | Aether 65",
+        "תרמיל גב | Osprey | Atmos AG 65",
+        "תרמיל גב | Osprey | Kestrel 58",
+        "תרמיל גב | Osprey | Kestrel 48",
+        "תרמיל גב | Osprey | Kestrel 38"
+      ]
+    },
+    {
+      "query": "נעליים",
+      "total": 37,
+      "ms": 907,
+      "status": "matched",
+      "phase": "deep-llm",
+      "top": [
+        "נעליים טקטיות לגברים | SOL",
+        "נעל טיולים | DELTA",
+        "נעל בצבע שחור עם סמל בחזית",
+        "מגף עבודה | דגם 510 | שחור | גברים",
+        "מגף עבודה | דגם 510 | שחור | נשים",
+        "מגף עבודה | דגם 561 | חום בהיר | נשים"
+      ]
+    },
+    {
+      "query": "פנס ראש",
+      "total": 11,
+      "ms": 3335,
+      "status": "matched",
+      "phase": "deep-llm",
+      "top": [
+        "פנס ראש",
+        "פנס ראש אנרג’ייזר 250 | לומן 2 מצבים | Energizer",
+        "פנס ראש 325 | לומן 4 מצבים",
+        "פנס ראש 400 לומן | 5 מצבים 836000 ENERGIZER",
+        "פנס ראש | 1000 לומן",
+        "פנס ראש | 400 לומנס | NEO3"
+      ]
+    },
+    {
+      "query": "שק שינה",
+      "total": 9,
+      "ms": 2864,
+      "status": "matched",
+      "phase": "deep-llm",
+      "top": [
+        "שק שינה טייני",
+        "שק שינה מומיה | Sasta",
+        "שק שינה מעלות נוחות ’0’ צלסיוס | MUMMY 180 | שמאל",
+        "Deuter Dreamlite 500 שק שינה",
+        "שק שינה | Valley",
+        "שק שינה שמאל 5 מעלות | GN MUMMY light"
+      ]
+    },
+    {
+      "query": "חולצה תרמית",
+      "total": 15,
+      "ms": 3091,
+      "status": "matched",
+      "phase": "deep-llm",
+      "top": [
+        "חולצה תרמית",
+        "חולצה תרמית | EASY WARM | יוניסקס",
+        "חולצה תרמית Olympus | יוניסקס",
+        "חולצה תרמית יוניסקס | Snowy Olympus",
+        "חולצה תרמית | Lapland | יוניסקס",
+        "חולצה תרמית | Sky Thermal"
+      ]
+    },
+    {
+      "query": "גז פלפל",
+      "total": 3,
+      "ms": 1135,
+      "status": "matched",
+      "phase": "deep-llm",
+      "top": [
+        "משגר פלפל - Guardian Angel 3",
+        "פונדה בודדת(קורדורה) – נרתיק גז פלפל קטן",
+        "נרתיק טקטי | OC Spray Holster 38/110 נרתיק לתרסיס פלפל"
+      ]
+    },
+    {
+      "query": "תיק גב לואה",
+      "total": 1,
+      "ms": 2046,
+      "status": "matched",
+      "phase": "deep-llm",
+      "top": [
+        "תיק גב לואה ירוק 100 ליטר"
+      ]
+    }
+  ],
+  "passed": true,
+  "publication": {
+    "slug": "rikushet",
+    "dbName": "rikushet",
+    "kind": "head",
+    "revision": 9,
+    "digest": "74162469a4b1c416c05f7866",
+    "parts": 1,
+    "bytes": 258485,
+    "rawBytes": 3133741,
+    "products": 1437,
+    "previous": "507550f82e2261280d1f8113",
+    "publishedAt": "2026-11-18T09:59:33.209Z",
+    "publishedBy": "tenant-studio",
+    "unchanged": false
+  },
+  "backup": "data/backups/5abfb35b-d727-4424-a8b1-ad3dc1940a59.before-alternatives-r8-1794995972649.json",
+  "engineFix": {
+    "pullRequests": [
+      189,
+      190
+    ],
+    "commits": [
+      "34aac295a49acd4577f4f4d535e7dff38b8b8f2f",
+      "af1856b0d7acd9b60b7a2a6f4e3eae261adf21fd"
+    ]
+  }
+}

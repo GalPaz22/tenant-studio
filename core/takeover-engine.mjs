@@ -1,3 +1,5 @@
+import {patchStorefrontDiscovery} from './storefront-discovery.mjs';
+import {patchResultsRefinements} from './results-refinements.mjs';
 // Apply runtime fixes to both local and CDN engines, including older app exports.
 // Keep this idempotent so an already updated engine can be exported again.
 export function patchTakeoverEngine(source){
@@ -49,5 +51,5 @@ export function patchTakeoverEngine(source){
  }
  if(!source.includes('SemantixWooTracking?.serverCartTracking'))source=source.replace('  function sendSearchToCart(documentPayload) {','  function sendSearchToCart(documentPayload) {\n    if (window.SemantixWooTracking?.serverCartTracking && documentPayload.event_type === "add_to_cart") return;');
  if(!source.includes('SemantixWooTracking?.nativeClickTracking'))source=source.replaceAll('if (!isAI && !cfg.clickTracking.trackNativeClicks) return;', 'if (!isAI && (window.SemantixWooTracking?.nativeClickTracking || !cfg.clickTracking.trackNativeClicks)) return;');
- return source;
+ return patchStorefrontDiscovery(patchResultsRefinements(source));
 }

@@ -1,0 +1,76 @@
+{
+  "at": "2026-11-20T16:58:34.301Z",
+  "timezone": "Asia/Jerusalem",
+  "window": {
+    "from": "2026-11-13T16:58:34.301Z",
+    "to": "2026-11-20T16:58:34.301Z",
+    "days": 7
+  },
+  "dbName": "woo-beautics-shop-co-il",
+  "sources": {
+    "queries": {
+      "rows": 1862,
+      "uniqueBrowserIds": 553,
+      "excluded": {}
+    },
+    "product_clicks": {
+      "rows": 2057,
+      "uniqueBrowserIds": 410,
+      "excluded": {}
+    },
+    "cart": {
+      "rows": 14324,
+      "uniqueBrowserIds": 524,
+      "excluded": {
+        "missing": 11883
+      }
+    },
+    "checkout_events": {
+      "rows": 1028,
+      "uniqueBrowserIds": 729,
+      "excluded": {
+        "missing": 25
+      }
+    },
+    "tracking_events": {
+      "rows": 0,
+      "uniqueBrowserIds": 0,
+      "excluded": {}
+    }
+  },
+  "conversations": {
+    "newConversations": 43,
+    "withTranscript": 43,
+    "uniqueNewConversationBrowsers": 32,
+    "uniqueRespondedBrowsers": 32,
+    "uniqueActiveBrowsers": 32,
+    "uniqueEngagedBrowsers": 0,
+    "byReason": {
+      "non_literal": 29,
+      "no_results": 4,
+      "out_of_stock": 10
+    },
+    "excluded": {},
+    "feedbackEvents": {}
+  },
+  "reach": {
+    "uniqueSearchers": 553,
+    "newConciergeAmongSearchers": 32,
+    "newConciergeAmongSearchersPct": 5.79,
+    "activeConciergeAmongSearchers": 32,
+    "activeConciergeAmongSearchersPct": 5.79,
+    "respondedAmongSearchers": 32,
+    "respondedAmongSearchersPct": 5.79,
+    "engagedAmongSearchers": 0,
+    "engagedAmongSearchersPct": 0,
+    "conciergeBrowsersWithoutSearchInWindow": 0,
+    "uniqueObservedBrowsers": 1355,
+    "activeConciergeAmongObservedPct": 2.36
+  },
+  "limitations": [
+    "Browser IDs are not verified unique people; only vis-prefixed production format included.",
+    "Conversation creation/response is a recorded concierge activation, not proof of a rendered/read impression.",
+    "Search-user denominator covers recorded searches; observed-event union is not all site visitors.",
+    "Older conversations count as active only with an in-window transcript event. No identities or messages exported."
+  ]
+}

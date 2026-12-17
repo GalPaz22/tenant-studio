@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Mano Vino — sale popup (test)",
+  "version": "0.1.0",
+  "description": "Loads the Semantix sale popup on manovino.co.il in this browser only. Nothing is installed on the site.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.manovino.co.il/*", "https://manovino.co.il/*"],
+      "js": ["foryou.js"],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "orders": 781,
+  "ordersWithoutItems": 0,
+  "explicitQueryOrders": 0,
+  "topRecordedOrderProducts": [
+    {
+      "name": "תוכנית טיפולים מתקדמת של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Forerunner® 970 | 47mm",
+      "orders": 39,
+      "units": 39
+    },
+    {
+      "name": "רצועת דופק HRM-600™ M-XL",
+      "orders": 26,
+      "units": 26
+    },
+    {
+      "name": "Forerunner® 970 – Black/Amp Yellow| 47mm",
+      "orders": 21,
+      "units": 21
+    },
+    {
+      "name": "תוכנית טיפולים מתקדמת + קליניקה + סדנה של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - fēnix® 8 | 47mm  AMOLED Sapphire TITANIUM",
+      "orders": 19,
+      "units": 19
+    },
+    {
+      "name": "מטען לשעוני GARMIN",
+      "orders": 18,
+      "units": 18
+    },
+    {
+      "name": "מטען לשעוני GARMIN עם חיבור Type-C",
+      "orders": 17,
+      "units": 17
+    },
+    {
+      "name": "Lily 2 Active - צבע זהב שנהב",
+      "orders": 16,
+      "units": 16
+    },
+    {
+      "name": "תוכנית טיפולים בסיסית של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - Forerunner 165 Music | 43mm",
+      "orders": 15,
+      "units": 15
+    },
+    {
+      "name": "שעון ספורט טקטי חכם - Instinct® 3 Tactical Edition Solar | 45mm Black Bezel with Black Band",
+      "orders": 15,
+      "units": 15
+    },
+    {
+      "name": "Forerunner 165 | 43mm",
+      "orders": 15,
+      "units": 15
+    },
+    {
+      "name": "Forerunner® 265 | 46mm",
+      "orders": 14,
+      "units": 14
+    },
+    {
+      "name": "שעון ספורט - vívoactive® 5",
+      "orders": 14,
+      "units": 14
+    },
+    {
+      "name": "שעון ספורט - vívoactive® 6 זהב עם רצועת סיליקון שנהב",
+      "orders": 12,
+      "units": 12
+    },
+    {
+      "name": "תוכנית טיפולים בסיסית של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - vívoactive® 6 זהב עם רצועת סיליקון שנהב",
+      "orders": 12,
+      "units": 12
+    },
+    {
+      "name": "תוכנית טיפולים בסיסית + קליניקה של חברת NeuroBrave הכוללת סנסור חכם מסובסד - Venu® 4 (41mm) - Bone",
+      "orders": 11,
+      "units": 11
+    },
+    {
+      "name": "Forerunner 165 Music | 43mm",
+      "orders": 11,
+      "units": 11
+    },
+    {
+      "name": "שעון ספורט fēnix® 7X Pro – Sapphire Solar Edition | 51mm",
+      "orders": 11,
+      "units": 11
+    },
+    {
+      "name": "Forerunner® 55 | 42mm",
+      "orders": 10,
+      "units": 10
+    },
+    {
+      "name": "תוכנית טיפולים בסיסית של חברת NeuroBrave, הכוללת סנסור חכם מסובסד - vívoactive® 6 שחור",
+      "orders": 10,
+      "units": 10
+    },
+    {
+      "name": "תוכנית טיפולים מורחבת של חברת NeoroBrave הכוללת סנסור חכם מסובסד - fēnix® 8 Pro – 47 mm, AMOLED Sapphire, Carbon grey DLC titanium",
+      "orders": 10,
+      "units": 10
+    }
+  ],
+  "explicitQueryClickLeaders": [
+    {
+      "_id": {
+        "query": "Venu 4",
+        "source": "inject"
+      },
+      "n": 188
+    },
+    {
+      "_id": {
+        "query": "Venu",
+        "source": "inject"
+      },
+      "n": 140
+    },
+    {
+      "_id": {
+        "query": "265",
+        "source": "inject"
+      },
+      "n": 115
+    },
+    {
+      "_id": {
+        "query": "Cirqa",
+        "source": "inject"
+      },
+      "n": 98
+    },
+    {
+      "_id": {
+        "query": "Lily",
+        "source": "inject"
+      },
+      "n": 96
+    },
+    {
+      "_id": {
+        "query": "Fenix 8",
+        "source": "inject"
+      },
+      "n": 92
+    },
+    {
+      "_id": {
+        "query": "Instinct",
+        "source": "inject"
+      },
+      "n": 87
+    },
+    {
+      "_id": {
+        "query": "Instinct 3",
+        "source": "inject"
+      },
+      "n": 84
+    },
+    {
+      "_id": {
+        "query": "970",
+        "source": "inject"
+      },
+      "n": 79
+    },
+    {
+      "_id": {
+        "query": "רצועת דופק",
+        "source": "inject"
+      },
+      "n": 71
+    },
+    {
+      "_id": {
+        "query": "165",
+        "source": "inject"
+      },
+      "n": 71
+    },
+    {
+      "_id": {
+        "query": "Forerunner",
+        "source": "inject"
+      },
+      "n": 68
+    },
+    {
+      "_id": {
+        "query": "צמיד",
+        "source": "inject"
+      },
+      "n": 65
+    },
+    {
+      "_id": {
+        "query": "965",
+        "source": "inject"
+      },
+      "n": 57
+    },
+    {
+      "_id": {
+        "query": "265",
+        "source": "native"
+      },
+      "n": 54
+    },
+    {
+      "_id": {
+        "query": "פניקס 9 51",
+        "source": "native"
+      },
+      "n": 53
+    },
+    {
+      "_id": {
+        "query": "570",
+        "source": "inject"
+      },
+      "n": 52
+    },
+    {
+      "_id": {
+        "query": "רצועה",
+        "source": "inject"
+      },
+      "n": 47
+    },
+    {
+      "_id": {
+        "query": "Vivoactive",
+        "source": "inject"
+      },
+      "n": 45
+    },
+    {
+      "_id": {
+        "query": "Fenix 9",
+        "source": "inject"
+      },
+      "n": 45
+    },
+    {
+      "_id": {
+        "query": "Forerunner 265",
+        "source": "inject"
+      },
+      "n": 43
+    },
+    {
+      "_id": {
+        "query": "MARQ",
+        "source": "inject"
+      },
+      "n": 38
+    },
+    {
+      "_id": {
+        "query": "Marq",
+        "source": "inject"
+      },
+      "n": 38
+    },
+    {
+      "_id": {
+        "query": "970",
+        "source": "native"
+      },
+      "n": 33
+    },
+    {
+      "_id": {
+        "query": "venu",
+        "source": "inject"
+      },
+      "n": 32
+    }
+  ],
+  "statusCoverage": {
+    "withStatus": 0,
+    "totalEvents": 807
+  }
+}

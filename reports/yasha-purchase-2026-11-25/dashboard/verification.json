@@ -1,0 +1,63 @@
+{
+  "verified": true,
+  "authenticatedStoreIsolation": true,
+  "apiChecks": [
+    {
+      "suffix": "?store=shipi",
+      "store": "yashas-wood",
+      "amount": 642,
+      "breakdown": {
+        "missingProduct": 38,
+        "belowFirstPage": 604
+      }
+    },
+    {
+      "suffix": "?days=30",
+      "store": "yashas-wood",
+      "amount": 642,
+      "breakdown": {
+        "missingProduct": 38,
+        "belowFirstPage": 604
+      }
+    }
+  ],
+  "shipiMetricPreserved": 4134,
+  "existingMetricCards": 5,
+  "newMetricCards": 1,
+  "breakdownVisible": true,
+  "noZeroResultClaimForYasha": true,
+  "threeQueryExamplesVisible": true,
+  "financialCaveatVisible": true,
+  "amountFontWeight": 800,
+  "mobileCardFits": true,
+  "pageErrors": [],
+  "transport": "Local Studio dashboard transport uses read-only Mongo aggregates; authenticated Next route and concierge reads run normally. No production session or writes.",
+  "unitTests": {
+    "passed": 170,
+    "failed": 0
+  },
+  "productionBuild": "passed",
+  "visualReview": {
+    "desktop": "passed",
+    "mobileViewport": "passed"
+  },
+  "screenshotPaths": [
+    "desktop.png",
+    "mobile-viewport.png"
+  ],
+  "commit": "3f7b2002aad359dded7088c0775db41ca11e6cc9",
+  "pullRequest": "https://github.com/GalPaz22/semantix/pull/18",
+  "mergeCommit": "e5bc75ab3e948c45586562e6aab983789b3904eb",
+  "previewDeployment": "success",
+  "productionDeployment": "success",
+  "production": {
+    "verifiedAt": "2026-11-25T10:47:14.692Z",
+    "url": "https://www.semantix.co.il/dashboard/client?store=yashas-wood",
+    "status": 200,
+    "newBreakdownAndEvidenceBundleVerified": true,
+    "unauthenticatedApiStatus": 401,
+    "mergeCommit": "e5bc75ab3e948c45586562e6aab983789b3904eb",
+    "deploymentUrl": "https://vercel.com/galpaz22s-projects/semantix/76haEf8XYDZJ57PReHCoiKvPZdEY",
+    "scope": "Production deployment and public card bundle verified. Authenticated amount, tenant scope, breakdown and rendered UI verified locally against read-only aggregates; no authenticated production session created."
+  }
+}

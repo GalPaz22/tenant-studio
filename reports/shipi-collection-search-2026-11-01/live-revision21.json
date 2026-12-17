@@ -1,0 +1,309 @@
+{
+  "at": "2026-11-01T11:09:23.983Z",
+  "revision": 21,
+  "digest": "bdfb677fc51d79b5c91ebf15",
+  "previewHeader": true,
+  "searches": [
+    {
+      "query": "מיקרופון קריוקי",
+      "tenant": "shipi@21",
+      "total": 2,
+      "returned": 2,
+      "ms": 274,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 21
+      },
+      "top": [
+        {
+          "id": "415951",
+          "title": "מיקרופון קריוקי אלחוטי לבן עם רמקול מובנה, בלוטות’ 5.0 ואפקטים לשינוי קול | Hoco BK5 Cantando",
+          "type": "מיקרופונים",
+          "models": []
+        },
+        {
+          "id": "447793",
+          "title": "מיקרופון אלחוטי נייד לקריוקי, הקלטות ופודקאסטים עם תכונות AI מתקדמות | JBL EasySing Mic Mini",
+          "type": "מיקרופונים",
+          "models": []
+        }
+      ]
+    },
+    {
+      "query": "מיקרופון לקריוקי",
+      "tenant": "shipi@21",
+      "total": 2,
+      "returned": 2,
+      "ms": 186,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 21
+      },
+      "top": [
+        {
+          "id": "415951",
+          "title": "מיקרופון קריוקי אלחוטי לבן עם רמקול מובנה, בלוטות’ 5.0 ואפקטים לשינוי קול | Hoco BK5 Cantando",
+          "type": "מיקרופונים",
+          "models": []
+        },
+        {
+          "id": "447793",
+          "title": "מיקרופון אלחוטי נייד לקריוקי, הקלטות ופודקאסטים עם תכונות AI מתקדמות | JBL EasySing Mic Mini",
+          "type": "מיקרופונים",
+          "models": []
+        }
+      ]
+    },
+    {
+      "query": "מיקרופונים לקריוקי",
+      "tenant": "shipi@21",
+      "total": 2,
+      "returned": 2,
+      "ms": 189,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 21
+      },
+      "top": [
+        {
+          "id": "415951",
+          "title": "מיקרופון קריוקי אלחוטי לבן עם רמקול מובנה, בלוטות’ 5.0 ואפקטים לשינוי קול | Hoco BK5 Cantando",
+          "type": "מיקרופונים",
+          "models": []
+        },
+        {
+          "id": "447793",
+          "title": "מיקרופון אלחוטי נייד לקריוקי, הקלטות ופודקאסטים עם תכונות AI מתקדמות | JBL EasySing Mic Mini",
+          "type": "מיקרופונים",
+          "models": []
+        }
+      ]
+    },
+    {
+      "query": "מיקרפון karaoke",
+      "tenant": "shipi@21",
+      "total": 2,
+      "returned": 2,
+      "ms": 185,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 21
+      },
+      "top": [
+        {
+          "id": "415951",
+          "title": "מיקרופון קריוקי אלחוטי לבן עם רמקול מובנה, בלוטות’ 5.0 ואפקטים לשינוי קול | Hoco BK5 Cantando",
+          "type": "מיקרופונים",
+          "models": []
+        },
+        {
+          "id": "447793",
+          "title": "מיקרופון אלחוטי נייד לקריוקי, הקלטות ופודקאסטים עם תכונות AI מתקדמות | JBL EasySing Mic Mini",
+          "type": "מיקרופונים",
+          "models": []
+        }
+      ]
+    },
+    {
+      "query": "מסכי מחשב",
+      "tenant": "shipi@21",
+      "total": 6,
+      "returned": 6,
+      "ms": 232,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 21
+      },
+      "top": [
+        {
+          "id": "359700",
+          "title": "מסך נייד כפול FHD ללפטופ עם חיבורי USB-C ו-HDMI ורמקולים מובנים | S2 Triple Screen Extender",
+          "type": null,
+          "models": [
+            "galaxys2"
+          ]
+        },
+        {
+          "id": "359726",
+          "title": "מסך נייד 14\" FHD ללפטופ עם חיבורי USB-C ו-HDMI מתכוונן | S1 Dual Screen Extender",
+          "type": null,
+          "models": [
+            "galaxys1"
+          ]
+        },
+        {
+          "id": "413165",
+          "title": "מסך מחשב 24 אינץ’ Full HD IPS עם 120Hz, 1ms MPRT, רמקולים מובנים והגנת עיניים | Philips 24E1N1100A",
+          "type": "מחשבים ומסכים",
+          "models": []
+        },
+        {
+          "id": "414558",
+          "title": "מסך נייד כפול Full HD ללפטופ דק במיוחד עם חיבור USB-C ורמקול מובנה | Uperfect S8 Ultra",
+          "type": null,
+          "models": [
+            "galaxys8ultra"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "מסך מחשב",
+      "tenant": "shipi@21",
+      "total": 6,
+      "returned": 6,
+      "ms": 200,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 21
+      },
+      "top": [
+        {
+          "id": "359700",
+          "title": "מסך נייד כפול FHD ללפטופ עם חיבורי USB-C ו-HDMI ורמקולים מובנים | S2 Triple Screen Extender",
+          "type": null,
+          "models": [
+            "galaxys2"
+          ]
+        },
+        {
+          "id": "359726",
+          "title": "מסך נייד 14\" FHD ללפטופ עם חיבורי USB-C ו-HDMI מתכוונן | S1 Dual Screen Extender",
+          "type": null,
+          "models": [
+            "galaxys1"
+          ]
+        },
+        {
+          "id": "413165",
+          "title": "מסך מחשב 24 אינץ’ Full HD IPS עם 120Hz, 1ms MPRT, רמקולים מובנים והגנת עיניים | Philips 24E1N1100A",
+          "type": "מחשבים ומסכים",
+          "models": []
+        },
+        {
+          "id": "414558",
+          "title": "מסך נייד כפול Full HD ללפטופ דק במיוחד עם חיבור USB-C ורמקול מובנה | Uperfect S8 Ultra",
+          "type": null,
+          "models": [
+            "galaxys8ultra"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "כיסויים",
+      "tenant": "shipi@21",
+      "total": 500,
+      "returned": 12,
+      "ms": 2096,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functionErrors": [
+          "rerank: Script execution timed out after 100ms"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 21
+      },
+      "top": [
+        {
+          "id": "127877",
+          "title": "מגן כיסוי OtterBox Symmetry שחור לאייפון 11 הכיסוי החזק בעולם",
+          "type": "כיסויים",
+          "models": [
+            "iphone11"
+          ]
+        },
+        {
+          "id": "274637",
+          "title": "כיסוי לגלקסי טאב A9 פלוס 11\" Dulero Case חזק במיוחד עמיד בפני נפילות קשות הגנה של 360",
+          "type": "כיסויים",
+          "models": [
+            "galaxytaba9plus"
+          ]
+        },
+        {
+          "id": "172842",
+          "title": "כיסוי לאייר טאג מחזיק מפתחות AirTag Key Ring דמוי עור שחור",
+          "type": "כיסויים",
+          "models": []
+        },
+        {
+          "id": "126996",
+          "title": "כיסוי סיליקון לאייפון 11 עם פינות בולמות זעזועים Shock Proof",
+          "type": "כיסויים",
+          "models": [
+            "iphone11"
+          ]
+        }
+      ]
+    }
+  ],
+  "autocomplete": [],
+  "legacy": []
+}

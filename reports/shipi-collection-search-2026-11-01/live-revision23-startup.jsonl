@@ -1,0 +1,23 @@
+{"query":"מיקרופון קריוקי","status":502,"tenant":null,"retry":true}
+{"query":"מיקרופון קריוקי","status":502,"tenant":null,"retry":true}
+{"query":"מיקרופון קריוקי","status":502,"tenant":null,"retry":true}
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: מיקרופון קריוקי / <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" conte
+    at request (file:///Users/galpaz/Desktop/tenant-studio/scripts/verify-shipi-collections-live.mjs:22:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///Users/galpaz/Desktop/tenant-studio/scripts/verify-shipi-collections-live.mjs:26:25 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 502,
+  expected: 200,
+  operator: 'strictEqual'
+}
+
+Node.js v22.9.0

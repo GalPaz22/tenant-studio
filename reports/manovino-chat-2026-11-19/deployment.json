@@ -1,0 +1,21 @@
+{
+  "verifiedAt": "2026-11-19T08:32:24.147Z",
+  "commit": "d7d4b049a62d5b8e25225213cde7e4e6156226c6",
+  "commitUrl": "https://github.com/GalPaz22/tenant-studio/commit/d7d4b049a62d5b8e25225213cde7e4e6156226c6",
+  "health": {
+    "ok": true,
+    "service": "tenant-studio",
+    "revision": "d7d4b049a62d5b8e25225213cde7e4e6156226c6",
+    "customerProjectRecovery": true
+  },
+  "tests": {
+    "passed": 27,
+    "failed": 0
+  },
+  "chat": {
+    "dbName": "manoVino",
+    "status": 401,
+    "verified": false,
+    "reason": "The local service token is not accepted by production; no live chat turn was executed."
+  }
+}

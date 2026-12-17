@@ -16,6 +16,7 @@ import { refreshAllActiveKeys } from './dashboard/engine/publisher.js';
 import { expireWeeklyExperiments } from './dashboard/weekly/service.js';
 import { tickGrowthMonitors } from './dashboard/growth/service.js';
 import { refreshAllActiveRuleKeys } from './dashboard/rules/publisher.js';
+import { createCatalogSync } from './catalog-sync.mjs';
 
 // Invoke the same Studio operations in process. No optimizer service, loopback
 // HTTP request, operator session or browser token is involved in model execution.
@@ -41,7 +42,7 @@ export function studioOperationTransport(operations) {
   });
 }
 
-export async function installCustomerDashboard(app, { operations, storage, resolveTenant = getTenantByApiKey, resolveStore = getTenantByDbName, database = getMongo } = {}) {
+export async function installCustomerDashboard(app, { operations, storage, resolveTenant = getTenantByApiKey, resolveStore = getTenantByDbName, database = getMongo, catalogSync = createCatalogSync({database}) } = {}) {
   if (storage) configureDashboardStorage(storage);
   configureStudioTransport(studioOperationTransport(operations));
   const router = express.Router();
@@ -89,6 +90,14 @@ export async function installCustomerDashboard(app, { operations, storage, resol
     catch (error) { next(error); }
   })]));
   for (const install of [dashboardRoutes, productRoutes, conciergeRoutes, agentRoutes, weeklyRoutes, proposalRoutes]) await install(routes);
+  routes.get('/dashboard/catalog-sync', req => catalogSync.status(req.customerStore.dbName));
+  routes.put('/dashboard/catalog-sync', req => catalogSync.configure(req.customerStore.dbName, req.body || {}));
+  routes.post('/dashboard/catalog-sync/run', async (req, reply) => {
+    const result = await catalogSync.queue(req.customerStore.dbName);
+    setImmediate(() => catalogSync.tick().catch(() => console.error('[catalog-sync] queued run failed')));
+    return reply.code(202).send(result);
+  });
+  catalogSync.start();
   routes.post('/optimization/actions/:id/execute', async (req, reply) => {
     try { return await executeAction(req.params.id, req.customerStore.apiKey, req.body?.by); }
     catch (error) { return reply.code(409).send({ error: error.message }); }
@@ -111,5 +120,5 @@ export async function installCustomerDashboard(app, { operations, storage, resol
   timer.unref();
   const growthTimer = setInterval(() => tickGrowthMonitors().catch(() => console.error('[search growth] background scan failed')), 60000);
   growthTimer.unref();
-  return () => { clearInterval(timer); clearInterval(growthTimer); };
+  return () => { clearInterval(timer); clearInterval(growthTimer); catalogSync.stop(); };
 }

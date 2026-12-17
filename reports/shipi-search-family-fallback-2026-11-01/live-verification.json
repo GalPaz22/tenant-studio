@@ -1,0 +1,946 @@
+{
+  "at": "2026-11-01T09:26:39.347Z",
+  "revision": 20,
+  "digest": "31e56bab77321f9b03f958ec",
+  "previewHeader": true,
+  "searches": [
+    {
+      "query": "כיסוי אייפון 18",
+      "tenant": "shipi@20",
+      "status": 200,
+      "total": 138,
+      "returned": 12,
+      "ms": 32318,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 20
+      },
+      "top": [
+        {
+          "id": "379588",
+          "title": "מגן שקוף לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "models": [
+            "iphone17promax",
+            "iphone18promax"
+          ]
+        },
+        {
+          "id": "379553",
+          "title": "מגן שקוף לאייפון 17 פרו / אייפון 18 פרו OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "models": [
+            "iphone17pro",
+            "iphone18pro"
+          ]
+        },
+        {
+          "id": "379623",
+          "title": "מגן שקוף נצנצים לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "models": [
+            "iphone17promax",
+            "iphone18promax"
+          ]
+        },
+        {
+          "id": "379583",
+          "title": "מגן שקוף נצנצים לאייפון 17 פרו / אייפון 18 פרו OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "models": [
+            "iphone17pro",
+            "iphone18pro"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "כיסוי אייפון 17",
+      "tenant": "shipi@20",
+      "status": 200,
+      "total": 488,
+      "returned": 12,
+      "ms": 812,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 20
+      },
+      "top": [
+        {
+          "id": "379494",
+          "title": "מגן שקוף לאייפון 17 OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "models": [
+            "iphone17"
+          ]
+        },
+        {
+          "id": "378383",
+          "title": "כיסוי קשיח לאייפון 17 שחור OtterBox Defender Pro | תומך MagSafe עם הגנה מקיפה כולל לשקע טעינה ולכפתורים",
+          "models": [
+            "iphone17"
+          ]
+        },
+        {
+          "id": "378330",
+          "title": "כיסוי שקוף לאייפון 17 תומך MagSafe וקשיח במיוחד | Toiko Chiron",
+          "models": [
+            "iphone17"
+          ]
+        },
+        {
+          "id": "378901",
+          "title": "מגן קשיח לאייפון 17 שקוף/שחור OtterBox Defender Pro XT | תומך MagSafe עם עמידות צבאית",
+          "models": [
+            "iphone17"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "כיסוי אייפון 18 פרו",
+      "tenant": "shipi@20",
+      "status": 200,
+      "total": 69,
+      "returned": 12,
+      "ms": 286,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 20
+      },
+      "top": [
+        {
+          "id": "379553",
+          "title": "מגן שקוף לאייפון 17 פרו / אייפון 18 פרו OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "models": [
+            "iphone17pro",
+            "iphone18pro"
+          ]
+        },
+        {
+          "id": "379583",
+          "title": "מגן שקוף נצנצים לאייפון 17 פרו / אייפון 18 פרו OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "models": [
+            "iphone17pro",
+            "iphone18pro"
+          ]
+        },
+        {
+          "id": "460598",
+          "title": "כיסוי שקוף לאייפון 18 פרו / אייפון 17 פרו תומך MagSafe להגנה מנפילות קשות במיוחד | ZAGG Crystal Palace Snap",
+          "models": [
+            "iphone18pro",
+            "iphone17pro"
+          ]
+        },
+        {
+          "id": "461853",
+          "title": "כיסוי שקוף לאייפון 18 פרו / אייפון 17 פרו תומך MagSafe להגנה מנפילות קשות במיוחד | ZAGG Crystal Palace Snap Kickstand",
+          "models": [
+            "iphone18pro",
+            "iphone17pro"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "כיסוי אייפון 18 פרו מקס",
+      "tenant": "shipi@20",
+      "status": 200,
+      "total": 70,
+      "returned": 12,
+      "ms": 282,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": true,
+        "searchEngine": "semantix-shipi",
+        "revision": 20
+      },
+      "top": [
+        {
+          "id": "379588",
+          "title": "מגן שקוף לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "models": [
+            "iphone17promax",
+            "iphone18promax"
+          ]
+        },
+        {
+          "id": "379623",
+          "title": "מגן שקוף נצנצים לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "models": [
+            "iphone17promax",
+            "iphone18promax"
+          ]
+        },
+        {
+          "id": "379619",
+          "title": "מגן שקוף שחור לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "models": [
+            "iphone17promax",
+            "iphone18promax"
+          ]
+        },
+        {
+          "id": "460594",
+          "title": "כיסוי שקוף לאייפון 18 פרו מקס / אייפון 17 פרו מקס תומך MagSafe להגנה מנפילות קשות במיוחד | ZAGG Crystal Palace Snap",
+          "models": [
+            "iphone18promax",
+            "iphone17promax"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "כיסוי אייפון 18 רגיל",
+      "tenant": "shipi@20",
+      "status": 200,
+      "total": 10,
+      "returned": 10,
+      "ms": 36353,
+      "metadata": {
+        "mode": "llm",
+        "llmUsed": true,
+        "llmCalls": 2,
+        "elapsedMs": 4216,
+        "usage": [
+          {
+            "inputTokens": 9092,
+            "outputTokens": 170
+          },
+          {
+            "inputTokens": 30150,
+            "outputTokens": 708
+          }
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "intent": "חיפוש כיסוי לאייפון 18",
+        "requirements": [
+          "כיסוי לאייפון 18"
+        ],
+        "retrievalTerms": [
+          "כיסוי",
+          "אייפון 18",
+          "מגן",
+          "קייס",
+          "אפל"
+        ],
+        "candidateCount": 40,
+        "candidatesTruncated": true,
+        "rejectedSelections": 0,
+        "exactMatch": false,
+        "verifiedCount": 0,
+        "filledCount": 10,
+        "phase": "closest-alternatives",
+        "storeContext": {
+          "tenant": "a6e8f510-d27c-4776-95e6-3f7c5d3db2dc",
+          "platform": "woocommerce",
+          "domain": "shipy.co.il",
+          "schemaVersion": "studio-20"
+        },
+        "functions": [
+          "rerank"
+        ],
+        "fullMatch": false,
+        "closestFallback": true,
+        "alwaysResults": true,
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 20
+      },
+      "message": "לא נמצאה התאמה מלאה — אלה המוצרים הקרובים ביותר הזמינים בחנות.",
+      "top": [
+        {
+          "id": "456775",
+          "title": "כיסוי קשיח לאייפון 18 פרו כסוף עם רגלית, במרקם מחוספס להגנה מיטבית | Grip Case Flex",
+          "matchQuality": "alternative",
+          "models": [
+            "iphone18pro"
+          ]
+        },
+        {
+          "id": "456784",
+          "title": "כיסוי קשיח לאייפון 18 פרו כתום עם רגלית, במרקם מחוספס להגנה מיטבית | Grip Case Flex",
+          "matchQuality": "alternative",
+          "models": [
+            "iphone18pro"
+          ]
+        },
+        {
+          "id": "456785",
+          "title": "כיסוי קשיח לאייפון 18 פרו כחול עם רגלית, במרקם מחוספס להגנה מיטבית | Grip Case Flex",
+          "matchQuality": "alternative",
+          "models": [
+            "iphone18pro"
+          ]
+        },
+        {
+          "id": "456787",
+          "title": "כיסוי קשיח לאייפון 18 פרו סגול עם רגלית, במרקם מחוספס להגנה מיטבית | Grip Case Flex",
+          "matchQuality": "alternative",
+          "models": [
+            "iphone18pro"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "כיסוי אייפון 99 פרו",
+      "tenant": "shipi@20",
+      "status": 200,
+      "total": 2,
+      "returned": 2,
+      "ms": 5246,
+      "metadata": {
+        "mode": "llm",
+        "llmUsed": true,
+        "llmCalls": 3,
+        "elapsedMs": 2432,
+        "usage": [
+          {
+            "inputTokens": 9077,
+            "outputTokens": 157
+          },
+          {
+            "inputTokens": 28357,
+            "outputTokens": 9
+          },
+          {
+            "inputTokens": 27676,
+            "outputTokens": 172
+          }
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "intent": "חיפוש כיסוי לאייפון 99 פרו",
+        "requirements": [
+          "כיסוי לאייפון 99 פרו"
+        ],
+        "retrievalTerms": [
+          "כיסוי",
+          "אייפון",
+          "פרו"
+        ],
+        "candidateCount": 40,
+        "candidatesTruncated": true,
+        "rejectedSelections": 0,
+        "failureReason": "llm-rejected-all",
+        "exactMatch": false,
+        "fullMatch": false,
+        "phase": "closest-alternatives",
+        "storeContext": {
+          "tenant": "a6e8f510-d27c-4776-95e6-3f7c5d3db2dc",
+          "platform": "woocommerce",
+          "domain": "shipy.co.il",
+          "schemaVersion": "studio-20"
+        },
+        "closestFallback": true,
+        "rankedByModel": true,
+        "functions": [
+          "rerank"
+        ],
+        "verifiedCount": 0,
+        "filledCount": 2,
+        "alwaysResults": true,
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 20
+      },
+      "message": "לא נמצאה התאמה מלאה — אלה המוצרים הקרובים ביותר הזמינים בחנות.",
+      "top": [
+        {
+          "id": "127877",
+          "title": "מגן כיסוי OtterBox Symmetry שחור לאייפון 11 הכיסוי החזק בעולם",
+          "matchQuality": "alternative",
+          "models": [
+            "iphone11"
+          ]
+        },
+        {
+          "id": "135523",
+          "title": "מגן כיסוי OtterBox Symmetry שחור לאייפון XR הכיסוי החזק בעולם",
+          "matchQuality": "alternative",
+          "models": [
+            "iphonexr"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "zxqv999999",
+      "tenant": "shipi@20",
+      "status": 200,
+      "total": 1,
+      "returned": 1,
+      "ms": 6174,
+      "metadata": {
+        "mode": "llm",
+        "llmUsed": true,
+        "llmCalls": 3,
+        "elapsedMs": 1453,
+        "usage": [
+          {
+            "inputTokens": 936,
+            "outputTokens": 34
+          },
+          {
+            "inputTokens": 8908,
+            "outputTokens": 118
+          },
+          {
+            "inputTokens": 22445,
+            "outputTokens": 109
+          }
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "intent": "חיפוש מוצר לא מזוהה",
+        "phase": "closest-alternatives",
+        "storeContext": {
+          "tenant": "a6e8f510-d27c-4776-95e6-3f7c5d3db2dc",
+          "platform": "woocommerce",
+          "domain": "shipy.co.il",
+          "schemaVersion": "studio-20"
+        },
+        "routerRoute": "lexical",
+        "routerMs": 480,
+        "routerFallback": "rewrites-without-matches",
+        "exactMatch": false,
+        "fullMatch": false,
+        "closestFallback": true,
+        "rankedByModel": true,
+        "functions": [
+          "rerank"
+        ],
+        "verifiedCount": 0,
+        "filledCount": 1,
+        "alwaysResults": true,
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 20
+      },
+      "message": "לא נמצאה התאמה מלאה — אלה המוצרים הקרובים ביותר הזמינים בחנות.",
+      "top": [
+        {
+          "id": "125882",
+          "title": "כיסוי Shock Proof לאייפון 7/8 פלוס",
+          "matchQuality": "alternative",
+          "models": [
+            "iphone7",
+            "iphone8plus"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "סוני אוזניות קשת",
+      "tenant": "shipi@20",
+      "status": 200,
+      "total": 1,
+      "returned": 1,
+      "ms": 2570,
+      "metadata": {
+        "mode": "llm",
+        "llmUsed": true,
+        "llmCalls": 2,
+        "elapsedMs": 2356,
+        "usage": [
+          {
+            "inputTokens": 9013,
+            "outputTokens": 138
+          },
+          {
+            "inputTokens": 28553,
+            "outputTokens": 106
+          }
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "intent": "חיפוש אוזניות קשת של סוני",
+        "requirements": [
+          "אוזניות קשת",
+          "מותג sony"
+        ],
+        "retrievalTerms": [
+          "sony",
+          "קשת",
+          "סוני"
+        ],
+        "candidateCount": 40,
+        "candidatesTruncated": true,
+        "rejectedSelections": 0,
+        "exactMatch": true,
+        "verifiedCount": 1,
+        "filledCount": 0,
+        "phase": "deep-llm",
+        "storeContext": {
+          "tenant": "a6e8f510-d27c-4776-95e6-3f7c5d3db2dc",
+          "platform": "woocommerce",
+          "domain": "shipy.co.il",
+          "schemaVersion": "studio-20"
+        },
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 20
+      },
+      "message": null,
+      "top": [
+        {
+          "id": "445781",
+          "title": "אוזניות אלחוטיות שחורות עם ביטול רעשים אקטיבי וחוויית שמע ברמת אולפן | Sony WF-1000XM6",
+          "models": []
+        }
+      ]
+    },
+    {
+      "query": "פילים מעופפים",
+      "tenant": "shipi@20",
+      "status": 200,
+      "total": 1,
+      "returned": 1,
+      "ms": 3462,
+      "metadata": {
+        "mode": "llm",
+        "llmUsed": true,
+        "llmCalls": 3,
+        "elapsedMs": 1505,
+        "usage": [
+          {
+            "inputTokens": 933,
+            "outputTokens": 41
+          },
+          {
+            "inputTokens": 8968,
+            "outputTokens": 121
+          },
+          {
+            "inputTokens": 28752,
+            "outputTokens": 111
+          }
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "intent": "חיפוש פילים מעופפים",
+        "phase": "closest-alternatives",
+        "storeContext": {
+          "tenant": "a6e8f510-d27c-4776-95e6-3f7c5d3db2dc",
+          "platform": "woocommerce",
+          "domain": "shipy.co.il",
+          "schemaVersion": "studio-20"
+        },
+        "routerRoute": "lexical",
+        "routerMs": 604,
+        "routerFallback": "rewrites-without-matches",
+        "exactMatch": false,
+        "fullMatch": false,
+        "closestFallback": true,
+        "rankedByModel": true,
+        "functions": [
+          "rerank"
+        ],
+        "verifiedCount": 0,
+        "filledCount": 1,
+        "alwaysResults": true,
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 20
+      },
+      "message": "לא נמצאה התאמה מלאה — אלה המוצרים הקרובים ביותר הזמינים בחנות.",
+      "top": [
+        {
+          "id": "198390",
+          "title": "אוזניית בלוטוס קליפס ClipCall 2 שחור PureGear",
+          "matchQuality": "alternative",
+          "models": []
+        }
+      ]
+    },
+    {
+      "query": "כבל 5 מטר",
+      "tenant": "shipi@20",
+      "status": 200,
+      "total": 6,
+      "returned": 6,
+      "ms": 198,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 20
+      },
+      "top": [
+        {
+          "id": "192609",
+          "title": "כבל HDMI באורך 5 מטר תומך 4K HDR ואינטרנט Gold Touch V2.0",
+          "models": []
+        },
+        {
+          "id": "362774",
+          "title": "כבל HDMI 8K איכותי באורך 5 מטר | UNITEK",
+          "models": []
+        },
+        {
+          "id": "398460",
+          "title": "כבל USB מאריך אקטיבי באורך 5 מטר עם צ׳יפסט פנימי וחיבור לחשמל חיצוני | UNITEK Y-277",
+          "models": []
+        },
+        {
+          "id": "336254",
+          "title": "כבל DP ברזולוציית 8K עם קצב רענון גבוה ואיכות תמונה מרהיבה 5 מטר Baseus",
+          "models": []
+        }
+      ]
+    },
+    {
+      "query": "כיסוי מקלדת לאייפד A16",
+      "tenant": "shipi@20",
+      "status": 200,
+      "total": 1,
+      "returned": 1,
+      "ms": 191,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 20
+      },
+      "top": [
+        {
+          "id": "293472",
+          "title": "כיסוי מקלדת מקורי לאייפד 11 A16 ואייפד 10.9\" לבן | Apple Magic Keyboard Folio",
+          "models": [
+            "ipadfamilystandard",
+            "ipadstandard11",
+            "ipadstandard10p9",
+            "ipada16"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "פוקו",
+      "tenant": "shipi@20",
+      "status": 200,
+      "total": 17,
+      "returned": 12,
+      "ms": 217,
+      "metadata": {
+        "mode": "text",
+        "phase": "lexical-first",
+        "indexKind": "local-inverted",
+        "fullMatch": true,
+        "llmUsed": false,
+        "llmCalls": 0,
+        "ranking": [
+          "סמארטפונים ומכשירים קודם"
+        ],
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 20
+      },
+      "top": [
+        {
+          "id": "466959",
+          "title": "טלפון סלולרי שיאומי POCO X8 Pro 12GB/512GB שחור עם סוללה עוצמתית וביצועים לגיימינג | Xiaomi Poco X8 Pro 5G",
+          "models": []
+        },
+        {
+          "id": "190571",
+          "title": "כיסוי שקוף ל Poco X3 Pro עם פינות בולמות זעזועים",
+          "models": []
+        },
+        {
+          "id": "239718",
+          "title": "כיסוי שקוף לשיאומי Poco X5 Pro קשיח עם פינות בולמות זעזועים",
+          "models": []
+        },
+        {
+          "id": "250650",
+          "title": "מגן זכוכית מחוסמת לשיאומי POCO X5 PRO",
+          "models": []
+        }
+      ]
+    },
+    {
+      "query": "כיסוי לאייפון 18 בלי ארנק",
+      "tenant": "shipi@20",
+      "status": 200,
+      "total": 1,
+      "returned": 1,
+      "ms": 2875,
+      "metadata": {
+        "mode": "llm",
+        "llmUsed": true,
+        "llmCalls": 2,
+        "elapsedMs": 2603,
+        "usage": [
+          {
+            "inputTokens": 9137,
+            "outputTokens": 206
+          },
+          {
+            "inputTokens": 30615,
+            "outputTokens": 113
+          }
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "intent": "חיפוש כיסוי לאייפון 18 בלי ארנק",
+        "requirements": [
+          "כיסוי לאייפון 18",
+          "ללא ארנק"
+        ],
+        "retrievalTerms": [
+          "כיסוי",
+          "אייפון 18",
+          "בלי ארנק"
+        ],
+        "candidateCount": 40,
+        "candidatesTruncated": true,
+        "rejectedSelections": 0,
+        "exactMatch": true,
+        "verifiedCount": 1,
+        "filledCount": 0,
+        "phase": "deep-llm",
+        "storeContext": {
+          "tenant": "a6e8f510-d27c-4776-95e6-3f7c5d3db2dc",
+          "platform": "woocommerce",
+          "domain": "shipy.co.il",
+          "schemaVersion": "studio-20"
+        },
+        "functions": [
+          "rerank"
+        ],
+        "cached": false,
+        "searchEngine": "semantix-shipi",
+        "revision": 20
+      },
+      "message": null,
+      "top": [
+        {
+          "id": "379553",
+          "title": "מגן שקוף לאייפון 17 פרו / אייפון 18 פרו OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי",
+          "models": [
+            "iphone17pro",
+            "iphone18pro"
+          ]
+        }
+      ]
+    }
+  ],
+  "autocomplete": [
+    {
+      "query": "כיסוי אייפון 18",
+      "returned": 8,
+      "passed": true,
+      "top": [
+        {
+          "id": "379588",
+          "title": "מגן שקוף לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי"
+        },
+        {
+          "id": "379553",
+          "title": "מגן שקוף לאייפון 17 פרו / אייפון 18 פרו OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי"
+        },
+        {
+          "id": "379623",
+          "title": "מגן שקוף נצנצים לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי"
+        }
+      ]
+    },
+    {
+      "query": "כיסוי אייפון 17",
+      "returned": 8,
+      "passed": true,
+      "top": [
+        {
+          "id": "379494",
+          "title": "מגן שקוף לאייפון 17 OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי"
+        },
+        {
+          "id": "378383",
+          "title": "כיסוי קשיח לאייפון 17 שחור OtterBox Defender Pro | תומך MagSafe עם הגנה מקיפה כולל לשקע טעינה ולכפתורים"
+        },
+        {
+          "id": "378330",
+          "title": "כיסוי שקוף לאייפון 17 תומך MagSafe וקשיח במיוחד | Toiko Chiron"
+        }
+      ]
+    },
+    {
+      "query": "כיסוי אייפון 18 רגיל",
+      "returned": 8,
+      "passed": true,
+      "top": [
+        {
+          "id": "463379",
+          "title": "כיסוי אפל מקורי לאייפון 18 פרו סגול TechWoven תומך MagSafe להגנת פרימיום | Apple iPhone 18 Pro Mulberry TechWoven Case",
+          "matchQuality": "alternative"
+        },
+        {
+          "id": "463059",
+          "title": "כיסוי אפל מקורי שקוף לאייפון 18 פרו מקס עם MagSafe, הגנה משריטות ונפילות | Apple iPhone 18 Pro MaxClear Case with MagSafe",
+          "matchQuality": "alternative"
+        },
+        {
+          "id": "463656",
+          "title": "כיסוי סיליקון מקורי לאייפון 18 פרו מקס כחול-סגלגל תומך MagSafe להגנה רכה וגימור נעים למגע | iPhone 18 Pro Max Crisp Blue Silicone Case with MagSafe",
+          "matchQuality": "alternative"
+        }
+      ]
+    },
+    {
+      "query": "כיסוי אייפון 18 פרו מקס",
+      "returned": 8,
+      "passed": true,
+      "top": [
+        {
+          "id": "379588",
+          "title": "מגן שקוף לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי"
+        },
+        {
+          "id": "379623",
+          "title": "מגן שקוף נצנצים לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי"
+        },
+        {
+          "id": "379619",
+          "title": "מגן שקוף שחור לאייפון 17 פרו מקס / אייפון 18 פרו מקס OtterBox React | תומך MagSafe להגנה חזקה בתקן צבאי"
+        }
+      ]
+    },
+    {
+      "query": "zxqv999999",
+      "returned": 8,
+      "passed": true,
+      "top": [
+        {
+          "id": "127892",
+          "title": "רינג לייט 26 ס\"מ כולל חצובה איכותית לגובה 2 מטר עם תאורה בשלושה מצבים לצילום מנצח | XD-26",
+          "matchQuality": "alternative"
+        },
+        {
+          "id": "132341",
+          "title": "רינג לייט 36 ס״מ עם חצובה עד 2 מטר תאורת LED עוצמתית | XD-36",
+          "matchQuality": "alternative"
+        },
+        {
+          "id": "249151",
+          "title": "חצובה מקצועית 1.8 מטר לטלפון או למצלמה עם תיק נשיאה | TRIPOD F-180T",
+          "matchQuality": "alternative"
+        }
+      ]
+    },
+    {
+      "query": "כיסוי מקלדת לאייפד A16",
+      "returned": 1,
+      "passed": true,
+      "top": [
+        {
+          "id": "293472",
+          "title": "כיסוי מקלדת מקורי לאייפד 11 A16 ואייפד 10.9\" לבן | Apple Magic Keyboard Folio"
+        }
+      ]
+    },
+    {
+      "query": "כבל 5 מטר",
+      "returned": 6,
+      "passed": true,
+      "top": [
+        {
+          "id": "192609",
+          "title": "כבל HDMI באורך 5 מטר תומך 4K HDR ואינטרנט Gold Touch V2.0"
+        },
+        {
+          "id": "362774",
+          "title": "כבל HDMI 8K איכותי באורך 5 מטר | UNITEK"
+        },
+        {
+          "id": "398460",
+          "title": "כבל USB מאריך אקטיבי באורך 5 מטר עם צ׳יפסט פנימי וחיבור לחשמל חיצוני | UNITEK Y-277"
+        }
+      ]
+    }
+  ],
+  "legacy": [
+    {
+      "query": "כיסוי אייפון 18",
+      "returned": 12,
+      "passed": true
+    },
+    {
+      "query": "zxqv999999",
+      "returned": 1,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "warm": {
+    "query": "כיסוי אייפון 18",
+    "ms": 335,
+    "total": 138,
+    "returned": 12,
+    "tenant": "shipi@20"
+  }
+}

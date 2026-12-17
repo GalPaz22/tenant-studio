@@ -1,0 +1,141 @@
+{
+  "window": {
+    "from": "2026-10-02T09:40:13.365Z",
+    "to": "2026-11-01T09:40:13.365Z",
+    "recentFrom": "2026-10-29T09:40:13.365Z"
+  },
+  "head": null,
+  "sources": {
+    "queries": {
+      "rows": 6,
+      "truncated": false
+    },
+    "product_clicks": {
+      "rows": 0,
+      "truncated": false
+    },
+    "cart": {
+      "rows": 0,
+      "truncated": false
+    },
+    "checkout_events": {
+      "rows": 0,
+      "truncated": false
+    }
+  },
+  "totals": {
+    "searches": 6,
+    "clicks": 0,
+    "carts": 0,
+    "zero": 0,
+    "measured": 6
+  },
+  "distinctQueries": 6,
+  "top": [
+    {
+      "query": "קמח ללג",
+      "n": 1,
+      "s": 0,
+      "recent": 1,
+      "zero": 0,
+      "clicks": 0,
+      "carts": 0
+    },
+    {
+      "query": "עוגיות ללג",
+      "n": 1,
+      "s": 0,
+      "recent": 1,
+      "zero": 0,
+      "clicks": 0,
+      "carts": 0
+    },
+    {
+      "query": "תבלינים",
+      "n": 1,
+      "s": 0,
+      "recent": 1,
+      "zero": 0,
+      "clicks": 0,
+      "carts": 0
+    },
+    {
+      "query": "סלרי",
+      "n": 1,
+      "s": 0,
+      "recent": 1,
+      "zero": 0,
+      "clicks": 0,
+      "carts": 0
+    },
+    {
+      "query": "מיץ תפוזים",
+      "n": 1,
+      "s": 0,
+      "recent": 1,
+      "zero": 0,
+      "clicks": 0,
+      "carts": 0
+    },
+    {
+      "query": "ירקות למרק",
+      "n": 1,
+      "s": 0,
+      "recent": 1,
+      "zero": 0,
+      "clicks": 0,
+      "carts": 0
+    }
+  ],
+  "recentTop": [
+    {
+      "query": "קמח ללג",
+      "n": 1
+    },
+    {
+      "query": "עוגיות ללג",
+      "n": 1
+    },
+    {
+      "query": "תבלינים",
+      "n": 1
+    },
+    {
+      "query": "סלרי",
+      "n": 1
+    },
+    {
+      "query": "מיץ תפוזים",
+      "n": 1
+    },
+    {
+      "query": "ירקות למרק",
+      "n": 1
+    }
+  ],
+  "telemetry": [
+    {
+      "engine": "carmella@16",
+      "phase": "lexical",
+      "searches": 6,
+      "zero": 0,
+      "llm": 0,
+      "cached": 0,
+      "timings": {
+        "samples": 6,
+        "p50": 83,
+        "p95": 12557,
+        "max": 12557
+      }
+    }
+  ],
+  "perDay": [
+    {
+      "day": "2026-10-31",
+      "searches": 6,
+      "clicks": 0,
+      "carts": 0,
+      "purchases": 0
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "searches": 3,
+  "clicks": 1,
+  "zeroSearches": 1,
+  "engineRequests": 0,
+  "productionEventWrites": 0,
+  "checks": [
+    "native markup and CSS preserved",
+    "zero DOM mutations",
+    "native form GET preserved",
+    "search/click share session",
+    "no false cart on intent",
+    "pagination excluded",
+    "native empty state preserved",
+    "no search/config/engine requests"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "at": "2026-11-23T09:50:51.590Z",
+  "dom": {
+    "cards": 0,
+    "empty": [
+      {
+        "class": "message notice",
+        "text": "לא נמצאו תוצאות לחיפוש שלך :("
+      }
+    ],
+    "grid": 0,
+    "injected": 0,
+    "scripts": [
+      "https://rikushet-semantix.pages.dev/rikushet/semantix.js"
+    ],
+    "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%9B%D7%99%D7%A8%D7%AA%20%D7%92%D7%96&semantix_vid=vis-test-rikushet&semantix_mode=normal"
+  },
+  "logs": [
+    {
+      "level": "log",
+      "message": "[Semantix] 🎛️ Final merged config: Object",
+      "timestamp": "2026-11-23T09:50:33.919Z",
+      "url": "https://rikushet-semantix.pages.dev/rikushet/semantix.js"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix Test] 🧪 visitor id forced via URL: vis-test-rikushet",
+      "timestamp": "2026-11-23T09:50:33.919Z",
+      "url": "https://rikushet-semantix.pages.dev/rikushet/semantix.js"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix Test] 🧪 mode override set via URL: normal",
+      "timestamp": "2026-11-23T09:50:33.919Z",
+      "url": "https://rikushet-semantix.pages.dev/rikushet/semantix.js"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix Test] 🧪 A/B \"semantix_takeover\" → variant \"semantix\" Object",
+      "timestamp": "2026-11-23T09:50:33.919Z",
+      "url": "https://rikushet-semantix.pages.dev/rikushet/semantix.js"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix Test] 🧪 Mode override active (local): normal Object",
+      "timestamp": "2026-11-23T09:50:33.919Z",
+      "url": "https://rikushet-semantix.pages.dev/rikushet/semantix.js"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix] siteConfig ready!",
+      "timestamp": "2026-11-23T09:50:33.920Z",
+      "url": "https://rikushet-semantix.pages.dev/rikushet/semantix.js"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix] 📥 Fresh siteConfig from server: Object",
+      "timestamp": "2026-11-23T09:50:33.920Z",
+      "url": "https://rikushet-semantix.pages.dev/rikushet/semantix.js"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix Test] 🧪 A/B \"semantix_takeover\" → variant \"semantix\" Object",
+      "timestamp": "2026-11-23T09:50:33.920Z",
+      "url": "https://rikushet-semantix.pages.dev/rikushet/semantix.js"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix Test] 🧪 Mode override active (local): normal Object",
+      "timestamp": "2026-11-23T09:50:33.920Z",
+      "url": "https://rikushet-semantix.pages.dev/rikushet/semantix.js"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix] 🔄 Config rebuilt after wait: Object",
+      "timestamp": "2026-11-23T09:50:33.920Z",
+      "url": "https://rikushet-semantix.pages.dev/rikushet/semantix.js"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix Autocomplete] attached: #header-search-input,#header-search-input (floating panel)",
+      "timestamp": "2026-11-23T09:50:33.921Z",
+      "url": "https://rikushet-semantix.pages.dev/rikushet/semantix.js"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix] 🔍 Starting run for query: כירת גז",
+      "timestamp": "2026-11-23T09:50:33.922Z",
+      "url": "https://rikushet-semantix.pages.dev/rikushet/semantix.js"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix] 📋 Selectors config: Object",
+      "timestamp": "2026-11-23T09:50:33.922Z",
+      "url": "https://rikushet-semantix.pages.dev/rikushet/semantix.js"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix] Waiting for grid or noResults (timeout: 8000ms)",
+      "timestamp": "2026-11-23T09:50:33.922Z",
+      "url": "https://rikushet-semantix.pages.dev/rikushet/semantix.js"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix] ⏱️ Timeout reached, checking final state...",
+      "timestamp": "2026-11-23T09:50:41.962Z",
+      "url": "https://rikushet-semantix.pages.dev/rikushet/semantix.js"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix] ⚠️ Final: No grid and no noResults element found",
+      "timestamp": "2026-11-23T09:50:41.962Z",
+      "url": "https://rikushet-semantix.pages.dev/rikushet/semantix.js"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix] 📋 DOM state after wait: Object",
+      "timestamp": "2026-11-23T09:50:41.962Z",
+      "url": "https://rikushet-semantix.pages.dev/rikushet/semantix.js"
+    },
+    {
+      "level": "log",
+      "message": "[Semantix] ⚠️ No grid and no noResults element found — aborting to avoid layout damage",
+      "timestamp": "2026-11-23T09:50:41.962Z",
+      "url": "https://rikushet-semantix.pages.dev/rikushet/semantix.js"
+    }
+  ]
+}

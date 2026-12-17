@@ -1,0 +1,13 @@
+{
+  "at": "2026-11-23T11:52:21.318Z",
+  "status": 200,
+  "url": "https://www.semantix.co.il/dashboard/client?store=shipi",
+  "publicBundlesRead": 14,
+  "searchRecoveryBundleVerified": true,
+  "measurementExplanationVerified": true,
+  "unauthenticatedApiStatus": 401,
+  "productionDeployment": "success",
+  "mergeCommit": "5cb2214792e0fe69e81e593a96047139635d2c66",
+  "deploymentUrl": "https://vercel.com/galpaz22s-projects/semantix/EzfTCvoWwyzDAKN5jsTmnpNrHUHX",
+  "verificationScope": "Production deployment and public client bundle; authenticated API and UI checked locally using read-only live Mongo aggregates through local Studio transport. No authenticated production session was created."
+}

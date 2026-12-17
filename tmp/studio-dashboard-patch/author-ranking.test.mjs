@@ -1,0 +1,1 @@
+/Users/galpaz/Desktop/tenant-studio/author-ranking.test.mjs

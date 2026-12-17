@@ -1,0 +1,21 @@
+{
+  "platform": "woocommerce",
+  "slug": "your-store",
+  "store": "your-store.example",
+  "version": "7fe90459d35e",
+  "delivery": "wordpress-plugin",
+  "status": "generated-not-installed",
+  "apiBase": "https://api.semantix-ai.com",
+  "siteKey": "set-in-wordpress-settings",
+  "features": {
+    "autocomplete": true,
+    "resultsPage": "main",
+    "addToCart": "engine",
+    "clicks": true,
+    "serverCarts": true,
+    "serverPurchases": true,
+    "sessionIdleMinutes": 30
+  },
+  "engineBytes": 267637,
+  "exportedAt": "2026-10-21T10:40:53.738Z"
+}

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {mkdtemp} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
-import {rewriteHtml,rewriteCss,rewriteAbsolute,createMirror,mirrorHosts} from './core/site-mirror.mjs';
+import {rewriteHtml,rewriteCss,rewriteAbsolute,createMirror,mirrorHosts,readablePost} from './core/site-mirror.mjs';
 import {demoProductUrl} from './server.mjs';
 
 const hosts=mirrorHosts('https://www.shop.co.il/'),prefix='/demo/abc';
@@ -51,4 +51,19 @@ test('bot-protection pages are recognised, never cached, and pause background fe
  await assert.rejects(m.serve(project,'/search?q=a'),SiteBlocked);
  await assert.rejects(m.fetchText(project,'https://www.shop.co.il/search?q=b'),SiteBlocked);
  assert.equal(calls,1,'harvest paused without contacting the site');assert.ok(m.blockedUntil('blk')>9*60000);
+});
+test('only the POST reads a project names pass the read-only mirror',()=>{
+ const reads=['/ajax.php?search','/ajax.php?getProductById&id'];
+ assert.ok(readablePost(reads,'/ajax.php?search=%D7%A7'));assert.ok(readablePost(reads,'/ajax.php?getProductById=&id=7'));
+ assert.ok(!readablePost(reads,'/ajax.php?search=x&action=sendCart'));assert.ok(!readablePost(reads,'/ajax.php?action=sendCart'));
+ assert.ok(!readablePost(reads,'/other.php?search=x'));assert.ok(!readablePost(undefined,'/ajax.php?search=x'));
+});
+test('a forwarded POST reaches the store live, is never cached, and comes back with mirror links',async()=>{
+ const calls=[],dir=await mkdtemp(join(tmpdir(),'mirror-post-'));
+ const fetcher=async(url,request)=>{calls.push({url,...request});return {status:200,headers:{'content-type':'application/json'},body:Buffer.from(JSON.stringify({n:calls.length,url:'https://www.shop.co.il/p/1'}))};};
+ const mirror=createMirror({dataDir:dir,fetcher}),project={id:'abc',url:'https://www.shop.co.il/'};
+ const ask=()=>mirror.serve(project,'/ajax.php?search=a',{prefix:'',absolute:'http://x.demo.localhost',method:'POST',body:'a=1',contentType:'text/plain'});
+ const first=JSON.parse((await ask()).body),second=JSON.parse((await ask()).body);
+ assert.equal(first.n,1);assert.equal(second.n,2);assert.equal(calls[0].method,'POST');assert.equal(calls[0].body,'a=1');assert.equal(calls[0].contentType,'text/plain');
+ assert.equal(first.url,'http://x.demo.localhost/p/1');
 });

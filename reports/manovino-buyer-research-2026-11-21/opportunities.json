@@ -1,0 +1,773 @@
+{
+  "buyers": 310,
+  "mixedWineTypes": 207,
+  "oneWineType": 99,
+  "multipleDistinctItems": 276,
+  "reorderAllAvailable": 262,
+  "reorderSomeUnavailable": 48,
+  "whiteOnly": 47,
+  "redOnly": 46,
+  "lastOrderBins": {
+    "under250": 97,
+    "from250to500": 143,
+    "from500": 70
+  },
+  "sixPackSameProduct": 11,
+  "examples": [
+    {
+      "profile": "buyer-017",
+      "contact": {
+        "email": true,
+        "phone": true
+      },
+      "sources": [
+        "order",
+        "checkout_completed"
+      ],
+      "sessions": 1,
+      "orders": 1,
+      "directContactOrders": 1,
+      "sessionOrIdentityOnlyOrders": 0,
+      "recordedSpend": 221.9,
+      "units": 6,
+      "uniqueProducts": 6,
+      "firstObservedOrderAt": "2026-11-18T12:50:08.086Z",
+      "lastObservedOrderAt": "2026-11-18T12:50:08.086Z",
+      "daysSinceLastOrder": 3.26,
+      "lastBasketSize": 6,
+      "lastBasketUnits": 6,
+      "lastOrderTotal": 221.9,
+      "lastProducts": [
+        {
+          "id": "48267",
+          "name": "קמפו די מרצו סנגובזה | המלצה של מנו",
+          "quantity": 1,
+          "recordedUnitPrice": 42,
+          "catalogPrice": 42,
+          "available": true,
+          "tags": [
+            "יין אדום",
+            "יין"
+          ],
+          "softCategory": [
+            "איטליה",
+            "אדום",
+            "יבש",
+            "סנג'ובזה",
+            "פסטה",
+            "מנות איטלקיות",
+            "בשר",
+            "גבינות",
+            "קל",
+            "פרי"
+          ]
+        },
+        {
+          "id": "116687",
+          "name": "פיאטרפורטה מונטפולצ׳יאנו ד׳אברוצו | המלצה של מנו",
+          "quantity": 1,
+          "recordedUnitPrice": 42,
+          "catalogPrice": 42,
+          "available": true,
+          "tags": [
+            "יין אדום",
+            "יין"
+          ],
+          "softCategory": [
+            "איטליה",
+            "אדום",
+            "יבש",
+            "בשר"
+          ]
+        },
+        {
+          "id": "69152",
+          "name": "ורגה פינו גריגיו דה לה ונציה",
+          "quantity": 1,
+          "recordedUnitPrice": 42,
+          "catalogPrice": 42,
+          "available": true,
+          "tags": [
+            "יין לבן",
+            "יין"
+          ],
+          "softCategory": [
+            "איטליה",
+            "ונטו",
+            "יבש",
+            "לבן",
+            "פינו גריג'יו",
+            "דגים",
+            "גבינות"
+          ]
+        },
+        {
+          "id": "50872",
+          "name": "לודאלט לה פטיט אדום",
+          "quantity": 1,
+          "recordedUnitPrice": 42,
+          "catalogPrice": 42,
+          "available": true,
+          "tags": [
+            "יין אדום",
+            "יין"
+          ],
+          "softCategory": [
+            "צרפת",
+            "אדום",
+            "יבש",
+            "מרלו",
+            "גבינות"
+          ]
+        },
+        {
+          "id": "48264",
+          "name": "קמפו די מרצו נגרו אמרו",
+          "quantity": 1,
+          "recordedUnitPrice": 42,
+          "catalogPrice": 42,
+          "available": true,
+          "tags": [
+            "יין אדום",
+            "יין"
+          ],
+          "softCategory": [
+            "איטליה",
+            "אדום",
+            "יבש",
+            "בשר",
+            "גבינות",
+            "פסטה",
+            "מנות איטלקיות",
+            "מתנות"
+          ]
+        },
+        {
+          "id": "48366",
+          "name": "נו רסין סוביניון בלאן | המלצה של מנו",
+          "quantity": 1,
+          "recordedUnitPrice": 42,
+          "catalogPrice": 42,
+          "available": true,
+          "tags": [
+            "יין לבן",
+            "יין"
+          ],
+          "softCategory": [
+            "צרפת",
+            "לבן",
+            "יבש",
+            "סוביניון בלאן",
+            "גבינות",
+            "דגים",
+            "פירות ים"
+          ]
+        }
+      ],
+      "lastTags": [
+        "יין אדום",
+        "יין",
+        "יין לבן"
+      ],
+      "postPurchase": {
+        "searches": 0,
+        "clicks": 0,
+        "cartEvents": 0,
+        "checkoutStarts": 0,
+        "repeatOfLastBasket": false
+      },
+      "hasAvailableReorder": true,
+      "allLastProductsAvailable": true
+    },
+    {
+      "profile": "buyer-033",
+      "contact": {
+        "email": true,
+        "phone": true
+      },
+      "sources": [
+        "order",
+        "checkout_completed"
+      ],
+      "sessions": 1,
+      "orders": 1,
+      "directContactOrders": 1,
+      "sessionOrIdentityOnlyOrders": 0,
+      "recordedSpend": 221.9,
+      "units": 6,
+      "uniqueProducts": 6,
+      "firstObservedOrderAt": "2026-11-18T14:51:03.598Z",
+      "lastObservedOrderAt": "2026-11-18T14:51:03.598Z",
+      "daysSinceLastOrder": 3.18,
+      "lastBasketSize": 6,
+      "lastBasketUnits": 6,
+      "lastOrderTotal": 221.9,
+      "lastProducts": [
+        {
+          "id": "48243",
+          "name": "די בי סמיון שרדונה | המלצה של מנו",
+          "quantity": 1,
+          "recordedUnitPrice": 42,
+          "catalogPrice": 42,
+          "available": true,
+          "tags": [
+            "יין לבן",
+            "יין"
+          ],
+          "softCategory": [
+            "יבש",
+            "אוסטרליה"
+          ]
+        },
+        {
+          "id": "48366",
+          "name": "נו רסין סוביניון בלאן | המלצה של מנו",
+          "quantity": 1,
+          "recordedUnitPrice": 42,
+          "catalogPrice": 42,
+          "available": true,
+          "tags": [
+            "יין לבן",
+            "יין"
+          ],
+          "softCategory": [
+            "צרפת",
+            "לבן",
+            "יבש",
+            "סוביניון בלאן",
+            "גבינות",
+            "דגים",
+            "פירות ים"
+          ]
+        },
+        {
+          "id": "48358",
+          "name": "קורבלי רוזה | המלצה של מנו",
+          "quantity": 1,
+          "recordedUnitPrice": 42,
+          "catalogPrice": 42,
+          "available": true,
+          "tags": [
+            "יין רוזה",
+            "יין"
+          ],
+          "softCategory": [
+            "איטליה",
+            "רוזה",
+            "יבש",
+            "דגים",
+            "גבינות",
+            "סירה",
+            "גרנאש",
+            "פרי"
+          ]
+        },
+        {
+          "id": "48043",
+          "name": "חוף רוזה | המלצה של מנו",
+          "quantity": 1,
+          "recordedUnitPrice": 42,
+          "catalogPrice": 42,
+          "available": true,
+          "tags": [
+            "יין רוזה",
+            "יין"
+          ],
+          "softCategory": [
+            "ישראל",
+            "הרי יהודה",
+            "רוזה",
+            "יבש",
+            "גרנאש",
+            "סירה",
+            "גבינות",
+            "דגים"
+          ]
+        },
+        {
+          "id": "48246",
+          "name": "אוגרטה ריוחה",
+          "quantity": 1,
+          "recordedUnitPrice": 42,
+          "catalogPrice": 42,
+          "available": true,
+          "tags": [
+            "יין אדום",
+            "יין"
+          ],
+          "softCategory": [
+            "ספרד",
+            "ריוחה",
+            "אדום",
+            "יבש",
+            "טמפרניו",
+            "בשר",
+            "גבינות",
+            "פרי"
+          ]
+        },
+        {
+          "id": "48250",
+          "name": "קמפו די מרצו פרימטיבו | המלצה של מנו",
+          "quantity": 1,
+          "recordedUnitPrice": 42,
+          "catalogPrice": 42,
+          "available": true,
+          "tags": [
+            "יין אדום",
+            "יין"
+          ],
+          "softCategory": [
+            "איטליה",
+            "אדום",
+            "יבש",
+            "בשר",
+            "גבינות"
+          ]
+        }
+      ],
+      "lastTags": [
+        "יין לבן",
+        "יין",
+        "יין רוזה",
+        "יין אדום"
+      ],
+      "postPurchase": {
+        "searches": 0,
+        "clicks": 0,
+        "cartEvents": 0,
+        "checkoutStarts": 0,
+        "repeatOfLastBasket": false
+      },
+      "hasAvailableReorder": true,
+      "allLastProductsAvailable": true
+    }
+  ],
+  "stockExamples": [
+    {
+      "profile": "buyer-005",
+      "contact": {
+        "email": true,
+        "phone": true
+      },
+      "sources": [
+        "order",
+        "checkout_completed"
+      ],
+      "sessions": 1,
+      "orders": 1,
+      "directContactOrders": 1,
+      "sessionOrIdentityOnlyOrders": 0,
+      "recordedSpend": 242.17,
+      "units": 6,
+      "uniqueProducts": 6,
+      "firstObservedOrderAt": "2026-11-18T10:47:20.539Z",
+      "lastObservedOrderAt": "2026-11-18T10:47:20.539Z",
+      "daysSinceLastOrder": 3.34,
+      "lastBasketSize": 6,
+      "lastBasketUnits": 6,
+      "lastOrderTotal": 242.17,
+      "lastProducts": [
+        {
+          "id": "48035",
+          "name": "סלייר דה דופיין מדיטרניאן לבן",
+          "quantity": 1,
+          "recordedUnitPrice": 49,
+          "catalogPrice": 49,
+          "available": true,
+          "tags": [
+            "יין לבן",
+            "יין"
+          ],
+          "softCategory": [
+            "צרפת",
+            "רון",
+            "לבן",
+            "יבש",
+            "גבינות",
+            "דגים",
+            "פירות ים",
+            "גרנאש"
+          ]
+        },
+        {
+          "id": "48396",
+          "name": "לודאלט קברנה סוביניון",
+          "quantity": 1,
+          "recordedUnitPrice": 49,
+          "catalogPrice": 49,
+          "available": true,
+          "tags": [
+            "יין אדום",
+            "יין"
+          ],
+          "softCategory": [
+            "צרפת",
+            "אדום",
+            "יבש",
+            "בשר",
+            "גבינות",
+            "קברנה סוביניון",
+            "לנגדוק"
+          ]
+        },
+        {
+          "id": "52729",
+          "name": "דאבנה ויורה | המלצה של מנו",
+          "quantity": 1,
+          "recordedUnitPrice": 49,
+          "catalogPrice": 49,
+          "available": true,
+          "tags": [
+            "יין לבן",
+            "יין"
+          ],
+          "softCategory": [
+            "ספרד",
+            "יבש",
+            "לבן",
+            "גבינות",
+            "דגים",
+            "פירות ים"
+          ]
+        },
+        {
+          "id": "128538",
+          "name": "ורגה מטאוטי אמיליה בלאן",
+          "quantity": 1,
+          "recordedUnitPrice": 49,
+          "catalogPrice": 49,
+          "available": true,
+          "tags": [
+            "יין לבן",
+            "יין"
+          ],
+          "softCategory": [
+            "חצי יבש",
+            "איטליה",
+            "גבינות",
+            "דגים"
+          ]
+        },
+        {
+          "id": "140397",
+          "name": "פינקה לאס מוראס קברנה סוביניון",
+          "quantity": 1,
+          "recordedUnitPrice": 49,
+          "catalogPrice": null,
+          "available": false,
+          "tags": [],
+          "softCategory": null
+        },
+        {
+          "id": "52726",
+          "name": "טארגה טמפרניו אדום",
+          "quantity": 1,
+          "recordedUnitPrice": 49,
+          "catalogPrice": 49,
+          "available": true,
+          "tags": [
+            "יין אדום",
+            "יין"
+          ],
+          "softCategory": [
+            "ספרד",
+            "ריוחה",
+            "טמפרניו",
+            "אדום",
+            "יבש",
+            "בשר",
+            "גבינות"
+          ]
+        }
+      ],
+      "lastTags": [
+        "יין לבן",
+        "יין",
+        "יין אדום"
+      ],
+      "postPurchase": {
+        "searches": 0,
+        "clicks": 0,
+        "cartEvents": 0,
+        "checkoutStarts": 0,
+        "repeatOfLastBasket": false
+      },
+      "hasAvailableReorder": true,
+      "allLastProductsAvailable": false
+    },
+    {
+      "profile": "buyer-009",
+      "contact": {
+        "email": true,
+        "phone": true
+      },
+      "sources": [
+        "order",
+        "checkout_completed"
+      ],
+      "sessions": 1,
+      "orders": 3,
+      "directContactOrders": 1,
+      "sessionOrIdentityOnlyOrders": 2,
+      "recordedSpend": 1381.3,
+      "units": 37,
+      "uniqueProducts": 18,
+      "firstObservedOrderAt": "2026-10-28T12:56:08.030Z",
+      "lastObservedOrderAt": "2026-11-18T11:35:54.116Z",
+      "daysSinceLastOrder": 3.31,
+      "lastBasketSize": 12,
+      "lastBasketUnits": 12,
+      "lastOrderTotal": 460.9,
+      "lastProducts": [
+        {
+          "id": "52023",
+          "name": "לואיס פליפה נוקוס שרדונה",
+          "quantity": 1,
+          "recordedUnitPrice": 42,
+          "catalogPrice": 42,
+          "available": true,
+          "tags": [
+            "יין לבן",
+            "יין"
+          ],
+          "softCategory": [
+            "לבן",
+            "שרדונה",
+            "צ'ילה",
+            "יבש",
+            "גבינות",
+            "דגים",
+            "פירות ים"
+          ]
+        },
+        {
+          "id": "69152",
+          "name": "ורגה פינו גריגיו דה לה ונציה",
+          "quantity": 1,
+          "recordedUnitPrice": 42,
+          "catalogPrice": 42,
+          "available": true,
+          "tags": [
+            "יין לבן",
+            "יין"
+          ],
+          "softCategory": [
+            "איטליה",
+            "ונטו",
+            "יבש",
+            "לבן",
+            "פינו גריג'יו",
+            "דגים",
+            "גבינות"
+          ]
+        },
+        {
+          "id": "77581",
+          "name": "אוגרטה ריוחה רוזה",
+          "quantity": 1,
+          "recordedUnitPrice": 42,
+          "catalogPrice": 42,
+          "available": true,
+          "tags": [
+            "יין רוזה",
+            "יין"
+          ],
+          "softCategory": [
+            "ספרד",
+            "ריוחה",
+            "רוזה",
+            "טמפרניו",
+            "יבש",
+            "גבינות",
+            "דגים"
+          ]
+        },
+        {
+          "id": "47947",
+          "name": "פאריני רוזה",
+          "quantity": 1,
+          "recordedUnitPrice": 42,
+          "catalogPrice": 42,
+          "available": true,
+          "tags": [
+            "יין רוזה",
+            "יין"
+          ],
+          "softCategory": [
+            "רוזה",
+            "איטליה",
+            "ונטו",
+            "פינו גריג'יו",
+            "יבש",
+            "גבינות",
+            "פירות ים"
+          ]
+        },
+        {
+          "id": "48358",
+          "name": "קורבלי רוזה | המלצה של מנו",
+          "quantity": 1,
+          "recordedUnitPrice": 42,
+          "catalogPrice": 42,
+          "available": true,
+          "tags": [
+            "יין רוזה",
+            "יין"
+          ],
+          "softCategory": [
+            "איטליה",
+            "רוזה",
+            "יבש",
+            "דגים",
+            "גבינות",
+            "סירה",
+            "גרנאש",
+            "פרי"
+          ]
+        },
+        {
+          "id": "48243",
+          "name": "די בי סמיון שרדונה | המלצה של מנו",
+          "quantity": 1,
+          "recordedUnitPrice": 42,
+          "catalogPrice": 42,
+          "available": true,
+          "tags": [
+            "יין לבן",
+            "יין"
+          ],
+          "softCategory": [
+            "יבש",
+            "אוסטרליה"
+          ]
+        },
+        {
+          "id": "98871",
+          "name": "לה פטי פשור לבן | המלצה של מנו",
+          "quantity": 1,
+          "recordedUnitPrice": 49,
+          "catalogPrice": 49,
+          "available": true,
+          "tags": [
+            "יין לבן",
+            "יין"
+          ],
+          "softCategory": [
+            "צרפת",
+            "יבש",
+            "לבן",
+            "גבינות",
+            "דגים",
+            "פסטה",
+            "קל",
+            "פרי"
+          ]
+        },
+        {
+          "id": "128537",
+          "name": "ורגה מטאוטי אמיליה  רוזה",
+          "quantity": 1,
+          "recordedUnitPrice": 49,
+          "catalogPrice": 49,
+          "available": true,
+          "tags": [
+            "יין רוזה",
+            "יין"
+          ],
+          "softCategory": [
+            "איטליה",
+            "חצי יבש",
+            "רוזה",
+            "סנג'ובזה",
+            "דגים",
+            "גבינות"
+          ]
+        },
+        {
+          "id": "50735",
+          "name": "קסטלני רוזה קורטה אל מינה | המלצה של מנו",
+          "quantity": 1,
+          "recordedUnitPrice": 49,
+          "catalogPrice": 49,
+          "available": true,
+          "tags": [
+            "יין רוזה",
+            "יין"
+          ],
+          "softCategory": [
+            "רוזה",
+            "איטליה",
+            "טוסקנה",
+            "יבש",
+            "פירות ים",
+            "דגים",
+            "פסטה",
+            "בשר"
+          ]
+        },
+        {
+          "id": "140166",
+          "name": "פה-פה לה סלקסיון דו שאט",
+          "quantity": 1,
+          "recordedUnitPrice": 49,
+          "catalogPrice": null,
+          "available": false,
+          "tags": [],
+          "softCategory": null
+        },
+        {
+          "id": "140398",
+          "name": "פינקה לאס מוראס רוזה סירה",
+          "quantity": 1,
+          "recordedUnitPrice": 49,
+          "catalogPrice": null,
+          "available": false,
+          "tags": [],
+          "softCategory": null
+        },
+        {
+          "id": "57814",
+          "name": "אקי אנטיגל סוביניון בלאן",
+          "quantity": 1,
+          "recordedUnitPrice": 49,
+          "catalogPrice": 49,
+          "available": true,
+          "tags": [
+            "יין רוזה",
+            "יין"
+          ],
+          "softCategory": [
+            "ארגנטינה",
+            "לבן",
+            "סוביניון בלאן",
+            "מנדוזה",
+            "יבש",
+            "גבינות",
+            "דגים",
+            "פירות ים"
+          ]
+        }
+      ],
+      "lastTags": [
+        "יין לבן",
+        "יין",
+        "יין רוזה"
+      ],
+      "postPurchase": {
+        "searches": 0,
+        "clicks": 0,
+        "cartEvents": 0,
+        "checkoutStarts": 0,
+        "repeatOfLastBasket": false
+      },
+      "hasAvailableReorder": true,
+      "allLastProductsAvailable": false
+    }
+  ],
+  "percentages": {
+    "knownOrderCoverage": 13.540510543840178,
+    "orderDuplicateRate": 8.154943934760448,
+    "mixedWineTypes": 66.77419354838709
+  }
+}

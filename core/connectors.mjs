@@ -1,3 +1,4 @@
+import {SHOPIFY_TAXONOMY_FIELDS,shopifyTaxonomy} from './shopify-taxonomy.mjs';
 // The store's own Shopify app (core/shopify-feed.mjs), once installed, is an authorized read connection too.
 let shopifyInstall=()=>null;
 export const useShopifyInstalls=lookup=>{shopifyInstall=lookup;};
@@ -18,7 +19,7 @@ export function connectorFor(project) {
   if(project.platform==='magento'&&config.token){const stockId=config.stockId??1;if(!Number.isInteger(stockId)||stockId<1||config.storeCode&&!/^[a-zA-Z0-9_]+$/.test(config.storeCode))throw Error('הגדרת stockId/storeCode של Magento לא תקינה');return {kind:'magento',stockId,storeCode:config.storeCode||'default',urlSuffix:config.urlSuffix??'.html',mediaBaseUrl:config.mediaBaseUrl||new URL('/media/catalog/product/',project.url).href,headers:{Authorization:'Bearer '+config.token}};}
   return null;
 }
-const productFields=`id title descriptionHtml handle vendor productType tags status images(first:20){nodes{url}} variants(first:100){nodes{id title sku price compareAtPrice barcode inventoryQuantity inventoryPolicy inventoryItem{tracked} selectedOptions{name value}} pageInfo{hasNextPage endCursor}}`;
+const productFields=`id title descriptionHtml handle vendor productType tags status ${SHOPIFY_TAXONOMY_FIELDS} images(first:20){nodes{url}} variants(first:100){nodes{id title sku price compareAtPrice barcode inventoryQuantity inventoryPolicy inventoryItem{tracked} selectedOptions{name value}} pageInfo{hasNextPage endCursor}}`;
 export async function authorizedPage(project,state,fetchSource) {
   const connector=connectorFor(project);if(!connector)throw Error('נדרש חיבור קריאה מורשה עבור החנות (מפתחות API בסטודיו או STUDIO_CONNECTORS)');
   const origin=new URL(project.url).origin;
@@ -45,10 +46,10 @@ export async function authorizedPage(project,state,fetchSource) {
   }
   const url=connector.origin+'/admin/api/'+connector.version+'/graphql.json';
   const request=async(query,variables)=>{const data=JSON.parse(await fetchSource(url,{method:'POST',headers:connector.headers,body:JSON.stringify({query,variables})}));if(data.errors?.length)throw Error('Shopify API: '+data.errors.map(e=>e.message).join(' · '));return data.data;};
-  const data=await request(`query($cursor:String,$limit:Int!){shop{currencyCode} products(first:$limit,after:$cursor,query:"status:active"){nodes{${productFields}} pageInfo{hasNextPage endCursor}}}`,{cursor:state.apiCursor||null,limit:state.pageSize});
+  const data=await request(`query($cursor:String,$limit:Int!){shop{currencyCode} products(first:$limit,after:$cursor,query:"status:active"){nodes{${productFields}} pageInfo{hasNextPage endCursor}}}`,{cursor:state.apiCursor||null,limit:Math.min(state.pageSize,5)});
   if(!data?.products?.nodes)throw Error('Shopify API לא החזיר קטלוג תקין');
   const rows=[];for(const p of data.products.nodes){const variants=[...p.variants.nodes];let page=p.variants.pageInfo;
     while(page.hasNextPage){const more=await request(`query($id:ID!,$cursor:String){product(id:$id){variants(first:100,after:$cursor){nodes{id title sku price compareAtPrice barcode inventoryQuantity inventoryPolicy inventoryItem{tracked} selectedOptions{name value}} pageInfo{hasNextPage endCursor}}}}`,{id:p.id,cursor:page.endCursor});const v=more?.product?.variants;if(!v)throw Error('לא הושלמו וריאציות Shopify');variants.push(...v.nodes);page=v.pageInfo;}
-    rows.push({id:p.id,title:p.title,currency:data.shop?.currencyCode,body_html:p.descriptionHtml,handle:p.handle,vendor:p.vendor,product_type:p.productType,tags:p.tags,status:p.status,images:p.images.nodes.map(i=>({src:i.url})),variants:variants.map(v=>({id:v.id,title:v.title,sku:v.sku,price:v.price,compare_at_price:v.compareAtPrice,barcode:v.barcode,available:v.inventoryItem?.tracked===false||v.inventoryPolicy==='CONTINUE'||v.inventoryQuantity>0,option1:v.selectedOptions?.[0]?.value,option2:v.selectedOptions?.[1]?.value,option3:v.selectedOptions?.[2]?.value}))});}
+    rows.push({id:p.id,title:p.title,...await shopifyTaxonomy(p,request),currency:data.shop?.currencyCode,body_html:p.descriptionHtml,handle:p.handle,vendor:p.vendor,product_type:p.productType,tags:p.tags,status:p.status,images:p.images.nodes.map(i=>({src:i.url})),variants:variants.map(v=>({id:v.id,title:v.title,sku:v.sku,price:v.price,compare_at_price:v.compareAtPrice,barcode:v.barcode,available:v.inventoryItem?.tracked===false||v.inventoryPolicy==='CONTINUE'||v.inventoryQuantity>0,option1:v.selectedOptions?.[0]?.value,option2:v.selectedOptions?.[1]?.value,option3:v.selectedOptions?.[2]?.value}))});}
   return {rows,platform:'shopify',sourceUrl:url,nextCursor:data.products.pageInfo.endCursor,complete:!data.products.pageInfo.hasNextPage};
 }

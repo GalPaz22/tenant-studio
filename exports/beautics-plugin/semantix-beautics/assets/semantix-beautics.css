@@ -1,0 +1,426 @@
+/* Beautics (Vibes theme) overrides for the generic takeover chrome.
+   Loaded after semantix-search.css.
+
+   The cards and the grid are clones of the theme's own markup and are styled
+   entirely by the theme's stylesheet — nothing here touches them. This file only
+   makes the plugin's surrounding chrome (root wrapper, results count, loader,
+   load-more button) look like it belongs to this store. */
+
+/* The takeover target is .shop-products-holder, which already sits inside the
+   theme's constrained container — the generic root's own width and padding would
+   double up on it. */
+.shop-products-holder.semantix-sr-root {
+	max-width: none;
+	margin: 0;
+	padding: 0;
+}
+
+/* Results count: match the theme's RTL body type rather than the generic grey. */
+.semantix-sr-root .semantix-sr-meta {
+	margin-bottom: 18px;
+	padding-bottom: 12px;
+	border-bottom: 1px solid #ededed;
+	text-align: right;
+}
+
+.semantix-sr-root .semantix-sr-count {
+	font-size: 15px;
+	font-weight: 500;
+	color: #000;
+}
+
+.semantix-sr-root .semantix-sr-spinner {
+	border-color: #f3f3f3;
+	border-top-color: #ffbacc;
+}
+
+/* Store's primary button: pink on black text, square, like .btn elsewhere. */
+.semantix-sr-root .semantix-sr-more-btn {
+	background: #ffbacc;
+	border: 1px solid #ffbacc;
+	color: #000;
+	border-radius: 0;
+	font-size: 16px;
+	font-weight: 600;
+	padding: 11px 46px;
+	min-width: 200px;
+}
+
+.semantix-sr-root .semantix-sr-more-btn:hover {
+	background: #000;
+	border-color: #000;
+	color: #fff;
+	transform: none;
+}
+
+/* The theme's grid puts a bottom margin on every .product-col, so the row already
+   carries its own trailing space — pull the load-more block back up to sit where
+   the theme's pagination used to. */
+.semantix-sr-root .semantix-sr-more {
+	margin: 4px 0 40px;
+}
+
+.semantix-sr-root .semantix-sr-error {
+	text-align: right;
+	border-radius: 0;
+}
+
+/* -------------------------------------------------------------------------
+ * Concierge — a panel from the right edge beside the results (a bottom sheet
+ * on phones). The results grid stays on the page as it is. The panel sits
+ * under <body>, so the theme's button and input rules are overridden here.
+ * ---------------------------------------------------------------------- */
+
+.semantix-sr-root,
+.semantix-cx-panel,
+.semantix-cx-launcher {
+	--sbt-pink: #ffbacc;
+	--sbt-pink-soft: #fff2f6;
+	--sbt-pink-dark: #cf6f8b;
+	--sbt-black: #111;
+	--sbt-grey: #777;
+	--sbt-line: #e9e9e9;
+}
+
+.semantix-cx-panel {
+	position: fixed;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	z-index: 2147483640;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	width: 440px;
+	max-width: 100vw;
+	background: #fff;
+	color: var(--sbt-black);
+	font-family: inherit;
+	text-align: right;
+	box-shadow: -10px 0 30px rgba(0, 0, 0, .14), 0 0 0 1px rgba(0, 0, 0, .06);
+	transform: translateX(calc(100% + 40px));
+	visibility: hidden;
+	transition: transform .38s cubic-bezier(.22, 1, .36, 1), visibility 0s linear .38s;
+}
+.semantix-cx-panel.is-open {
+	transform: none;
+	visibility: visible;
+	transition: transform .38s cubic-bezier(.22, 1, .36, 1), visibility 0s;
+}
+.semantix-cx-panel *,
+.semantix-cx-panel *::before,
+.semantix-cx-panel *::after { box-sizing: border-box; }
+
+.semantix-cx-head {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 14px;
+	padding: 18px 20px 16px;
+	background: linear-gradient(180deg, #fff7fa 0, #fff 100%);
+	border-bottom: 1px solid var(--sbt-line);
+}
+.semantix-cx-head > div { min-width: 0; }
+
+.semantix-cx-kicker {
+	display: block;
+	margin-bottom: 6px;
+	font-size: 10px;
+	font-weight: 700;
+	letter-spacing: .16em;
+	direction: ltr;
+	text-align: right;
+	color: var(--sbt-pink-dark);
+}
+
+.semantix-cx-panel .semantix-cx-head h2 {
+	margin: 0;
+	padding: 0;
+	color: var(--sbt-black);
+	font-family: inherit;
+	font-size: 21px;
+	font-weight: 500;
+	line-height: 1.25;
+	letter-spacing: -.02em;
+}
+
+.semantix-cx-panel .semantix-cx-close:hover,
+.semantix-cx-panel .semantix-cx-close:focus-visible { background: var(--sbt-pink-soft) !important; }
+
+.semantix-cx-thread {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: 14px;
+	min-height: 0;
+	overflow-y: auto !important;
+	overflow-x: hidden;
+	padding: 18px 20px;
+	scroll-behavior: smooth;
+	overscroll-behavior: contain;
+	-webkit-overflow-scrolling: touch;
+	touch-action: pan-y;
+}
+
+/* Flex children keep their natural height inside the scrolling thread;
+   otherwise a long answer squeezes the cards below it. */
+.semantix-cx-thread > * { flex-shrink: 0; }
+
+.semantix-cx-intro {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	color: var(--sbt-grey);
+	font-size: 13px;
+	line-height: 1.5;
+}
+.semantix-cx-intro > span {
+	display: grid;
+	flex: 0 0 28px;
+	place-items: center;
+	width: 28px;
+	height: 28px;
+	border-radius: 50%;
+	background: var(--sbt-pink-soft);
+	color: #d06b89;
+}
+.semantix-cx-intro p { margin: 0; }
+
+.semantix-cx-message {
+	max-width: 92%;
+	padding: 11px 15px;
+	font-size: 15px;
+	line-height: 1.7;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+	animation: sbt-cx-message .3s ease both;
+}
+@keyframes sbt-cx-message { from { opacity: 0; transform: translateY(6px); } }
+
+.semantix-cx-agent {
+	align-self: flex-start;
+	background: var(--sbt-pink-soft);
+	border-radius: 16px 16px 16px 3px;
+}
+.semantix-cx-user {
+	align-self: flex-end;
+	background: var(--sbt-black);
+	color: #fff;
+	border-radius: 16px 16px 3px 16px;
+}
+.semantix-cx-error {
+	align-self: flex-start;
+	border-right: 2px solid #d06b89;
+	color: #9b405b;
+}
+
+.semantix-cx-thinking {
+	display: flex;
+	align-items: center;
+	gap: 5px;
+	align-self: flex-start;
+	color: var(--sbt-grey);
+	font-size: 12px;
+	padding: 6px 0;
+}
+.semantix-cx-thinking i {
+	display: block;
+	width: 5px;
+	height: 5px;
+	border-radius: 50%;
+	background: var(--sbt-pink-dark);
+	animation: sbt-cx-dot 1.05s ease-in-out infinite;
+}
+.semantix-cx-thinking i:nth-child(2) { animation-delay: .12s; }
+.semantix-cx-thinking i:nth-child(3) { animation-delay: .24s; margin-left: 5px; }
+@keyframes sbt-cx-dot { 0%,60%,100% { opacity:.3; transform:none; } 30% { opacity:1; transform:translateY(-3px); } }
+
+/* Recommendations: the store's own cards, two to a row in the panel. */
+.semantix-cx-catalog-mode .semantix-cx-agent {
+	max-width: none;
+	width: 100%;
+	padding: 0 0 4px;
+	background: transparent;
+	border-radius: 0;
+	font-size: 15px;
+}
+
+.semantix-cx-catalog-block {
+	width: 100%;
+	margin-top: 6px;
+	animation: sbt-cx-grid-enter .42s cubic-bezier(.22, 1, .36, 1) both;
+}
+@keyframes sbt-cx-grid-enter { from { opacity: 0; transform: translateY(10px); } }
+
+.semantix-cx-catalog-toolbar {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: 12px;
+	padding-bottom: 8px;
+	border-bottom: 1px solid var(--sbt-line);
+}
+.semantix-cx-catalog-toolbar strong { font-size: 14px; font-weight: 600; }
+.semantix-cx-catalog-toolbar span { color: var(--sbt-grey); font-size: 12px; }
+
+.semantix-cx-catalog-results {
+	display: grid !important;
+	grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+	gap: 12px 10px !important;
+	width: 100% !important;
+	max-width: 100% !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	list-style: none;
+}
+.semantix-cx-catalog-results > * {
+	width: 100% !important;
+	max-width: none !important;
+	min-width: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	float: none !important;
+	flex: none !important;
+}
+.semantix-cx-catalog-results .product-item {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: 100% !important;
+	max-height: none !important;
+	overflow: visible !important;
+	border: 1px solid var(--sbt-line);
+	border-radius: 12px;
+	background: #fff;
+	padding: 10px;
+}
+.semantix-cx-catalog-results .product-detail {
+	position: static !important;
+	height: auto !important;
+	max-height: none !important;
+	overflow: visible !important;
+	padding: 8px 2px 0 !important;
+}
+.semantix-cx-catalog-results .product-title {
+	display: block !important;
+	height: auto !important;
+	max-height: none !important;
+	min-height: 0 !important;
+	overflow: visible !important;
+	white-space: normal !important;
+	-webkit-line-clamp: unset !important;
+	margin: 0 0 6px !important;
+	font-size: 13px !important;
+	line-height: 1.45 !important;
+	overflow-wrap: anywhere;
+}
+.semantix-cx-catalog-results .product-img,
+.semantix-cx-catalog-results .normal-image {
+	height: 120px !important;
+	min-height: 0 !important;
+	padding: 0 !important;
+}
+.semantix-cx-catalog-results .normal-image { display: block !important; }
+.semantix-cx-catalog-results .product-img img {
+	width: 100% !important;
+	height: 120px !important;
+	object-fit: contain !important;
+}
+.semantix-cx-catalog-results .price { font-size: 14px !important; }
+.semantix-cx-catalog-results .product-detail > .button {
+	min-height: 38px;
+	padding: 7px 8px !important;
+	font-size: 12px !important;
+}
+
+.semantix-cx-match-note {
+	margin: 8px 0 0;
+	padding-right: 8px;
+	border-right: 2px solid var(--sbt-pink);
+	color: #666;
+	font-size: 12px;
+	line-height: 1.45;
+}
+
+.semantix-cx-compose {
+	display: flex;
+	flex-shrink: 0;
+	align-items: center;
+	gap: 10px;
+	margin: 0;
+	padding: 12px 20px 16px;
+	border-top: 1px solid var(--sbt-line);
+	background: #fff;
+}
+.semantix-cx-panel .semantix-cx-compose input {
+	flex: 1;
+	min-width: 0;
+	min-height: 44px;
+	font-family: inherit;
+	font-size: 16px !important;
+}
+.semantix-cx-compose input::placeholder { color: #aaa; opacity: 1; }
+.semantix-cx-compose button:disabled { opacity: .45; cursor: default; }
+
+/* Brings the panel back after it was closed, or opens a moment that came while it was closed.
+   Bottom-left: the store's WhatsApp chat (.matat-wa-chat-container) owns the bottom-right corner. */
+.semantix-cx-launcher {
+	position: fixed;
+	left: 20px;
+	bottom: 20px;
+	z-index: 2147483639;
+	display: inline-flex !important;
+	align-items: center;
+	gap: 8px;
+	height: 48px !important;
+	margin: 0 !important;
+	padding: 0 20px !important;
+	border: 0 !important;
+	border-radius: 24px !important;
+	background: var(--sbt-black) !important;
+	color: #fff !important;
+	font-family: inherit;
+	font-size: 15px !important;
+	font-weight: 600;
+	line-height: 1;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, .22) !important;
+	cursor: pointer;
+	animation: sbt-cx-launcher .5s cubic-bezier(.22, 1, .36, 1) both;
+}
+.semantix-cx-launcher:hover { background: var(--sbt-pink-dark) !important; }
+.semantix-cx-launcher[hidden] { display: none !important; }
+@keyframes sbt-cx-launcher { from { opacity: 0; transform: translateY(24px); } }
+
+@media ( max-width: 767px ) {
+	.semantix-cx-panel {
+		top: auto;
+		left: 0;
+		width: 100%;
+		height: 82vh;
+		height: 82dvh;
+		border-radius: 18px 18px 0 0;
+		overflow: hidden;
+		box-shadow: 0 -10px 30px rgba(0, 0, 0, .18);
+		transform: translateY(calc(100% + 40px));
+	}
+	.semantix-cx-head { padding: 14px 16px 12px; }
+	.semantix-cx-panel .semantix-cx-head h2 { font-size: 18px; }
+	.semantix-cx-thread { padding: 14px 16px; gap: 12px; }
+	.semantix-cx-message { max-width: 96%; padding: 10px 13px; font-size: 14px; line-height: 1.6; }
+	.semantix-cx-compose { padding: 10px 16px calc(12px + env(safe-area-inset-bottom, 0px)); }
+	.semantix-cx-launcher { left: 12px; bottom: 12px; height: 44px !important; padding: 0 16px !important; font-size: 14px !important; }
+}
+
+@media ( max-width: 360px ) {
+	.semantix-cx-catalog-results { grid-template-columns: minmax(0, 1fr) !important; }
+}
+
+@media ( prefers-reduced-motion: reduce ) {
+	.semantix-sr-root *, .semantix-sr-root *::before, .semantix-sr-root *::after,
+	.semantix-cx-panel, .semantix-cx-panel *, .semantix-cx-launcher {
+		animation-duration: .01ms !important;
+		transition-duration: .01ms !important;
+		scroll-behavior: auto !important;
+	}
+}

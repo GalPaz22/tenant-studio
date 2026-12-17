@@ -1,0 +1,23 @@
+import 'dotenv/config';import {readFile,copyFile} from 'node:fs/promises';import assert from 'node:assert/strict';import {MongoClient} from 'mongodb';
+import {publishModule,readPublished} from './core/module-publish.mjs';import {createStore} from './store.mjs';import {hash} from './core/hash.mjs';
+import {createHookRunner} from './core/tenant-hooks.mjs';import {patch,patchRewrite} from './.tmp-bt-sw.mjs';
+const id='b553bbf7-58f9-4412-b0d9-9a11fad0697b',file='data/'+id+'.json';
+const source=await readFile(file,'utf8'),p=JSON.parse(source),base=p.revisions.at(-1);assert.equal(base.number,28);
+const at0=new Date().toISOString(),profile=structuredClone(base.profile);
+profile.hooks.rerank={...profile.hooks.rerank,code:patch(profile.hooks.rerank.code),note:profile.hooks.rerank.note+'; גם בחיפוש של מילה אחת: מוצרים שהמילה בשמם קודם (primer, led, soft, שיוף)',updatedAt:at0};
+profile.hooks.rewriteQuery={...profile.hooks.rewriteQuery,code:patchRewrite(profile.hooks.rewriteQuery.code),note:(profile.hooks.rewriteQuery.note||'')+'; מילים באנגלית שבחנות כתובות בעברית (primer→פריימר, lamp, alcohol, bonder, smart), bass/bace→base, מספר צמוד (basic16, sun2, 7build)',updatedAt:at0};
+const h=createHookRunner(profile.hooks,profile.hookData,{tenant:id});
+assert.equal(await h.rewriteQuery('primer'),'פריימר');assert.equal(await h.rewriteQuery('sun2'),'sun 2');
+const t=await h.rerank([{id:'a',title:'לק ג\'ל 1',categories:['צבעים']},{id:'b',title:'מנורת UV/LED',categories:[]}],'led');h.close?.();
+assert.equal(String(t[0].id??t[0]),'b');console.log('hook checks ok');
+const c=new MongoClient(process.env.STUDIO_DASHBOARD_MONGODB_URI||process.env.MONGODB_URI,{serverSelectionTimeoutMS:10000});
+try{await c.connect();const head=await readPublished(p,'tenant-b553bbf7',{client:c});console.log('head',head.revision,head.publishedAt);assert.equal(head.revision,28);
+ assert.equal(hash(await readFile(file,'utf8')),hash(source),'Project changed');
+ await copyFile(file,'data/backups/'+id+'.before-english-r28-'+Date.now()+'.json');
+ const at=new Date().toISOString();
+ p.revisions.push({number:29,profile,createdAt:at,note:'חיפושים באנגלית: primer/lamp/alcohol/bonder/smart מתורגמים לשם בעברית, מילה אחת בשם המוצר קודמת לצבעים, מספר צמוד מופרד',changes:['hooks']});
+ p.productCardsProfileHash=hash(profile);p.mongoPolicyDirty=true;p.updatedAt=at;(p.events??=[]).push({at,text:'חיפושים באנגלית ומילה אחת: מוצרים שהמילה בשמם קודם (primer, led, soft)'});
+ await createStore('data').save(p);
+ await publishModule(p,'tenant-b553bbf7',{client:c});const after=await readPublished(p,'tenant-b553bbf7',{client:c});console.log('published',after.revision,after.digest,after.publishedAt);
+}finally{await c.close();}
+process.exit(0);

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>אווטארים של קוני גארמין</title>
+<meta name="claude:search" content="A Hebrew report that splits an online watch store's buyers into eight buyer avatars by what they bought and how they shopped. A big split bar of orders and revenue, avatar cards with key figures, comparison bars, early campaign-source and city signals, and the method behind the numbers. Also called buyer personas or customer segments.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0d14,#eef0f7);--mute:light-dark(#4a5064,#a9afc4);
+--zone:light-dark(#eef2ff,#141a30);--line:light-dark(#d6dcf0,#252c48);--cob:#1240e0;--cobt:light-dark(#1240e0,#7f9bff);
+--c1:#1240e0;--c2:#0b0d14;--c3:#4f7cff;--c4:#e8452c;--c5:#7a8296;--c6:#00a3a3;--c7:#b88a00;--c8:#9b4dca}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Heebo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Rubik,Heebo,Arial,sans-serif;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,5vw,50px);font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);font-weight:700;margin-bottom:8px}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 12px;max-width:70ch}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin-inline:auto}
+.strip{background:var(--cob);color:#fff;padding-block:12px}
+.strip .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:14px}
+.hero{background:var(--zone)}
+.lede{font-size:18px;color:var(--mute);margin-top:14px}
+.split{margin-top:28px;display:grid;gap:18px}
+.row-l{display:flex;justify-content:space-between;font-weight:500;margin-bottom:6px;font-size:15px}
+.bar{display:flex;height:64px;border-radius:6px;overflow:hidden;background:var(--line)}
+.bar span{display:flex;align-items:center;justify-content:center;color:#fff;font:700 15px Rubik,sans-serif;white-space:nowrap;overflow:hidden}
+.keys{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:14px;color:var(--mute)}
+.keys i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:6px;vertical-align:-1px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-top:28px}
+.kpi{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.kpi b{display:block;font:800 30px Rubik,sans-serif;color:var(--cobt)}
+.kpi small{color:var(--mute);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px;margin-top:20px}
+.card{border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:12px;background:var(--bg)}
+.card.big{background:var(--zone);grid-column:1/-1}
+.card header{display:flex;align-items:center;gap:12px}
+.dot{width:40px;height:40px;border-radius:50%;flex:none;display:grid;place-items:center;color:#fff;font:800 16px Rubik,sans-serif}
+.card .sub{color:var(--mute);font-size:14px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.facts div{background:var(--zone);border-radius:6px;padding:8px 10px}
+.card.big .facts div{background:var(--bg)}
+.facts b{display:block;font:700 20px Rubik,sans-serif}
+.facts small{font-size:13px;color:var(--mute)}
+.card ul{margin:0;padding-inline-start:18px}
+.card li{margin-bottom:4px}
+.reach{border-top:1px solid var(--line);padding-top:10px;font-size:15px}
+.reach strong{color:var(--cobt)}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px;margin-top:20px}
+.cmp h3{margin-bottom:12px;font-size:18px}
+.hb{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3.6em;align-items:center;gap:8px;margin-bottom:7px;font-size:14px}
+.hb .t{height:14px;background:var(--zone);border-radius:3px;overflow:hidden}
+.hb .t span{display:block;height:100%;border-radius:3px}
+.hb b{font-weight:700;text-align:start}
+.zone{background:var(--zone)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:28px;margin-top:16px}
+.note{font-size:14px;color:var(--mute)}
+.next{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:16px}
+.next div{border:1px solid var(--line);border-radius:8px;padding:16px;background:var(--bg)}
+.next h3{font-size:17px;margin-bottom:6px}
+.scroll{overflow-x:auto;display:flex;gap:18px;padding-block:6px;font-size:15px}
+.scroll a{flex:none;color:var(--cobt);text-decoration:none;font-weight:500}
+.scroll a:hover,.scroll a:focus-visible{text-decoration:underline}
+details{margin-top:12px}summary{cursor:pointer;font-weight:500;color:var(--cobt);min-height:44px;display:flex;align-items:center}
+html{scroll-padding-top:24px}
+@media(max-width:520px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.hb{grid-template-columns:7em minmax(0,1fr) 3.2em}}
+</style>
+</head>
+<body>
+<div class="strip"><div class="in"><span>Semantix · דוח קהלים לגארמין ישראל</span><span>הזמנות 06.10–15.12.2026 · הוכן ב־15.12.2026</span></div></div>
+
+<section class="band hero" id="top">
+<div class="in">
+<h1>שני שלישים מההזמנות ו־84% מההכנסות מגיעים מתוכנית NeuroBrave</h1>
+<p class="lede">חילקנו 4,610 הזמנות מהאתר לשמונה אווטארים לפי מה שנקנה ואיך הלקוח קנה: האם חיפש, כמה זמן התלבט, מאיזה מכשיר ובאיזו שעה. מחוץ ל־NeuroBrave, הקהלים הגדולים הם רצים, משלימי ציוד ולקוחות של שעונים יומיומיים.</p>
+<div class="split" id="split">
+<div><div class="row-l"><span>חלק מההזמנות</span><span>4,610 הזמנות</span></div><div class="bar" id="barOrders"></div></div>
+<div><div class="row-l"><span>חלק מההכנסות</span><span>₪14.15 מיליון</span></div><div class="bar" id="barRev"></div></div>
+<div class="keys" id="keys"></div>
+</div>
+<div class="kpis">
+<div class="kpi"><b>₪2,450</b><small>הזמנה חציונית באתר</small></div>
+<div class="kpi"><b>₪3,500</b><small>הזמנה חציונית בתוכנית NeuroBrave</small></div>
+<div class="kpi"><b>4%</b><small>מקוני NeuroBrave חיפשו באתר. אצל קוני Fenix: 26%</small></div>
+<div class="kpi"><b>58%</b><small>מהרצים קונים באותו יום שהגיעו</small></div>
+</div>
+</div>
+</section>
+
+<nav class="band" style="padding-block:10px;border-bottom:1px solid var(--line)"><div class="in scroll" id="nav">
+<a href="#avatars">האווטארים</a><a href="#compare">איך כל אחד קונה</a><a href="#signals">מקור ומיקום: סימנים ראשונים</a><a href="#next">צעדים הבאים</a><a href="#method">איך חישבנו</a>
+</div></nav>
+
+<section class="band" id="avatars">
+<div class="in">
+<h2>שמונה אווטארים של קונים</h2>
+<p class="note">כל אחוז בכרטיס מחושב מתוך הזמנות האווטאר. נתוני חיפוש, מכשיר והתלבטות מחושבים רק להזמנות שיש להן מסע גלישה מזוהה (2,736 מתוך 4,610). ההמלצות בכל כרטיס הן ההצעות שלנו, לא תוצאה שנמדדה.</p>
+<div class="cards" id="cards"></div>
+</div>
+</section>
+
+<section class="band zone" id="compare">
+<div class="in">
+<h2>מי מחליט מהר, מי מתלבט ומי מחפש</h2>
+<p>הרצים, משלימי הציוד וקוני מכשירי הבריאות מחליטים מהר. קוני NeuroBrave, הפרימיום והרוכבים חוזרים כמה פעמים לפני הקנייה, ושם יש מקום לתזכורות ולשיווק מחדש.</p>
+<div class="cmp">
+<div id="cmpSame"><h3>קנו באותו יום שהגיעו</h3></div>
+<div id="cmpSearch"><h3>חיפשו באתר לפני הקנייה</h3></div>
+<div id="cmpMed"><h3>הזמנה חציונית (₪)</h3></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="signals">
+<div class="in">
+<h2>מקור ומיקום: הסימנים הראשונים מקוני NeuroBrave</h2>
+<p>מ־15.12 התוסף שלנו שולח עם כל הזמנה את מקור הביקור (מתוך Order Attribution של WooCommerce) ואת עיר החיוב. ההשלמה של 90 הימים האחרונים עוד רצה. עד עכשיו התקבלו 170 הזמנות NeuroBrave עם מקור ועיר. באווטארים האחרים יש עדיין פחות מ־15 הזמנות לכל אחד, ולכן הם לא מוצגים כאן.</p>
+<div class="two">
+<div id="srcBars"><h3 style="margin-bottom:12px">מאיפה הגיעו (170 הזמנות)</h3></div>
+<div id="regBars"><h3 style="margin-bottom:12px">איפה הם גרים (עיר החיוב)</h3></div>
+</div>
+<p class="note" style="margin-top:14px">"ישיר" אומר שלא נמצא מקור: הקלדה של הכתובת, אבל גם קישור מ־SMS, וואטסאפ או מייל שאין בו UTM. 68% מקוני NeuroBrave מסווגים "ישיר", ומעט מאוד מהם מחפשים באתר, מה שמרמז על קישור חיצוני. הוספת UTM לקישורים שנשלחים ללקוחות התוכנית תראה מאיזה ערוץ הם מגיעים. הדרום (שדרות, אשקלון, באר שבע, אופקים ויישובי העוטף) מהווה 23% מהקונים. העיר הנפוצה ביותר היא תל אביב־יפו (10), ומיד אחריה שדרות (9).</p>
+</div>
+</section>
+
+<section class="band zone" id="next">
+<div class="in">
+<h2>מה יתווסף לאווטארים בימים הקרובים</h2>
+<div class="next">
+<div><h3>קמפיין לכל אווטאר</h3><p>עד 18.12 תגיע ההיסטוריה של 90 יום. כך נראה איזה קמפיין, מקור ודף נחיתה מביאים כל אווטאר, ומה ההכנסה מכל קמפיין.</p></div>
+<div><h3>מפת ערים לפי אווטאר</h3><p>עיר החיוב מכל הזמנה, מקובצת לאזורים. בלי כתובת ובלי מיקוד.</p></div>
+<div><h3>גיל ומגדר משוערים</h3><p>גוגל אנליטיקס נותן גיל ומגדר רק במצטבר, אבל אפשר למשוך את ההתפלגות לפי מוצר. כך כל אווטאר יקבל גיל משוער. לשם כך צריך הרשאת Viewer לנכס ה־GA4 של האתר. גם קמפיינים של מטא שמכילים את טווח הגילאים בתוך ה־UTM יעזרו כאן.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="method">
+<div class="in">
+<h2>איך חישבנו</h2>
+<p>הנתונים הם הזמנות שדווחו מדף התודה באתר בין 06.10 ל־15.12.2026, בלי כפילויות לפי מספר הזמנה. הוצאנו הזמנות שהתשלום שלהן נכשל, בוטל או הוחזר. בהזמנות מלפני 07.12 לא נשלח סטטוס תשלום, ולכן ייתכן שנשארו ביניהן כמה הזמנות שלא שולמו. הכנסה היא סכום ההזמנה כולל מע״מ.</p>
+<p>כל הזמנה שויכה לאווטאר אחד לפי המוצר המרכזי בה: כל תוכנית NeuroBrave היא אווטאר NeuroBrave. Instinct ו־tactix הם טקטי. Fenix, Epix, Enduro, MARQ ודומיהם הם פרימיום. Forerunner הוא רץ. Venu, Vivoactive, Lily ושעונים בגודל 40–42 מ״מ הם לייפסטייל. הזמנה בלי שעון היא רוכב, מכשיר בריאות או משלים ציוד. 3 הזמנות שלא התאימו לאף אווטאר (0.1%) לא מוצגות.</p>
+<p>"מתלבטים" נמדד מהביקור הראשון של אותו דפדפן ועד ההזמנה. באייפון מזהה הגלישה מתאפס לעתים קרובות יותר, ולכן זמן ההתלבטות שם נמדד בחסר. "דגם לנשים" הוא דגם שמסומן כך בקטלוג האתר, ואין בו מידע על הקונה עצמו. שעות הקנייה הן לפי שעון ישראל.</p>
+<details><summary>מה לא נכלל</summary><p>אין בדוח שמות, טלפונים, כתובות או מספרי הזמנות. הכול מוצג במצטבר. הזמנות שלא הגיעו לדף התודה (בעיקר חזרה מאפליקציית התשלום לחלון אחר) לא נספרו.</p></details>
+</div>
+</section>
+
+<script>
+{
+const A=[
+ {id:'neuro',name:'לקוח תוכנית NeuroBrave',sub:'תוכנית טיפולים עם שעון מסובסד',c:'var(--c1)',o:3143,op:68.2,rp:84.2,med:3500,same:40,search:4,big:true,
+  f:[['₪3,500','הזמנה חציונית'],['2.4 ימים','מהביקור הראשון לקנייה'],['34%','קונים אחרי יותר משבוע']],
+  l:['כמעט לא מחפשים (4%) ולא משתמשים בקונסיירז׳ (2%): מגיעים ישר לדף הקטגוריה או המוצר','התוכניות: בסיסית 42%, מתקדמת 39%, מורחבת 14%, מלאה 6%','השעונים הנפוצים: Forerunner 970, fēnix 8, Venu 4, fēnix 8 Pro. 62% בוחרים 47 או 51 מ״מ','מכשיר: אייפון 36%, אנדרואיד 36%, מחשב 28%. השיא בצהריים ובימי ראשון'],
+  r:'שליש חוזרים אחרי יותר משבוע, כנראה אחרי אישור או התייעצות. כדאי לשלוח תזכורת עם קישור ישיר לתוכנית שנבחרה, ולהוסיף UTM לכל קישור שהלקוחות מקבלים.'},
+ {id:'runner',name:'הרץ שיודע מה הוא רוצה',sub:'Forerunner',c:'var(--c2)',o:393,op:8.5,rp:4.5,med:1499,same:58,search:23,
+  f:[['₪1,499','הזמנה חציונית'],['58%','קונים באותו יום'],['11%','הגיעו מ־Google Ads']],
+  l:['מחפשים לפי מספר דגם: 970, 265, 165, 570','השיא בסופ״ש: ראשון 21%, שבת 20%','הכי הרבה אייפון (39%) ומחשב (32%)'],
+  r:'מחליטים מהר וכבר יודעים דגם. כדאי מודעות חיפוש על שמות דגמים, והשוואה מהירה בין 165, 265 ו־970.'},
+ {id:'accessory',name:'משלים הציוד',sub:'רצועות, מטענים, חיישני דופק',c:'var(--c5)',o:314,op:6.8,rp:1.3,med:359,same:67,search:14,
+  f:[['₪359','הזמנה חציונית'],['67%','קונים באותו יום'],['31%','קונים בבוקר']],
+  l:['כבר יש להם שעון. מחפשים "רצועה", QuickFit 22, HRM-600','מחפשים גם שירות: איסוף והחזרה מהבית'],
+  r:'זה הקהל של לקוחות קיימים. כדאי להציע רצועה ומטען כבר בעמוד השעון, ולשלוח מייל אחרי הקנייה עם אביזרים שמתאימים לדגם שנקנה.'},
+ {id:'lifestyle',name:'שעון יומיומי, בעיקר לנשים',sub:'Venu, Vivoactive, Lily',c:'var(--c4)',o:308,op:6.7,rp:3.4,med:1399,same:51,search:21,
+  f:[['₪1,399','הזמנה חציונית'],['76%','מההזמנות כוללות דגם לנשים'],['61%','בוחרים 41 מ״מ']],
+  l:['מחפשים כללי ("שעון ספורט") או לפי משפחה (Venu, Lily)','האווטאר היחיד שבו אנדרואיד מוביל (35%)','השיא בבוקר: 31% מההזמנות בין 6:00 ל־12:00'],
+  r:'פחות מכירים דגמים, ולכן ייעוץ עוזר כאן: עמוד "שעון יומיומי לנשים" עם השוואה של Venu 4 41 מ״מ, Vivoactive 6 ו־Lily 2 לפי צבע ומידה.'},
+ {id:'tactical',name:'שטח וטקטי',sub:'Instinct, tactix',c:'var(--c6)',o:183,op:4.0,rp:2.4,med:1529,same:52,search:16,
+  f:[['₪1,529','הזמנה חציונית'],['40%','באייפון'],['40%','קונים אחרי 17:00']],
+  l:['Instinct 3 Tactical ו־Instinct 2X מובילים. 65% בוחרים 45 מ״מ','השיא בשבת (20%) ובערב','מחפשים בהרבה כתיבים: Instict, אינסטינקט, 2x'],
+  r:'קונים בערב ובשבת מהטלפון. כדאי לפרסם במובייל בשעות הערב ולהציג תכונות שטח: סוללה, פנס ותקן צבאי.'},
+ {id:'premium',name:'אתלט הפרימיום',sub:'fēnix, Epix, Enduro',c:'var(--c3)',o:107,op:2.3,rp:3.0,med:3799,same:42,search:26,
+  f:[['₪3,799','הזמנה חציונית'],['3 ימים','מהביקור הראשון לקנייה'],['11%','השתמשו בקונסיירז׳']],
+  l:['fēnix 8 הוא חצי מההזמנות. 51 מ״מ ו־47 מ״מ כמעט שווים','מחפשים ומתייעצים יותר מכולם, ו־12% הגיעו מ־Google Ads','19% מהקניות בלילה (0–6), השיעור הגבוה מכל האווטארים'],
+  r:'קנייה גדולה עם התלבטות. כדאי שיווק מחדש בימים שאחרי הביקור, השוואה בין גדלים וגרסאות של fēnix 8, והצעה לשיחה עם יועץ.'},
+ {id:'health',name:'מכשירי בריאות',sub:'צמיד Cirqa, משקל Index',c:'var(--c7)',o:103,op:2.2,rp:0.6,med:809,same:57,search:16,
+  f:[['₪809','הזמנה חציונית'],['47%','באייפון'],['24%','קונים בשבת']],
+  l:['רוב החיפושים הם צמיד Cirqa לפי צבע ומידה','54% מההזמנות כוללות מוצר שמסומן לנשים'],
+  r:'קהל קטן שמחפש מוצר מסוים. כדאי שבחירת צבע ומידה תהיה ברורה, ולהציג את Cirqa גם ללקוחות לייפסטייל.'},
+ {id:'cyclist',name:'הרוכב',sub:'Edge, Tacx, חיישנים',c:'var(--c8)',o:56,op:1.2,rp:0.6,med:1100,same:33,search:19,
+  f:[['₪1,100','הזמנה חציונית'],['6 ימים','מהביקור הראשון לקנייה'],['36%','קונים אחרי יותר משבוע']],
+  l:['המתלבטים הארוכים ביותר','מחפשים Edge, HRM, ערכות הרכבה ל־Tacx'],
+  r:'קהל קטן ומתלבט. כדאי מדריך התאמה בין מחשב, טריינר וחיישנים, ותזכורת אחרי כמה ימים.'}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const bar=(k)=>A.map(a=>`<span style="width:${a[k]}%;background:${a.c}" title="${esc(a.name)}: ${a[k]}%">${a[k]>=6?a[k]+'%':''}</span>`).join('');
+document.getElementById('barOrders').innerHTML=bar('op');
+document.getElementById('barRev').innerHTML=bar('rp');
+document.getElementById('keys').innerHTML=A.map(a=>`<span><i style="background:${a.c}"></i>${esc(a.name)}</span>`).join('');
+document.getElementById('cards').innerHTML=A.map((a,i)=>`<article class="card${a.big?' big':''}" id="av-${a.id}">
+<header><div class="dot" style="background:${a.c}">${i+1}</div><div><h3>${esc(a.name)}</h3><div class="sub">${esc(a.sub)} · ${a.o.toLocaleString('he-IL')} הזמנות (${a.op}%) · ${a.rp}% מההכנסות</div></div></header>
+<div class="facts">${a.f.map(x=>`<div><b>${esc(x[0])}</b><small>${esc(x[1])}</small></div>`).join('')}</div>
+<ul>${a.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+<div class="reach"><strong>איך לפנות אליהם: </strong>${esc(a.r)}</div></article>`).join('');
+const hbars=(el,k,max,fmt)=>{const s=[...A].sort((x,y)=>y[k]-x[k]);document.getElementById(el).insertAdjacentHTML('beforeend',s.map(a=>`<div class="hb"><span>${esc(a.name.split(',')[0])}</span><div class="t"><span style="width:${100*a[k]/max}%;background:${a.c}"></span></div><b>${fmt(a[k])}</b></div>`).join(''));};
+hbars('cmpSame','same',100,v=>v+'%');
+hbars('cmpSearch','search',30,v=>v+'%');
+hbars('cmpMed','med',4000,v=>v.toLocaleString('he-IL'));
+const simple=(el,rows,c)=>document.getElementById(el).insertAdjacentHTML('beforeend',rows.map(([n,v,p])=>`<div class="hb"><span>${esc(n)}</span><div class="t"><span style="width:${p}%;background:${c}"></span></div><b>${p}%</b></div>`).join(''));
+simple('srcBars',[['ישיר / ללא מקור',115,68],['גוגל אורגני',44,26],['מטא ממומן',8,5],['אחר',3,2]],'var(--c1)');
+simple('regBars',[['מרכז ויו״ש',90,53],['דרום ועוטף',39,23],['צפון',29,17],['ירושלים והסביבה',12,7]],'var(--c3)');
+}
+</script>
+</body>
+</html>

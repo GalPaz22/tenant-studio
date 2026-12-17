@@ -1,0 +1,2154 @@
+{
+  "at": "2026-11-23T12:11:54.687Z",
+  "complete": true,
+  "queries": 35,
+  "method": "Original Magento server-rendered search HTML before any Semantix JavaScript runs; only explicit native zero-results messages with zero product cards qualify. A replay today is not historical behavior or causal proof.",
+  "results": [
+    {
+      "query": "g sh",
+      "checkedAt": "2026-11-23T12:11:32.425Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=g+sh",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=g+sh",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'g sh' | Rikushet",
+      "cards": 0,
+      "messages": [
+        "לא נמצאו תוצאות לחיפוש שלך :("
+      ],
+      "nativeZero": true,
+      "valid": true,
+      "products": []
+    },
+    {
+      "query": "בננה",
+      "checkedAt": "2026-11-23T12:11:32.445Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%91%D7%A0%D7%A0%D7%94",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%91%D7%A0%D7%A0%D7%94",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'בננה' | Rikushet",
+      "cards": 0,
+      "messages": [
+        "לא נמצאו תוצאות לחיפוש שלך :("
+      ],
+      "nativeZero": true,
+      "valid": true,
+      "products": []
+    },
+    {
+      "query": "ג'ק וולפסקין",
+      "checkedAt": "2026-11-23T12:11:32.628Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%92%27%D7%A7+%D7%95%D7%95%D7%9C%D7%A4%D7%A1%D7%A7%D7%99%D7%9F",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%92%27%D7%A7+%D7%95%D7%95%D7%9C%D7%A4%D7%A1%D7%A7%D7%99%D7%9F",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'גק וולפסקין' | Rikushet",
+      "cards": 25,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "ארנק | WANDERMOOD WALLET",
+          "url": "https://www.rikushet.co.il/10602400001"
+        },
+        {
+          "name": "תיק צד | ORGANIZER",
+          "url": "https://www.rikushet.co.il/jw8006752_082"
+        },
+        {
+          "name": "כובע מצחייה",
+          "url": "https://www.rikushet.co.il/jw5024721_051"
+        },
+        {
+          "name": "חגורה | MAGNETIC BELT",
+          "url": "https://www.rikushet.co.il/jw1912111_010"
+        },
+        {
+          "name": "חגורה | MAGNETIC BELT",
+          "url": "https://www.rikushet.co.il/jw1912111_001"
+        },
+        {
+          "name": "Mancora | בקבוק | 0.7 ליטר",
+          "url": "https://www.rikushet.co.il/jw8006931_071"
+        },
+        {
+          "name": "כובע | STRAP CAP",
+          "url": "https://www.rikushet.co.il/jw1910462_001"
+        },
+        {
+          "name": "כובע גרב | Stormlock Pompom Beanie",
+          "url": "https://www.rikushet.co.il/1905091_001"
+        },
+        {
+          "name": "כובע גרב | Stormlock Pompom Beanie",
+          "url": "https://www.rikushet.co.il/1905091_051"
+        },
+        {
+          "name": "כובע קיץ | SUN HAT",
+          "url": "https://www.rikushet.co.il/jw1903393_051"
+        },
+        {
+          "name": "כובע קיץ | SUN HAT",
+          "url": "https://www.rikushet.co.il/jw1903393_082"
+        },
+        {
+          "name": "כובע קיץ | VENT CAP",
+          "url": "https://www.rikushet.co.il/jwa64898_082"
+        },
+        {
+          "name": "תיק רחצה | KONYA WASCHSALON",
+          "url": "https://www.rikushet.co.il/jwa66080_051"
+        },
+        {
+          "name": "תיק רחצה | KONYA WASCHSALON",
+          "url": "https://www.rikushet.co.il/jwa66080_082"
+        },
+        {
+          "name": "חגורה | HIDDEN BELT",
+          "url": "https://www.rikushet.co.il/jw1912101_010"
+        },
+        {
+          "name": "חגורה | HIDDEN BELT",
+          "url": "https://www.rikushet.co.il/jw1912101_001"
+        },
+        {
+          "name": "חולצת טי | ESSENTIAL T M | גברים",
+          "url": "https://www.rikushet.co.il/jw1808382_503"
+        },
+        {
+          "name": "חולצת טי | ESSENTIAL T M | גברים",
+          "url": "https://www.rikushet.co.il/jw1808382_060"
+        },
+        {
+          "name": "טי שירט | Tech",
+          "url": "https://www.rikushet.co.il/jw1807122_070"
+        },
+        {
+          "name": "טי שירט | Tech",
+          "url": "https://www.rikushet.co.il/jw1807072_015"
+        },
+        {
+          "name": "חולצת טי TECH",
+          "url": "https://www.rikushet.co.il/jw1807071_010"
+        },
+        {
+          "name": "חולצת טי לנשים",
+          "url": "https://www.rikushet.co.il/jw1808162_051"
+        },
+        {
+          "name": "חולצת טי לנשים",
+          "url": "https://www.rikushet.co.il/jw1808162_060"
+        },
+        {
+          "name": "טי שירט | Tech",
+          "url": "https://www.rikushet.co.il/jw1807122_055"
+        }
+      ]
+    },
+    {
+      "query": "כפפות נורא פייס",
+      "checkedAt": "2026-11-23T12:11:32.673Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%9B%D7%A4%D7%A4%D7%95%D7%AA+%D7%A0%D7%95%D7%A8%D7%90+%D7%A4%D7%99%D7%99%D7%A1",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%9B%D7%A4%D7%A4%D7%95%D7%AA+%D7%A0%D7%95%D7%A8%D7%90+%D7%A4%D7%99%D7%99%D7%A1",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'כפפות נורא פייס' | Rikushet",
+      "cards": 0,
+      "messages": [
+        "לא נמצאו תוצאות לחיפוש שלך :("
+      ],
+      "nativeZero": true,
+      "valid": true,
+      "products": []
+    },
+    {
+      "query": "hydroflask",
+      "checkedAt": "2026-11-23T12:11:32.908Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=hydroflask",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=hydroflask",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'hydroflask' | Rikushet",
+      "cards": 19,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "בקבוק שתייה טרמי | 532 מ\"ל | פיה סטנדרטית עם ידית",
+          "url": "https://www.rikushet.co.il/vl10079_150"
+        },
+        {
+          "name": "בקבוק שתייה טרמי | 621 מ\"ל | פיה סטנדרטית עם ידית",
+          "url": "https://www.rikushet.co.il/vl10080_081"
+        },
+        {
+          "name": "בקבוק שתייה טרמי | 621 מ\"ל | פיה סטנדרטית עם ידית",
+          "url": "https://www.rikushet.co.il/vl10080_021"
+        },
+        {
+          "name": "בקבוק שתייה טרמי | 621 מ\"ל | פיה סטנדרטית עם ידית",
+          "url": "https://www.rikushet.co.il/vl10080_160"
+        },
+        {
+          "name": "בקבוק שתייה טרמי | 621 מ\"ל | פיה סטנדרטית עם ידית",
+          "url": "https://www.rikushet.co.il/vl10080_150"
+        },
+        {
+          "name": "בקבוק שתייה טרמי | 621 מ\"ל | פיה סטנדרטית עם ידית",
+          "url": "https://www.rikushet.co.il/vl10080_140"
+        },
+        {
+          "name": "בקבוק שתייה טרמי | 621 מ\"ל | פיה סטנדרטית עם ידית",
+          "url": "https://www.rikushet.co.il/vl10080_041"
+        },
+        {
+          "name": "בקבוק שתייה טרמי | 621 מ\"ל | פיה סטנדרטית עם ידית",
+          "url": "https://www.rikushet.co.il/vl10080_050"
+        },
+        {
+          "name": "בקבוק שתייה טרמי | 621 מ\"ל | פיה סטנדרטית עם ידית",
+          "url": "https://www.rikushet.co.il/vl10080_040"
+        },
+        {
+          "name": "בקבוק שתייה תרמי | 612 מ\"ל | פיה נפתחת",
+          "url": "https://www.rikushet.co.il/vl10103_031"
+        },
+        {
+          "name": "בקבוק שתייה תרמי | 612 מ\"ל | פיה נפתחת",
+          "url": "https://www.rikushet.co.il/vl10103_082"
+        },
+        {
+          "name": "בקבוק שתייה טרמי | 709 מ\"ל | פיה סטנדרטית עם ידית",
+          "url": "https://www.rikushet.co.il/vl10104_060"
+        },
+        {
+          "name": "בקבוק שתייה טרמי | 709 מ\"ל | פיה סטנדרטית עם ידית",
+          "url": "https://www.rikushet.co.il/vl10104_040"
+        },
+        {
+          "name": "בקבוק שתייה טרמי | 709 מ\"ל | פיה סטנדרטית עם ידית",
+          "url": "https://www.rikushet.co.il/vl10104_150"
+        },
+        {
+          "name": "בקבוק שתייה טרמי | 709 מ\"ל | פיה סטנדרטית עם ידית",
+          "url": "https://www.rikushet.co.il/vl10104_132"
+        },
+        {
+          "name": "בקבוק שתייה תרמי | 946 מ\"ל | פיה רחבה",
+          "url": "https://www.rikushet.co.il/vl10062_151"
+        },
+        {
+          "name": "בקבוק שתייה תרמי | 946 מ\"ל | פיה רחבה",
+          "url": "https://www.rikushet.co.il/vl10062_060"
+        },
+        {
+          "name": "בקבוק שתייה תרמי | 946 מ\"ל | פיה רחבה",
+          "url": "https://www.rikushet.co.il/vl10062_040"
+        }
+      ]
+    },
+    {
+      "query": "מעיל גשם לגברים",
+      "checkedAt": "2026-11-23T12:11:32.919Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%9E%D7%A2%D7%99%D7%9C+%D7%92%D7%A9%D7%9D+%D7%9C%D7%92%D7%91%D7%A8%D7%99%D7%9D",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%9E%D7%A2%D7%99%D7%9C+%D7%92%D7%A9%D7%9D+%D7%9C%D7%92%D7%91%D7%A8%D7%99%D7%9D",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'מעיל גשם לגברים' | Rikushet",
+      "cards": 2,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "מעיל גשם לגברים | Resolve Insulated",
+          "url": "https://www.rikushet.co.il/vf11184_001"
+        }
+      ]
+    },
+    {
+      "query": "תרמי",
+      "checkedAt": "2026-11-23T12:11:33.100Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%AA%D7%A8%D7%9E%D7%99",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%AA%D7%A8%D7%9E%D7%99",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'תרמי' | Rikushet",
+      "cards": 25,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "תיק צידנית | לוגו מודפס | לעבודה וטיולים",
+          "url": "https://www.rikushet.co.il/ds10041_503"
+        },
+        {
+          "name": "תיק צידנית | לוגו מודפס | לעבודה וטיולים",
+          "url": "https://www.rikushet.co.il/ds10041_001"
+        },
+        {
+          "name": "צידנית רכה | 3.5 ליטר",
+          "url": "https://www.rikushet.co.il/kg1207_001"
+        },
+        {
+          "name": "גרב קומנדו | תרמולייט",
+          "url": "https://www.rikushet.co.il/nm1639_010"
+        },
+        {
+          "name": "מכנס תרמי ספורטיבי | מנדף זיעה",
+          "url": "https://www.rikushet.co.il/a1509p_001"
+        },
+        {
+          "name": "צידנית 12 ליטר | תחתית קשיחה | לשטח",
+          "url": "https://www.rikushet.co.il/17208100001"
+        },
+        {
+          "name": "מכנס תרמי PYRENEES | נשים",
+          "url": "https://www.rikushet.co.il/nm14_001"
+        },
+        {
+          "name": "מכנס תרמי גברים | ACTION PYRENEES",
+          "url": "https://www.rikushet.co.il/nm13_001"
+        },
+        {
+          "name": "צידנית 26 ליטר | תחתית קשיחה | לפיקניק",
+          "url": "https://www.rikushet.co.il/17208100002"
+        },
+        {
+          "name": "מכנס תרמי | X-WARM",
+          "url": "https://www.rikushet.co.il/kg20712_001"
+        },
+        {
+          "name": "כובע נשים | Medley Knit Beanie W",
+          "url": "https://www.rikushet.co.il/jwa65237_051"
+        },
+        {
+          "name": "צידנית 40 ליטר | תחתית קשיחה | לקמפינג",
+          "url": "https://www.rikushet.co.il/17208100003"
+        },
+        {
+          "name": "מכנס תרמי | OLIMPUS",
+          "url": "https://www.rikushet.co.il/ds03_001"
+        },
+        {
+          "name": "חולצה תרמית Olympus | יוניסקס",
+          "url": "https://www.rikushet.co.il/ds02_060"
+        },
+        {
+          "name": "חולצה תרמית Olympus | יוניסקס",
+          "url": "https://www.rikushet.co.il/ds02_041"
+        },
+        {
+          "name": "חולצה תרמית Olympus | יוניסקס",
+          "url": "https://www.rikushet.co.il/ds02_001"
+        },
+        {
+          "name": "חולצה תרמית | יונסיקס | SILVER IONS",
+          "url": "https://www.rikushet.co.il/nm10461_060"
+        },
+        {
+          "name": "חולצה תרמית | יונסיקס | SILVER IONS",
+          "url": "https://www.rikushet.co.il/nm10461_041"
+        },
+        {
+          "name": "חולצה תרמית | יונסיקס | SILVER IONS",
+          "url": "https://www.rikushet.co.il/nm10461_001"
+        },
+        {
+          "name": "מכנס תרמי | יונסיקס | SILVER IONS",
+          "url": "https://www.rikushet.co.il/nm10460_001"
+        },
+        {
+          "name": "חולצה תרמית יוניסקס | Snowy Olympus",
+          "url": "https://www.rikushet.co.il/ds023_041"
+        },
+        {
+          "name": "מכנס תרמי גברים | SEAMLESS BASE LAYER",
+          "url": "https://www.rikushet.co.il/nm10007_001"
+        },
+        {
+          "name": "מכנס תרמי גברים | DS PRO",
+          "url": "https://www.rikushet.co.il/nm1699_001"
+        },
+        {
+          "name": "בקבוק תרמי | Otentik Flow",
+          "url": "https://www.rikushet.co.il/ot10016_055"
+        }
+      ]
+    },
+    {
+      "query": "טבע נאות שחר נשים",
+      "checkedAt": "2026-11-23T12:11:33.126Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%98%D7%91%D7%A2+%D7%A0%D7%90%D7%95%D7%AA+%D7%A9%D7%97%D7%A8+%D7%A0%D7%A9%D7%99%D7%9D",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%98%D7%91%D7%A2+%D7%A0%D7%90%D7%95%D7%AA+%D7%A9%D7%97%D7%A8+%D7%A0%D7%A9%D7%99%D7%9D",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'טבע נאות שחר נשים' | Rikushet",
+      "cards": 11,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/tn28_001"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/tn28_084"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/tn28_012"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/tn04_801"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/tn04_802"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/tn28_040"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/tn28_030"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/tn28_054"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/tn28_071"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/tn28_010"
+        }
+      ]
+    },
+    {
+      "query": "גרביים מצמר מרינו",
+      "checkedAt": "2026-11-23T12:11:33.238Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%92%D7%A8%D7%91%D7%99%D7%99%D7%9D+%D7%9E%D7%A6%D7%9E%D7%A8+%D7%9E%D7%A8%D7%99%D7%A0%D7%95",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%92%D7%A8%D7%91%D7%99%D7%99%D7%9D+%D7%9E%D7%A6%D7%9E%D7%A8+%D7%9E%D7%A8%D7%99%D7%A0%D7%95",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'גרביים מצמר מרינו' | Rikushet",
+      "cards": 2,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "גרב ULTRA PRO",
+          "url": "https://www.rikushet.co.il/nm30_010"
+        }
+      ]
+    },
+    {
+      "query": "חולצות",
+      "checkedAt": "2026-11-23T12:11:33.403Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%97%D7%95%D7%9C%D7%A6%D7%95%D7%AA",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%97%D7%95%D7%9C%D7%A6%D7%95%D7%AA",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'חולצות' | Rikushet",
+      "cards": 21,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "מארז 2 חולצות כותנה | לצבא | נשים |V",
+          "url": "https://www.rikushet.co.il/km02_041"
+        },
+        {
+          "name": "מארז 2 חולצות כותנה | לצבא | נשים |V",
+          "url": "https://www.rikushet.co.il/km02_060"
+        },
+        {
+          "name": "מארז 2 חולצות כותנה | לצבא | נשים",
+          "url": "https://www.rikushet.co.il/nm10024_060"
+        },
+        {
+          "name": "מארז 2 חולצות כותנה | לצבא | נשים",
+          "url": "https://www.rikushet.co.il/nm10024_041"
+        },
+        {
+          "name": "מארז 2 חולצות כותנה | לצבא | גברים",
+          "url": "https://www.rikushet.co.il/1803002_001"
+        },
+        {
+          "name": "מארז 2 חולצות כותנה | לצבא | גברים",
+          "url": "https://www.rikushet.co.il/1803002_060"
+        },
+        {
+          "name": "מארז 2 חולצות כותנה | לצבא | גברים",
+          "url": "https://www.rikushet.co.il/1803002_041"
+        },
+        {
+          "name": "מארז 2 חולצות מנדפות | לצבא | יוניסקס",
+          "url": "https://www.rikushet.co.il/nm10328_041"
+        },
+        {
+          "name": "מארז 2 חולצות מנדפות | לצבא | יוניסקס",
+          "url": "https://www.rikushet.co.il/nm10328_060"
+        },
+        {
+          "name": "מארז 2 חולצות מנדפות | לצבא | יוניסקס",
+          "url": "https://www.rikushet.co.il/nm10328_001"
+        },
+        {
+          "name": "T - shirt מנדפת",
+          "url": "https://www.rikushet.co.il/nm22164228_050"
+        },
+        {
+          "name": "T - shirt",
+          "url": "https://www.rikushet.co.il/nm22164227_010"
+        },
+        {
+          "name": "T - shirt מנדפת",
+          "url": "https://www.rikushet.co.il/nm22164226_043"
+        },
+        {
+          "name": "T - shirt",
+          "url": "https://www.rikushet.co.il/nm22164225_001"
+        },
+        {
+          "name": "T - shirt",
+          "url": "https://www.rikushet.co.il/nm22164224_010"
+        },
+        {
+          "name": "T - shirt",
+          "url": "https://www.rikushet.co.il/nm22164223_060"
+        },
+        {
+          "name": "T - shirt ארוך",
+          "url": "https://www.rikushet.co.il/nm10374_001"
+        },
+        {
+          "name": "T - shirt",
+          "url": "https://www.rikushet.co.il/nm10370_050"
+        },
+        {
+          "name": "חולצה תרמית | EASY WARM | יוניסקס",
+          "url": "https://www.rikushet.co.il/1774700_041"
+        },
+        {
+          "name": "חולצה תרמית | EASY WARM | יוניסקס",
+          "url": "https://www.rikushet.co.il/1774700_001"
+        }
+      ]
+    },
+    {
+      "query": "תרמיל",
+      "checkedAt": "2026-11-23T12:11:33.561Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%AA%D7%A8%D7%9E%D7%99%D7%9C",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%AA%D7%A8%D7%9E%D7%99%D7%9C",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'תרמיל' | Rikushet",
+      "cards": 25,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "כיסוי תרמיל M",
+          "url": "https://www.rikushet.co.il/10715700005"
+        },
+        {
+          "name": "כיסוי תרמיל | L",
+          "url": "https://www.rikushet.co.il/10715700006"
+        },
+        {
+          "name": "שק שינה ימין | GN MUMMY light",
+          "url": "https://www.rikushet.co.il/12114100009"
+        },
+        {
+          "name": "שק שינה שמאל 5 מעלות | GN MUMMY light",
+          "url": "https://www.rikushet.co.il/12114100008"
+        },
+        {
+          "name": "שק שינה 12 מעלות | DRAGONFLY MICRO",
+          "url": "https://www.rikushet.co.il/12115200011"
+        },
+        {
+          "name": "תרמיל טקטי | ASSAULT 3L מערכת נשיאת עם כתפיות מים",
+          "url": "https://www.rikushet.co.il/18708300099"
+        },
+        {
+          "name": "תרמיל קל-גב | 45 ליטר",
+          "url": "https://www.rikushet.co.il/1801114_050"
+        },
+        {
+          "name": "שק שינה מעלות נוחות ’0’ צלסיוס | MUMMY 180 | שמאל",
+          "url": "https://www.rikushet.co.il/12014100003"
+        },
+        {
+          "name": "שק שינה | שמאל |DS VORAS",
+          "url": "https://www.rikushet.co.il/12158800015"
+        },
+        {
+          "name": "תרמיל חיילים 60 ליטר",
+          "url": "https://www.rikushet.co.il/10501800044"
+        },
+        {
+          "name": "תרמיל קל-גב | 90 ליטר",
+          "url": "https://www.rikushet.co.il/10510801501"
+        },
+        {
+          "name": "תרמיל CHAMBERLIM II 32",
+          "url": "https://www.rikushet.co.il/gn1550_050"
+        },
+        {
+          "name": "תרמיל גב |80 ליטר| Outdoor Revolution",
+          "url": "https://www.rikushet.co.il/10510801725"
+        },
+        {
+          "name": "תיק לצבא - 75 ליטר EFOD NIMROD",
+          "url": "https://www.rikushet.co.il/10501800038"
+        },
+        {
+          "name": "תיק צבא וטיולים | 80 ליטר | TRACKER",
+          "url": "https://www.rikushet.co.il/1801091_001"
+        },
+        {
+          "name": "תיק צבא וטיולים | 80 ליטר | TRACKER",
+          "url": "https://www.rikushet.co.il/1801091_050"
+        },
+        {
+          "name": "תיק צבא וטיולים | 80 ליטר | TRACKER",
+          "url": "https://www.rikushet.co.il/1801091_020"
+        },
+        {
+          "name": "תרמיל לחיילים | 85 ליטר",
+          "url": "https://www.rikushet.co.il/10501800058"
+        },
+        {
+          "name": "תרמיל טרקים | Terra 65 | 65 ליטר",
+          "url": "https://www.rikushet.co.il/vf11207_015"
+        },
+        {
+          "name": "תרמיל גב | Osprey | Escapist 25",
+          "url": "https://www.rikushet.co.il/ch10052_050"
+        },
+        {
+          "name": "תרמיל גב | Osprey | Farpoint 40",
+          "url": "https://www.rikushet.co.il/ch10015_001"
+        },
+        {
+          "name": "תרמיל טקטי | Base Pack Top Load 30 IRR תרמיל",
+          "url": "https://www.rikushet.co.il/18708300023"
+        },
+        {
+          "name": "תרמיל גב | Osprey | Kestrel 38",
+          "url": "https://www.rikushet.co.il/ch10047_001"
+        },
+        {
+          "name": "תרמיל גב | Osprey | Sirrus 44 | נשים",
+          "url": "https://www.rikushet.co.il/ch10023_010"
+        }
+      ]
+    },
+    {
+      "query": "דרייפיט",
+      "checkedAt": "2026-11-23T12:11:33.697Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%93%D7%A8%D7%99%D7%99%D7%A4%D7%99%D7%98",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%93%D7%A8%D7%99%D7%99%D7%A4%D7%99%D7%98",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'דרייפיט' | Rikushet",
+      "cards": 11,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "מארז 2 חולצות מנדפות | לצבא | יוניסקס",
+          "url": "https://www.rikushet.co.il/nm10328_041"
+        },
+        {
+          "name": "מארז 2 חולצות מנדפות | לצבא | יוניסקס",
+          "url": "https://www.rikushet.co.il/nm10328_060"
+        },
+        {
+          "name": "מארז 2 חולצות מנדפות | לצבא | יוניסקס",
+          "url": "https://www.rikushet.co.il/nm10328_001"
+        },
+        {
+          "name": "חולצה דרייפיט",
+          "url": "https://www.rikushet.co.il/nm10352_050"
+        },
+        {
+          "name": "חולצה דרייפיט",
+          "url": "https://www.rikushet.co.il/nm10352_010"
+        },
+        {
+          "name": "חולצה דרייפיט",
+          "url": "https://www.rikushet.co.il/nm10352_041"
+        },
+        {
+          "name": "חולצה פולו דרייפיט",
+          "url": "https://www.rikushet.co.il/nm10351_050"
+        },
+        {
+          "name": "חולצה פולו דרייפיט",
+          "url": "https://www.rikushet.co.il/nm10351_013"
+        },
+        {
+          "name": "חולצה פולו דרייפיט",
+          "url": "https://www.rikushet.co.il/nm10351_010"
+        },
+        {
+          "name": "חולצה פולו דרייפיט",
+          "url": "https://www.rikushet.co.il/nm10351_060"
+        }
+      ]
+    },
+    {
+      "query": "the north face",
+      "checkedAt": "2026-11-23T12:11:33.962Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=the+north+face",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=the+north+face",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'the north face' | Rikushet",
+      "cards": 25,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "Men’s Evolution Simple Dome Regular Short-Sleeve Tee | גברים | חולצת T",
+          "url": "https://www.rikushet.co.il/vf11461_001"
+        },
+        {
+          "name": "כובע גרב דו-צדדי | Reversible Highline Beanie",
+          "url": "https://www.rikushet.co.il/vfta7wla_001"
+        },
+        {
+          "name": "Men’s Box NSE Celebration Regular Short-Sleeve Tee | גברים | חולצת T",
+          "url": "https://www.rikushet.co.il/vf11471_001"
+        },
+        {
+          "name": "Men’s Vertical Regular Short-Sleeve Tee | גברים | חולצת T גרפית",
+          "url": "https://www.rikushet.co.il/vf11470_001"
+        },
+        {
+          "name": "Men’s Monte Regular Short-Sleeve Tee Graphic | גברים | חולצת T גרפית",
+          "url": "https://www.rikushet.co.il/vf11464_001"
+        },
+        {
+          "name": "חולצת טי קצרה | Simple Dome | נשים",
+          "url": "https://www.rikushet.co.il/vf11229_060"
+        },
+        {
+          "name": "חולצת טי קצרה | Simple Dome | נשים",
+          "url": "https://www.rikushet.co.il/vf11229_001"
+        },
+        {
+          "name": "חולצת טי לנשים | S/S Simple Dome Slim Tee",
+          "url": "https://www.rikushet.co.il/vf11273_050"
+        },
+        {
+          "name": "חולצת טי קצרה | Simple Dome | גברים",
+          "url": "https://www.rikushet.co.il/vf11182_010"
+        },
+        {
+          "name": "חולצת טי קצרה | Simple Dome | גברים",
+          "url": "https://www.rikushet.co.il/vf11182_060"
+        },
+        {
+          "name": "Men’s TNF Essential Simple Dome Oversized Short-Sleeve Tee | גברים | חולצת T",
+          "url": "https://www.rikushet.co.il/vf11462_001"
+        },
+        {
+          "name": "כובע גרב בסריג צמות | Oh-Mega Beanie | נשים",
+          "url": "https://www.rikushet.co.il/vf11361_001"
+        },
+        {
+          "name": "כובע גרב בסריג צמות | Oh-Mega Beanie | נשים",
+          "url": "https://www.rikushet.co.il/vf11361_060"
+        },
+        {
+          "name": "Men’s Icon Celebration Regular Short-Sleeve Tee | גברים | חולצת T גרפית",
+          "url": "https://www.rikushet.co.il/vf11466_060"
+        },
+        {
+          "name": "חולצת טי קצרה | Cropped | נשים",
+          "url": "https://www.rikushet.co.il/vf11323_054"
+        },
+        {
+          "name": "חולצת טי לנשים | Flex Short Sleeve",
+          "url": "https://www.rikushet.co.il/vf11302_015"
+        },
+        {
+          "name": "חולצת טי קצרה | Cropped | נשים",
+          "url": "https://www.rikushet.co.il/vf11324_001"
+        },
+        {
+          "name": "חולצת טי קצרה | Cropped | נשים",
+          "url": "https://www.rikushet.co.il/vf11324_060"
+        },
+        {
+          "name": "חם צוואר | WindWall™ Gaiter",
+          "url": "https://www.rikushet.co.il/24504902303"
+        },
+        {
+          "name": "תיק צד אלכסוני | Jester Crossbody | 2.3 ליטר",
+          "url": "https://www.rikushet.co.il/vf11254_050"
+        },
+        {
+          "name": "בלאקלווה | Base Balaclava",
+          "url": "https://www.rikushet.co.il/vf11212_001"
+        },
+        {
+          "name": "חולצת טי קצרה | Outdoor Graphic | גברים",
+          "url": "https://www.rikushet.co.il/vf11309_060"
+        },
+        {
+          "name": "חולצת טי קצרה | Outdoor Graphic | גברים",
+          "url": "https://www.rikushet.co.il/vf11309_001"
+        },
+        {
+          "name": "חולצת טי קצרה | Box NSE | גברים",
+          "url": "https://www.rikushet.co.il/vf11329_001"
+        }
+      ]
+    },
+    {
+      "query": "columbia",
+      "checkedAt": "2026-11-23T12:11:34.121Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=columbia",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=columbia",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'columbia' | Rikushet",
+      "cards": 25,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "כובע גרב | Bugaboo Beanie | יוניסקס",
+          "url": "https://www.rikushet.co.il/sy10016_997"
+        },
+        {
+          "name": "כובע גרב | Bugaboo Beanie | יוניסקס",
+          "url": "https://www.rikushet.co.il/sy10016_010"
+        },
+        {
+          "name": "כובע גרב | Bugaboo Beanie | יוניסקס",
+          "url": "https://www.rikushet.co.il/24554401191"
+        },
+        {
+          "name": "כובע פליס | Fast Trek II Beanie | יוניסקס",
+          "url": "https://www.rikushet.co.il/sy10021_082"
+        },
+        {
+          "name": "Silver Ridge IV Ball Cap | יוניסקס | כובע מצחייה",
+          "url": "https://www.rikushet.co.il/sy10052_071"
+        },
+        {
+          "name": "חולצת טי | CSC BASIC LOGO TEE | גברים",
+          "url": "https://www.rikushet.co.il/sy10043_060"
+        },
+        {
+          "name": "חולצת טי | CSC BASIC LOGO TEE | גברים",
+          "url": "https://www.rikushet.co.il/sy10043_001"
+        },
+        {
+          "name": "Columbia Hike Crew Short Sleeve Shirt | גברים | חולצת טיולים",
+          "url": "https://www.rikushet.co.il/sy10042_503"
+        },
+        {
+          "name": "כובע גרב | Columbia Heat III | Omni-Heat Infinity",
+          "url": "https://www.rikushet.co.il/sy10054_084"
+        },
+        {
+          "name": "כובע גרב | Columbia Heat III | Omni-Heat Infinity",
+          "url": "https://www.rikushet.co.il/sy10054_082"
+        },
+        {
+          "name": "Great Smoky Garden Hip Bag | יוניסקס | פאוצ’",
+          "url": "https://www.rikushet.co.il/sy10083_080"
+        },
+        {
+          "name": "Zigzag II Side Bag | יוניסקס | תיק צד",
+          "url": "https://www.rikushet.co.il/10354400061"
+        },
+        {
+          "name": "כובע גרב | Columbia Heat III | Omni-Heat Infinity",
+          "url": "https://www.rikushet.co.il/sy10054_013"
+        },
+        {
+          "name": "כובע גרב | Columbia Heat III | Omni-Heat Infinity",
+          "url": "https://www.rikushet.co.il/sy10054_001"
+        },
+        {
+          "name": "טי שירט | קולומביה | M Rapid Ridge Graphic T",
+          "url": "https://www.rikushet.co.il/sy10010_001"
+        },
+        {
+          "name": "כובע סרוג | Agate Pass Cable Knit Beanie | נשים",
+          "url": "https://www.rikushet.co.il/sy10013_080"
+        },
+        {
+          "name": "Columbia Hike 110 Snap Back Cap | יוניסקס | כובע",
+          "url": "https://www.rikushet.co.il/sy10003_040"
+        },
+        {
+          "name": "כפפות ליינר | Omni-Heat Touch Gloves Liner | יוניסקס",
+          "url": "https://www.rikushet.co.il/sy10031_001"
+        },
+        {
+          "name": "כובע גרב לנשים | Agate Pass II",
+          "url": "https://www.rikushet.co.il/sy10088_012"
+        },
+        {
+          "name": "כובע גרב לנשים | Agate Pass II",
+          "url": "https://www.rikushet.co.il/sy10088_013"
+        },
+        {
+          "name": "כובע גרב לנשים | Agate Pass II",
+          "url": "https://www.rikushet.co.il/sy10088_060"
+        },
+        {
+          "name": "כובע גרב לנשים | Agate Pass II",
+          "url": "https://www.rikushet.co.il/sy10088_001"
+        },
+        {
+          "name": "כפפות פנימיות | Omni-Heat Touch II",
+          "url": "https://www.rikushet.co.il/sy10095_001"
+        },
+        {
+          "name": "באלקלה/כיסוי ראש-צוואר | Titanium Balaclava | יוניסקס",
+          "url": "https://www.rikushet.co.il/24554401168"
+        }
+      ]
+    },
+    {
+      "query": "גרביים",
+      "checkedAt": "2026-11-23T12:12:16.130Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%92%D7%A8%D7%91%D7%99%D7%99%D7%9D",
+      "finalUrl": "https://www.rikushet.co.il/%D7%97%D7%99%D7%99%D7%9C%D7%99%D7%9D/%D7%97%D7%99%D7%99%D7%9C/%D7%92%D7%A8%D7%91%D7%99%D7%99%D7%9D",
+      "status": 200,
+      "title": "גרביים - חייל - חיילים | Rikushet",
+      "cards": 0,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": false,
+      "products": [],
+      "previousChecks": [
+        {
+          "query": "גרביים",
+          "checkedAt": "2026-11-23T12:11:34.130Z",
+          "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%92%D7%A8%D7%91%D7%99%D7%99%D7%9D",
+          "finalUrl": "https://www.rikushet.co.il/%D7%97%D7%99%D7%99%D7%9C%D7%99%D7%9D/%D7%97%D7%99%D7%99%D7%9C/%D7%92%D7%A8%D7%91%D7%99%D7%99%D7%9D",
+          "status": 200,
+          "title": "גרביים - חייל - חיילים | Rikushet",
+          "cards": 0,
+          "messages": [
+            "לא נמצאו מוצרים"
+          ],
+          "nativeZero": false,
+          "valid": false,
+          "products": []
+        }
+      ]
+    },
+    {
+      "query": "הוקה",
+      "checkedAt": "2026-11-23T12:11:34.262Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%94%D7%95%D7%A7%D7%94",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%94%D7%95%D7%A7%D7%94",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'הוקה' | Rikushet",
+      "cards": 0,
+      "messages": [
+        "לא נמצאו תוצאות לחיפוש שלך :("
+      ],
+      "nativeZero": true,
+      "valid": true,
+      "products": []
+    },
+    {
+      "query": "משחת נעליים",
+      "checkedAt": "2026-11-23T12:11:34.280Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%9E%D7%A9%D7%97%D7%AA+%D7%A0%D7%A2%D7%9C%D7%99%D7%99%D7%9D",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%9E%D7%A9%D7%97%D7%AA+%D7%A0%D7%A2%D7%9C%D7%99%D7%99%D7%9D",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'משחת נעליים' | Rikushet",
+      "cards": 8,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "משחת נעליים | שחורה קטנה",
+          "url": "https://www.rikushet.co.il/19715700005"
+        },
+        {
+          "name": "משחת נעליים חומה | 50 מל + ספוג",
+          "url": "https://www.rikushet.co.il/19715700010"
+        },
+        {
+          "name": "משחת נעליים שחורה | 50 מל + ספוג",
+          "url": "https://www.rikushet.co.il/19715700009"
+        },
+        {
+          "name": "משחת נעליים נוזלית | חום",
+          "url": "https://www.rikushet.co.il/t142_080"
+        },
+        {
+          "name": "משחת נעליים חומה | 100 מ\"ל",
+          "url": "https://www.rikushet.co.il/19715700016"
+        },
+        {
+          "name": "משחת נעליים | 100 מ\"ל",
+          "url": "https://www.rikushet.co.il/19715700015"
+        },
+        {
+          "name": "משחת נעליים | חום | 75מ\"ל",
+          "url": "https://www.rikushet.co.il/19000900003"
+        }
+      ]
+    },
+    {
+      "query": "תחתונים",
+      "checkedAt": "2026-11-23T12:11:34.387Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%AA%D7%97%D7%AA%D7%95%D7%A0%D7%99%D7%9D",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%AA%D7%97%D7%AA%D7%95%D7%A0%D7%99%D7%9D",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'תחתונים' | Rikushet",
+      "cards": 0,
+      "messages": [
+        "לא נמצאו תוצאות לחיפוש שלך :("
+      ],
+      "nativeZero": true,
+      "valid": true,
+      "products": []
+    },
+    {
+      "query": "שק כביסנ",
+      "checkedAt": "2026-11-23T12:11:34.405Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%A9%D7%A7+%D7%9B%D7%91%D7%99%D7%A1%D7%A0",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%A9%D7%A7+%D7%9B%D7%91%D7%99%D7%A1%D7%A0",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'שק כביסנ' | Rikushet",
+      "cards": 0,
+      "messages": [
+        "לא נמצאו תוצאות לחיפוש שלך :("
+      ],
+      "nativeZero": true,
+      "valid": true,
+      "products": []
+    },
+    {
+      "query": "מעיל מיקרו פליז",
+      "checkedAt": "2026-11-23T12:11:34.517Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%9E%D7%A2%D7%99%D7%9C+%D7%9E%D7%99%D7%A7%D7%A8%D7%95+%D7%A4%D7%9C%D7%99%D7%96",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%9E%D7%A2%D7%99%D7%9C+%D7%9E%D7%99%D7%A7%D7%A8%D7%95+%D7%A4%D7%9C%D7%99%D7%96",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'מעיל מיקרו פליז' | Rikushet",
+      "cards": 7,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "מעיל מיקרו פליז לנשים | Fast Trek II",
+          "url": "https://www.rikushet.co.il/nm10416_071"
+        },
+        {
+          "name": "מעיל מיקרו פליז ברוכסן מלא | Fast Trek II | גברים",
+          "url": "https://www.rikushet.co.il/nm10415_115"
+        },
+        {
+          "name": "מעיל מיקרו פליז לנשים | Fast Trek II",
+          "url": "https://www.rikushet.co.il/nm10416_060"
+        },
+        {
+          "name": "מעיל מיקרו פליז ברוכסן מלא | Fast Trek II | גברים",
+          "url": "https://www.rikushet.co.il/nm10415_503"
+        },
+        {
+          "name": "מעיל מיקרו פליז לנשים | Fast Trek II",
+          "url": "https://www.rikushet.co.il/nm10416_001"
+        },
+        {
+          "name": "מעיל מיקרו פליז ברוכסן מלא | Fast Trek II | גברים",
+          "url": "https://www.rikushet.co.il/nm10415_001"
+        }
+      ]
+    },
+    {
+      "query": "בלנדסטון",
+      "checkedAt": "2026-11-23T12:11:34.541Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%91%D7%9C%D7%A0%D7%93%D7%A1%D7%98%D7%95%D7%9F",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%91%D7%9C%D7%A0%D7%93%D7%A1%D7%98%D7%95%D7%9F",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'בלנדסטון' | Rikushet",
+      "cards": 11,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "מגף עבודה | דגם 510 | שחור | נשים",
+          "url": "https://www.rikushet.co.il/21510_001"
+        },
+        {
+          "name": "מגף עבודה | דגם 510 | שחור | גברים",
+          "url": "https://www.rikushet.co.il/20510_001"
+        },
+        {
+          "name": "מגף עבודה | דגם 562 | קרייסי הורס | נשים",
+          "url": "https://www.rikushet.co.il/21562_080"
+        },
+        {
+          "name": "מגף עבודה | דגם 562 | קרייסי הורס | גברים",
+          "url": "https://www.rikushet.co.il/20562_080"
+        },
+        {
+          "name": "מגף עבודה | דגם 587 | שחור רסטיק | נשים",
+          "url": "https://www.rikushet.co.il/21587_001"
+        },
+        {
+          "name": "מגף עבודה | דגם 587 | שחור רסטיק | גברים",
+          "url": "https://www.rikushet.co.il/20587_001"
+        },
+        {
+          "name": "מגף עבודה | דגם 585 | חום רסטיק | נשים",
+          "url": "https://www.rikushet.co.il/21585_080"
+        },
+        {
+          "name": "מגף עבודה | דגם 561 | חום בהיר | נשים",
+          "url": "https://www.rikushet.co.il/21561_080"
+        },
+        {
+          "name": "מגף עבודה | דגם 561 | חום בהיר | גברים",
+          "url": "https://www.rikushet.co.il/20561_080"
+        },
+        {
+          "name": "מגף עבודה | דגם 585 | חום רסטיק | גברים",
+          "url": "https://www.rikushet.co.il/20585_080"
+        }
+      ]
+    },
+    {
+      "query": "טבע",
+      "checkedAt": "2026-11-23T12:11:34.673Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%98%D7%91%D7%A2",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%98%D7%91%D7%A2",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'טבע' | Rikushet",
+      "cards": 25,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "נעלי רשת ים",
+          "url": "https://www.rikushet.co.il/tn23_059"
+        },
+        {
+          "name": "טבע נאות | נועם | נערים",
+          "url": "https://www.rikushet.co.il/tn17_050"
+        },
+        {
+          "name": "טבע נאות | נועם | נערים",
+          "url": "https://www.rikushet.co.il/tn17_010"
+        },
+        {
+          "name": "חולצה קצרה | TRAILBLAZER T M | גברים",
+          "url": "https://www.rikushet.co.il/jwa63857_060"
+        },
+        {
+          "name": "חולצה קצרה | TRAILBLAZER T M | גברים",
+          "url": "https://www.rikushet.co.il/jwa63857_080"
+        },
+        {
+          "name": "טבע נאות | EVA שחר | יוניסקס",
+          "url": "https://www.rikushet.co.il/tn32_041"
+        },
+        {
+          "name": "טבע נאות | EVA שחר | יוניסקס",
+          "url": "https://www.rikushet.co.il/tn32_054"
+        },
+        {
+          "name": "טבע נאות | EVA שחר | יוניסקס",
+          "url": "https://www.rikushet.co.il/tn32_031"
+        },
+        {
+          "name": "משקפת שדה | Bushnell PowerView 10×25",
+          "url": "https://www.rikushet.co.il/18105300115"
+        },
+        {
+          "name": "טבע נאות | אביב | נשים",
+          "url": "https://www.rikushet.co.il/tn09_001"
+        },
+        {
+          "name": "טבע נאות | עומר | נשים",
+          "url": "https://www.rikushet.co.il/tn29_080"
+        },
+        {
+          "name": "טבע נאות | שחר | גברים",
+          "url": "https://www.rikushet.co.il/tn30_001"
+        },
+        {
+          "name": "טבע נאות | שחר | גברים",
+          "url": "https://www.rikushet.co.il/tn30_084"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/tn28_001"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/tn28_084"
+        },
+        {
+          "name": "טבע נאות | שחר ויגן | נשים",
+          "url": "https://www.rikushet.co.il/tn31_054"
+        },
+        {
+          "name": "טבע נאות | שחר ויגן | נשים",
+          "url": "https://www.rikushet.co.il/tn31_s21"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/tn28_012"
+        },
+        {
+          "name": "טבע נאות | שחר | גברים",
+          "url": "https://www.rikushet.co.il/tn07_801"
+        },
+        {
+          "name": "טבע נאות | שחר | גברים",
+          "url": "https://www.rikushet.co.il/tn07_802"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/tn04_801"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/tn04_802"
+        },
+        {
+          "name": "טבע נאות | עומר | נשים",
+          "url": "https://www.rikushet.co.il/tn29_011"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/tn28_040"
+        }
+      ]
+    },
+    {
+      "query": "cooper",
+      "checkedAt": "2026-11-23T12:11:34.696Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=cooper",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=cooper",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'cooper' | Rikushet",
+      "cards": 3,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "מעיל סופטשל | COOPER | יוניסקס",
+          "url": "https://www.rikushet.co.il/ds10246_041"
+        },
+        {
+          "name": "מעיל סופטשל | COOPER | יוניסקס",
+          "url": "https://www.rikushet.co.il/ds10246_001"
+        }
+      ]
+    },
+    {
+      "query": "אבן אש",
+      "checkedAt": "2026-11-23T12:11:36.520Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%90%D7%91%D7%9F+%D7%90%D7%A9",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%90%D7%91%D7%9F+%D7%90%D7%A9",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'אבן אש' | Rikushet",
+      "cards": 2,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "אבן אש CACTUS קקטוס",
+          "url": "https://www.rikushet.co.il/15615700001"
+        }
+      ]
+    },
+    {
+      "query": "limestone",
+      "checkedAt": "2026-11-23T12:11:37.602Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=limestone",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=limestone",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'limestone' | Rikushet",
+      "cards": 3,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "כפכפים | LIMESTONE",
+          "url": "https://www.rikushet.co.il/kg10345_080"
+        },
+        {
+          "name": "כפכפים | LIMESTONE",
+          "url": "https://www.rikushet.co.il/kg10345_001"
+        }
+      ]
+    },
+    {
+      "query": "טבע נאות",
+      "checkedAt": "2026-11-23T12:12:17.176Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%98%D7%91%D7%A2+%D7%A0%D7%90%D7%95%D7%AA",
+      "finalUrl": "https://www.rikushet.co.il/%D7%9E%D7%95%D7%AA%D7%92%D7%99%D7%9D/%D7%98%D7%91%D7%A2-%D7%A0%D7%90%D7%95%D7%AA",
+      "status": 200,
+      "title": "טבע נאות - מותגים | Rikushet",
+      "cards": 24,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": false,
+      "products": [
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn04_802"
+        },
+        {
+          "name": "טבע נאות | שחר | גברים",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn07_801"
+        },
+        {
+          "name": "טבע נאות | שחר | גברים",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn07_802"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn04_801"
+        },
+        {
+          "name": "טבע נאות | שחר | גברים",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn30_001"
+        },
+        {
+          "name": "טבע נאות | EVA שחר | יוניסקס",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn32_031"
+        },
+        {
+          "name": "טבע נאות | שחר ויגן | נשים",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn31_s21"
+        },
+        {
+          "name": "טבע נאות | אביב | גברים",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn08_001"
+        },
+        {
+          "name": "טבע נאות | אביב | נשים",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn09_001"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn28_001"
+        },
+        {
+          "name": "טבע נאות | עומר | נשים",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn29_080"
+        },
+        {
+          "name": "טבע נאות | EVA שחר | יוניסקס",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn32_041"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn28_012"
+        },
+        {
+          "name": "טבע נאות | EVA שחר | יוניסקס",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn32_054"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn28_040"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn28_071"
+        },
+        {
+          "name": "טבע נאות | שחר ויגן | נשים",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn31_054"
+        },
+        {
+          "name": "טבע נאות | עומר | נשים",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn29_011"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn28_084"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn28_030"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn28_010"
+        },
+        {
+          "name": "טבע נאות | שחר | נשים",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn28_054"
+        },
+        {
+          "name": "טבע נאות | אביבית | נשים",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn27_017"
+        },
+        {
+          "name": "טבע נאות | אביב | גברים",
+          "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn08_802"
+        }
+      ],
+      "previousChecks": [
+        {
+          "query": "טבע נאות",
+          "checkedAt": "2026-11-23T12:11:38.560Z",
+          "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%98%D7%91%D7%A2+%D7%A0%D7%90%D7%95%D7%AA",
+          "finalUrl": "https://www.rikushet.co.il/%D7%9E%D7%95%D7%AA%D7%92%D7%99%D7%9D/%D7%98%D7%91%D7%A2-%D7%A0%D7%90%D7%95%D7%AA",
+          "status": 200,
+          "title": "טבע נאות - מותגים | Rikushet",
+          "cards": 24,
+          "messages": [
+            "לא נמצאו מוצרים"
+          ],
+          "nativeZero": false,
+          "valid": false,
+          "products": [
+            {
+              "name": "טבע נאות | שחר | נשים",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn04_802"
+            },
+            {
+              "name": "טבע נאות | שחר | גברים",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn07_801"
+            },
+            {
+              "name": "טבע נאות | שחר | גברים",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn07_802"
+            },
+            {
+              "name": "טבע נאות | שחר | נשים",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn04_801"
+            },
+            {
+              "name": "טבע נאות | שחר | גברים",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn30_001"
+            },
+            {
+              "name": "טבע נאות | EVA שחר | יוניסקס",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn32_031"
+            },
+            {
+              "name": "טבע נאות | שחר ויגן | נשים",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn31_s21"
+            },
+            {
+              "name": "טבע נאות | אביב | גברים",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn08_001"
+            },
+            {
+              "name": "טבע נאות | אביב | נשים",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn09_001"
+            },
+            {
+              "name": "טבע נאות | שחר | נשים",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn28_001"
+            },
+            {
+              "name": "טבע נאות | עומר | נשים",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn29_080"
+            },
+            {
+              "name": "טבע נאות | EVA שחר | יוניסקס",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn32_041"
+            },
+            {
+              "name": "טבע נאות | שחר | נשים",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn28_012"
+            },
+            {
+              "name": "טבע נאות | EVA שחר | יוניסקס",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn32_054"
+            },
+            {
+              "name": "טבע נאות | שחר | נשים",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn28_040"
+            },
+            {
+              "name": "טבע נאות | שחר | נשים",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn28_071"
+            },
+            {
+              "name": "טבע נאות | שחר ויגן | נשים",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn31_054"
+            },
+            {
+              "name": "טבע נאות | עומר | נשים",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn29_011"
+            },
+            {
+              "name": "טבע נאות | שחר | נשים",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn28_084"
+            },
+            {
+              "name": "טבע נאות | שחר | נשים",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn28_030"
+            },
+            {
+              "name": "טבע נאות | שחר | נשים",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn28_010"
+            },
+            {
+              "name": "טבע נאות | שחר | נשים",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn28_054"
+            },
+            {
+              "name": "טבע נאות | אביבית | נשים",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn27_017"
+            },
+            {
+              "name": "טבע נאות | אביב | גברים",
+              "url": "https://www.rikushet.co.il/מותגים/טבע-נאות/tn08_802"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "query": "כירת גז",
+      "checkedAt": "2026-11-23T12:11:39.964Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%9B%D7%99%D7%A8%D7%AA+%D7%92%D7%96",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%9B%D7%99%D7%A8%D7%AA+%D7%92%D7%96",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'כירת גז' | Rikushet",
+      "cards": 0,
+      "messages": [
+        "לא נמצאו תוצאות לחיפוש שלך :("
+      ],
+      "nativeZero": true,
+      "valid": true,
+      "products": []
+    },
+    {
+      "query": "צידנית",
+      "checkedAt": "2026-11-23T12:11:41.440Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%A6%D7%99%D7%93%D7%A0%D7%99%D7%AA",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%A6%D7%99%D7%93%D7%A0%D7%99%D7%AA",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'צידנית' | Rikushet",
+      "cards": 16,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "תיק צידנית | לוגו מודפס | לעבודה וטיולים",
+          "url": "https://www.rikushet.co.il/ds10041_503"
+        },
+        {
+          "name": "תיק צידנית | לוגו מודפס | לעבודה וטיולים",
+          "url": "https://www.rikushet.co.il/ds10041_001"
+        },
+        {
+          "name": "צידנית רכה | 3.5 ליטר",
+          "url": "https://www.rikushet.co.il/kg1207_001"
+        },
+        {
+          "name": "Outdoor Revolution | צידנית רכה | 12 ליטר",
+          "url": "https://www.rikushet.co.il/kg10702_050"
+        },
+        {
+          "name": "צידנית 12 ליטר | תחתית קשיחה | לשטח",
+          "url": "https://www.rikushet.co.il/17208100001"
+        },
+        {
+          "name": "צידנית תחתית קשיחה 26 ליטר",
+          "url": "https://www.rikushet.co.il/kg10703_055"
+        },
+        {
+          "name": "צידנית תחתית קשיחה 26 ליטר",
+          "url": "https://www.rikushet.co.il/kg10703_050"
+        },
+        {
+          "name": "צידנית | תחתית קשיחה",
+          "url": "https://www.rikushet.co.il/nm10299_020"
+        },
+        {
+          "name": "צידנית 26 ליטר | תחתית קשיחה | לפיקניק",
+          "url": "https://www.rikushet.co.il/17208100002"
+        },
+        {
+          "name": "צידנית רכה 15 ליטר | Kar-Tiv",
+          "url": "https://www.rikushet.co.il/gn85_040"
+        },
+        {
+          "name": "צידנית גב | 20 ליטר",
+          "url": "https://www.rikushet.co.il/17210800027"
+        },
+        {
+          "name": "צידנית, תחתית קשיחה | Desert Snow",
+          "url": "https://www.rikushet.co.il/nm10300_020"
+        },
+        {
+          "name": "צידנית 40 ליטר | תחתית קשיחה | לקמפינג",
+          "url": "https://www.rikushet.co.il/17208100003"
+        },
+        {
+          "name": "צידנית טרולי רכה 45 ליטר | GN CARTIV",
+          "url": "https://www.rikushet.co.il/17219400008"
+        },
+        {
+          "name": "RIDGICOOL | צידנית מתגלגלת 50 ליטר",
+          "url": "https://www.rikushet.co.il/17219400011"
+        }
+      ]
+    },
+    {
+      "query": "ציליה",
+      "checkedAt": "2026-11-23T12:11:42.488Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%A6%D7%99%D7%9C%D7%99%D7%94",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%A6%D7%99%D7%9C%D7%99%D7%94",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'ציליה' | Rikushet",
+      "cards": 4,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "ציליה לים | אותנטיק ננו (Small)\n גודל הצללה: 1.4 על 2.3",
+          "url": "https://www.rikushet.co.il/13415900020"
+        },
+        {
+          "name": "ציליה לים | Otentik Large\n גודל הצללה: 2.3 על 2.3 מטר",
+          "url": "https://www.rikushet.co.il/ot10014_070"
+        },
+        {
+          "name": "ציליה לים | Otentik Large\n גודל הצללה: 2.3 על 2.3 מטר",
+          "url": "https://www.rikushet.co.il/ot10014_010"
+        }
+      ]
+    },
+    {
+      "query": "מעיל פליז",
+      "checkedAt": "2026-11-23T12:11:44.235Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%9E%D7%A2%D7%99%D7%9C+%D7%A4%D7%9C%D7%99%D7%96",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%9E%D7%A2%D7%99%D7%9C+%D7%A4%D7%9C%D7%99%D7%96",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'מעיל פליז' | Rikushet",
+      "cards": 11,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "מעיל פליס כחול לגברים | farrell",
+          "url": "https://www.rikushet.co.il/kg10690_050"
+        },
+        {
+          "name": "מעיל פליס כחול לגברים | farrell",
+          "url": "https://www.rikushet.co.il/kg10690_001"
+        },
+        {
+          "name": "מעיל פליז | רוכסן מלא | Alaska Full Zip | גברים | שחור",
+          "url": "https://www.rikushet.co.il/ds10280_050"
+        },
+        {
+          "name": "מעיל פליז | רוכסן מלא | Alaska Full Zip | גברים | שחור",
+          "url": "https://www.rikushet.co.il/ds10280_001"
+        },
+        {
+          "name": "מעיל פליז צבאי | גברים",
+          "url": "https://www.rikushet.co.il/ds10664_041"
+        },
+        {
+          "name": "מעיל פליז צבאי | נשים",
+          "url": "https://www.rikushet.co.il/ds10663_041"
+        },
+        {
+          "name": "מעיל פליז",
+          "url": "https://www.rikushet.co.il/ds10006_001"
+        },
+        {
+          "name": "מעיל פליז שרפה לנשים | West Bend Full Zip II",
+          "url": "https://www.rikushet.co.il/sy10038_082"
+        },
+        {
+          "name": "מעיל פליז שרפה לנשים | West Bend Full Zip II",
+          "url": "https://www.rikushet.co.il/sy10038_060"
+        },
+        {
+          "name": "מעיל פליז שרפה לנשים | West Bend Full Zip II",
+          "url": "https://www.rikushet.co.il/sy10038_001"
+        }
+      ]
+    },
+    {
+      "query": "מגבת",
+      "checkedAt": "2026-11-23T12:11:45.094Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%9E%D7%92%D7%91%D7%AA",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%9E%D7%92%D7%91%D7%AA",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'מגבת' | Rikushet",
+      "cards": 16,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "גרביים לחיילים מידה גדולה | אנטי בקטריאלי | 48-50",
+          "url": "https://www.rikushet.co.il/nmy9835_010"
+        },
+        {
+          "name": "מגבת מנדפת",
+          "url": "https://www.rikushet.co.il/nm10445_054"
+        },
+        {
+          "name": "מגבת מנדפת",
+          "url": "https://www.rikushet.co.il/nm10445_010"
+        },
+        {
+          "name": "מגבת מנדפת",
+          "url": "https://www.rikushet.co.il/nm10445_013"
+        },
+        {
+          "name": "מגבת מנדפת",
+          "url": "https://www.rikushet.co.il/nm10445_071"
+        },
+        {
+          "name": "מגבת מנדפת",
+          "url": "https://www.rikushet.co.il/nm10445_050"
+        },
+        {
+          "name": "מגבת מנדפת | עם סקוץ",
+          "url": "https://www.rikushet.co.il/nm10444_070"
+        },
+        {
+          "name": "מגבת מנדפת | עם סקוץ",
+          "url": "https://www.rikushet.co.il/nm10444_054"
+        },
+        {
+          "name": "מגבת מנדפת | עם סקוץ",
+          "url": "https://www.rikushet.co.il/nm10444_050"
+        },
+        {
+          "name": "מגבת מנדפת | עם סקוץ",
+          "url": "https://www.rikushet.co.il/nm10444_013"
+        },
+        {
+          "name": "מגבת מנדפת | עם סקוץ",
+          "url": "https://www.rikushet.co.il/nm10444_010"
+        },
+        {
+          "name": "מגבת מנדפת | עם סקוץ",
+          "url": "https://www.rikushet.co.il/nm10444_082"
+        },
+        {
+          "name": "מגבת מנדפת | עם סקוץ",
+          "url": "https://www.rikushet.co.il/nm10444_071"
+        },
+        {
+          "name": "מגבת ייבוש מהיר",
+          "url": "https://www.rikushet.co.il/1152_050"
+        },
+        {
+          "name": "מגבת MICRO FIBRE+ סקוץ’",
+          "url": "https://www.rikushet.co.il/18310800019"
+        }
+      ]
+    },
+    {
+      "query": "חגורה",
+      "checkedAt": "2026-11-23T12:11:46.995Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%97%D7%92%D7%95%D7%A8%D7%94",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%97%D7%92%D7%95%D7%A8%D7%94",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'חגורה' | Rikushet",
+      "cards": 14,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "חגורה טקטית | Equipment Belt Inner 90 חגורה פנימית",
+          "url": "https://www.rikushet.co.il/gt10082_001"
+        },
+        {
+          "name": "מכנס טקטי | Equipment Belt-outer 90CM חגורה למכנס",
+          "url": "https://www.rikushet.co.il/gt10083_001"
+        },
+        {
+          "name": "חגורה | MAGNETIC BELT",
+          "url": "https://www.rikushet.co.il/jw1912111_010"
+        },
+        {
+          "name": "חגורה | MAGNETIC BELT",
+          "url": "https://www.rikushet.co.il/jw1912111_001"
+        },
+        {
+          "name": "חגורה | HIDDEN BELT",
+          "url": "https://www.rikushet.co.il/jw1912101_010"
+        },
+        {
+          "name": "חגורה | HIDDEN BELT",
+          "url": "https://www.rikushet.co.il/jw1912101_001"
+        },
+        {
+          "name": "נרתיק למחסנית בודדת מפלדה עם קליפס לחגורה | ORPAZ",
+          "url": "https://www.rikushet.co.il/18705200016"
+        },
+        {
+          "name": "מכנסיים מתקצרים | Panther",
+          "url": "https://www.rikushet.co.il/335_001"
+        },
+        {
+          "name": "מכנסיים מתקצרים | Panther",
+          "url": "https://www.rikushet.co.il/335_040"
+        },
+        {
+          "name": "מכנסיים מתקצרים | Panther",
+          "url": "https://www.rikushet.co.il/335_010"
+        },
+        {
+          "name": "חגורה טקטית | חגורת לוחם מודולרית / + Backbone",
+          "url": "https://www.rikushet.co.il/18708300003"
+        },
+        {
+          "name": "חגורה טקטית | חגורת לוחם מודולרית / + Backbone",
+          "url": "https://www.rikushet.co.il/18708300002"
+        },
+        {
+          "name": "אולר לדרמן | SKELETOOL",
+          "url": "https://www.rikushet.co.il/18605300084"
+        }
+      ]
+    },
+    {
+      "query": "softshell",
+      "checkedAt": "2026-11-23T12:11:48.118Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=softshell",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=softshell",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'softshell' | Rikushet",
+      "cards": 14,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "Outdoor Gordon Softshell | מעיל",
+          "url": "https://www.rikushet.co.il/kg10688_001"
+        },
+        {
+          "name": "Outdoor Gordon Softshell | מעיל",
+          "url": "https://www.rikushet.co.il/kg10688_041"
+        },
+        {
+          "name": "מעיל סופטשל",
+          "url": "https://www.rikushet.co.il/ds06_010"
+        },
+        {
+          "name": "מעיל סופטשל",
+          "url": "https://www.rikushet.co.il/ds06_001"
+        },
+        {
+          "name": "Bayron Softshell | מעיל",
+          "url": "https://www.rikushet.co.il/kg10687_001"
+        },
+        {
+          "name": "Bayron Pro Softshell | מעיל",
+          "url": "https://www.rikushet.co.il/kg10322_041"
+        },
+        {
+          "name": "מכנסיים | Prelight Pants",
+          "url": "https://www.rikushet.co.il/jw1508091_051"
+        },
+        {
+          "name": "Ultra Vegan | נעל טבעונית",
+          "url": "https://www.rikushet.co.il/gn10121_001"
+        },
+        {
+          "name": "מעיל נשים | The North Face Quest Highloft Softshell Jacket",
+          "url": "https://www.rikushet.co.il/vf11189_001"
+        },
+        {
+          "name": "מעיל סופטשל גברים | ASCENDER SOFTSHELL",
+          "url": "https://www.rikushet.co.il/nm10420_010"
+        },
+        {
+          "name": "מעיל | Feldberg Hoody",
+          "url": "https://www.rikushet.co.il/jw1306922_001"
+        },
+        {
+          "name": "מעיל גברים | The North Face Diablo Softshell",
+          "url": "https://www.rikushet.co.il/vf11196_001"
+        },
+        {
+          "name": "מעיל היברידי סופטשל | Titan Ridge 4.0 Hybrid | גברים",
+          "url": "https://www.rikushet.co.il/sy10063_001"
+        }
+      ]
+    },
+    {
+      "query": "כובע",
+      "checkedAt": "2026-11-23T12:12:17.870Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%9B%D7%95%D7%91%D7%A2",
+      "finalUrl": "https://www.rikushet.co.il/%D7%94%D7%9C%D7%91%D7%A9%D7%94/%D7%94%D7%9C%D7%91%D7%A9%D7%94-%D7%AA%D7%97%D7%AA%D7%95%D7%A0%D7%94/%D7%9B%D7%95%D7%91%D7%A2%D7%99%D7%9D-%D7%A6%D7%A2%D7%99%D7%A4%D7%99%D7%9D-%D7%95%D7%9B%D7%A4%D7%A4%D7%95%D7%AA",
+      "status": 200,
+      "title": "כובעים צעיפים וכפפות - הלבשה תחתונה - הלבשה | Rikushet",
+      "cards": 0,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": false,
+      "products": [],
+      "previousChecks": [
+        {
+          "query": "כובע",
+          "checkedAt": "2026-11-23T12:11:51.566Z",
+          "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%9B%D7%95%D7%91%D7%A2",
+          "finalUrl": "https://www.rikushet.co.il/%D7%94%D7%9C%D7%91%D7%A9%D7%94/%D7%94%D7%9C%D7%91%D7%A9%D7%94-%D7%AA%D7%97%D7%AA%D7%95%D7%A0%D7%94/%D7%9B%D7%95%D7%91%D7%A2%D7%99%D7%9D-%D7%A6%D7%A2%D7%99%D7%A4%D7%99%D7%9D-%D7%95%D7%9B%D7%A4%D7%A4%D7%95%D7%AA",
+          "status": 200,
+          "title": "כובעים צעיפים וכפפות - הלבשה תחתונה - הלבשה | Rikushet",
+          "cards": 0,
+          "messages": [
+            "לא נמצאו מוצרים"
+          ],
+          "nativeZero": false,
+          "valid": false,
+          "products": []
+        }
+      ]
+    },
+    {
+      "query": "מנעול",
+      "checkedAt": "2026-11-23T12:11:54.687Z",
+      "url": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%9E%D7%A0%D7%A2%D7%95%D7%9C",
+      "finalUrl": "https://www.rikushet.co.il/catalogsearch/result/?q=%D7%9E%D7%A0%D7%A2%D7%95%D7%9C",
+      "status": 200,
+      "title": "תוצאות חיפוש עבור: 'מנעול' | Rikushet",
+      "cards": 19,
+      "messages": [
+        "לא נמצאו מוצרים"
+      ],
+      "nativeZero": false,
+      "valid": true,
+      "products": [
+        {
+          "name": ""
+        },
+        {
+          "name": "נקסוס אבזם מנעול 40 ממ",
+          "url": "https://www.rikushet.co.il/18715700107"
+        },
+        {
+          "name": "מנעול 30 ממ | לא קפיצי",
+          "url": "https://www.rikushet.co.il/18715700095"
+        },
+        {
+          "name": "מנעול תלייה מפליז",
+          "url": "https://www.rikushet.co.il/18715700097"
+        },
+        {
+          "name": "מנעול כבל | CACTUS TSA",
+          "url": "https://www.rikushet.co.il/11315700005"
+        },
+        {
+          "name": "מנעול קפיצי 20 | סט 4 יחידות",
+          "url": "https://www.rikushet.co.il/18715700098"
+        },
+        {
+          "name": "מנעול מזוודות | tsa",
+          "url": "https://www.rikushet.co.il/18715700101"
+        },
+        {
+          "name": "מנעול עם קוד לטיסות | BRILLIANT BLUE",
+          "url": "https://www.rikushet.co.il/tsa41018_050"
+        },
+        {
+          "name": "מנעול קוד למזוודה | 3 ספרות | תקן TSA",
+          "url": "https://www.rikushet.co.il/11304600395"
+        },
+        {
+          "name": "סט מזוודות JULIA | קשיחות | 3 גדלים",
+          "url": "https://www.rikushet.co.il/ds10048_011"
+        },
+        {
+          "name": "סט מזוודות JULIA | קשיחות | 3 גדלים",
+          "url": "https://www.rikushet.co.il/ds10048_071"
+        },
+        {
+          "name": "סט מזוודות JULIA | קשיחות | 3 גדלים",
+          "url": "https://www.rikushet.co.il/ds10048_020"
+        },
+        {
+          "name": "סט מזוודות JULIA | קשיחות | 3 גדלים",
+          "url": "https://www.rikushet.co.il/ds10048_055"
+        },
+        {
+          "name": "סט מזוודות JULIA | קשיחות | 3 גדלים",
+          "url": "https://www.rikushet.co.il/ds10048_001"
+        },
+        {
+          "name": "סט מזוודות 20’/24’/28’ | MONTREAL LW",
+          "url": "https://www.rikushet.co.il/lilo133_054"
+        },
+        {
+          "name": "סט מזוודות 20’/24’/28’ | MONTREAL LW",
+          "url": "https://www.rikushet.co.il/lilo133_013"
+        },
+        {
+          "name": "סט מזוודה קשיחה | PP VERMONT",
+          "url": "https://www.rikushet.co.il/nm10398_012"
+        },
+        {
+          "name": "סט מזוודה קשיחה | PP VERMONT",
+          "url": "https://www.rikushet.co.il/nm10398_050"
+        },
+        {
+          "name": "סט מזוודה קשיחה | PP VERMONT",
+          "url": "https://www.rikushet.co.il/nm10398_001"
+        }
+      ]
+    }
+  ]
+}

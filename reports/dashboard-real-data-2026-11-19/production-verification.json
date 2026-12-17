@@ -1,0 +1,9 @@
+{
+  "at": "2026-11-19T11:08:20.543Z",
+  "status": 200,
+  "url": "https://www.semantix.co.il/dashboard/client?store=rikushet",
+  "publicBundlesRead": 14,
+  "newDashboardBundleVerified": true,
+  "mergeCommit": "6a0d2052880621464ae46f21889dc123a9ee61fc",
+  "productionDeployment": "success"
+}

@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700&display=swap');
+
+.matat_sticky_club_popup {
+    position: fixed;
+    border-radius: var(--border-radius, 5px);
+    background: var(--matat-bg-color, #fff);
+    color: var(--matat-text-color, #000);
+    inset-block-end: 0.9375rem;
+    inset-inline-end: 0.9375rem;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+    width: calc(100% - 1.875rem);
+    text-align: var(--matat-text-align);
+    font-size: 0.8125rem;
+    line-height: 1.461;
+    padding: 20px;
+    font-family: 'Heebo', sans-serif;
+    z-index: var(--z-index,9999);
+    transition: .3s ease opacity, .3s ease visibility;
+    opacity: 0;
+    visibility: hidden;
+}
+
+/* Physical LEFT edge of the screen — current default appearance in RTL. */
+.matat_sticky_club_popup.position-left {
+    inset-inline-start: auto;
+    inset-inline-end: auto;
+    left: 0.9375rem;
+    right: auto;
+}
+
+/* Physical RIGHT edge of the screen. */
+.matat_sticky_club_popup.position-right {
+    inset-inline-start: auto;
+    inset-inline-end: auto;
+    right: 0.9375rem;
+    left: auto;
+}
+
+.matat_sticky_club_popup.club_popup_active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.matat_sticky_club_popup.hide_popup {
+    display: none;
+}
+
+button.matat_sticky_club_popup--close[type="button"] {
+    position: absolute;
+    padding: 0;
+    background: 0;
+    outline: none;
+    color: var(--matat-text-color, #000);
+    font-size: 0;
+    inset-block-start: 0.625rem;
+    inset-inline-end: 0.625rem;
+    border: none;
+}
+
+.matat_sticky_club_popup--close svg {
+    display: block;
+    height: auto;
+    width: 0.75rem;
+}
+
+.matat_sticky_club_popup--title {
+    font-size: 1.0625rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: 1.5;
+    margin-bottom: 0.9375rem;
+    padding: 0 0.625rem;
+}
+
+.matat_sticky_club_popup--body-text {
+    padding-block-end: 0.9375rem;
+}
+
+.matat_sticky_club_popup .matat_sticky_club_popup--btn {
+    border-radius: 2.5px;
+    font-weight: 500;
+    font-size: 0.8125rem;
+    line-height: 1.25rem;
+    border: none;
+    outline: none;
+    display: inline-block;
+    vertical-align: top;
+    padding: 0.4375rem;
+    min-width: 100%;
+    background: var(--matat-btn-bg-color, #000);
+    color: var(--matat-btn-text-color, #fff);
+    transition: 0.25s ease background-color, 0.25s ease color;
+}
+
+.matat_sticky_club_popup .matat_sticky_club_popup--btn:hover {
+    background: var(--matat-btn-hover-bg-color, #000);
+    color: var(--matat-btn-hover-text-color, #fff);
+}
+
+.matat_sticky_club_popup--bottom_text {
+    margin-block-start: 0.9375rem;
+}
+
+.matat_sticky_club_popup--bottom_text a {
+    color: var(--matat-text-color, #000);
+    text-decoration: underline;
+}
+
+.matat_sticky_club_popup--bottom_text a:hover {
+    text-decoration: none;
+}
+
+@media screen and (min-width: 768px) {
+    .matat_sticky_club_popup {
+        width: 326px;
+        inset-block-end: 30px;
+        inset-inline-end: 36px;
+        font-size: 14px;
+        line-height: 1.5;
+        padding: 30px;
+    }
+
+    .matat_sticky_club_popup.position-left {
+        left: 36px;
+        right: auto;
+    }
+
+    .matat_sticky_club_popup.position-right {
+        right: 36px;
+        left: auto;
+    }
+
+    button.matat_sticky_club_popup--close[type="button"] {
+        inset-block-start: 0.9375rem;
+        inset-inline-end: 0.9375rem;
+    }
+
+    .matat_sticky_club_popup--close svg {
+        width: 0.84375rem;
+    }
+
+    .matat_sticky_club_popup--title {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    .matat_sticky_club_popup--body-text {
+        padding-block-end: 20px;
+    }
+
+    .matat_sticky_club_popup--bottom_text {
+        margin-block-start: 20px;
+    }
+
+    .matat_sticky_club_popup .matat_sticky_club_popup--btn {
+        font-size: 16px;
+        line-height: 1.3125;
+        padding: 12px;
+        min-width: 200px;
+        border-radius: 0;
+    }
+}

@@ -182,10 +182,24 @@ test('cost: the static prompt prefix is identical for every tenant, and old tool
  const prefixOf=async p=>{let seen;await studioAgent(p,'שלום',{model:async q=>{seen=q;return {message:'x'};},services:{createSearch:lexical}}).catch(()=>{});return seen.slice(0,seen.indexOf(CACHE_BREAK));};
  const other=books();other.name='אחר';other.id='other-id';
  const [a,b]=[await prefixOf(books()),await prefixOf(other)];assert.ok(a.length>10000);assert.equal(a,b,'shared by all tenants, so one cache serves them');assert.ok(!a.includes('Merchant: "books"')&&!a.includes('MERCHANT {'));
+ assert.match(a,/Always prefer reusable rules over closed product-ID lists/);
+ assert.match(a,/even when selected by category, title or field values/);
+ assert.match(a,/tag_products.*current catalog only/);
+ assert.match(a,/If the available tools cannot express this rule, report that limitation/);
+ assert.doesNotMatch(a,/3\) link_term mode "only"|Specific wrong results for one query → link_term/);
  const big='x'.repeat(2000),h=[{tool:'search',args:{query:'a'},round:0,result:big},{tool:'verify',result:{v:1}},{tool:'state',result:{s:1}},{tool:'search',args:{query:'b'},round:3,result:big},{tool:'verify',result:{v:2}},{tool:'state',result:{s:2}}];
  const c=compactHistory(h,4);
  assert.match(c[0].result,/older result shortened/);assert.equal(c[0].args.query,'a');assert.equal(c.find(x=>x.args?.query==='b').result,big,'recent results stay whole');
  assert.deepEqual(c.filter(x=>x.tool==='verify').map(x=>x.result.v),[2]);assert.deepEqual(c.filter(x=>x.tool==='state').map(x=>x.result.s),[2]);
+});
+
+test('closed links and one-time tagging disclose their catalog-growth limits',()=>{
+ const p=books(),ctx={p,profile:structuredClone(p.revisions[0].profile)};
+ const linked=tools.link_term.run(ctx,{term:'בחירת העורך',productIds:['1','2']});
+ assert.equal(linked.includesFutureProducts,false);assert.equal(linked.coverage,'fixed-product-ids');
+ assert.equal(tools.list_rules.run(ctx).linkedTerms[0].includesFutureProducts,false);
+ const tagged=tools.tag_products.run(ctx,{tag:'בחירת העורך',productIds:['1']});
+ assert.equal(tagged.includesFutureProducts,false);assert.equal(tagged.coverage,'current-catalog-only');
 });
 
 test('shopper activity joins searches, clicks, carts and zero results over a window, and flags a search log gap',async()=>{

@@ -48,13 +48,13 @@ export async function conciergeRoutes(app, options = {}) {
         }
         const { filter, hasTranscript, page, limit } = options, collection = (await services.tenantDb(store.dbName)).collection('concierge_conversations');
         const [rows, total, withTranscript] = await Promise.all([
-            collection.find(filter, { projection: { _id: 0, conversation_id: 1, query: 1, reason: 1, created_at: 1, updated_at: 1, turns: 1, transcript: { $slice: 1 }, messages: 1 }, maxTimeMS: 15000 }).sort({ updated_at: -1, conversation_id: -1 }).skip((page - 1) * limit).limit(limit).toArray(),
+            collection.find(filter, { projection: { _id: 0, conversation_id: 1, query: 1, reason: 1, customer: 1, created_at: 1, updated_at: 1, turns: 1, transcript: { $slice: 1 }, messages: 1 }, maxTimeMS: 15000 }).sort({ updated_at: -1, conversation_id: -1 }).skip((page - 1) * limit).limit(limit).toArray(),
             collection.countDocuments(filter, { maxTimeMS: 15000 }),
             collection.countDocuments({ $and: [filter, hasTranscript] }, { maxTimeMS: 15000 }),
         ]);
         return { page, limit, total, withTranscript, totalPages: Math.ceil(total / limit), conversations: rows.map(row => {
                 const detail = conversationDetail(row);
-                return { id: detail.id, query: detail.query, reason: detail.reason, createdAt: detail.createdAt, updatedAt: detail.updatedAt, turns: detail.turns, hasTranscript: detail.hasTranscript,
+                return { id: detail.id, query: detail.query, reason: detail.reason, customer: detail.customer, createdAt: detail.createdAt, updatedAt: detail.updatedAt, turns: detail.turns, hasTranscript: detail.hasTranscript,
                     preview: (detail.transcript[0]?.message || detail.transcript[0]?.reply || detail.legacy[0]?.text || '').slice(0, 180) };
             }) };
     });
@@ -64,7 +64,7 @@ export async function conciergeRoutes(app, options = {}) {
             return reply.code(400).send({ error: 'יש לבחור חנות מחוברת' });
         if (typeof id !== 'string' || !/^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$/.test(id))
             return reply.code(400).send({ error: 'מזהה שיחה אינו תקין' });
-        const row = await (await services.tenantDb(store.dbName)).collection('concierge_conversations').findOne({ conversation_id: id }, { projection: { conversation_id: 1, query: 1, reason: 1, created_at: 1, updated_at: 1, turns: 1, transcript: 1, messages: 1 }, maxTimeMS: 15000 });
+        const row = await (await services.tenantDb(store.dbName)).collection('concierge_conversations').findOne({ conversation_id: id }, { projection: { conversation_id: 1, query: 1, reason: 1, customer: 1, created_at: 1, updated_at: 1, turns: 1, transcript: 1, messages: 1 }, maxTimeMS: 15000 });
         return row ? conversationDetail(row) : reply.code(404).send({ error: 'השיחה לא נמצאה בחנות שלך' });
     });
 }
