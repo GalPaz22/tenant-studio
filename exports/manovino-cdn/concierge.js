@@ -4,12 +4,14 @@
 // shop doesn't carry it, it's in stock but not on screen, the search asks for advice, or (asked again) the shopper sat
 // on the results for IDLE_MS without opening a bottle. The chat is the server's /concierge/chat, the same one Steimatzky,
 // Garmin and Beautics use. A shopper who closes the panel is not interrupted again in that tab; later moments wait
-// behind the launcher.
+// behind the launcher. Since 17.12 the launcher ("הסומלייה", black) is on every page but cart/checkout: a click opens the
+// chat with a greeting; the moments above still open it by themselves on the results.
 function semantixManoVinoConcierge(S){
 var CLOSED='semantix_cx_closed',IDLE_DONE='semantix_cx_idle:',STEP_MS=2200,IDLE_MS=S.idleMs||12000;
 var FILLERS=['בודק מה פתוח על המדף…','עוד רגע, בוחר בקבוקים…'];
 var INTRO={out_of_stock:'הבקבוק שחיפשת אזל כרגע. הנה מה שהייתי מוזג במקומו.',not_carried:'את זה אין לנו על המדף, אבל יש משהו קרוב.',not_shown:'מצאתי בדיוק את מה שחיפשת.',consultative:'בוא נמצא את הבקבוק הנכון.',idle:'מתלבטים? אני כאן לעזור לבחור.',no_results:'לא מצאתי התאמה מדויקת. בוא ננסה יחד.'};
-var CHIPS={consultative:['עד 100 ₪','רק כשר','משהו מפתיע'],idle:['עד 100 ₪','לארוחה','למתנה'],out_of_stock:['משהו זול יותר','מאותו אזור'],not_carried:['משהו זול יותר','מאותו סגנון'],no_results:['יין אדום','יין לבן','מתנה']};
+var WELCOME='שלום, אני הסומלייה של מנו וינו. ספרו לי מה מחפשים: יין לארוחה, מתנה, או משהו טוב לערב.';
+var CHIPS={welcome:['יין אדום לארוחה','מתנה עד 150 ₪','משהו מפתיע'],consultative:['עד 100 ₪','רק כשר','משהו מפתיע'],idle:['עד 100 ₪','לארוחה','למתנה'],out_of_stock:['משהו זול יותר','מאותו אזור'],not_carried:['משהו זול יותר','מאותו סגנון'],no_results:['יין אדום','יין לבן','מתנה']};
 var LOGO='https://media.getmood.io/warehouse/dynamic/311683.svg';
 var st={anchor:null,panel:null,launcher:null,thread:null,form:null,input:null,conversation:null,busy:false,pending:null,query:'',reason:'',engaged:false,decided:false};
 function api(path,body,key){var h={'Content-Type':'application/json','X-API-Key':key||S.apiKey};return fetch(S.apiBase+path,{method:'POST',headers:h,body:JSON.stringify(body),keepalive:path==='/product-click'||path==='/search-to-cart'});}
@@ -74,7 +76,7 @@ function build(){
  // The site's round "up" button sits in the same corner and moves (a cookie bar pushes it up, it appears while scrolling): keep the launcher just above it.
  function lift(){try{var base=window.innerWidth<768?14:22,b=base,u=document.querySelector('.stickyButton img[alt*="למעלה"]');u=u&&u.closest('.stickyButton');if(u){var r=u.getBoundingClientRect(),cs=getComputedStyle(u);if(r.width&&cs.display!=='none'&&cs.visibility!=='hidden'&&parseFloat(cs.opacity||'1')>0.05&&r.right>window.innerWidth-140&&r.bottom>window.innerHeight-360)b=Math.max(base,Math.round(window.innerHeight-r.top+12));}l.style.bottom=b+'px';}catch(e){}}
  lift();setInterval(lift,500);window.addEventListener('resize',lift);
- l.addEventListener('click',function(){store(CLOSED,null);var t=st.pending;if(t)return start(t);showLauncher(false);open();});
+ l.addEventListener('click',function(){store(CLOSED,null);var t=st.pending;if(t)return start(t);showLauncher(false);welcome();open();});
  p.querySelector('.sx-mv-close').addEventListener('click',close);
  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&isOpen())close();});
  function submitInput(){var m=st.input.value.trim();if(!m||st.busy)return;st.input.value='';send(m,null);}
@@ -88,6 +90,12 @@ window.addEventListener('keydown',function(e){if(e.target!==st.input||e.key!=='E
  });
 }
 function isOpen(){return !!st.panel&&st.panel.classList.contains('is-open');}
+// Opened from the button with nothing said yet (any page): a greeting and three starting points.
+function welcome(){
+ if(st.thread.firstChild)return;st.reason='welcome';
+ var intro=document.createElement('div');intro.className='sx-mv-intro sx-mv-welcome';var p=document.createElement('p');p.textContent=WELCOME;intro.appendChild(p);
+ st.thread.appendChild(intro);chips();
+}
 function showLauncher(on,nudge){if(!st.launcher)return;st.launcher.hidden=!on;st.launcher.classList.toggle('is-nudge',!!nudge);}
 // From 1100px the page steps aside for the panel instead of lying under it (concierge.css, html.sx-mv-push).
 var PUSH_MIN=1100,pushTimer=null;
@@ -212,10 +220,12 @@ function added(id,name){
 
 /* Start */
 st.query=searchQuery();
+S.session=visitor();
+// The sommelier button sits on every page except the cart and checkout steps (/0/…), once the age gate and popups are gone.
+if(!/^\/0\//.test(location.pathname)){var ready=function(){build();whenFree(function(){if(!isOpen()&&!st.pending)showLauncher(true);});};if(document.body)ready();else document.addEventListener('DOMContentLoaded',ready);}
 if(!st.query)return;
 // The searches made earlier in this tab (not this one), so a follow-up like "טבעי" after "בורגון" keeps its context.
 st.recent=[];try{var rl=JSON.parse(store('semantix_cx_recent')||'[]');if(Array.isArray(rl)){st.recent=rl.filter(function(q){return q&&q!==st.query;}).slice(-3);store('semantix_cx_recent',JSON.stringify(st.recent.concat([st.query]).slice(-4)));}}catch(e){}
-S.session=visitor();
 // A bottle opened or added from the results: the shopper found something, so no idle moment.
 document.addEventListener('click',function(e){var t=e.target;if(t&&t.closest&&t.closest('.catalogItemBox,#addToCartBtn'))st.engaged=true;},true);
 function go(){decide(false).then(function(opened){if(!opened)watchIdle();});}
