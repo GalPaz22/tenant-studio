@@ -1,8 +1,8 @@
-// Mano Vino bottle scan (pilot): a camera button beside the site's search icon. The shopper photographs a bottle
+// Mano Vino bottle scan: a camera button beside the site's search icon. The shopper photographs a bottle
 // (phone camera, or a file on a computer); the photo is shrunk here, sent to POST /manovino/bottle-scan, and the
 // answer either opens the bottle's product page (one clear match) or offers up to three bottles to choose from.
-// Nothing is drawn unless the browser is in the pilot: ?semantix_scan=1 turns it on (kept in localStorage),
-// ?semantix_scan=0 turns it off, or the visitor id is in S.visitors. Phones only (a touch screen that is a phone, not a
+// Drawn for every visitor on a phone since 17.12: ?semantix_scan=0 turns it off in that browser (kept in localStorage),
+// ?semantix_scan=1 turns it back on. Phones only (a touch screen that is a phone, not a
 // computer or a large tablet). Built into dist/semantix-manovino-scan.js.
 function semantixManoVinoScan(S){
 var FLAG='semantix_scan',VID='manovino_visitor_id',MAX_SIDE=1280,MAX_BYTES=650*1024;
@@ -13,9 +13,8 @@ function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);if(v===null
 function visitor(){try{var q=(location.search.match(/[?&]semantix_vid=(vis_[\w-]{4,80})/)||[])[1];if(q){ls(VID,JSON.stringify(q));return q;}var v=JSON.parse(ls(VID)||'null');return typeof v==='string'?v:null;}catch(e){return null;}}
 function inPilot(){
  var m=location.search.match(/[?&]semantix_scan=([01])/);
- if(m)ls(FLAG,m[1]==='1'?'1':null);
- if(ls(FLAG)==='1')return true;
- var v=visitor();return !!(v&&(S.visitors||[]).indexOf(v)>=0);
+ if(m)ls(FLAG,m[1]);
+ return ls(FLAG)!=='0';
 }
 function api(path,body){return fetch(S.apiBase+path,{method:'POST',headers:{'Content-Type':'application/json','X-API-Key':S.apiKey},body:JSON.stringify(body),keepalive:path!=='/manovino/bottle-scan'});}
 function event(action,id){if(st.scan)api('/manovino/bottle-scan/event',{scan_id:st.scan,action:action,id:id==null?null:String(id)}).catch(function(){});}
