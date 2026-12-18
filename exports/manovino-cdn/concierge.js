@@ -18,6 +18,10 @@ function api(path,body,key){var h={'Content-Type':'application/json','X-API-Key'
 function store(k,v){try{if(v===undefined)return sessionStorage.getItem(k);if(v===null)sessionStorage.removeItem(k);else sessionStorage.setItem(k,v);}catch(e){}return null;}
 // The visitor id the store's tracking script keeps (manovino_visitor_id, JSON); made here in its format when it isn't there yet.
 function visitor(){try{var q=(location.search.match(/[?&]semantix_vid=(vis_[\w-]{4,80})/)||[])[1];if(q){localStorage.setItem('manovino_visitor_id',JSON.stringify(q));return q;}var v=JSON.parse(localStorage.getItem('manovino_visitor_id')||'null');if(v)return v;v='vis_'+Date.now()+'_'+Math.random().toString(36).slice(2);localStorage.setItem('manovino_visitor_id',JSON.stringify(v));return v;}catch(e){return null;}}
+// Who sees the sommelier at all: the same stable share the server opens (users.conciergeRollout.percent, hashed in
+// tenants/steimatzky/concierge.mjs conciergeRolloutOpen), so the other share gets no button and no moments. Keep the two equal.
+var ROLLOUT_PERCENT=50;
+function inRollout(v){try{if(!v||!window.crypto||!crypto.subtle||!window.TextEncoder)return Promise.resolve(false);return crypto.subtle.digest('SHA-1',new TextEncoder().encode('concierge:manoVino:'+v)).then(function(h){return new DataView(h).getUint32(0)%10000<ROLLOUT_PERCENT*100;},function(){return false;});}catch(e){return Promise.resolve(false);}}
 function searchQuery(){if(!/^\/aisearch/i.test(location.pathname))return '';try{return String(new URLSearchParams(location.search).get('q')||'').replace(/\s+/g,' ').trim().slice(0,200);}catch(e){return '';}}
 function shownIds(){var o=[];document.querySelectorAll('.catalogItemBox[item-id]').forEach(function(b){var id=b.getAttribute('item-id');if(id&&o.indexOf(id)<0&&o.length<24)o.push(id);});return o;}
 // The age gate, Flashy's popup and the site's drawers come first: the panel waits while any of them covers the page.
@@ -221,6 +225,8 @@ function added(id,name){
 /* Start */
 st.query=searchQuery();
 S.session=visitor();
+inRollout(S.session).then(function(on){if(on)begin();});
+function begin(){
 // The sommelier button sits on every page except the cart and checkout steps (/0/…), once the age gate and popups are gone.
 if(!/^\/0\//.test(location.pathname)){var ready=function(){build();whenFree(function(){if(!isOpen()&&!st.pending)showLauncher(true);});};if(document.body)ready();else document.addEventListener('DOMContentLoaded',ready);}
 if(!st.query)return;
@@ -230,4 +236,5 @@ st.recent=[];try{var rl=JSON.parse(store('semantix_cx_recent')||'[]');if(Array.i
 document.addEventListener('click',function(e){var t=e.target;if(t&&t.closest&&t.closest('.catalogItemBox,#addToCartBtn'))st.engaged=true;},true);
 function go(){decide(false).then(function(opened){if(!opened)watchIdle();});}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+}
 }
