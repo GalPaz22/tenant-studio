@@ -2,3 +2,6 @@ data/
 node_modules/
 .env
 *.log
+
+# Plugin builds carry store update tokens
+exports/plugin-channel/
