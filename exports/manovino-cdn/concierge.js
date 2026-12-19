@@ -20,8 +20,10 @@ function store(k,v){try{if(v===undefined)return sessionStorage.getItem(k);if(v==
 function visitor(){try{var q=(location.search.match(/[?&]semantix_vid=(vis_[\w-]{4,80})/)||[])[1];if(q){localStorage.setItem('manovino_visitor_id',JSON.stringify(q));return q;}var v=JSON.parse(localStorage.getItem('manovino_visitor_id')||'null');if(v)return v;v='vis_'+Date.now()+'_'+Math.random().toString(36).slice(2);localStorage.setItem('manovino_visitor_id',JSON.stringify(v));return v;}catch(e){return null;}}
 // Who sees the sommelier at all: the same stable share the server opens (users.conciergeRollout.percent, hashed in
 // tenants/steimatzky/concierge.mjs conciergeRolloutOpen), so the other share gets no button and no moments. Keep the two equal.
-var ROLLOUT_PERCENT=50;
-function inRollout(v){try{if(!v||!window.crypto||!crypto.subtle||!window.TextEncoder)return Promise.resolve(false);return crypto.subtle.digest('SHA-1',new TextEncoder().encode('concierge:manoVino:'+v)).then(function(h){return new DataView(h).getUint32(0)%10000<ROLLOUT_PERCENT*100;},function(){return false;});}catch(e){return Promise.resolve(false);}}
+var ROLLOUT_PERCENT=0;
+// Visitors who always get the sommelier, whatever the percent (20.12: only the demo id we sent).
+var ROLLOUT_VISITORS=['vis_sommelier_demo_5'];
+function inRollout(v){try{if(v&&ROLLOUT_VISITORS.indexOf(v)>=0)return Promise.resolve(true);if(!v||ROLLOUT_PERCENT<=0||!window.crypto||!crypto.subtle||!window.TextEncoder)return Promise.resolve(false);return crypto.subtle.digest('SHA-1',new TextEncoder().encode('concierge:manoVino:'+v)).then(function(h){return new DataView(h).getUint32(0)%10000<ROLLOUT_PERCENT*100;},function(){return false;});}catch(e){return Promise.resolve(false);}}
 function searchQuery(){if(!/^\/aisearch/i.test(location.pathname))return '';try{return String(new URLSearchParams(location.search).get('q')||'').replace(/\s+/g,' ').trim().slice(0,200);}catch(e){return '';}}
 function shownIds(){var o=[];document.querySelectorAll('.catalogItemBox[item-id]').forEach(function(b){var id=b.getAttribute('item-id');if(id&&o.indexOf(id)<0&&o.length<24)o.push(id);});return o;}
 // The age gate, Flashy's popup and the site's drawers come first: the panel waits while any of them covers the page.
