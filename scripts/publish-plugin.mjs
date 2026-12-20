@@ -16,7 +16,7 @@ form.set('zip', new Blob([readFileSync(zip)], { type: 'application/zip' }), base
 form.set('store', store); form.set('slug', slug); form.set('token_hash', tokenHash(tokenFor(store, slug)));
 if (arg('notes')) form.set('notes', arg('notes'));
 if (process.argv.includes('--release')) form.set('release', '1');
-const base = process.env.SEMANTIX_DASHBOARD_URL || 'https://www.semantix-ai.com';
+const base = process.env.SEMANTIX_DASHBOARD_URL || 'https://www.semantix.co.il';
 const res = await fetch(`${base}/api/plugins/releases`, { method: 'POST', headers: { 'X-Brain-Patrol': process.env.BRAIN_PATROL_SECRET }, body: form });
 console.log(res.status, await res.text());
 process.exit(res.ok ? 0 : 1);

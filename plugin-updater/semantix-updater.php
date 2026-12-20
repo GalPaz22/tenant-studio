@@ -4,7 +4,7 @@
  *
  * Every 10 minutes (WP-Cron), or right away when the Semantix brain pings
  * POST /wp-json/semantix-updater/v1/check, each registered plugin asks
- * https://www.semantix-ai.com/api/plugins/update which version its store should run.
+ * https://www.semantix.co.il/api/plugins/update which version its store should run.
  * When that differs from the installed one it:
  *   1. downloads the zip with the store's own token and checks its sha256,
  *   2. copies the current plugin folder aside,
@@ -24,7 +24,7 @@ if (!defined('ABSPATH')) exit;
 if (!class_exists('Semantix_Updater_V1')) {
 	class Semantix_Updater_V1 {
 		const VERSION = '1.0.0';
-		const ENDPOINT = 'https://www.semantix-ai.com/api/plugins';
+		const ENDPOINT = 'https://www.semantix.co.il/api/plugins';
 		const HOOK = 'semantix_updater_v1_tick';
 		/** @var array<string, array{file:string, store:string, token:string}> */
 		public static $plugins = array();
