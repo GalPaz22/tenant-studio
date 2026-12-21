@@ -10,7 +10,9 @@ export const english={milk:'חלב',water:'מים',bread:'לחם',cheese:'גבי
 // Spellings shoppers typed live (13–15.12.2026) that found nothing of the product they meant.
 export const spellings={"סטרצ׳לה":"סטרצ'טלה","סטרצ'לה":"סטרצ'טלה",'סטרצלה':"סטרצ'טלה","סטרטצ׳לה":"סטרצ'טלה","סטרטצ'לה":"סטרצ'טלה",'סטרטצלה':"סטרצ'טלה",
  'זתר':'זעתר','מלפוף':'מלפפון','פומל':'פומלה','פרסימון':'אפרסמון','פרי שרון':'אפרסמון','קוםקום':'קומקום','נייר אלו':'רדיד אלומיניום','נייר אלומיניום':'רדיד אלומיניום','נייר כסף':'רדיד אלומיניום',
- 'אודן':'אודון',nishiki:'נישיקי'};
+ 'אודן':'אודון',nishiki:'נישיקי',
+ // 21.12 client: the store's openers are corkscrews.
+ 'פותחן':'חולץ פקקים','פותחנים':'חולץ פקקים','פותחן בקבוקים':'חולץ פקקים','פותחן יין':'חולץ פקקים'};
 export default function(p){
  const c=p.hookData.catalogSearchRules;
  c.version=2;
@@ -18,6 +20,11 @@ export default function(p){
  // 15.12 live queries: "פטרית" (one yod) is a mushroom; peanut butter is its own type, so peanut-butter cookies and
  // snacks no longer push the jars down ("חמאת בוטנים").
  c.kinds.mushroom=[...new Set([...c.kinds.mushroom,'פטרית'])];c.kinds.peanutbutter=['חמאת בוטנים','חמאת בוטן','ממרח בוטנים'];
+ // 21.12 client: construct forms name the type too ("ביצי חופש", "ביצי שליו", "ביצות עלומות מהצומח").
+ c.kinds.egg=[...new Set([...c.kinds.egg,'ביצי','ביצות'])];
+ c.kinds.roe=['ביצי דגים','ביצי דגי','ביצי דג','ביצי סלמון','ביצי בורי','קוויאר','טוביקו','בוטרגה','איקרה'];
+ // A copy of the hooks before revision 19, never read: the profile is capped at 40,000 characters.
+ delete p.hookData.catalogSearchRulesBase;
  c.features={...c.features,
   lactosefree:['ללא לקטוז','נטול לקטוז','נטולת לקטוז','נטולי לקטוז','נטולות לקטוז','lactose free'],
   sugarfree:['ללא סוכר','ללא תוספת סוכר','נטול סוכר','ללא סוכר מוסף','sugar free']};

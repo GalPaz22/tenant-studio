@@ -38,10 +38,10 @@ export function policyFor(src,keep,api){
  const names=blocks.map(b=>b.name);for(const k of keep)assert(names.includes(k),'policy has no '+k);
  return [lines[0],...blocks.filter(b=>keep.includes(b.name)).map(b=>b.lines.join('\n')),'return {'+api+'};','}'].join('\n');
 }
-const core=['cfg','canonical','vocabulary','head','words','term'],parts={
- transformProduct:policyFor(policySource,[...core,'derive','transform'],'transform'),
+const core=['cfg','canonical','vocabulary','head','main','words','term'],parts={
+ transformProduct:policyFor(policySource,[...core,'forms','derive','transform'],'transform'),
  rewriteQuery:policyFor(policySource,[...core,'requestAliases','english','request','bare','forms','lemma','rewrite'],'rewrite'),
- rerank:policyFor(policySource,[...core,'requestAliases','english','request','bare','forms','lemma','seen','names','attrs','accept','otherKind','rerank'],'rerank')};
+ rerank:policyFor(policySource,[...core,'requestAliases','english','request','bare','forms','lemma','seen','names','attrs','accept','otherKind','skipDish','rerank'],'rerank')};
 for(const k of Object.keys(parts)){const [,rest]=profile.hooks[k].code.split('\nconst policy=carmellaPolicy(ctx);');assert(rest,'hook layout changed: '+k);profile.hooks[k]={...profile.hooks[k],code:parts[k]+'\nconst policy=carmellaPolicy(ctx);'+rest};}
 applyData(profile);
 validateProfile(profile);validateHooks(profile.hooks,profile.hookData);
