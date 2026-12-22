@@ -12,7 +12,7 @@ export const spellings={"סטרצ׳לה":"סטרצ'טלה","סטרצ'לה":"סט
  'זתר':'זעתר','מלפוף':'מלפפון','פומל':'פומלה','פרסימון':'אפרסמון','פרי שרון':'אפרסמון','קוםקום':'קומקום','נייר אלו':'רדיד אלומיניום','נייר אלומיניום':'רדיד אלומיניום','נייר כסף':'רדיד אלומיניום',
  'אודן':'אודון',nishiki:'נישיקי',
  // 21.12 client: the store's openers are corkscrews.
- 'פותחן':'חולץ פקקים','פותחנים':'חולץ פקקים','פותחן בקבוקים':'חולץ פקקים','פותחן יין':'חולץ פקקים',
+ 
  // 21.12 client: substitutes, in every way they are asked for.
  'תחליפי':'תחליף','תחליפים':'תחליף'};
 export default function(p){
@@ -53,6 +53,9 @@ export default function(p){
  g.push({tag:'קבוצת חיפוש: מארזי מתנה',exclusive:true,aliases:['מתנה','מתנות','מארז מתנה','מארזי מתנה','סל מתנה','סלסלת מתנה','סלסלות מתנה','שי','מארזי שי'],
   definition:'מארזים וסלי מתנה מהמחלקות מארזים ומתנות / מארזים ודברים טובים; לא תרומות, גיפט קארד, כלים או משחקים.',
   where:{all:[{any:[{field:'title',pattern:'^(מארז|סל|סלסלת|סלסלה|משלוח מנות|בונבוניירת)( .*)? מתנה( |$)'},{all:[{field:'categories',values:['מארזים ומתנות','מארזים ודברים טובים']},{field:'title',pattern:'^(מארז|סל|סלסלת|סלסלה|משלוח מנות|בונבוניירת)( |$)'}]}]},{not:{field:'title',pattern:'(תרומה|גיפט|הגדה|צלחת|משחק|צנצנת ההישגים|סכיני|מוצר מתנה|להכנה|להכנת|מסדרים לכם|בימים|נמכר)'}}]}});
+ // Openers, and while the store has none on its shelves, what stands next to them.
+ g.push({tag:'קבוצת חיפוש: פותחנים',exclusive:true,aliases:['פותחן','פותחנים','פותחן בקבוקים','פותחן יין','חולץ פקקים','חולץ'],
+  where:{field:'title',pattern:'^(חולץ|פותחן|דקנטר|.*כוסות יין)'}});
  g.push({tag:'קבוצת חיפוש: לילדים',aliases:['לילדים','ילדים','לילד','לגן','לתינוקות','לתינוק'],
   definition:'מוצרים לילדים: מחלקות ילדים / חזרה לבית הספר, או ילדים ותינוקות בשם המוצר.',
   where:{any:[{field:'categories',values:['ילדים','חזרה לבית הספר']},{field:'title',pattern:'(ילדים|לילדים|תינוקות|לתינוקות|kids|baby)'}]}});
@@ -70,5 +73,5 @@ export default function(p){
  // The groups' written definitions are for people; the profile has a size cap.
  for(const r of g)delete r.definition;
  // Ranking rules are named; their ids only have to differ.
- p.rankingRules.forEach((r,i)=>{r.id='r'+i;});
+ p.rankingRules.forEach((r,i)=>{r.id=r.name='r'+i;});
 }

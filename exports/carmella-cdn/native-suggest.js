@@ -54,7 +54,9 @@ function nativeSuggest(S){
     })
     .then(function(list){
      var items=list.filter(function(x){return x&&available(x);});
-     return items.length?{suggestions:items,total:items.length,phrase:q,engine:'semantix'}:null;
+     // Products found, none of them on the shop's shelves: an empty list. The shop's own answer to such a word is a
+     // loose spelling match (cucumbers for "פותחן").
+     return items.length||list.length?{suggestions:items,total:items.length,phrase:q,engine:'semantix'}:null;
     });
    answers.set(q,p);p.then(function(v){if(!v)answers.delete(q);},function(){answers.delete(q);});
   }
