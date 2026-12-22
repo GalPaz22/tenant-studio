@@ -21,6 +21,7 @@ import {createStore} from '../store.mjs';
 import {hash} from '../core/catalog.mjs';
 import {validateProfile} from '../model.mjs';
 import {validateHooks} from '../core/tenant-hooks.mjs';
+import {createHookRunner} from '../core/tenant-hooks.mjs';
 import {publishModule,readPublished,moduleEdition} from '../core/module-publish.mjs';
 import applyData from './carmella-r25/data.mjs';
 
@@ -45,10 +46,20 @@ const core=['cfg','canonical','vocabulary','head','main','words','term'],parts={
  transformProduct:policyFor(policySource,[...core,'forms','derive','transform'],'transform'),
  rewriteQuery:policyFor(policySource,[...core,'requestAliases','english','request','bare','forms','lemma','rewrite'],'rewrite'),
  rerank:policyFor(policySource,[...core,'requestAliases','english','request','bare','forms','lemma','seen','names','attrs','accept','otherKind','skipDish','other','stands','opens','order','rerank'],'rerank')};
-for(const k of Object.keys(parts)){const [,rest]=profile.hooks[k].code.split('\nconst policy=carmellaPolicy(ctx);');assert(rest,'hook layout changed: '+k);profile.hooks[k]={...profile.hooks[k],description:'זיהוי המוצר לפי שם ומאפייני מקור',code:shorten(parts[k])+'\nconst policy=carmellaPolicy(ctx);'+rest.replace(/\n\s+/g,'\n')};}
+for(const k of Object.keys(parts)){const [,rest]=profile.hooks[k].code.split('\nconst policy=carmellaPolicy(ctx);');assert(rest,'hook layout changed: '+k);profile.hooks[k]={...profile.hooks[k],description:'זיהוי מוצר',code:shorten(parts[k])+'\nconst policy=carmellaPolicy(ctx);'+rest.replace(/\n\s+/g,'\n')};}
+// The catalog is processed in one go when a server loads a revision, within 8 seconds of its (slow, busy) CPU; past that
+// the engine silently serves the unprocessed catalog until the next build (22.12: one of two servers did, "חלב" without
+// plant milks). Almost all of the time went to normalizing the same department and rule texts, so those are remembered.
+{const h=profile.hooks.transformProduct,swap=(from,to)=>{assert.equal(h.code.split(from).length,2,'hook layout changed: '+from);h.code=h.code.replace(from,()=>to);};
+ swap('const policy=carmellaPolicy(ctx);',"const N=new Map(),C={...ctx,normalize:s=>{let v=N.get(s);if(v===undefined){v=ctx.normalize(s);if(N.size<2e4)N.set(s,v);}return v;}},policy=carmellaPolicy(C);");
+ swap('return transformProduct(product,ctx);};','return transformProduct(product,C);};');}
 applyData(profile);
 console.log('size',JSON.stringify(profile).length);validateProfile(profile);validateHooks(profile.hooks,profile.hookData);
 console.log(JSON.stringify({base:base.number,size:JSON.stringify(profile).length,groups:profile.hookData.catalogGrowthRules.length,rankingRules:profile.rankingRules.length}));
+// The published cards carry this revision's own derived fields: a server that fails to process the catalog in time serves
+// the cards as they are, and they used to hold the fields of an older revision.
+{const runner=createHookRunner(profile.hooks,profile.hookData,{tenant:p.id,batchTimeoutMs:60000}),cards=await runner.transformProducts(p.productCards),again=await runner.transformProducts(cards);
+ assert.equal(JSON.stringify(again),JSON.stringify(cards),'processing twice changes the cards');assert.equal(cards.length,p.productCards.length);p.productCards=cards;runner.close();console.log('cards processed',cards.length);}
 const arg=k=>{const i=process.argv.indexOf(k);return i>0?process.argv[i+1]:null;};
 const at=process.argv.indexOf('--edition');
 if(at>0){const dir=process.argv[at+1],e=moduleEdition({...p,revisions:[...p.revisions,{number:last.number+1,profile}]});
