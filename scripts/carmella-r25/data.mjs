@@ -54,7 +54,7 @@ export default function(p){
   definition:'מארזים וסלי מתנה מהמחלקות מארזים ומתנות / מארזים ודברים טובים; לא תרומות, גיפט קארד, כלים או משחקים.',
   where:{all:[{any:[{field:'title',pattern:'^(מארז|סל|סלסלת|סלסלה|משלוח מנות|בונבוניירת)( .*)? מתנה( |$)'},{all:[{field:'categories',values:['מארזים ומתנות','מארזים ודברים טובים']},{field:'title',pattern:'^(מארז|סל|סלסלת|סלסלה|משלוח מנות|בונבוניירת)( |$)'}]}]},{not:{field:'title',pattern:'(תרומה|גיפט|הגדה|צלחת|משחק|צנצנת ההישגים|סכיני|מוצר מתנה|להכנה|להכנת|מסדרים לכם|בימים|נמכר)'}}]}});
  // Openers, and while the store has none on its shelves, what stands next to them.
- g.push({tag:'קבוצת חיפוש: פותחנים',exclusive:true,aliases:['פותחן','פותחנים','פותחן בקבוקים','פותחן יין','חולץ פקקים','חולץ'],
+ g.push({tag:'קבוצת חיפוש: פותחנים',exclusive:true,aliases:['פותחן','חולץ'],
   where:{field:'title',pattern:'^(חולץ|פותחן|דקנטר|.*כוסות יין)'}});
  // "חלב" alone is milk to drink and its substitutes. The typing list looks at the first names holding the word only, and
  // chocolates fill it. Longer requests ("ריבת חלב") are not this group (whole).

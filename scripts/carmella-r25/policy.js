@@ -131,7 +131,8 @@ function carmellaPolicy(ctx){
     // Products only their department names ("קטשופ" in "מיונז וחרדל") show when few are named so themselves.
     const named=[...new Set([...d,...(d.length?t:order(own,mix.filter(p=>!own.includes(p)),r)),...t,...(t.size>=12?[]:all)])];if(named.length>=(cfg.namedEnough||3))return named;if(named.length){const s=new Set(named);return [...named,...exact.filter(p=>!s.has(p))];}}
    // A group for one whole request ("חלב") is ordered like a product word: itself, then its substitutes.
-   if(r.exclusive>1){const own=exact.filter(p=>names(p,r)&&opens(p,r));if(own.length)return order(own,exact.filter(p=>!own.includes(p)),r);}
+   // "החלב החדש" (Remilk) stands with the regular milk.
+   if(r.exclusive>1){const own=exact.filter(p=>names(p,r)&&(opens(p,r)||/^החלב /.test(p.title)));if(own.length)return order(own,exact.filter(p=>!own.includes(p)),r);}
    return exact;
   }
   if(!cfg.alwaysResults)return [];const score=p=>{const have=new Set(attrs(p).tags);return r.required.reduce((s,t)=>s+(have.has(t)?0:t.includes('feature')?50:t.includes('kind')?20:10),0)+r.forbidden.filter(t=>have.has(t)).length*20;};return matches.map((p,i)=>({p,i,s:score(p)})).sort((a,b)=>a.s-b.s||a.i-b.i).slice(0,12).map(x=>x.p);
