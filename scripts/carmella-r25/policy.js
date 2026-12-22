@@ -49,9 +49,9 @@ function carmellaPolicy(ctx){
    if(cfg.rawKinds.includes(kind)&&!/(?:^|\s)(?:עם|תערובת|מוכן|מוכנה|מהירה)(?:\s|$)/.test(rest))required.push(tag('raw','yes'));
   }
   const consumed=[];for(const [feature,aliases]of Object.entries(cfg.features))for(const a of aliases)if((' '+natural+' ').includes(' '+n(a)+' ')){required.push(tag('feature',feature));consumed.push(n(a));}
-  const groupText=' '+natural+' ';let exclusive=false;for(const [i,g]of (ctx.data.catalogGrowthRules||[]).entries())for(const a of g.aliases)if(groupText.includes(' '+canonical(a)+' ')){required.push(tag('group',i));consumed.push(canonical(a));if(g.exclusive)exclusive=true;}
+  const groupText=' '+natural+' ';let exclusive=false;for(const [i,g]of (ctx.data.catalogGrowthRules||[]).entries())for(const a of g.aliases)if(g.whole?natural===a:groupText.includes(' '+canonical(a)+' ')){required.push(tag('group',i));consumed.push(canonical(a));if(g.exclusive)exclusive=g.whole?2:1;}
   // A group that defines the request ("קוטג'", "מתנה") stands for it: its members need not share a product type.
-  if(exclusive)return {q,natural,kind:null,required:uniq(required.filter(t=>!/^sxguard0(kind|term|raw)/.test(t))),forbidden:uniq(forbidden),exclusive:true,consumed};
+  if(exclusive)return {q,natural,kind:null,required:uniq(required.filter(t=>!/^sxguard0(kind|term|raw)/.test(t))),forbidden:uniq(forbidden),exclusive,consumed};
   return {q,natural,kind,required:uniq(required),forbidden:uniq(forbidden),consumed};
  }
 
@@ -72,7 +72,7 @@ function carmellaPolicy(ctx){
   // Words a feature or group rule already stands for are not searched as text: the index would require them in every
   // product ("ללא סוכר" is a tag, not a phrase), and negation words send the search to the model. A defining group
   // ("קוטג'", "חטיפים") is searched by its tags alone.
-  let words=r.q;if(r.exclusive)words='';else for(const a of [...r.consumed].sort((x,y)=>y.length-x.length))words=(' '+words+' ').replace(' '+a+' ',' ').trim();
+  let words=r.q;if(r.exclusive)words=r.exclusive>1?r.natural:'';else for(const a of [...r.consumed].sort((x,y)=>y.length-x.length))words=(' '+words+' ').replace(' '+a+' ',' ').trim();
   words=words.replace(/\bsx(?:guard|avoid)0[a-z0-9]+\b/g,'').replace(/\s+/g,' ').trim();
   const text=uniq([...(words?[words]:[]),...r.required,...r.forbidden.map(t=>t.replace(/^sxguard0/,'sxavoid0'))]).join(' ');return text.length<=300?text:r.q;}
  // Every product passes transformProduct first; the rerank copy leaves derive out to stay under the size cap.
@@ -130,6 +130,8 @@ function carmellaPolicy(ctx){
     const d=all.filter(p=>(p.categories||[]).some(c=>n(c)===r.natural&&!cfg.cuisines.includes(c))),tl=[...t],inside=p=>cfg.phrases.some(v=>!r.natural.includes(v)&&words(v).some(w=>words(r.natural).includes(w))&&n(p.title||p.name).includes(v)),food=tl.filter(p=>!other(p)&&!inside(p)),mix=food.length*2>tl.length?food:tl,own=mix.filter(p=>opens(p,r));
     // Products only their department names ("קטשופ" in "מיונז וחרדל") show when few are named so themselves.
     const named=[...new Set([...d,...(d.length?t:order(own,mix.filter(p=>!own.includes(p)),r)),...t,...(t.size>=12?[]:all)])];if(named.length>=(cfg.namedEnough||3))return named;if(named.length){const s=new Set(named);return [...named,...exact.filter(p=>!s.has(p))];}}
+   // A group for one whole request ("חלב") is ordered like a product word: itself, then its substitutes.
+   if(r.exclusive>1){const own=exact.filter(p=>names(p,r)&&opens(p,r));if(own.length)return order(own,exact.filter(p=>!own.includes(p)),r);}
    return exact;
   }
   if(!cfg.alwaysResults)return [];const score=p=>{const have=new Set(attrs(p).tags);return r.required.reduce((s,t)=>s+(have.has(t)?0:t.includes('feature')?50:t.includes('kind')?20:10),0)+r.forbidden.filter(t=>have.has(t)).length*20;};return matches.map((p,i)=>({p,i,s:score(p)})).sort((a,b)=>a.s-b.s||a.i-b.i).slice(0,12).map(x=>x.p);

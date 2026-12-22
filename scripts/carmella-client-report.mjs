@@ -55,9 +55,10 @@ for(const k of Object.keys(parts)){const [,rest]=profile.hooks[k].code.split('\n
  swap('return transformProduct(product,ctx);};','return transformProduct(product,C);};');}
 // The site hides about half of the catalog from shoppers (WooCommerce catalog visibility; 22.12: 98.5% as the product page's
 // own answer) and the page drops those products, so a page of 24 kept one milk and no opener. Products shoppers can buy are
-// ordered as if the hidden ones were not there; hidden ones follow, so a product that came back is late, never missing.
+// ordered as if the hidden ones were not there. With one such product ("קלמנטינה") looser matches stay out: the store's boosts
+// would lift party trays above it, and the engine adds labelled alternatives anyway. Hidden ones follow, so a product that came back is late, never missing.
 {const h=profile.hooks.rerank,from='{return policy.rerank(matches,query).map(p=>p.id);}';assert.equal(h.code.split(from).length,2,'hook layout changed: rerank');
- h.code=h.code.replace(from,()=>"{const H=p=>p.specifications?.catalog_visibility==='hidden',o=policy.rerank(matches,query),v=o.every(H)?[]:policy.rerank(matches.filter(p=>!H(p)),query),s=new Set(v);return [...v,...o.filter(p=>H(p)&&!s.has(p))].map(p=>p.id);}");}
+ h.code=h.code.replace(from,()=>"{const H=p=>p.specifications?.catalog_visibility==='hidden',o=policy.rerank(matches,query),O=new Set(o),w=o.every(H)?[]:policy.rerank(matches.filter(p=>!H(p)),query),f=w.filter(p=>O.has(p)),v=f.length<2?f:w;return [...new Set([...v,...o.filter(H)])].map(p=>p.id);}");}
 applyData(profile);
 console.log('size',JSON.stringify(profile).length);validateProfile(profile);validateHooks(profile.hooks,profile.hookData);
 console.log(JSON.stringify({base:base.number,size:JSON.stringify(profile).length,groups:profile.hookData.catalogGrowthRules.length,rankingRules:profile.rankingRules.length}));

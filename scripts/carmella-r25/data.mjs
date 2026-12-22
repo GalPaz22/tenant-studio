@@ -56,6 +56,10 @@ export default function(p){
  // Openers, and while the store has none on its shelves, what stands next to them.
  g.push({tag:'קבוצת חיפוש: פותחנים',exclusive:true,aliases:['פותחן','פותחנים','פותחן בקבוקים','פותחן יין','חולץ פקקים','חולץ'],
   where:{field:'title',pattern:'^(חולץ|פותחן|דקנטר|.*כוסות יין)'}});
+ // "חלב" alone is milk to drink and its substitutes. The typing list looks at the first names holding the word only, and
+ // chocolates fill it. Longer requests ("ריבת חלב") are not this group (whole).
+ g.push({tag:'קבוצת חיפוש: חלב',exclusive:true,whole:true,aliases:['חלב'],
+  where:{any:[{field:'title',pattern:'^חלב '},{all:[{field:'categories',values:['תחליפי חלב']},{field:'title',pattern:'^(משקה|החלב)'}]}]}});
  g.push({tag:'קבוצת חיפוש: לילדים',aliases:['לילדים','ילדים','לילד','לגן','לתינוקות','לתינוק'],
   definition:'מוצרים לילדים: מחלקות ילדים / חזרה לבית הספר, או ילדים ותינוקות בשם המוצר.',
   where:{any:[{field:'categories',values:['ילדים','חזרה לבית הספר']},{field:'title',pattern:'(ילדים|לילדים|תינוקות|לתינוקות|kids|baby)'}]}});
