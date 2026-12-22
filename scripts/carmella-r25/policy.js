@@ -24,12 +24,20 @@ function carmellaPolicy(ctx){
   for(const [i,g]of (ctx.data.catalogGrowthRules||[]).entries())if((p.tags||[]).includes(g.tag))tags.push(tag('group',i));
   // The WooCommerce name (specifications.wooName) also names the product: the storefront shows title_txt, but its own search
   // reads the Woo name ("ליים פרסי" is shown as "לימון פרסי").
-  return {version:cfg.version,kind,primary,mainWords,features,prepared,tags:uniq(tags),titleWords:uniq([...words(title),...words(canonical(p.specifications?.wooName||''))].flatMap(w=>[w,...(main.has(w)?words(main.get(w)):[])])),primaryWords:words(primary)};
+  // Substitutes ("משקה שקדים" for milk, "גבינה טבעונית", "תחליף טונה"): the words of what they stand for, by department and
+  // name (cfg.subs), by name ("בסגנון", "כמו") or, for a plant version, its own name; never the plant it is made of.
+  const cats=(p.categories||[]).map(n),of=cfg.subs.filter(([,c,t])=>cats.some(x=>x.includes(c))&&new RegExp(t).test(body)).flatMap(x=>words(x[0])),
+   plain=title.replace(/(ללא|בלי|נטול\S*) \S+/g,' ').replace('שוקולד חלב','שוקולד'),
+   sub=cats.some(c=>cfg.nonFood.includes(c))?null:of.length||cats.some(c=>/תחליפי/.test(c))&&!/טופו|קציצות|תבשיל/.test(title)||/(^| )(טבעונ\S*|תחליף|צמחית?|מן הצומח|מהצומח|ללא ביצים)( |$)/.test(title)?uniq([...of,...words(plain.split(/ (?:עם|במילוי|בציפוי|מצופ\S*|בתוספת) | [|–—-] /)[0]).filter(w=>!cfg.ingredients.includes(w))]):null;
+  return {version:cfg.version,kind,...(sub?{sub}:{}),primary,mainWords,features,prepared,tags:uniq(tags),titleWords:uniq([...(sub?['תחליף',...of]:[]),...words(title),...words(canonical(p.specifications?.wooName||''))].flatMap(w=>[w,...(main.has(w)?words(main.get(w)):[])])),primaryWords:words(primary)};
  }
  // The store's query spellings and English grocery words, read before any rule (phrases first: "אגוזי מלך").
  const requestAliases=Object.entries(cfg.requestAliases||{}).map(([k,v])=>[n(k),n(v)]).filter(([k])=>k).sort((a,b)=>b[0].length-a[0].length);
  function english(s){let t=' '+n(String(s||'').replace(/[\u200B-\u200F\u202A-\u202E\u2060\uFEFF]/g,'')).replace(/\s+/g,' ').trim()+' ';
-  for(const [k,v]of requestAliases)while(t.includes(' '+k+' '))t=t.replace(' '+k+' ',' '+v+' ');return t.trim();}
+  for(const [k,v]of requestAliases)while(t.includes(' '+k+' '))t=t.replace(' '+k+' ',' '+v+' ');
+  t=t.replace(/^ (?:צרור|אגודת) (?=\S)/,' ');
+  // "גבינה טבעונית", "שמנת צמחית": the substitutes of the word.
+  const [w,...v]=t.trim().split(' ');return /^(טבעונ\S*|צמחי\S*|מהצומח|מן הצומח)$/.test(v.join(' '))&&cfg.subs.some(x=>forms(x[0]).includes(w))?'תחליף '+w:t.trim();}
  function request(text){
   const q0=canonical(english(text)),tokens=q0.match(/\bsx(?:guard|avoid)0[a-z0-9]+\b/g)||[],required=tokens.filter(t=>t.startsWith('sxguard0')),forbidden=tokens.filter(t=>t.startsWith('sxavoid0')).map(t=>t.replace(/^sxavoid0/,'sxguard0'));
   // Singular and plural name one product ("שקד"/"שקדים", "גזרים"): the type word is searched in one form, so both give the same results.
@@ -81,7 +89,22 @@ function carmellaPolicy(ctx){
 // The name before a brand, size or flavour ("גרנולה - 'שקד תבור'", "פופקורן בטעם חמאה" are not almonds or butter).
  function skipDish(p,r){const a=attrs(p),tw=a.primaryWords||cached(a.primary||p.title||p.name),t=' '+tw.join(' ')+' ',q=words(r.natural),f=r.qf.flat().filter(w=>q.includes(w)||!/[ךםןףץ]$/.test(w));
   // A final-letter stem is no word of its own ("ביץ'" is not "ביצים").
-  return !f.some(w=>tw.some(x=>x===w||x.endsWith(w)&&/^[והבכלמש]{1,3}$/.test(x.slice(0,x.length-w.length))))||f.some(w=>/ (ללא|בלי|נטול|נטולת|נטולי|נטולות) $/.test(t.split(' '+w+' ')[0]+' ')&&t.includes(' '+w+' '))||vocabulary.some(v=>v.kind!==r.kind&&v.alias.includes(' ')&&t.includes(' '+v.alias+' ')&&words(v.alias).some(w=>f.includes(w)));}
+  return !f.some(w=>tw.some(x=>x===w||x.endsWith(w)&&/^[והבכלש]{1,3}$/.test(x.slice(0,x.length-w.length))))||cfg.phrases.some(v=>t.includes(' '+v+' ')&&words(v).some(w=>f.includes(w)))||f.some(w=>/ (ללא|בלי|נטול|נטולת|נטולי|נטולות) $/.test(t.split(' '+w+' ')[0]+' ')&&t.includes(' '+w+' '))||vocabulary.some(v=>v.kind!==r.kind&&v.alias.includes(' ')&&t.includes(' '+v.alias+' ')&&words(v.alias).some(w=>f.includes(w)));}
+ const other=p=>(p.categories||[]).some(c=>cfg.nonFood.includes(c));
+ // The product stands for the request without being it ("משקה שקדים" for "חלב").
+ function stands(p,r){const b=attrs(p).sub;return !!b&&r.qf.every(fs=>fs.some(f=>b.includes(f)));}
+ // The name opens with the request, after words such as "גבינת" or "עלי"; in the fresh departments anywhere in the name.
+ function opens(p,r){const w=attrs(p).primaryWords||cached(p.title||p.name);let i=0;while(cfg.leads.includes(w[i])&&!r.qf[0].includes(w[i]))i++;
+  return r.qf.every((fs,k)=>fs.includes(w[i+k]))?2:(p.categories||[]).some(c=>cfg.fresh.includes(c))?1:0;}
+ // One order for every product: the product itself, its flavoured versions, its substitutes, then what is made with it.
+ // Past three quarters of a page of the product, a few substitutes, salads and spreads still show on the first page.
+ function order(own,rest,r){names({title:''},r);const isSub=p=>stands(p,r),many=own.filter(p=>!isSub(p)).length<3,main=many?own:own.filter(p=>!isSub(p)),s=new Set(main);
+  const flavoured=p=>/ (בטעם|עם|בתוספת|במילוי|בניחוח) /.test(n(p.title||p.name)),late=p=>opens(p,r)===1&&!(r.kind&&attrs(p).kind===r.kind),
+   head=[...main.filter(p=>!flavoured(p)&&!late(p)),...main.filter(p=>!flavoured(p)&&late(p)),...main.filter(flavoured)];
+  const subs=[...own,...rest].filter(p=>!s.has(p)&&isSub(p)),left=rest.filter(p=>!s.has(p)&&!subs.includes(p)),dish=left.filter(p=>/^(סלט|ממרח) /.test(n(p.title||p.name)));
+  if(head.length<=18)return [...new Set([...head,...subs,...dish,...left])];
+  const first=subs.slice(0,Math.max(3,6-dish.length)),lift=[...first,...dish.slice(0,6-first.length)];
+  return [...new Set([...head.slice(0,18),...lift,...head.slice(18),...subs,...left])];}
  function rerank(matches,query){const r=request(query),exact=matches.filter(p=>accept(p,r));
   if(exact.length){
    // A bare product word ("חמאה") also shows products named with it, but not another product type that only carries it
@@ -96,14 +119,17 @@ function carmellaPolicy(ctx){
     // not "ללא ביצים", and not another type's name that holds the word ("תפוחי אדמה" for "תפוח").
     // Those with no other known type (salads, substitutes) before other types made with it ("אטריות ביצים").
     // A longer request ("פלפל אדום") with under a page of its own does better with the store's nearest products.
-    if(base.length<6&&words(r.natural).length>1)return base;
-    const more=matches.filter(p=>!b.has(p)&&names(p,r)&&!skipDish(p,r));return [...base,...more.filter(p=>!attrs(p).kind),...more.filter(p=>attrs(p).kind)];}
+    const subs=matches.filter(p=>!b.has(p)&&stands(p,r));
+    if(base.length<6&&words(r.natural).length>1&&!subs.length)return base;
+    const more=matches.filter(p=>!b.has(p)&&names(p,r)&&!skipDish(p,r)&&!other(p));const own=[...exact,...base.filter(p=>!s.has(p)&&opens(p,r))];return order(own,[...new Set([...base,...subs,...more.filter(p=>!attrs(p).kind),...more.filter(p=>attrs(p).kind)])],r);}
    // No rule recognises the words: products whose names hold them are the answer; text found only in a description
    // (hydroponic herbs for "מים") goes, since the store's boosts would otherwise lift it above the named products.
    if(!r.required.length&&!r.forbidden.length){const all=exact.filter(p=>names(p,r,null)),t=new Set(all.filter(p=>names(p,r)));
     // Named in the title before named only by a department ("תחליף ביצה" before cheese substitutes in "תחליפי גבינות, ביצים").
     // A request that is a department's name ("דגים") starts with that department, then products named with it ("רוטב דגים").
-    const d=all.filter(p=>(p.categories||[]).some(c=>n(c)===r.natural)),named=[...new Set([...d,...t,...all])];if(named.length>=(cfg.namedEnough||3))return named;if(named.length){const s=new Set(named);return [...named,...exact.filter(p=>!s.has(p))];}}
+    const d=all.filter(p=>(p.categories||[]).some(c=>n(c)===r.natural&&!cfg.cuisines.includes(c))),tl=[...t],inside=p=>cfg.phrases.some(v=>!r.natural.includes(v)&&words(v).some(w=>words(r.natural).includes(w))&&n(p.title||p.name).includes(v)),food=tl.filter(p=>!other(p)&&!inside(p)),mix=food.length*2>tl.length?food:tl,own=mix.filter(p=>opens(p,r));
+    // Products only their department names ("קטשופ" in "מיונז וחרדל") show when few are named so themselves.
+    const named=[...new Set([...d,...(d.length?t:order(own,mix.filter(p=>!own.includes(p)),r)),...t,...(t.size>=12?[]:all)])];if(named.length>=(cfg.namedEnough||3))return named;if(named.length){const s=new Set(named);return [...named,...exact.filter(p=>!s.has(p))];}}
    return exact;
   }
   if(!cfg.alwaysResults)return [];const score=p=>{const have=new Set(attrs(p).tags);return r.required.reduce((s,t)=>s+(have.has(t)?0:t.includes('feature')?50:t.includes('kind')?20:10),0)+r.forbidden.filter(t=>have.has(t)).length*20;};return matches.map((p,i)=>({p,i,s:score(p)})).sort((a,b)=>a.s-b.s||a.i-b.i).slice(0,12).map(x=>x.p);

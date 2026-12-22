@@ -38,13 +38,16 @@ export function policyFor(src,keep,api){
  const names=blocks.map(b=>b.name);for(const k of keep)assert(names.includes(k),'policy has no '+k);
  return [lines[0],...blocks.filter(b=>keep.includes(b.name)).map(b=>b.lines.join('\n')),'return {'+api+'};','}'].join('\n');
 }
+// Names used only inside the policy are written short in the published copies (none of them is a key of the store's data).
+const short=Object.fromEntries(['canonical','vocabulary','natural','required','forbidden','consumed','identity','matches','primaryWords','titleWords','mainWords','evidence','otherKind','skipDish','flavoured','accept','stands','opens','cached','lemma','attrs','forms','words','uniq','names','bare','head','english','derive','prepared','wide','near','base','named','kept','exact','groupText','more','score','lasts','before','after','request','flat','main','order','transform','rerank','exclusiveX','first','rest','skip','feature','features','groupText','qualifier'].filter(k=>!['flat','transform','rerank','first','rest','skip','feature','features','exclusiveX','qualifier'].includes(k)).map((k,i)=>[k,'$'+i.toString(36)]));
+const shorten=code=>code.replace(/(?<![\w$'])([A-Za-z]+)(?![\w$'])/g,(m,k)=>Object.hasOwn(short,k)?short[k]:m);
 const core=['cfg','canonical','vocabulary','head','main','words','term'],parts={
  transformProduct:policyFor(policySource,[...core,'forms','derive','transform'],'transform'),
  rewriteQuery:policyFor(policySource,[...core,'requestAliases','english','request','bare','forms','lemma','rewrite'],'rewrite'),
- rerank:policyFor(policySource,[...core,'requestAliases','english','request','bare','forms','lemma','seen','names','attrs','accept','otherKind','skipDish','rerank'],'rerank')};
-for(const k of Object.keys(parts)){const [,rest]=profile.hooks[k].code.split('\nconst policy=carmellaPolicy(ctx);');assert(rest,'hook layout changed: '+k);profile.hooks[k]={...profile.hooks[k],code:parts[k]+'\nconst policy=carmellaPolicy(ctx);'+rest};}
+ rerank:policyFor(policySource,[...core,'requestAliases','english','request','bare','forms','lemma','seen','names','attrs','accept','otherKind','skipDish','other','stands','opens','order','rerank'],'rerank')};
+for(const k of Object.keys(parts)){const [,rest]=profile.hooks[k].code.split('\nconst policy=carmellaPolicy(ctx);');assert(rest,'hook layout changed: '+k);profile.hooks[k]={...profile.hooks[k],description:'זיהוי המוצר לפי שם ומאפייני מקור',code:shorten(parts[k])+'\nconst policy=carmellaPolicy(ctx);'+rest.replace(/\n\s+/g,'\n')};}
 applyData(profile);
-validateProfile(profile);validateHooks(profile.hooks,profile.hookData);
+console.log('size',JSON.stringify(profile).length);validateProfile(profile);validateHooks(profile.hooks,profile.hookData);
 console.log(JSON.stringify({base:base.number,size:JSON.stringify(profile).length,groups:profile.hookData.catalogGrowthRules.length,rankingRules:profile.rankingRules.length}));
 const arg=k=>{const i=process.argv.indexOf(k);return i>0?process.argv[i+1]:null;};
 const at=process.argv.indexOf('--edition');

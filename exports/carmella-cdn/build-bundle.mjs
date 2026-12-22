@@ -43,9 +43,9 @@ config.consent={...config.consent,enabled:false};
 // WooCommerce's thank-you page; Carmella's checkout is custom, so this is unseen on a real order yet.
 config.orderTracking={...config.orderTracking,pages:['/order-received'],orderSelector:'.woocommerce-order-overview__order strong, .order-number, .order_number',totalSelector:'.woocommerce-order-overview__total .amount, .order-total .amount'};
 // Built-in split = what a visitor gets when the server's answer is late or missing: the store's own search (shadow),
-// with no pinned visitors: test browsers are pinned only in the server's answer, so a missing answer shows nobody
-// Semantix.
-config.abTests={...(config.abTests||{}),semantix_takeover:{enabled:true,sticky:false,fallback:true,updatedBy:'build-bundle',variants:[{id:'semantix',weight:0,features:{shadowMode:false}},{id:'native',weight:100,features:{shadowMode:true}}]}};
+// except the demo browser (22.12, user): the page waits one second for the server, and a slower answer left the demo on
+// the store's own search. The server's test still replaces this whole block when it arrives in time.
+config.abTests={...(config.abTests||{}),semantix_takeover:{enabled:true,sticky:false,fallback:true,updatedBy:'build-bundle',variants:[{id:'semantix',weight:0,features:{shadowMode:false}},{id:'native',weight:100,features:{shadowMode:true}}],pins:{'vis-gal-fe5d4ad08dd4':'semantix'}}};
 // While Semantix answers a search the store's own results stay hidden, not dimmed: shoppers saw the old list (18
 // products for "מים") turn into ours (24) a second later. The engine marks that wait with #semantix-store-wait and the
 // first page load with #semantix-antiflicker (kept up to replace.revealTimeoutMs, since the shop's product objects are

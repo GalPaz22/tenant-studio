@@ -12,7 +12,9 @@ export const spellings={"סטרצ׳לה":"סטרצ'טלה","סטרצ'לה":"סט
  'זתר':'זעתר','מלפוף':'מלפפון','פומל':'פומלה','פרסימון':'אפרסמון','פרי שרון':'אפרסמון','קוםקום':'קומקום','נייר אלו':'רדיד אלומיניום','נייר אלומיניום':'רדיד אלומיניום','נייר כסף':'רדיד אלומיניום',
  'אודן':'אודון',nishiki:'נישיקי',
  // 21.12 client: the store's openers are corkscrews.
- 'פותחן':'חולץ פקקים','פותחנים':'חולץ פקקים','פותחן בקבוקים':'חולץ פקקים','פותחן יין':'חולץ פקקים'};
+ 'פותחן':'חולץ פקקים','פותחנים':'חולץ פקקים','פותחן בקבוקים':'חולץ פקקים','פותחן יין':'חולץ פקקים',
+ // 21.12 client: substitutes, in every way they are asked for.
+ 'תחליפי':'תחליף','תחליפים':'תחליף'};
 export default function(p){
  const c=p.hookData.catalogSearchRules;
  c.version=2;
@@ -34,6 +36,19 @@ export default function(p){
  // Misspellings also corrected in product names (some titles carry "שוקלד").
  p.queryAliases={...p.queryAliases,'שוקלד':'שוקולד','שוקלט':'שוקולד','שקולד':'שוקולד','שוקולאד':'שוקולד'};
  c.queryAliases={...c.queryAliases,'שוקלד':'שוקולד','שוקלט':'שוקולד','שקולד':'שוקולד','שוקולאד':'שוקולד'};
+ // Substitutes whose names do not say what they replace: [words, department contains, name].
+ c.subs=[['חלב','תחליפי חלב','^(משקה (סויה|שיבולת|שקד|אורז|אגוזי|כוסמין|קוקוס)|החלב)'],['שמנת','תחליפי','^(תערובת לבישול|רוטב שמנת)'],['גבינה','תחליפי גבינ','גבינ|קוטג|לאבנה|מוצרלה|פרמז|צהובה|קרמאמה'],
+  ['יוגורט','תחליפי','יוגורט'],['חמאה','תחליפי','חמאה|חמאת שמן'],['ביצים','תחליפי','^(תחליף ביצ|ביצ|תערובת להכנת חביתה)'],['בשר','תחליפי בשר','בשר|סטייק|בורגר|קבב|טחון|שווארמה|נקניק|סלמי|פסטרמה'],['עוף','תחליפי בשר','עוף|שניצל|נאגטס|כנפיים'],['סוכר','','^(סטיביה|אריתריטול|קסיליטול|ממתיק)']];
+ c.ingredients=['סויה','שיבולת','שועל','שקד','שקדים','אורז','קוקוס','קשיו','אגוז','אגוזים','אגוזי','קינואה','עדשים','חומוס','טופו','כוסמין','אפונה','כרובית','כמהין','שום','בצל','זיתים','זעתר'];
+ // The word inside another product's name.
+ c.phrases=['שוקולד חלב','שוקו חלב','נץ חלב','עגל חלב'];
+ // Departments named after a country are not the food of the same name (turkey).
+ c.cuisines=['הודו'];
+ c.nonFood=['למטבח ולבית','פרחים ומתנות','פארם וטיפוח','חברים על ארבע'];
+ c.fresh=['פירות','ירקות','ירקות גינה','ירקות שורש','ירקות ופירות אורגניים','ירק ועשבי תיבול','חסות נבטים ועלי מיקרו','הקצביה'];
+ c.leads=['גבינה','גבינת','עלי','שורש','כדור','כדורי','משולש','פרוסות','קוביות','נתח','נתחי','גושי','אגוזי','פניני','חזה','שוקי','כנפי','פילה','דג','דגי','אבקת','תבלין','בשר','פולי','גרעיני','מחית'];
+ // Spellings the policy's own aliases already read are not kept twice.
+ for(const [k,v]of Object.entries(c.queryAliases))if(c.requestAliases[k]===v)delete c.requestAliases[k];
  const g=p.hookData.catalogGrowthRules;
  g.push({tag:'קבוצת חיפוש: מארזי מתנה',exclusive:true,aliases:['מתנה','מתנות','מארז מתנה','מארזי מתנה','סל מתנה','סלסלת מתנה','סלסלות מתנה','שי','מארזי שי'],
   definition:'מארזים וסלי מתנה מהמחלקות מארזים ומתנות / מארזים ודברים טובים; לא תרומות, גיפט קארד, כלים או משחקים.',
@@ -52,4 +67,8 @@ export default function(p){
  p.rankingRules.push(
   {id:'rank-rosh_hashana_gifts',name:'rosh_hashana_gifts',action:'boost',field:'categories',values:['ראש השנה'],terms:['ראש השנה','לראש השנה'],match:'any',weight:15},
   {id:'rank-white_cheese_dairy_first',name:'white_cheese_dairy_first',action:'boost',field:'categories',values:['גבינות רכות ומלוחות'],terms:["קוטג'",'קוטג','גבינה לבנה','גבינות לבנות'],match:'any',weight:15});
+ // The groups' written definitions are for people; the profile has a size cap.
+ for(const r of g)delete r.definition;
+ // Ranking rules are named; their ids only have to differ.
+ p.rankingRules.forEach((r,i)=>{r.id='r'+i;});
 }
