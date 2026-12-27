@@ -69,7 +69,10 @@ console.log(JSON.stringify({base:base.number,size:JSON.stringify(profile).length
 // have none: "אפרסמון" was filled with pasta and "ראשון המסיק" (the top search of 22-26.12) with canola oil. These shelves are
 // such departments. Products the site hides are the least popular ones, so alternatives are products shoppers can buy.
 // Vegetables the store boosts stay off the shelf: the server sorts them above the vegetable that was asked for.
-const SHELVES=[['פירות טריים',k=>k.categories.includes('פירות')&&!/קפוא|סמוזי|אסאי|אבקת|מארז (ירקות|פירות|בוסטר)|מגש|שייק|כדורי|סורבה|Candy|קערת|תערובת|To Go|עשב/.test(k.title)],
+// The engine prefers the smaller department among the found products': one hidden clementine jam filled "קלמנטינה" with jams.
+// Fresh fruit stands on several shelves, so together they outweigh the jams.
+const FRUIT=k=>k.categories.includes('פירות')&&!/קפוא|סמוזי|אסאי|אבקת|מארז (ירקות|פירות|בוסטר)|מגש|שייק|כדורי|סורבה|Candy|קערת|תערובת|To Go|עשב/.test(k.title);
+const SHELVES=[...['פירות טריים','פירות טריים 2','פירות טריים 3','פירות טריים 4'].map(name=>[name,FRUIT]),
  ['ירקות טריים',(k,boost)=>!(boost>1)&&k.specifications?.catalog_visibility!=='hidden'&&k.categories.includes('ירקות גינה')&&!/מארז (מרק|ירקות|בוסטר)|מגש|To Go|קפוא|לקט/.test(k.title)],
  ['שמני זית',k=>/^(תרסיס )?שמן זית/.test(k.title)]];
 const shelve=(k,boost)=>{const names=SHELVES.map(x=>x[0]),categories=[...(k.categories||[]).filter(c=>!names.includes(c)),...SHELVES.filter(([,is])=>is({...k,categories:k.categories||[]},boost)).map(x=>x[0])];
