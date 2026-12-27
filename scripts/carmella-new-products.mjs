@@ -1,6 +1,7 @@
 // Carmella: bring the local project up to the store's Mongo rows (live fields + cards for new products, transformed by
 // the live revision's hooks so they carry carmellaSearch tags like the rest), then publish the same revision.
 //   node scripts/carmella-new-products.mjs          dry run: counts + test searches for the new products
+//   node scripts/carmella-new-products.mjs --save   backup and save locally only (then carmella-client-report.mjs --apply publishes once)
 //   node scripts/carmella-new-products.mjs --apply  backup, save, publish to carmella.semantix_module
 import 'dotenv/config';
 import {readFile,copyFile} from 'node:fs/promises';
@@ -27,12 +28,13 @@ try{await c.connect();
  for(const k of done){const q=k.title.replace(/\(.*?\)|[\d.]+\s*(גרם|גר'|מ"ל|ק"ג|ס"מ)?|מבית.*|סדרת.*|[-–*\/]/g,' ').split(/\s+/).filter(Boolean).slice(0,3).join(' ').replace(/\s+/g,' ').trim(),rq=await hooks.rewriteQuery(q),ids=(await hooks.rerank(get(rq).matches,rq)).map(m=>String(m.id));
   console.log(k.id,k.hidden?'hidden':'visible',!!k.specifications?.carmellaSearch,JSON.stringify(q),'rank',ids.indexOf(String(k.id)));}
  hooks.close();
- if(!process.argv.includes('--apply')){console.log('dry run ok, new cards',done.length);process.exit(0);}
+ if(!process.argv.includes('--apply')&&!process.argv.includes('--save')){console.log('dry run ok, new cards',done.length);process.exit(0);}
  const head=await readPublished(p,'carmella',{client:c});console.log('head',head.revision,head.digest);assert.equal(head.revision,p.revisions.at(-1).number,'live revision differs from local');
  assert.equal(hash(await readFile(file,'utf8')),hash(source),'Project changed');
  const backup=resolve(root,'data/backups',id+'.before-new-products-'+Date.now()+'.json');await copyFile(file,backup);
  const at=new Date().toISOString();p.searchIndex=index;p.updatedAt=at;p.events??=[];p.events.push({text:`נוספו ${done.length} מוצרים חדשים מהחנות`,at});p.events=p.events.slice(-100);
  await createStore(resolve(root,'data')).save(p);
+ if(!process.argv.includes('--apply')){console.log(JSON.stringify({backup,saved:true}));process.exit(0);}
  const pub=await publishModule(p,'carmella',{client:c});console.log(JSON.stringify({backup,revision:pub.revision,digest:pub.digest,previous:pub.previous,products:pub.products}));
 }finally{await c.close();}
 process.exit(0);

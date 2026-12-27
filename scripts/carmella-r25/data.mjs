@@ -1,3 +1,4 @@
+import {normalize} from '../../core/core.mjs';
 // Data changes of revision 25 (Carmella client report, 07.12.2026). General vocabulary only: no product ids.
 export const english={milk:'חלב',water:'מים',bread:'לחם',cheese:'גבינה',butter:'חמאה',egg:'ביצים',eggs:'ביצים',coffee:'קפה',tea:'תה',wine:'יין',
  chocolate:'שוקולד',rice:'אורז',pasta:'פסטה',oil:'שמן',sugar:'סוכר',salt:'מלח',flour:'קמח',honey:'דבש',juice:'מיץ',yogurt:'יוגורט',yoghurt:'יוגורט',
@@ -14,7 +15,11 @@ export const spellings={"סטרצ׳לה":"סטרצ'טלה","סטרצ'לה":"סט
  // 21.12 client: the store's openers are corkscrews.
  
  // 21.12 client: substitutes, in every way they are asked for.
- 'תחליפי':'תחליף','תחליפים':'תחליף'};
+ 'תחליפי':'תחליף','תחליפים':'תחליף',
+ // 22-26.12 live queries.
+ 'גמבה אדומה':'פלפל אדום','אפונת שלג':'אפונה סינית',
+ // The engine reads "פומל" as English typed on a Hebrew keyboard ("punk") before these aliases run; the only punk product, a beer, is hidden.
+ punk:'פומלה','גמבה':'פלפל אדום','בצל יבש':'בצל','בצל לבן':'בצל','קלמנטינה אור':'קלמנטינה','סלרי עלים':'עלי סלרי','גבעולי סלרי':'סלרי אמריקאי','גבעול סלרי':'סלרי אמריקאי','סלרי גבעול':'סלרי אמריקאי','ברוקלי':'ברוקולי','פרכיות':'פריכיות','מוטי':'mutti',"ניג'לה":'קצח','ניג׳לה':'קצח','ניגלה':'קצח'};
 export default function(p){
  const c=p.hookData.catalogSearchRules;
  c.version=2;
@@ -49,6 +54,8 @@ export default function(p){
  c.leads=['גבינה','גבינת','עלי','שורש','כדור','כדורי','משולש','פרוסות','קוביות','נתח','נתחי','גושי','אגוזי','פניני','חזה','שוקי','כנפי','פילה','דג','דגי','אבקת','תבלין','בשר','פולי','גרעיני','מחית'];
  // Spellings the policy's own aliases already read are not kept twice.
  for(const [k,v]of Object.entries(c.queryAliases))if(c.requestAliases[k]===v)delete c.requestAliases[k];
+ // Nor are spellings the search reads as one ("סטרצ'לה", "סטרצ׳לה").
+ {const seen=new Set();for(const k of Object.keys(c.requestAliases)){const n=normalize(k);if(seen.has(n))delete c.requestAliases[k];else seen.add(n);}}
  const g=p.hookData.catalogGrowthRules;
  g.push({tag:'קבוצת חיפוש: מארזי מתנה',exclusive:true,aliases:['מתנה','מתנות','מארז מתנה','מארזי מתנה','סל מתנה','סלסלת מתנה','סלסלות מתנה','שי','מארזי שי'],
   definition:'מארזים וסלי מתנה מהמחלקות מארזים ומתנות / מארזים ודברים טובים; לא תרומות, גיפט קארד, כלים או משחקים.',
@@ -76,6 +83,9 @@ export default function(p){
   {id:'rank-white_cheese_dairy_first',name:'white_cheese_dairy_first',action:'boost',field:'categories',values:['גבינות רכות ומלוחות'],terms:["קוטג'",'קוטג','גבינה לבנה','גבינות לבנות'],match:'any',weight:15});
  // The groups' written definitions are for people; the profile has a size cap.
  for(const r of g)delete r.definition;
+ // Two rules lift the fresh departments by 5 each; one says the same in 190 characters less ("ירקות שורש" is an empty department).
+ {const [a,b]=['ירקות,פירות,ירקות גינה,פירות הדר,ירקות ופירות אורגניים','ירקות,פירות,ירקות גינה,פירות הדר,ירקות ופירות אורגניים,ירקות שורש'].map(v=>p.rankingRules.findIndex(r=>r.action==='boost'&&r.weight===5&&!r.terms.length&&r.values.join()===v));
+  if(a<0||b<0)throw Error('fresh rules changed');p.rankingRules[b]={...p.rankingRules[b],weight:10};p.rankingRules.splice(a,1);}
  // Ranking rules are named; their ids only have to differ.
  p.rankingRules.forEach((r,i)=>{r.id=r.name='r'+i;});
 }

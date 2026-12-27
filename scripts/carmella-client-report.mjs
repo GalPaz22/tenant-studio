@@ -57,16 +57,28 @@ for(const k of Object.keys(parts)){const [,rest]=profile.hooks[k].code.split('\n
 // own answer) and the page drops those products, so a page of 24 kept one milk and no opener. Products shoppers can buy are
 // ordered as if the hidden ones were not there. With one such product ("קלמנטינה") looser matches stay out: the store's boosts
 // would lift party trays above it, and the engine adds labelled alternatives anyway. Hidden ones follow, so a product that came back is late, never missing.
+// With nothing to buy, at most five hidden ones: the engine adds alternatives only under six results, and six sold-out
+// dumplings left the shopper with an empty page (27.12). With one product to buy the hidden ones still fill the count: the
+// server sorts the store's boosted products first, so alternatives (onion rings) would stand above the jachnun itself.
 {const h=profile.hooks.rerank,from='{return policy.rerank(matches,query).map(p=>p.id);}';assert.equal(h.code.split(from).length,2,'hook layout changed: rerank');
- h.code=h.code.replace(from,()=>"{const H=p=>p.specifications?.catalog_visibility==='hidden',o=policy.rerank(matches,query),O=new Set(o),w=o.every(H)?[]:policy.rerank(matches.filter(p=>!H(p)),query),f=w.filter(p=>O.has(p)),v=f.length<2?f:w;return [...new Set([...v,...o.filter(H)])].map(p=>p.id);}");}
+ h.code=h.code.replace(from,()=>"{const H=p=>p.specifications?.catalog_visibility==='hidden',o=policy.rerank(matches,query),O=new Set(o),w=o.every(H)?[]:policy.rerank(matches.filter(p=>!H(p)),query),f=w.filter(p=>O.has(p)),v=f.length<2?f:w,h=o.filter(H);return [...new Set([...v,...v.length?h:h.slice(0,5)])].map(p=>p.id);}");}
 applyData(profile);
 console.log('size',JSON.stringify(profile).length);validateProfile(profile);validateHooks(profile.hooks,profile.hookData);
 console.log(JSON.stringify({base:base.number,size:JSON.stringify(profile).length,groups:profile.hookData.catalogGrowthRules.length,rankingRules:profile.rankingRules.length}));
+// Alternatives come from the found products' narrow departments (under 3% of the catalog), and fruit, vegetables and olive oil
+// have none: "אפרסמון" was filled with pasta and "ראשון המסיק" (the top search of 22-26.12) with canola oil. These shelves are
+// such departments. Products the site hides are the least popular ones, so alternatives are products shoppers can buy.
+// Vegetables the store boosts stay off the shelf: the server sorts them above the vegetable that was asked for.
+const SHELVES=[['פירות טריים',k=>k.categories.includes('פירות')&&!/קפוא|סמוזי|אסאי|אבקת|מארז (ירקות|פירות|בוסטר)|מגש|שייק|כדורי|סורבה|Candy|קערת|תערובת|To Go|עשב/.test(k.title)],
+ ['ירקות טריים',(k,boost)=>!(boost>1)&&k.specifications?.catalog_visibility!=='hidden'&&k.categories.includes('ירקות גינה')&&!/מארז (מרק|ירקות|בוסטר)|מגש|To Go|קפוא|לקט/.test(k.title)],
+ ['שמני זית',k=>/^(תרסיס )?שמן זית/.test(k.title)]];
+const shelve=(k,boost)=>{const names=SHELVES.map(x=>x[0]),categories=[...(k.categories||[]).filter(c=>!names.includes(c)),...SHELVES.filter(([,is])=>is({...k,categories:k.categories||[]},boost)).map(x=>x[0])];
+ return {...k,categories,...(k.specifications?.catalog_visibility==='hidden'&&k.popularity>=1&&{popularity:k.popularity/1e6})};};
 // The published cards carry this revision's own derived fields: a server that fails to process the catalog in time serves
 // the cards as they are, and they used to hold the fields of an older revision.
 {const c=new MongoClient(process.env.STUDIO_DASHBOARD_MONGODB_URI||process.env.MONGODB_URI,{serverSelectionTimeoutMS:15000});await c.connect();
- try{const rows=await c.db('carmella').collection('products').find({},{projection:{_id:0,id:1,catalog_visibility:1}}).toArray(),by=new Map(rows.map(r=>[String(r.id),r.catalog_visibility]));let hidden=0;
-  p.productCards=p.productCards.map(k=>{const v=by.get(String(k.id).split(':').pop());if(v==='hidden')hidden++;return v?{...k,specifications:{...k.specifications,catalog_visibility:v}}:k;});console.log('hidden on the site',hidden,'of',p.productCards.length);}
+ try{const rows=await c.db('carmella').collection('products').find({},{projection:{_id:0,id:1,catalog_visibility:1,boost:1}}).toArray(),by=new Map(rows.map(r=>[String(r.id),r]));let hidden=0;
+  p.productCards=p.productCards.map(k=>{const row=by.get(String(k.id).split(':').pop()),v=row?.catalog_visibility;if(v==='hidden')hidden++;return shelve(v?{...k,specifications:{...k.specifications,catalog_visibility:v}}:k,row?.boost);});console.log('hidden on the site',hidden,'of',p.productCards.length);}
  finally{await c.close();}}
 {const runner=createHookRunner(profile.hooks,profile.hookData,{tenant:p.id,batchTimeoutMs:60000}),cards=await runner.transformProducts(p.productCards),again=await runner.transformProducts(cards);
  assert.equal(JSON.stringify(again),JSON.stringify(cards),'processing twice changes the cards');assert.equal(cards.length,p.productCards.length);p.productCards=cards;runner.close();console.log('cards processed',cards.length);}
