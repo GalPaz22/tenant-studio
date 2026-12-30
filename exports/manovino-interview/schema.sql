@@ -1,6 +1,9 @@
-CREATE TABLE IF NOT EXISTS answers (
-  id TEXT PRIMARY KEY, q TEXT NOT NULL, kind TEXT NOT NULL, name TEXT NOT NULL DEFAULT '', title TEXT NOT NULL DEFAULT '',
-  mime TEXT, seconds INTEGER, bytes INTEGER, body TEXT, transcript TEXT, transcript_error TEXT,
-  device TEXT NOT NULL, created_at TEXT NOT NULL
+CREATE TABLE IF NOT EXISTS talks (
+  id TEXT PRIMARY KEY, scene TEXT NOT NULL, name TEXT NOT NULL DEFAULT '', device TEXT NOT NULL,
+  part TEXT NOT NULL DEFAULT 'sale', created_at TEXT NOT NULL
 );
-CREATE INDEX IF NOT EXISTS answers_q ON answers (q, created_at);
+CREATE TABLE IF NOT EXISTS turns (
+  id TEXT PRIMARY KEY, talk TEXT NOT NULL, n INTEGER NOT NULL, part TEXT NOT NULL, who TEXT NOT NULL, text TEXT NOT NULL,
+  mime TEXT, seconds INTEGER, created_at TEXT NOT NULL, UNIQUE (talk, n)
+);
+CREATE INDEX IF NOT EXISTS talks_device ON talks (device, created_at);

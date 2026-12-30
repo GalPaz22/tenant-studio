@@ -32,95 +32,87 @@ header img{display:block;width:112px;height:auto}
 .btn:disabled{opacity:.45;cursor:default}
 
 /* Opening */
-h1{font-size:clamp(38px,10vw,64px);line-height:1.02;font-weight:700;margin:40px 0 18px;text-wrap:balance}
+h1{font-size:clamp(36px,9.6vw,60px);line-height:1.04;font-weight:700;margin:36px 0 18px;text-wrap:balance}
 .lede{font-size:20px;max-width:34em}
 .lede+.lede{margin-top:12px}
-.who{display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px;margin:32px 0 14px}
-.who label{flex:1 1 220px;font-weight:700}
-.who input,.topic input{display:block;width:100%;height:52px;margin-top:4px;padding:4px 2px 0;border:0;border-bottom:1px solid var(--ink);background:transparent;font-weight:400;font-size:20px}
+.who{display:block;margin:28px 0 0;font-weight:700}
+.who input{display:block;width:100%;height:52px;margin-top:2px;padding:4px 2px 0;border:0;border-bottom:1px solid var(--ink);background:transparent;font-weight:400;font-size:20px}
 .fine{color:var(--grey);font-size:16px}
-.list{margin-top:36px;border-bottom:1px solid var(--line)}
-.row{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:baseline;width:100%;padding:14px 0 12px;border:0;border-top:1px solid var(--line);background:none;text-align:start;line-height:1.4}
-.row:hover .t{color:var(--wine)}
-.row .s{font-size:16px;color:var(--grey);white-space:nowrap}
-.row.done .s{color:var(--wine);font-weight:700}
+.scenes{margin:32px 0 28px;border-bottom:1px solid var(--ink)}
+.scene{display:block;width:100%;padding:18px 0 16px;border:0;border-top:1px solid var(--ink);background:none;text-align:start;line-height:1.45}
+.scene b{display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:24px;line-height:1.2;margin-bottom:6px}
+.scene small{font-weight:400;font-size:16px;color:var(--wine);white-space:nowrap}
+.scene:hover b span{color:var(--wine)}
 
-/* One question */
-.bar{display:flex;justify-content:space-between;gap:16px;padding-top:26px;color:var(--grey);font-size:16px}
-.q{font-size:clamp(28px,6.6vw,42px);line-height:1.15;font-weight:700;margin:10px 0 22px;text-wrap:balance}
-.cues li{position:relative;padding:5px 22px 5px 0}
-.cues li::before{content:'';position:absolute;right:0;top:17px;width:10px;height:2px;background:var(--wine)}
-.chat{margin:0 0 24px;border:1px solid var(--line);background:var(--paper);padding:18px 18px 16px}
-.chat b{display:block;font-size:16px;color:var(--wine)}
-.chat p+b{margin-top:14px}
-.topic{margin-top:26px}
-.topic .fine{margin-bottom:10px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
-.chip{min-height:44px;padding:3px 16px 0;border:1px solid var(--ink);background:transparent}
-.chip[aria-pressed=true]{background:var(--ink);color:#fff}
-.rec{position:sticky;bottom:0;z-index:2;margin:30px 0 0;padding:14px 18px calc(14px + env(safe-area-inset-bottom));background:var(--paper);border:1px solid var(--ink)}
-.rec .main{display:flex;align-items:center;gap:18px}
-.rec .side{flex:1;min-width:0;min-height:56px;display:flex;flex-direction:column;justify-content:center}
-.rec canvas{display:block;width:100%;height:44px;margin-bottom:10px}
-.dot{flex:none;display:grid;place-items:center;width:76px;height:76px;border:1px solid var(--ink);border-radius:50%;background:#fff;padding:0}
-.dot::before{content:'';width:54px;height:54px;border-radius:50%;background:var(--wine);transition:width .2s,height .2s,border-radius .2s}
+/* The talk: the other side starts at the right, the seller's own lines at the left */
+#talk{display:flex;flex-direction:column;min-height:calc(100dvh - 90px)}
+.wrap.talking{padding-bottom:0}
+.log{flex:1;padding:22px 0 26px}
+.log h2{font-size:26px;line-height:1.2;margin-bottom:4px}
+.msg{max-width:88%;margin-top:18px}
+.msg .by{font-size:15px;color:var(--grey);margin-bottom:3px}
+.msg .say-it{padding:12px 16px 11px;background:var(--paper);border:1px solid var(--line);white-space:pre-wrap;overflow-wrap:anywhere;text-wrap:pretty}
+.msg.customer .say-it{font-size:20px;line-height:1.45}
+.msg.me{margin-inline-start:auto;width:fit-content}
+.msg.me .by{display:flex;justify-content:flex-end;align-items:center;gap:12px;min-height:24px}
+.msg.me .say-it{background:var(--ink);border-color:var(--ink);color:#fff}
+.msg.me.wait .say-it{background:transparent;color:var(--grey);border-style:dashed;border-color:var(--grey)}
+.msg.sommelier .say-it{border-color:var(--wine)}
+.msg.sommelier .by,.rules .by{color:var(--wine);font-weight:700}
+.play{border:0;background:none;padding:0;min-height:24px;text-decoration:underline;text-underline-offset:3px;font-size:15px}
+.play:hover{color:var(--wine)}
+.turned{margin-top:34px;padding-top:14px;border-top:1px solid var(--ink);font-weight:700}
+.rules{margin-top:18px;padding:16px 18px;background:var(--paper);border:1px solid var(--wine)}
+.rules li{padding:9px 0 8px;border-top:1px solid var(--line)}
+.rules li:first-child{border:0}
+.rules .btn{margin-top:12px}
+.dots{display:inline-flex;gap:5px;padding:4px 0}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--grey);animation:blink 1.2s infinite both}
+.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}
+@keyframes blink{0%,80%,100%{opacity:.25}40%{opacity:1}}
+.end{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px}
+.dock{position:sticky;bottom:0;z-index:2;margin:0 -20px;padding:12px 20px calc(12px + env(safe-area-inset-bottom));background:var(--cream);border-top:1px solid var(--ink)}
+.dock canvas{display:block;width:100%;height:36px;margin-bottom:8px}
+.main{display:flex;align-items:center;gap:16px}
+.side{flex:1;min-width:0}
+.dot{flex:none;display:grid;place-items:center;width:72px;height:72px;border:1px solid var(--ink);border-radius:50%;background:#fff;padding:0}
+.dot::before{content:'';width:52px;height:52px;border-radius:50%;background:var(--wine);transition:width .2s,height .2s,border-radius .2s}
 .dot:hover::before{background:var(--wine-dark)}
-.on .dot::before{width:28px;height:28px;border-radius:3px}
-.time{font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.dot:disabled{opacity:.35;cursor:default}
+.on .dot::before{width:26px;height:26px;border-radius:3px}
+.time{font-size:28px;line-height:1.1;font-variant-numeric:tabular-nums}
 .say{line-height:1.35}
 .bad{color:var(--wine-dark);font-weight:700}
-.other{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:8px}
-.write{margin-top:18px}
-.write textarea{display:block;width:100%;min-height:150px;margin:4px 0 12px;padding:14px;border:1px solid var(--ink);background:#fff;line-height:1.5;resize:vertical}
-.takes{margin-top:26px}
-.takes h3{font-size:20px}
-.take{padding:14px 0;border-top:1px solid var(--line)}
-.take .top{display:flex;align-items:center;gap:14px}
-.play{flex:none;width:48px;height:48px;border:1px solid var(--ink);border-radius:50%;background:#fff;display:grid;place-items:center;padding:0}
-.play svg{width:18px;height:18px;fill:var(--ink)}
-.play:hover{background:var(--ink)}.play:hover svg{fill:#fff}
-.take .meta{flex:1;min-width:0}
-.take .line{height:3px;background:var(--line);margin-top:6px}
-.take .line i{display:block;height:100%;width:0;background:var(--wine)}
-.take .body{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:4px}
-nav{display:flex;justify-content:space-between;gap:12px;margin-top:36px}
-nav .btn{flex:1}
-@media (min-width:640px){nav .btn{flex:0 1 220px}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.dock .link{min-height:36px;padding:4px 0;font-size:16px}
+.write{display:flex;gap:10px;align-items:flex-end;margin-top:8px}
+.write textarea{flex:1;min-width:0;height:84px;padding:10px 12px;border:1px solid var(--ink);background:#fff;line-height:1.4;resize:none}
+.write .btn{padding:4px 18px 0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header><img src="https://media.getmood.io/warehouse/dynamic/311683.svg" alt="מנו וינו"><button class="link" id="all" hidden>כל השאלות</button></header>
+<div class="wrap" id="wrap">
+  <header><img src="https://media.getmood.io/warehouse/dynamic/311683.svg" alt="מנו וינו"><button class="link" id="all" hidden>כל השיחות</button></header>
   <main id="home">
     <h1>למדו את הסומלייה למכור כמוכם</h1>
-    <p class="lede">הסומלייה באתר מכיר את המדף. עכשיו הוא צריך לשמוע איך אתם מדברים עם לקוחות: מה שואלים, מה מספרים על בקבוק ומתי עוצרים.</p>
-    <p class="lede">ארבע שאלות, דקה או שתיים לכל אחת. לחצו על הכפתור ודברו כמו בחנות.</p>
-    <form class="who" id="who"><label>מי מדבר?<input id="name" maxlength="60" autocomplete="given-name" placeholder="השם שלכם"></label><button class="btn" id="go"></button></form>
-    <p class="fine">ההקלטות נשמרות אצל Semantix, מתומללות אוטומטית ומשמשות לכתיבת ההנחיות של הסומלייה. כל מי שיש לו את הקישור לדף יכול לשמוע אותן. את מה שהקלטתם אפשר למחוק מהמכשיר שבו הקלטתם.</p>
-    <div class="list" id="list"></div>
+    <p class="lede">אנחנו הלקוח, אתם המוכרים. בחרו לקוח, הקליטו מה הייתם אומרים לו, וקבלו ממנו תשובה.</p>
+    <p class="lede">כשהמכירה נגמרת, הסומלייה ישאל אתכם למה מכרתם ככה, ויכתוב מה למד. שיחה לוקחת כחמש דקות.</p>
+    <label class="who">השם שלכם<input id="name" maxlength="60" autocomplete="given-name"></label>
+    <div class="scenes" id="scenes"></div>
+    <p class="fine">ההקלטות מתומללות אוטומטית ונשמרות אצל Semantix, לכתיבת ההנחיות של הסומלייה. את השיחות שלכם רואים רק אתם במכשיר הזה, ואנחנו. אפשר למחוק שיחה בכל רגע.</p>
   </main>
-  <main id="ask" hidden>
-    <div class="bar"><span id="sec"></span><span id="pos"></span></div>
-    <h1 class="q" id="q" tabindex="-1"></h1>
-    <div class="chat" id="chat" hidden></div>
-    <ul class="cues" id="cues"></ul>
-    <div class="topic" id="topic" hidden><p class="fine" id="note"></p><div class="chips" id="chips"></div><label id="titlebox">על מה הסיפור?<input id="title" maxlength="120"></label></div>
-    <section class="rec" id="rec" aria-label="הקלטה">
+  <main id="talk" hidden>
+    <div class="log" id="log" aria-live="polite"></div>
+    <section class="dock" id="dock" aria-label="הקלטה">
       <canvas id="wave" hidden></canvas>
-      <div class="main"><button class="dot" id="dot" aria-label="התחלת הקלטה"></button><div class="side"><div class="time" id="time" hidden>0:00</div><p class="say" id="say" role="status"></p></div></div>
-      <input type="file" id="file" accept="audio/*,.m4a,.mp3,.ogg,.opus,.wav" hidden>
+      <div class="main"><button class="dot" id="dot" aria-label="התחלת הקלטה"></button><div class="side"><div class="time" id="time" hidden>0:00</div><p class="say" id="say" role="status"></p><button class="link" id="towrite">לכתוב במקום להקליט</button></div></div>
+      <form class="write" id="write" hidden><textarea id="text" maxlength="4000" aria-label="מה אתם עונים"></textarea><button class="btn">שליחה</button></form>
     </section>
-    <div class="other" id="other"><button class="link" id="towrite">לכתוב במקום להקליט</button><button class="link" id="tofile">להעלות הקלטה קיימת</button></div>
-    <form class="write" id="write" hidden><label>התשובה שלכם<textarea id="text" maxlength="8000"></textarea></label><button class="btn">שמירת התשובה</button></form>
-    <section class="takes" id="takes" hidden><h3>מה כבר נאמר כאן</h3><div id="takelist"></div></section>
-    <nav id="nav"><button class="btn plain" id="prev">הקודמת</button><button class="btn" id="next">השאלה הבאה</button></nav>
   </main>
 </div>
 <script type="module">
-const SECTIONS = /*DATA*/null
-const QUESTIONS = SECTIONS.flatMap(s => s.questions.map(q => ({...q, section: s.title})))
-const LIMIT = 10 * 60, MAX_BYTES = 24 * 1024 * 1024
+const SCENES = /*DATA*/null
+const LIMIT = 3 * 60
 const $ = id => document.getElementById(id)
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e }
 const recall = k => { try { return localStorage.getItem(k) || '' } catch { return '' } }
@@ -128,130 +120,134 @@ const remember = (k, v) => { try { localStorage.setItem(k, v) } catch {} }
 const uuid = () => crypto.randomUUID?.() || '10000000-1000-4000-8000-100000000000'.replace(/[018]/g, c => (c ^ crypto.getRandomValues(new Uint8Array(1))[0] & 15 >> c / 4).toString(16))
 const clock = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`
 let device = recall('mv-device'); if (!device) remember('mv-device', device = uuid())
-let answers = [], waiting = [], current = null, recorder = null
+let talks = [], talk = null, recorder = null
+let mine = null  // the line that is on its way: {id, talk, blob | text, mime, seconds, state}
+let thinking = false, stuck = false
+const sounds = new Map()  // this visit's recordings, to play without asking the server
 
-// An answer is kept on the phone until the server has it, so a lost connection or a closed page loses nothing.
+// A line is kept on the phone until the server has it, so a lost connection or a closed page loses nothing.
 const store = new Promise(done => {
   try {
-    const open = indexedDB.open('mv-interview', 1)
-    open.onupgradeneeded = () => open.result.createObjectStore('waiting', {keyPath: 'id'})
+    const open = indexedDB.open('mv-talks', 1)
+    open.onupgradeneeded = () => open.result.createObjectStore('line', {keyPath: 'id'})
     open.onsuccess = () => done(open.result); open.onerror = () => done(null)
   } catch { done(null) }
 })
 const keep = async (mode, act) => {
   const db = await store; if (!db) return
-  return new Promise(done => { try { const t = db.transaction('waiting', mode), r = act(t.objectStore('waiting')); t.oncomplete = () => done(r.result); t.onerror = t.onabort = () => done() } catch { done() } })
+  return new Promise(done => { try { const t = db.transaction('line', mode), r = act(t.objectStore('line')); t.oncomplete = () => done(r.result); t.onerror = t.onabort = () => done() } catch { done() } })
 }
+const call = (path, options = {}) => fetch('api/' + path, {...options, headers: {'x-device': device, ...options.headers}}).catch(() => null)
+const put = t => { const i = talks.findIndex(x => x.id === t.id); i < 0 ? talks.push(t) : talks[i] = t; if (talk?.id === t.id) talk = t }
 
-async function load() {
-  const r = await fetch('api/answers', {headers: {'x-device': device}}).catch(() => null)
-  if (r?.ok) answers = await r.json()
+// --- the talk ---
+const scene = () => SCENES.find(s => s.id === talk.scene)
+const last = () => talk.turns.at(-1)
+const myTurn = () => talk && talk.part !== 'done' && last().who !== 'staff' && !(talk.part === 'why' && last().who === 'customer') && !mine && !thinking
+async function send() {
+  if (!mine || mine.state === 'sending') return
+  const m = mine; m.state = 'sending'; render()
+  const r = await call(`talks/${m.talk}/turns`, {method: 'POST', body: m.blob ?? m.text, headers: {'content-type': m.blob ? m.mime : 'text/plain;charset=utf-8', 'x-id': m.id, 'x-seconds': String(m.seconds || 0)}})
+  if (r?.ok) { if (m.blob) sounds.set(m.id, m.blob); put(await r.json()); mine = null; await keep('readwrite', s => s.delete(m.id)); return answer(m.talk) }
+  if (r?.status === 409) { put((await r.json()).talk || talk); mine = null; await keep('readwrite', s => s.delete(m.id)); return answer(m.talk) }
+  if (r && [413, 415, 422].includes(r.status)) { mine = null; await keep('readwrite', s => s.delete(m.id)); render(); return say(r.status === 422 ? 'לא שמענו מילים בהקלטה. נסו שוב, קרוב יותר לטלפון.' : 'ההקלטה לא נקלטה. נסו להקליט שוב.', true) }
+  m.state = 'failed'; render()
+}
+async function answer(id) {
+  const t = talks.find(x => x.id === id); if (!t) return
+  const waits = t.turns.at(-1).who === 'staff' || t.part === 'why' && t.turns.at(-1).who === 'customer'
+  if (!waits) return render()
+  thinking = true; stuck = false; render()
+  const r = await call(`talks/${id}/reply`, {method: 'POST'})
+  thinking = false
+  if (r?.ok) put(await r.json()); else stuck = true
   render()
 }
-
-let sending = false
-async function flush() {
-  if (sending) return
-  sending = true
-  let failed = false
-  for (const a of [...waiting]) {
-    a.state = 'sending'; render()
-    const r = await fetch('api/answers', {method: 'POST', body: a.blob ?? a.body, headers: {
-      'content-type': a.blob ? a.mime : 'text/plain;charset=utf-8', 'x-id': a.id, 'x-question': a.q, 'x-device': device,
-      'x-name': encodeURIComponent(a.name), 'x-title': encodeURIComponent(a.title), 'x-seconds': String(a.seconds || 0)}}).catch(() => null)
-    if (r?.ok) {
-      waiting = waiting.filter(w => w !== a); answers.push({...a, state: undefined, blob: undefined, local: a.blob, mine: true}); await keep('readwrite', s => s.delete(a.id))
-    } else { a.state = r && r.status < 500 ? 'refused' : 'waiting'; failed = true }
-    render()
-  }
-  sending = false
-  if (failed) setTimeout(flush, 15000)
-  else if (waiting.length) flush()
-}
-async function add(answer) {
-  const a = {id: uuid(), q: current.id, name: $('name').value.trim(), title: $('topic').hidden ? '' : $('title').value.trim(), at: new Date().toISOString(), ...answer}
-  waiting.push(a); await keep('readwrite', s => s.put(a))
-  $('title').value = ''; chips(); flush()
+async function begin(s) {
+  remember('mv-name', $('name').value.trim())
+  const open = talks.filter(t => t.scene === s.id).at(-1)
+  if (open && (open.part !== 'done')) return go(open.id)
+  const r = await call('talks', {method: 'POST', body: JSON.stringify({id: uuid(), scene: s.id, name: $('name').value.trim()}), headers: {'content-type': 'application/json'}})
+  if (!r?.ok) return alert('השיחה לא נפתחה. בדקו את החיבור ונסו שוב.')
+  const t = await r.json(); put(t); go(t.id)
 }
 
-const of = id => [...answers, ...waiting].filter(a => a.q === id)
-const nextOpen = () => QUESTIONS.find(q => !of(q.id).length)
-
+function bubble(kind, by, text, extra) {
+  const box = el('div', `msg ${kind}`), top = el('div', 'by', by); if (extra) top.append(extra)
+  box.append(top, typeof text === 'string' ? el('div', 'say-it', text) : text); return box
+}
+const dots = () => { const d = el('div', 'say-it'), s = el('span', 'dots'); s.append(el('i'), el('i'), el('i')); s.setAttribute('aria-label', 'כותבים'); d.append(s); return d }
+const button = (text, act, cls = 'btn') => { const b = el('button', cls, text); b.onclick = act; return b }
+let shown = ''
 function render() {
-  const open = nextOpen(), started = QUESTIONS.some(q => of(q.id).length)
-  $('go').textContent = !open ? 'לתשובות' : started ? 'להמשיך' : 'להתחיל'
-  if (!current) {
-    const list = $('list'); list.replaceChildren()
-    for (const q of QUESTIONS) {
-      const n = of(q.id).length, b = el('button', `row${n ? ' done' : ''}`)
-      b.append(el('span', 't', q.q), el('span', 's', n ? (n > 1 ? `${n} תשובות` : 'נענתה') : ''))
-      b.onclick = () => go(q.id)
-      list.append(b)
-    }
-  } else takes()
+  if (!talk) return home()
+  const s = scene(), log = $('log'), rows = [el('h2', '', s.title), el('p', 'fine', `אתם המוכרים. ענו ל${s.customer} כמו בחנות.`)]
+  if (talk.turns.length > 1) rows.push(button('למחוק את השיחה', erase, 'link fine'))
+  let part = 'sale'
+  const lastRules = talk.turns.findLast(t => t.who === 'rules')
+  for (const t of talk.turns) {
+    if (part === 'sale' && t.part !== 'sale') { rows.push(el('p', 'turned', 'המכירה נגמרה. עכשיו הסומלייה רוצה ללמוד ממנה.')); part = t.part }
+    if (t.who === 'staff') rows.push(bubble('me', '', t.text, t.sound || sounds.has(t.id) ? button(`להשמיע ${clock(t.seconds || 0)}`, e => play(t, e.target), 'play') : null))
+    else if (t.who === 'rules') {
+      if (t !== lastRules) { rows.push(bubble('sommelier', 'הסומלייה', 'כתבתי מה למדתי, ותיקנתם אותי.')); continue }
+      const box = el('div', 'rules'), ul = el('ul'); box.append(el('div', 'by', 'מה הסומלייה למד מכם'), ul)
+      ul.append(...t.text.split('\n').map(r => el('li', '', r)))
+      if (talk.part === 'rules' && !mine && !thinking) box.append(button('זה מדויק', finish))
+      rows.push(box)
+    } else rows.push(bubble(t.who, t.who === 'customer' ? s.customer : 'הסומלייה', t.text))
+  }
+  if (mine?.talk === talk.id) {
+    if (mine.state === 'failed') { rows.push(bubble('me wait', '', mine.text || 'ההקלטה שמורה בטלפון, אבל עוד לא נשלחה.')); const e = el('div', 'end'); e.append(button('לשלוח שוב', send)); rows.push(e) }
+    else rows.push(bubble('me wait', '', mine.text || 'מתמללים את ההקלטה'))
+  }
+  if (thinking) { const why = talk.part !== 'sale'; rows.push(bubble(why ? 'sommelier' : 'customer', why ? 'הסומלייה' : s.customer, dots())) }
+  if (stuck) { const e = el('div', 'end'); rows.push(el('p', 'say bad', 'התשובה מתעכבת. מה שאמרתם נשמר.')); e.append(button('לנסות שוב', () => answer(talk.id))); rows.push(e) }
+  if (talk.part === 'done') {
+    const e = el('div', 'end'), next = SCENES.find(x => !talks.some(t => t.scene === x.id && t.part === 'done'))
+    rows.push(el('p', 'turned', next ? 'תודה, זה עוזר לנו מאוד. יש עוד לקוח שמחכה.' : 'תודה! עברתם את כל הלקוחות.'))
+    if (next) e.append(button(`הלקוח הבא: ${next.title}`, () => begin(next)))
+    e.append(button('כל השיחות', () => go(''), 'btn plain')); rows.push(e)
+  }
+  log.replaceChildren(...rows)
+  $('dock').hidden = talk.part === 'done'; $('dot').disabled = !recorder && !myTurn(); $('towrite').hidden = !!recorder || !myTurn()
+  if (!myTurn()) $('write').hidden = true
+  if (!recorder) say(myTurn() ? (talk.part === 'rules' ? 'משהו לא מדויק? לחצו והקליטו תיקון.' : 'לחצו והקליטו את התשובה.') : thinking ? (talk.part === 'sale' ? `ה${s.customer} עונה` : 'הסומלייה חושב') : '')
+  const key = `${talk.id} ${talk.turns.length} ${mine?.state} ${thinking} ${stuck} ${talk.part}`
+  if (key !== shown) { shown = key; requestAnimationFrame(() => scrollTo({top: talk.turns.length > 1 || mine ? document.body.scrollHeight : 0})) }
+}
+async function finish() { const r = await call(`talks/${talk.id}/done`, {method: 'POST'}); if (r?.ok) { put(await r.json()); render() } else say('לא נשמר. נסו שוב.', true) }
+async function erase() {
+  if (recorder || thinking || mine?.state === 'sending' || !confirm('למחוק את השיחה וההקלטות שלה? אי אפשר לשחזר אותן.')) return
+  const id = talk.id, r = await call(`talks/${id}`, {method: 'DELETE'})
+  if (!r?.ok && r?.status !== 404) return say('המחיקה לא הצליחה. נסו שוב.', true)
+  if (mine?.talk === id) { await keep('readwrite', s => s.delete(mine.id)); mine = null }
+  talks = talks.filter(t => t.id !== id); go('')
+}
+function home() {
+  $('scenes').replaceChildren(...SCENES.map(s => {
+    const t = talks.filter(x => x.scene === s.id).at(-1), b = el('button', 'scene'), top = el('b')
+    top.append(el('span', '', s.title), el('small', '', !t ? '' : t.part === 'done' ? 'הושלמה, אפשר עוד אחת' : t.turns.length > 1 ? 'להמשיך' : ''))
+    b.append(top, el('span', '', `״${s.opening}״`)); b.onclick = () => begin(s); return b
+  }))
 }
 
 let player = null
-function takes() {
-  const list = of(current.id)
-  $('takes').hidden = !list.length
-  if (player && list.some(a => a.id === player.id)) return paintStates(list)
-  $('takelist').replaceChildren(...list.map(take))
-}
-const stateText = a => a.state === 'sending' ? 'נשלח עכשיו' : a.state === 'waiting' ? 'שמור במכשיר, יישלח כשיהיה חיבור' : a.state === 'refused' ? 'השרת לא קיבל את התשובה. היא שמורה במכשיר' : ''
-const metaText = a => [a.name || 'ללא שם', a.title, a.seconds ? clock(a.seconds) : '', stateText(a)].filter(Boolean).join(' · ')
-function paintStates(list) {
-  for (const a of list) { const row = document.querySelector(`[data-id="${a.id}"] .who-line`); if (row) row.textContent = metaText(a); else $('takelist').append(take(a)) }
-}
-const ICON = {play: '<svg viewBox="0 0 20 20"><path d="M5 2l13 8-13 8z"/></svg>', pause: '<svg viewBox="0 0 20 20"><path d="M4 2h4v16H4zM12 2h4v16h-4z"/></svg>'}
-function take(a) {
-  const box = el('div', 'take'), top = el('div', 'top'), meta = el('div', 'meta'); box.dataset.id = a.id
-  meta.append(el('div', 'who-line', metaText(a)))
-  if (a.kind === 'audio') {
-    const b = el('button', 'play'), line = el('div', 'line'), fill = el('i'); b.innerHTML = ICON.play; b.setAttribute('aria-label', 'השמעה')
-    line.append(fill); meta.append(line); top.append(b)
-    b.onclick = () => play(a, b, fill)
-  }
-  top.append(meta)
-  if (a.mine || a.state) {
-    const del = el('button', 'link', 'מחיקה')
-    del.onclick = async () => {
-      if (!confirm('למחוק את התשובה הזו? אי אפשר לשחזר אותה.')) return
-      if (a.state === 'sending') return
-      if (player?.id === a.id) stopPlayer()
-      if (waiting.includes(a)) { waiting = waiting.filter(w => w !== a); await keep('readwrite', s => s.delete(a.id)) }
-      else {
-        const r = await fetch(`api/answers/${a.id}`, {method: 'DELETE', headers: {'x-device': device}}).catch(() => null)
-        if (!r?.ok) return say('המחיקה לא הצליחה. נסו שוב.', true)
-        answers = answers.filter(x => x.id !== a.id)
-      }
-      box.remove(); render()
-    }
-    top.append(del)
-  }
-  box.append(top)
-  if (a.kind === 'text') box.append(el('p', 'body', a.body))
-  return box
-}
-function stopPlayer() { if (!player) return; player.audio.pause(); player.button.innerHTML = ICON.play; player.fill.style.width = 0; if (player.url) URL.revokeObjectURL(player.url); player = null }
-function play(a, button, fill) {
-  if (player?.id === a.id) { player.audio.paused ? player.audio.play() : player.audio.pause(); return }
+function stopPlayer() { if (!player) return; player.audio.pause(); player.button.textContent = player.label; URL.revokeObjectURL(player.url); player = null }
+async function play(t, b) {
+  if (player?.id === t.id) return stopPlayer()
   stopPlayer()
-  const local = a.blob || a.local, url = local && URL.createObjectURL(local), audio = new Audio(url || `api/sound/${a.id}`)
-  player = {id: a.id, audio, button, fill, url}
-  audio.onplay = () => button.innerHTML = ICON.pause
-  audio.onpause = () => button.innerHTML = ICON.play
-  audio.ontimeupdate = () => fill.style.width = `${Math.min(audio.currentTime / (a.seconds || audio.duration || 1), 1) * 100}%`
-  audio.onended = stopPlayer
-  audio.onerror = () => { stopPlayer(); say('אי אפשר להשמיע את ההקלטה במכשיר הזה.', true) }
+  let blob = sounds.get(t.id)
+  if (!blob) { const r = await call(`sound/${t.id}`); if (!r?.ok) return say('ההקלטה לא נטענה. נסו שוב.', true); blob = await r.blob(); sounds.set(t.id, blob) }
+  const url = URL.createObjectURL(blob), audio = new Audio(url)
+  player = {id: t.id, audio, url, button: b, label: b.textContent}; b.textContent = 'לעצור'
+  audio.onended = stopPlayer; audio.onerror = () => { stopPlayer(); say('אי אפשר להשמיע את ההקלטה במכשיר הזה.', true) }
   audio.play().catch(() => {})
 }
-
 const say = (text = '', bad = false) => { $('say').textContent = text; $('say').className = bad ? 'say bad' : 'say' }
 
 // --- recording ---
 async function record() {
-  if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) return say('הדפדפן הזה לא מקליט. פתחו את הקישור בספארי או בכרום, או העלו הקלטה קיימת.', true)
+  if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) return say('הדפדפן הזה לא מקליט. פתחו את הקישור בספארי או בכרום, או כתבו את התשובה.', true)
   stopPlayer(); $('dot').disabled = true; say('מבקשים גישה למיקרופון')
   let stream
   try { stream = await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: true, noiseSuppression: true, autoGainControl: true}}) }
@@ -259,20 +255,19 @@ async function record() {
   $('dot').disabled = false
   const mime = ['audio/webm;codecs=opus', 'audio/mp4', 'audio/ogg;codecs=opus'].find(m => MediaRecorder.isTypeSupported?.(m))
   const media = new MediaRecorder(stream, {...(mime && {mimeType: mime}), audioBitsPerSecond: 48000}), parts = []
-  const start = performance.now(), me = recorder = {media, stream}
+  const start = performance.now(), talkId = talk.id, me = recorder = {media, stream}
   const seconds = () => (performance.now() - start) / 1000
   media.ondataavailable = e => { if (e.data.size) parts.push(e.data) }
   media.onstop = async () => {
     const length = Math.round(seconds())
     clearInterval(me.tick); cancelAnimationFrame(me.frame); stream.getTracks().forEach(t => t.stop()); me.sound?.close().catch(() => {}); me.lock?.release().catch(() => {})
-    recorder = null; recording(false)
+    recorder = null; recording(false); render()
     const type = media.mimeType || mime || 'audio/mp4', blob = new Blob(parts, {type})
     if (!blob.size || length < 1) return say('ההקלטה קצרה מדי. לחצו, דברו, ולחצו שוב לסיום.', true)
-    say('נשמר. אפשר להקשיב למטה, להקליט שוב או להמשיך.')
-    await add({kind: 'audio', blob, mime: type, seconds: length})
+    mine = {id: uuid(), talk: talkId, blob, mime: type, seconds: length}; await keep('readwrite', s => s.put({...mine})); send()
   }
   stream.getAudioTracks()[0].onended = () => { if (media.state !== 'inactive') media.stop() }
-  media.start(1000); recording(true); say('מקליטים. לחצו שוב לסיום.')
+  media.start(1000); recording(true); say('מקליטים. לחצו שוב כשסיימתם.')
   me.tick = setInterval(() => {
     $('time').textContent = clock(seconds())
     if (seconds() >= LIMIT && media.state !== 'inactive') media.stop()
@@ -282,8 +277,8 @@ async function record() {
   draw(me, stream)
 }
 function recording(on) {
-  $('rec').classList.toggle('on', on); $('wave').hidden = $('time').hidden = !on; $('time').textContent = '0:00'
-  $('nav').hidden = $('other').hidden = $('all').hidden = on; $('dot').setAttribute('aria-label', on ? 'סיום ההקלטה' : 'התחלת הקלטה')
+  $('dock').classList.toggle('on', on); $('wave').hidden = $('time').hidden = !on; $('time').textContent = '0:00'
+  $('all').hidden = on; $('towrite').hidden = on; $('dot').disabled = false; $('dot').setAttribute('aria-label', on ? 'סיום ההקלטה' : 'התחלת הקלטה')
   if (on) $('write').hidden = true
 }
 function draw(me, stream) {
@@ -309,53 +304,33 @@ function draw(me, stream) {
 }
 $('dot').onclick = () => recorder ? recorder.media.state !== 'inactive' && recorder.media.stop() : record()
 
-// --- written answers and files ---
+// --- writing instead, and moving around ---
 $('towrite').onclick = () => { $('write').hidden = !$('write').hidden; if (!$('write').hidden) $('text').focus() }
-$('write').onsubmit = async e => { e.preventDefault(); const body = $('text').value.trim(); if (!body) return $('text').focus(); $('text').value = ''; $('write').hidden = true; say('נשמר.'); await add({kind: 'text', body}) }
-$('tofile').onclick = () => $('file').click()
-const TYPES = {m4a: 'audio/mp4', mp4: 'audio/mp4', mp3: 'audio/mpeg', ogg: 'audio/ogg', opus: 'audio/ogg', wav: 'audio/wav', webm: 'audio/webm', aac: 'audio/aac'}
-$('file').onchange = async e => {
-  const f = e.target.files[0]; e.target.value = ''; if (!f) return
-  const mime = /^audio\//.test(f.type) ? f.type : TYPES[f.name.split('.').pop().toLowerCase()]
-  if (!mime) return say('זה לא קובץ שמע. נסו קובץ m4a, ‏mp3, ‏ogg או wav.', true)
-  if (f.size > MAX_BYTES) return say('הקובץ גדול מ־24MB. נסו הקלטה קצרה יותר.', true)
-  const url = URL.createObjectURL(f), probe = new Audio(url)
-  const seconds = await new Promise(done => { probe.onloadedmetadata = () => done(isFinite(probe.duration) ? Math.round(probe.duration) : 0); probe.onerror = () => done(0); setTimeout(() => done(0), 3000) })
-  URL.revokeObjectURL(url); say('הקובץ נשמר.'); await add({kind: 'audio', blob: new Blob([f], {type: mime}), mime, seconds})
+$('write').onsubmit = async e => {
+  e.preventDefault(); const text = $('text').value.trim(); if (!text || !myTurn()) return $('text').focus()
+  $('text').value = ''; $('write').hidden = true; mine = {id: uuid(), talk: talk.id, text}; await keep('readwrite', s => s.put({...mine})); send()
 }
-
-// --- moving between questions ---
-function chips() { for (const b of $('chips').children) b.setAttribute('aria-pressed', String(b.textContent === $('title').value)) }
-$('title').oninput = chips
+const go = id => { location.hash = id }
 function show() {
   if (recorder) recorder.media.stop()
-  stopPlayer(); say('לחצו על הכפתור ודברו.')
-  current = QUESTIONS.find(q => q.id === location.hash.slice(1)) || null
-  $('home').hidden = !!current; $('ask').hidden = !current; $('all').hidden = !current; $('write').hidden = true
-  if (current) {
-    const i = QUESTIONS.indexOf(current)
-    $('sec').textContent = current.section; $('pos').textContent = `${i + 1} מתוך ${QUESTIONS.length}`; $('q').textContent = current.q
-    $('cues').replaceChildren(...current.cues.map(c => el('li', '', c)))
-    $('chat').hidden = !current.chat; $('chat').replaceChildren(...(current.chat || []).flatMap(([who, text]) => [el('b', '', who), el('p', '', text)]))
-    $('topic').hidden = !current.note; $('titlebox').hidden = !current.topics; $('note').textContent = current.note || ''; $('title').value = ''
-    $('chips').replaceChildren(...(current.topics || []).map(t => { const b = el('button', 'chip', t); b.type = 'button'; b.onclick = () => { $('title').value = $('title').value === t ? '' : t; chips() }; return b })); chips()
-    $('prev').disabled = i === 0; $('next').textContent = i === QUESTIONS.length - 1 ? 'לכל השאלות' : 'השאלה הבאה'
-    $('takelist').replaceChildren()
-  }
-  render(); scrollTo(0, 0); if (current) $('q').focus({preventScroll: true})
+  stopPlayer(); shown = ''; stuck = false
+  talk = talks.find(t => t.id === location.hash.slice(1)) || null
+  $('home').hidden = !!talk; $('talk').hidden = $('all').hidden = !talk; $('write').hidden = true; $('wrap').classList.toggle('talking', !!talk)
+  render(); if (!talk) return scrollTo(0, 0)
+  if (!mine && !thinking) answer(talk.id)
 }
-const go = id => location.hash = id
 $('all').onclick = () => go('')
-$('prev').onclick = () => go(QUESTIONS[QUESTIONS.indexOf(current) - 1].id)
-$('next').onclick = () => go(QUESTIONS[QUESTIONS.indexOf(current) + 1]?.id || '')
 $('name').value = recall('mv-name'); $('name').oninput = () => remember('mv-name', $('name').value.trim())
-$('who').onsubmit = e => { e.preventDefault(); if (!$('name').value.trim()) return $('name').focus(); const q = nextOpen() || QUESTIONS[0]; go(q.id) }
 addEventListener('hashchange', show)
-addEventListener('online', flush)
-addEventListener('beforeunload', e => { if (recorder || waiting.some(a => a.state === 'sending')) e.preventDefault() })
+addEventListener('online', () => mine?.state === 'failed' ? send() : stuck && talk && answer(talk.id))
+addEventListener('beforeunload', e => { if (recorder || mine?.state === 'sending') e.preventDefault() })
+home()
+const loaded = await call('talks'); if (loaded?.ok) talks = await loaded.json()
+const left = (await keep('readonly', s => s.getAll()) || [])[0]
+if (left && loaded?.ok && !talks.some(t => t.id === left.talk)) await keep('readwrite', s => s.delete(left.id)) // its talk was deleted
+else if (left) mine = {...left, state: 'failed'}
 show()
-waiting = (await keep('readonly', s => s.getAll()) || []).map(a => ({...a, state: 'waiting'}))
-await load(); if (waiting.length) flush()
+if (mine) send()
 </script>
 </body>
 </html>

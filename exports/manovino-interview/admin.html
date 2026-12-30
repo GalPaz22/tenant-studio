@@ -1,35 +1,36 @@
 <!doctype html>
-<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>הקלטות מנו וינו</title><link rel="icon" href="data:,">
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>שיחות מנו וינו</title><link rel="icon" href="data:,">
 <style>
 :root{color-scheme:light}body{margin:0 auto;max-width:860px;padding:28px 20px 60px;font:17px/1.55 Arial,sans-serif;color:#0e0f0f;background:#fbf8f1}
-h1{font-size:30px;margin:0 0 6px}h2{font-size:21px;margin:34px 0 0}a{color:#910347}.g{color:#635f57;font-size:15px}
-article{border-top:1px solid #d9cfb9;padding:14px 0}audio{width:100%;margin:8px 0}p{margin:4px 0;white-space:pre-wrap;overflow-wrap:anywhere}button{font:inherit;padding:6px 14px;border:1px solid #0e0f0f;background:#fff;cursor:pointer;margin-inline-end:8px}.bad{color:#6e0235}
+h1{font-size:30px;margin:0 0 6px}h2{font-size:21px;margin:0}a{color:#910347}.g{color:#635f57;font-size:15px}
+article{border-top:1px solid #0e0f0f;margin-top:28px;padding-top:16px}ul{padding-inline-start:20px;margin:10px 0}summary{cursor:pointer;padding:6px 0;color:#910347}
+.t{margin:10px 0}.t p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}.t audio{width:100%;height:36px;margin-top:4px}
+button{font:inherit;font-size:15px;padding:5px 12px;border:1px solid #0e0f0f;background:#fff;cursor:pointer}
 </style></head><body>
-<h1>הקלטות מנו וינו</h1><p id="sum" class="g">טוען</p><p><a href="answers.md" target="_blank">כל התשובות כטקסט</a></p><div id="out"></div>
+<h1>שיחות מנו וינו</h1><p id="sum" class="g">טוען</p><p><a href="talks.md" target="_blank">כל הכללים והשיחות כטקסט</a></p><div id="out"></div>
 <script type="module">
-const SECTIONS = /*DATA*/null
+const SCENES = /*DATA*/null
 const $ = id => document.getElementById(id), el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e }
+const PART = {sale: 'באמצע המכירה', why: 'באמצע השאלות', rules: 'מחכה לאישור הכללים', done: 'הושלמה'}
 async function load() {
-  const r = await fetch('api/answers').catch(() => null)
+  const r = await fetch('api/talks').catch(() => null)
   if (!r?.ok) return $('sum').textContent = 'הטעינה נכשלה. רעננו את הדף.'
-  const all = await r.json(), total = SECTIONS.filter(s => s.id !== 'retired').flatMap(s => s.questions)
-  $('sum').textContent = `${all.length} תשובות. ${total.filter(q => all.some(a => a.q === q.id)).length} מתוך ${total.length} שאלות נענו.`
-  $('out').replaceChildren()
-  for (const s of SECTIONS) for (const q of s.questions) {
-    const own = all.filter(a => a.q === q.id); if (!own.length) continue
-    $('out').append(el('h2', '', q.q), el('div', 'g', s.title))
-    for (const a of own) {
-      const box = el('article')
-      box.append(el('div', 'g', [a.name || 'ללא שם', a.title, new Date(a.created_at).toLocaleString('he-IL'), a.seconds ? `${Math.floor(a.seconds / 60)}:${String(a.seconds % 60).padStart(2, '0')}` : ''].filter(Boolean).join(' · ')))
-      if (a.kind === 'audio') { const p = el('audio'); p.controls = true; p.preload = 'none'; p.src = `api/sound/${a.id}`; box.append(p) }
-      box.append(a.body || a.transcript ? el('p', '', a.body || a.transcript) : el('p', 'bad', a.transcript_error ? `התמלול נכשל: ${a.transcript_error}` : 'התמלול עוד לא מוכן'))
-      if (a.kind === 'audio') {
-        const again = el('button', '', 'לתמלל שוב'); again.onclick = async () => { again.disabled = true; again.textContent = 'מתמלל'; await fetch(`api/transcribe/${a.id}`, {method: 'POST'}); load() }
-        const get = el('a', '', 'הורדת ההקלטה'); get.href = `api/sound/${a.id}?download`; box.append(again, get)
-      }
-      $('out').append(box)
+  const all = (await r.json()).filter(t => t.turns.some(x => x.who === 'staff'))
+  $('sum').textContent = `${all.length} שיחות, ${all.filter(t => t.part === 'done').length} הושלמו.`
+  $('out').replaceChildren(...all.map(t => {
+    const s = SCENES.find(x => x.id === t.scene), box = el('article'), rules = t.turns.findLast(x => x.who === 'rules')
+    box.append(el('h2', '', s?.title || t.scene), el('div', 'g', [t.name || 'ללא שם', new Date(t.at).toLocaleString('he-IL'), PART[t.part]].join(' · ')))
+    if (rules) { const ul = el('ul'); ul.append(...rules.text.split('\n').map(x => el('li', '', x))); box.append(ul) }
+    const more = el('details'); more.open = !rules; more.append(el('summary', '', 'השיחה המלאה'))
+    for (const x of t.turns) {
+      if (x.who === 'rules') continue
+      const d = el('div', 't'); d.append(el('div', 'g', x.who === 'staff' ? t.name || 'המוכר' : x.who === 'customer' ? s?.customer : 'הסומלייה'), el('p', '', x.text))
+      if (x.sound) { const a = el('audio'); a.controls = true; a.preload = 'none'; a.src = `api/sound/${x.id}`; d.append(a) }
+      more.append(d)
     }
-  }
+    const del = el('button', '', 'מחיקת השיחה'); del.onclick = async () => { if (confirm('למחוק את השיחה וההקלטות שלה?')) { await fetch(`api/talks/${t.id}`, {method: 'DELETE'}); load() } }
+    more.append(del); box.append(more); return box
+  }))
 }
 load()
 </script></body></html>
