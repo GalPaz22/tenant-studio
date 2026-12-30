@@ -1,6 +1,6 @@
 // Mano Vino's recording page. /r/<LINK_TOKEN>/ is for the store's staff, /admin/<ADMIN_TOKEN>/ is ours. Sound is kept
 // in KV, everything else in D1, and Whisper writes a transcript after each upload. Both tokens are Worker secrets.
-import { SECTIONS, QUESTIONS } from './questions.mjs';
+import { SECTIONS, QUESTIONS, RETIRED } from './questions.mjs';
 import page from './page.html';
 import admin from './admin.html';
 
@@ -55,7 +55,7 @@ async function sound(request, env, id, download) {
 
 async function save(request, env, ctx) {
   const id = request.headers.get('x-id') || '', q = request.headers.get('x-question') || '', device = header(request, 'x-device', 64);
-  if (!ID.test(id) || !device || !QUESTIONS.some(x => x.id === q)) return json({ error: 'bad request' }, 400);
+  if (!ID.test(id) || !device || ![...QUESTIONS, ...RETIRED.questions].some(x => x.id === q)) return json({ error: 'bad request' }, 400);
   // A phone that lost the reply sends the same answer again: it is already here.
   if (await env.DB.prepare('SELECT id FROM answers WHERE id = ?').bind(id).first()) return json({ id });
   if ((await env.DB.prepare('SELECT COUNT(*) AS n FROM answers').first()).n >= MAX_ANSWERS) return json({ error: 'full' }, 507);
@@ -94,7 +94,7 @@ const rows = async env => (await env.DB.prepare('SELECT * FROM answers ORDER BY 
 
 function markdown(list) {
   const out = ['# מנו וינו: תשובות הצוות לסומלייה', ''];
-  for (const s of SECTIONS) for (const q of s.questions) {
+  for (const s of [...SECTIONS, RETIRED]) for (const q of s.questions) {
     const own = list.filter(a => a.q === q.id);
     if (!own.length) continue;
     out.push(`## ${s.title}: ${q.q}`, '');
@@ -112,7 +112,7 @@ export default {
     if (!staff && !ours) return new Response('הקישור לא נמצא', { status: 404, headers: { ...HEADERS, 'content-type': 'text/plain; charset=utf-8' } });
     if (!url.pathname.endsWith('/') && !path) return Response.redirect(`${url.origin}/${area}/${token}/`, 302);
     try {
-      if (method === 'GET' && !path) return html(staff ? page : admin, SECTIONS);
+      if (method === 'GET' && !path) return staff ? html(page, SECTIONS) : html(admin, [...SECTIONS, RETIRED]);
       const audio = /^api\/sound\/([0-9a-f-]{36})$/.exec(path)?.[1];
       if (method === 'GET' && audio) return await sound(request, env, audio, ours && url.searchParams.has('download'));
       const one = /^api\/answers\/([0-9a-f-]{36})$/.exec(path)?.[1];

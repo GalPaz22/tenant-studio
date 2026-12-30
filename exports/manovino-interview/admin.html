@@ -12,7 +12,7 @@ const $ = id => document.getElementById(id), el = (t, c, x) => { const e = docum
 async function load() {
   const r = await fetch('api/answers').catch(() => null)
   if (!r?.ok) return $('sum').textContent = 'הטעינה נכשלה. רעננו את הדף.'
-  const all = await r.json(), total = SECTIONS.flatMap(s => s.questions)
+  const all = await r.json(), total = SECTIONS.filter(s => s.id !== 'retired').flatMap(s => s.questions)
   $('sum').textContent = `${all.length} תשובות. ${total.filter(q => all.some(a => a.q === q.id)).length} מתוך ${total.length} שאלות נענו.`
   $('out').replaceChildren()
   for (const s of SECTIONS) for (const q of s.questions) {
