@@ -1,0 +1,11 @@
+{
+  "name": "manovino-interview",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "rules": [{ "type": "Text", "globs": ["**/*.html"], "fallthrough": true }],
+  "observability": { "enabled": true },
+  "ai": { "binding": "AI" },
+  "kv_namespaces": [{ "binding": "SOUND", "id": "7b1aac8499174e069c401be13f40d8c1" }],
+  "d1_databases": [{ "binding": "DB", "database_name": "manovino-interview", "database_id": "050c83fb-7ee4-419f-aa37-84a49f5d20b9" }]
+}

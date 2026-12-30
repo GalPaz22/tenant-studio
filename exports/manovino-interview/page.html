@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f1e8d4">
+<title>מנו וינו: מלמדים את הסומלייה</title>
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:Narkis;font-weight:400;font-display:swap;unicode-range:U+0-40,U+5B-60,U+7B-FFFF;src:url(https://media.getmood.io/content/fonts/narkisblock-regular_mfw/narkisblock-regular_mfw.woff) format('woff')}
+@font-face{font-family:Narkis;font-weight:700;font-display:swap;unicode-range:U+0-40,U+5B-60,U+7B-FFFF;src:url(https://media.getmood.io/content/fonts/narkisblock-bold/narkisblock-bold.woff2) format('woff2'),url(https://media.getmood.io/content/fonts/narkisblock-bold/narkisblock-bold.woff) format('woff')}
+:root{--ink:#0e0f0f;--wine:#910347;--wine-dark:#6e0235;--cream:#f1e8d4;--paper:#fbf8f1;--line:#d9cfb9;--grey:#635f57;color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 18px/1.55 Narkis,Arial,sans-serif;min-height:100dvh}
+button,input,textarea{font:inherit;color:inherit;border-radius:0}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--wine);outline-offset:3px}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}
+ul,ol{list-style:none}
+.wrap{width:100%;max-width:720px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left)) calc(48px + env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-right))}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0 16px;border-bottom:1px solid var(--ink)}
+header img{display:block;width:112px;height:auto}
+.link{border:0;background:none;padding:10px 0;text-decoration:underline;text-underline-offset:4px;min-height:44px}
+.link:hover{color:var(--wine)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:4px 28px 0;border:1px solid var(--wine);background:var(--wine);color:#fff;font-weight:700}
+.btn:hover{background:var(--wine-dark);border-color:var(--wine-dark)}
+.btn.plain{background:transparent;border-color:var(--ink);color:var(--ink)}
+.btn.plain:hover{background:var(--ink);color:#fff}
+.btn:disabled{opacity:.45;cursor:default}
+
+/* Opening */
+h1{font-size:clamp(38px,10vw,64px);line-height:1.02;font-weight:700;margin:40px 0 18px;text-wrap:balance}
+.lede{font-size:20px;max-width:34em}
+.lede+.lede{margin-top:12px}
+.who{display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px;margin:32px 0 14px}
+.who label{flex:1 1 220px;font-weight:700}
+.who input,.topic input{display:block;width:100%;height:52px;margin-top:4px;padding:4px 2px 0;border:0;border-bottom:1px solid var(--ink);background:transparent;font-weight:400;font-size:20px}
+.fine{color:var(--grey);font-size:16px}
+.list{margin-top:52px}
+.list h2{font-size:26px;line-height:1.2;margin:36px 0 6px}
+.row{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:baseline;width:100%;padding:14px 0 12px;border:0;border-top:1px solid var(--line);background:none;text-align:start;line-height:1.4}
+.row:hover .t{color:var(--wine)}
+.row .s{font-size:16px;color:var(--grey);white-space:nowrap}
+.row.done .s{color:var(--wine);font-weight:700}
+.row.core .t{font-weight:700}
+
+/* One question */
+.bar{display:flex;justify-content:space-between;gap:16px;padding-top:26px;color:var(--grey);font-size:16px}
+.q{font-size:clamp(28px,6.6vw,42px);line-height:1.15;font-weight:700;margin:10px 0 22px;text-wrap:balance}
+.cues li{position:relative;padding:5px 22px 5px 0}
+.cues li::before{content:'';position:absolute;right:0;top:17px;width:10px;height:2px;background:var(--wine)}
+.chat{margin:0 0 24px;border:1px solid var(--line);background:var(--paper);padding:18px 18px 16px}
+.chat b{display:block;font-size:16px;color:var(--wine)}
+.chat p+b{margin-top:14px}
+.topic{margin-top:26px}
+.topic .fine{margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chip{min-height:44px;padding:3px 16px 0;border:1px solid var(--ink);background:transparent}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff}
+.rec{position:sticky;bottom:0;z-index:2;margin:30px 0 0;padding:14px 18px calc(14px + env(safe-area-inset-bottom));background:var(--paper);border:1px solid var(--ink)}
+.rec .main{display:flex;align-items:center;gap:18px}
+.rec .side{flex:1;min-width:0;min-height:56px;display:flex;flex-direction:column;justify-content:center}
+.rec canvas{display:block;width:100%;height:44px;margin-bottom:10px}
+.dot{flex:none;display:grid;place-items:center;width:76px;height:76px;border:1px solid var(--ink);border-radius:50%;background:#fff;padding:0}
+.dot::before{content:'';width:54px;height:54px;border-radius:50%;background:var(--wine);transition:width .2s,height .2s,border-radius .2s}
+.dot:hover::before{background:var(--wine-dark)}
+.on .dot::before{width:28px;height:28px;border-radius:3px}
+.time{font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.say{line-height:1.35}
+.bad{color:var(--wine-dark);font-weight:700}
+.other{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:8px}
+.write{margin-top:18px}
+.write textarea{display:block;width:100%;min-height:150px;margin:4px 0 12px;padding:14px;border:1px solid var(--ink);background:#fff;line-height:1.5;resize:vertical}
+.takes{margin-top:26px}
+.takes h3{font-size:20px}
+.take{padding:14px 0;border-top:1px solid var(--line)}
+.take .top{display:flex;align-items:center;gap:14px}
+.play{flex:none;width:48px;height:48px;border:1px solid var(--ink);border-radius:50%;background:#fff;display:grid;place-items:center;padding:0}
+.play svg{width:18px;height:18px;fill:var(--ink)}
+.play:hover{background:var(--ink)}.play:hover svg{fill:#fff}
+.take .meta{flex:1;min-width:0}
+.take .line{height:3px;background:var(--line);margin-top:6px}
+.take .line i{display:block;height:100%;width:0;background:var(--wine)}
+.take .body{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:4px}
+nav{display:flex;justify-content:space-between;gap:12px;margin-top:36px}
+nav .btn{flex:1}
+@media (min-width:640px){nav .btn{flex:0 1 220px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><img src="https://media.getmood.io/warehouse/dynamic/311683.svg" alt="מנו וינו"><button class="link" id="all" hidden>כל השאלות</button></header>
+  <main id="home">
+    <h1>למדו את הסומלייה למכור כמוכם</h1>
+    <p class="lede">הסומלייה באתר מכיר את המדף. עכשיו הוא צריך לשמוע איך אתם מדברים עם לקוחות: מה שואלים, מה מספרים על בקבוק ומתי עוצרים.</p>
+    <p class="lede">בחרו שאלה, לחצו על הכפתור ודברו כמו בחנות. דקה או שתיים לכל תשובה.</p>
+    <form class="who" id="who"><label>מי מדבר?<input id="name" maxlength="60" autocomplete="given-name" placeholder="השם שלכם"></label><button class="btn" id="go"></button></form>
+    <p class="fine">ההקלטות נשמרות אצל Semantix, מתומללות אוטומטית ומשמשות לכתיבת ההנחיות של הסומלייה. כל מי שיש לו את הקישור לדף יכול לשמוע אותן. את מה שהקלטתם אפשר למחוק מהמכשיר שבו הקלטתם.</p>
+    <div class="list" id="list"></div>
+  </main>
+  <main id="ask" hidden>
+    <div class="bar"><span id="sec"></span><span id="pos"></span></div>
+    <h1 class="q" id="q" tabindex="-1"></h1>
+    <div class="chat" id="chat" hidden></div>
+    <ul class="cues" id="cues"></ul>
+    <div class="topic" id="topic" hidden><p class="fine" id="note"></p><div class="chips" id="chips"></div><label id="titlebox">על מה הסיפור?<input id="title" maxlength="120"></label></div>
+    <section class="rec" id="rec" aria-label="הקלטה">
+      <canvas id="wave" hidden></canvas>
+      <div class="main"><button class="dot" id="dot" aria-label="התחלת הקלטה"></button><div class="side"><div class="time" id="time" hidden>0:00</div><p class="say" id="say" role="status"></p></div></div>
+      <input type="file" id="file" accept="audio/*,.m4a,.mp3,.ogg,.opus,.wav" hidden>
+    </section>
+    <div class="other" id="other"><button class="link" id="towrite">לכתוב במקום להקליט</button><button class="link" id="tofile">להעלות הקלטה קיימת</button></div>
+    <form class="write" id="write" hidden><label>התשובה שלכם<textarea id="text" maxlength="8000"></textarea></label><button class="btn">שמירת התשובה</button></form>
+    <section class="takes" id="takes" hidden><h3>מה כבר נאמר כאן</h3><div id="takelist"></div></section>
+    <nav id="nav"><button class="btn plain" id="prev">הקודמת</button><button class="btn" id="next">השאלה הבאה</button></nav>
+  </main>
+</div>
+<script type="module">
+const SECTIONS = /*DATA*/null
+const QUESTIONS = SECTIONS.flatMap(s => s.questions.map(q => ({...q, section: s.title})))
+const LIMIT = 10 * 60, MAX_BYTES = 24 * 1024 * 1024
+const $ = id => document.getElementById(id)
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e }
+const recall = k => { try { return localStorage.getItem(k) || '' } catch { return '' } }
+const remember = (k, v) => { try { localStorage.setItem(k, v) } catch {} }
+const uuid = () => crypto.randomUUID?.() || '10000000-1000-4000-8000-100000000000'.replace(/[018]/g, c => (c ^ crypto.getRandomValues(new Uint8Array(1))[0] & 15 >> c / 4).toString(16))
+const clock = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`
+let device = recall('mv-device'); if (!device) remember('mv-device', device = uuid())
+let answers = [], waiting = [], current = null, recorder = null
+
+// An answer is kept on the phone until the server has it, so a lost connection or a closed page loses nothing.
+const store = new Promise(done => {
+  try {
+    const open = indexedDB.open('mv-interview', 1)
+    open.onupgradeneeded = () => open.result.createObjectStore('waiting', {keyPath: 'id'})
+    open.onsuccess = () => done(open.result); open.onerror = () => done(null)
+  } catch { done(null) }
+})
+const keep = async (mode, act) => {
+  const db = await store; if (!db) return
+  return new Promise(done => { try { const t = db.transaction('waiting', mode), r = act(t.objectStore('waiting')); t.oncomplete = () => done(r.result); t.onerror = t.onabort = () => done() } catch { done() } })
+}
+
+async function load() {
+  const r = await fetch('api/answers', {headers: {'x-device': device}}).catch(() => null)
+  if (r?.ok) answers = await r.json()
+  render()
+}
+
+let sending = false
+async function flush() {
+  if (sending) return
+  sending = true
+  let failed = false
+  for (const a of [...waiting]) {
+    a.state = 'sending'; render()
+    const r = await fetch('api/answers', {method: 'POST', body: a.blob ?? a.body, headers: {
+      'content-type': a.blob ? a.mime : 'text/plain;charset=utf-8', 'x-id': a.id, 'x-question': a.q, 'x-device': device,
+      'x-name': encodeURIComponent(a.name), 'x-title': encodeURIComponent(a.title), 'x-seconds': String(a.seconds || 0)}}).catch(() => null)
+    if (r?.ok) {
+      waiting = waiting.filter(w => w !== a); answers.push({...a, state: undefined, blob: undefined, local: a.blob, mine: true}); await keep('readwrite', s => s.delete(a.id))
+    } else { a.state = r && r.status < 500 ? 'refused' : 'waiting'; failed = true }
+    render()
+  }
+  sending = false
+  if (failed) setTimeout(flush, 15000)
+  else if (waiting.length) flush()
+}
+async function add(answer) {
+  const a = {id: uuid(), q: current.id, name: $('name').value.trim(), title: $('topic').hidden ? '' : $('title').value.trim(), at: new Date().toISOString(), ...answer}
+  waiting.push(a); await keep('readwrite', s => s.put(a))
+  $('title').value = ''; chips(); flush()
+}
+
+const of = id => [...answers, ...waiting].filter(a => a.q === id)
+const core = QUESTIONS.filter(q => q.core)
+let round = QUESTIONS // the short round moves only between the core questions
+const nextOpen = () => core.find(q => !of(q.id).length) || QUESTIONS.find(q => !of(q.id).length)
+
+function render() {
+  const open = nextOpen(), started = QUESTIONS.some(q => of(q.id).length)
+  $('go').textContent = !open ? 'לתשובות' : started ? 'להמשיך' : 'להתחיל'
+  if (!current) {
+    const list = $('list'); list.replaceChildren()
+    const group = (title, hint, items) => {
+      list.append(el('h2', '', title)); if (hint) list.append(el('p', 'fine', hint))
+      for (const q of items) {
+        const n = of(q.id).length, b = el('button', `row${n ? ' done' : ''}`)
+        b.append(el('span', 't', q.q), el('span', 's', n ? (n > 1 ? `${n} תשובות` : 'נענתה') : ''))
+        b.onclick = () => { round = items === core ? core : QUESTIONS; go(q.id) }
+        list.append(b)
+      }
+    }
+    group('יש לכם רק עשר דקות?', 'חמש השאלות האלה הכי חשובות לנו.', core)
+    for (const s of SECTIONS) group(s.title, '', s.questions.filter(q => !q.core))
+  } else takes()
+}
+
+let player = null
+function takes() {
+  const list = of(current.id)
+  $('takes').hidden = !list.length
+  if (player && list.some(a => a.id === player.id)) return paintStates(list)
+  $('takelist').replaceChildren(...list.map(take))
+}
+const stateText = a => a.state === 'sending' ? 'נשלח עכשיו' : a.state === 'waiting' ? 'שמור במכשיר, יישלח כשיהיה חיבור' : a.state === 'refused' ? 'השרת לא קיבל את התשובה. היא שמורה במכשיר' : ''
+const metaText = a => [a.name || 'ללא שם', a.title, a.seconds ? clock(a.seconds) : '', stateText(a)].filter(Boolean).join(' · ')
+function paintStates(list) {
+  for (const a of list) { const row = document.querySelector(`[data-id="${a.id}"] .who-line`); if (row) row.textContent = metaText(a); else $('takelist').append(take(a)) }
+}
+const ICON = {play: '<svg viewBox="0 0 20 20"><path d="M5 2l13 8-13 8z"/></svg>', pause: '<svg viewBox="0 0 20 20"><path d="M4 2h4v16H4zM12 2h4v16h-4z"/></svg>'}
+function take(a) {
+  const box = el('div', 'take'), top = el('div', 'top'), meta = el('div', 'meta'); box.dataset.id = a.id
+  meta.append(el('div', 'who-line', metaText(a)))
+  if (a.kind === 'audio') {
+    const b = el('button', 'play'), line = el('div', 'line'), fill = el('i'); b.innerHTML = ICON.play; b.setAttribute('aria-label', 'השמעה')
+    line.append(fill); meta.append(line); top.append(b)
+    b.onclick = () => play(a, b, fill)
+  }
+  top.append(meta)
+  if (a.mine || a.state) {
+    const del = el('button', 'link', 'מחיקה')
+    del.onclick = async () => {
+      if (!confirm('למחוק את התשובה הזו? אי אפשר לשחזר אותה.')) return
+      if (a.state === 'sending') return
+      if (player?.id === a.id) stopPlayer()
+      if (waiting.includes(a)) { waiting = waiting.filter(w => w !== a); await keep('readwrite', s => s.delete(a.id)) }
+      else {
+        const r = await fetch(`api/answers/${a.id}`, {method: 'DELETE', headers: {'x-device': device}}).catch(() => null)
+        if (!r?.ok) return say('המחיקה לא הצליחה. נסו שוב.', true)
+        answers = answers.filter(x => x.id !== a.id)
+      }
+      box.remove(); render()
+    }
+    top.append(del)
+  }
+  box.append(top)
+  if (a.kind === 'text') box.append(el('p', 'body', a.body))
+  return box
+}
+function stopPlayer() { if (!player) return; player.audio.pause(); player.button.innerHTML = ICON.play; player.fill.style.width = 0; if (player.url) URL.revokeObjectURL(player.url); player = null }
+function play(a, button, fill) {
+  if (player?.id === a.id) { player.audio.paused ? player.audio.play() : player.audio.pause(); return }
+  stopPlayer()
+  const local = a.blob || a.local, url = local && URL.createObjectURL(local), audio = new Audio(url || `api/sound/${a.id}`)
+  player = {id: a.id, audio, button, fill, url}
+  audio.onplay = () => button.innerHTML = ICON.pause
+  audio.onpause = () => button.innerHTML = ICON.play
+  audio.ontimeupdate = () => fill.style.width = `${Math.min(audio.currentTime / (a.seconds || audio.duration || 1), 1) * 100}%`
+  audio.onended = stopPlayer
+  audio.onerror = () => { stopPlayer(); say('אי אפשר להשמיע את ההקלטה במכשיר הזה.', true) }
+  audio.play().catch(() => {})
+}
+
+const say = (text = '', bad = false) => { $('say').textContent = text; $('say').className = bad ? 'say bad' : 'say' }
+
+// --- recording ---
+async function record() {
+  if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) return say('הדפדפן הזה לא מקליט. פתחו את הקישור בספארי או בכרום, או העלו הקלטה קיימת.', true)
+  stopPlayer(); $('dot').disabled = true; say('מבקשים גישה למיקרופון')
+  let stream
+  try { stream = await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: true, noiseSuppression: true, autoGainControl: true}}) }
+  catch (e) { $('dot').disabled = false; return say(e.name === 'NotFoundError' ? 'לא מצאנו מיקרופון במכשיר.' : 'אין גישה למיקרופון. אשרו אותה בהגדרות הדפדפן ולחצו שוב.', true) }
+  $('dot').disabled = false
+  const mime = ['audio/webm;codecs=opus', 'audio/mp4', 'audio/ogg;codecs=opus'].find(m => MediaRecorder.isTypeSupported?.(m))
+  const media = new MediaRecorder(stream, {...(mime && {mimeType: mime}), audioBitsPerSecond: 48000}), parts = []
+  const start = performance.now(), me = recorder = {media, stream}
+  const seconds = () => (performance.now() - start) / 1000
+  media.ondataavailable = e => { if (e.data.size) parts.push(e.data) }
+  media.onstop = async () => {
+    const length = Math.round(seconds())
+    clearInterval(me.tick); cancelAnimationFrame(me.frame); stream.getTracks().forEach(t => t.stop()); me.sound?.close().catch(() => {}); me.lock?.release().catch(() => {})
+    recorder = null; recording(false)
+    const type = media.mimeType || mime || 'audio/mp4', blob = new Blob(parts, {type})
+    if (!blob.size || length < 1) return say('ההקלטה קצרה מדי. לחצו, דברו, ולחצו שוב לסיום.', true)
+    say('נשמר. אפשר להקשיב למטה, להקליט שוב או להמשיך.')
+    await add({kind: 'audio', blob, mime: type, seconds: length})
+  }
+  stream.getAudioTracks()[0].onended = () => { if (media.state !== 'inactive') media.stop() }
+  media.start(1000); recording(true); say('מקליטים. לחצו שוב לסיום.')
+  me.tick = setInterval(() => {
+    $('time').textContent = clock(seconds())
+    if (seconds() >= LIMIT && media.state !== 'inactive') media.stop()
+    else if (seconds() >= LIMIT - 30) say('נשארו פחות מ־30 שניות להקלטה הזו.')
+  }, 250)
+  navigator.wakeLock?.request('screen').then(l => recorder === me ? me.lock = l : l.release()).catch(() => {})
+  draw(me, stream)
+}
+function recording(on) {
+  $('rec').classList.toggle('on', on); $('wave').hidden = $('time').hidden = !on; $('time').textContent = '0:00'
+  $('nav').hidden = $('other').hidden = $('all').hidden = on; $('dot').setAttribute('aria-label', on ? 'סיום ההקלטה' : 'התחלת הקלטה')
+  if (on) $('write').hidden = true
+}
+function draw(me, stream) {
+  try {
+    const sound = me.sound = new (window.AudioContext || webkitAudioContext)(), meter = sound.createAnalyser(); meter.fftSize = 1024
+    sound.createMediaStreamSource(stream).connect(meter)
+    const c = $('wave'), g = c.getContext('2d'), scale = devicePixelRatio || 1, data = new Uint8Array(meter.fftSize), bars = []
+    c.width = c.clientWidth * scale; c.height = c.clientHeight * scale; g.fillStyle = '#910347'
+    let last = 0
+    const step = now => {
+      if (recorder !== me) return
+      me.frame = requestAnimationFrame(step)
+      if (now - last < 60) return
+      last = now; meter.getByteTimeDomainData(data)
+      let sum = 0; for (const v of data) sum += ((v - 128) / 128) ** 2
+      bars.push(Math.min(Math.sqrt(sum / data.length) * 4, 1))
+      const w = 4 * scale, gap = 3 * scale, fit = Math.floor(c.width / (w + gap)); if (bars.length > fit) bars.shift()
+      g.clearRect(0, 0, c.width, c.height)
+      bars.forEach((v, i) => { const h = Math.max(v * c.height, 2 * scale); g.fillRect((c.width - bars.length * (w + gap)) / 2 + i * (w + gap), (c.height - h) / 2, w, h) })
+    }
+    me.frame = requestAnimationFrame(step)
+  } catch {}
+}
+$('dot').onclick = () => recorder ? recorder.media.state !== 'inactive' && recorder.media.stop() : record()
+
+// --- written answers and files ---
+$('towrite').onclick = () => { $('write').hidden = !$('write').hidden; if (!$('write').hidden) $('text').focus() }
+$('write').onsubmit = async e => { e.preventDefault(); const body = $('text').value.trim(); if (!body) return $('text').focus(); $('text').value = ''; $('write').hidden = true; say('נשמר.'); await add({kind: 'text', body}) }
+$('tofile').onclick = () => $('file').click()
+const TYPES = {m4a: 'audio/mp4', mp4: 'audio/mp4', mp3: 'audio/mpeg', ogg: 'audio/ogg', opus: 'audio/ogg', wav: 'audio/wav', webm: 'audio/webm', aac: 'audio/aac'}
+$('file').onchange = async e => {
+  const f = e.target.files[0]; e.target.value = ''; if (!f) return
+  const mime = /^audio\//.test(f.type) ? f.type : TYPES[f.name.split('.').pop().toLowerCase()]
+  if (!mime) return say('זה לא קובץ שמע. נסו קובץ m4a, ‏mp3, ‏ogg או wav.', true)
+  if (f.size > MAX_BYTES) return say('הקובץ גדול מ־24MB. נסו הקלטה קצרה יותר.', true)
+  const url = URL.createObjectURL(f), probe = new Audio(url)
+  const seconds = await new Promise(done => { probe.onloadedmetadata = () => done(isFinite(probe.duration) ? Math.round(probe.duration) : 0); probe.onerror = () => done(0); setTimeout(() => done(0), 3000) })
+  URL.revokeObjectURL(url); say('הקובץ נשמר.'); await add({kind: 'audio', blob: new Blob([f], {type: mime}), mime, seconds})
+}
+
+// --- moving between questions ---
+function chips() { for (const b of $('chips').children) b.setAttribute('aria-pressed', String(b.textContent === $('title').value)) }
+$('title').oninput = chips
+function show() {
+  if (recorder) recorder.media.stop()
+  stopPlayer(); say('לחצו על הכפתור ודברו.')
+  current = QUESTIONS.find(q => q.id === location.hash.slice(1)) || null
+  $('home').hidden = !!current; $('ask').hidden = !current; $('all').hidden = !current; $('write').hidden = true
+  if (current) {
+    if (!round.includes(current)) round = QUESTIONS
+    const i = round.indexOf(current)
+    $('sec').textContent = current.section; $('pos').textContent = `${i + 1} מתוך ${round.length}`; $('q').textContent = current.q
+    $('cues').replaceChildren(...current.cues.map(c => el('li', '', c)))
+    $('chat').hidden = !current.chat; $('chat').replaceChildren(...(current.chat || []).flatMap(([who, text]) => [el('b', '', who), el('p', '', text)]))
+    $('topic').hidden = !current.note; $('titlebox').hidden = !current.topics; $('note').textContent = current.note || ''; $('title').value = ''
+    $('chips').replaceChildren(...(current.topics || []).map(t => { const b = el('button', 'chip', t); b.type = 'button'; b.onclick = () => { $('title').value = $('title').value === t ? '' : t; chips() }; return b })); chips()
+    $('prev').disabled = i === 0; $('next').textContent = i === round.length - 1 ? 'לכל השאלות' : 'השאלה הבאה'
+    $('takelist').replaceChildren()
+  }
+  render(); scrollTo(0, 0); if (current) $('q').focus({preventScroll: true})
+}
+const go = id => location.hash = id
+$('all').onclick = () => go('')
+$('prev').onclick = () => go(round[round.indexOf(current) - 1].id)
+$('next').onclick = () => go(round[round.indexOf(current) + 1]?.id || '')
+$('name').value = recall('mv-name'); $('name').oninput = () => remember('mv-name', $('name').value.trim())
+$('who').onsubmit = e => { e.preventDefault(); if (!$('name').value.trim()) return $('name').focus(); const q = nextOpen() || QUESTIONS[0]; round = q.core && core.some(c => !of(c.id).length) ? core : QUESTIONS; go(q.id) }
+addEventListener('hashchange', show)
+addEventListener('online', flush)
+addEventListener('beforeunload', e => { if (recorder || waiting.some(a => a.state === 'sending')) e.preventDefault() })
+show()
+waiting = (await keep('readonly', s => s.getAll()) || []).map(a => ({...a, state: 'waiting'}))
+await load(); if (waiting.length) flush()
+</script>
+</body>
+</html>
